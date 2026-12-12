@@ -55,9 +55,21 @@ wrong.
 
 - **Where it stands:** being tested now. The commands are the same ones the setups above
   use, but we have not yet seen one of these agents do a whole week by itself.
-- **Open questions we are testing:** whether its machine can fetch YouTube audio, how
-  long transcription takes there, and what it can reach by itself.
-- **Cost:** depends on the agent. Some are free.
+- **Cost:** depends on the agent. Muse has a free account; Grok's bot is paid.
+
+What we know so far comes from asking two of these agents to test their own machines in
+December 2026. These are their results, not ours, and neither has yet run the kit itself:
+
+| | Muse, free account | Grok's bot |
+| --- | --- | --- |
+| Transcribing a 5-minute clip with `large-v3-turbo`, no graphics card | 218 seconds | 51 seconds |
+| So an hour-long sermon takes about | 45 minutes | 10 minutes |
+| Fetching a short YouTube video's audio | Worked | Worked |
+| Sending files to GitHub | Through its GitHub connector, with your approval each time | `git push`, with a token for the one repository |
+| Works without you | No: it asks approval for most actions | Not shown yet |
+
+A slow machine matters little for the website: a sermon has all week to be transcribed.
+Whether YouTube lets these machines fetch a full sermon, week after week, is not known.
 - **Settings:** `[weekly] run_by = "agent"`, `[inference] provider = "agent"`.
 - **Guide:** [Working with an AI agent](ai-agents.md).
 

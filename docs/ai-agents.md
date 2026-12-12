@@ -16,7 +16,8 @@ Both follow the same instructions and run the same commands.
 
 ## What the agent needs
 
-- **Your copy of the repository,** and permission to push to it.
+- **Your copy of the repository,** and a way to send changes to it: permission to push,
+  or a GitHub connector you have allowed on that one repository.
 - **git and [uv](https://docs.astral.sh/uv/)** on its computer. The agent can install the
   rest by following "Set up" in [Your existing sermons](backfill.md).
 - **To read `AGENTS.md`** at the top of the repository every session. Most agents do this
@@ -74,6 +75,10 @@ git add data
 git commit -m "Add this week's sermon"
 git push
 ```
+
+Some agents cannot `git push` and send files through a GitHub connector instead. That
+works too: send every new or changed file under `data/`, and nothing else. A week's
+sermon is three small text files.
 
 ## Keeping the agent's cost down
 
