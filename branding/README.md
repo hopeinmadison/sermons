@@ -8,5 +8,5 @@ Your church's own look. Nothing in here is replaced when the tools are updated.
   in `church.toml`.
 - **`templates/`:** page templates of your own, named in `[branding] templates`.
 
-See `docs/look.md`. Files ending in `.md` and the `templates` folder are
-not copied into the built site.
+See `docs/website.md`. Files ending in `.md` and the `templates` folder are not copied
+into the built site.

@@ -11,7 +11,7 @@ name: Gather sermons and publish the site
 #
 # YouTube sources: YouTube refuses video requests from GitHub's servers, so new videos
 # cannot be transcribed here. Run sync and transcribe on a home computer and push; this
-# workflow then publishes them. See docs/weekly.md.
+# workflow then publishes them. See docs/weekly.md and docs/agents.md.
 on:
   push:
     branches: [main]
@@ -34,7 +34,7 @@ concurrency:
 jobs:
   plan:
     # The starter repo itself has no church to build.
-    if: github.repository != 'solafide-dev/sermon-index'
+    if: github.repository != 'solafide-dev/sermon-kit'
     runs-on: ubuntu-latest
     outputs:
       run_by: ${{ steps.read.outputs.run_by }}

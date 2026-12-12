@@ -1,15 +1,20 @@
-# AGENTS.md: the sermon-index tool
+# AGENTS.md: the Sermon Indexer
 
-Instructions for agents using or changing this tool, the site builder in
-`tools/sermon-index/`. Read `AGENTS.md` at the top of the repository first; its rules apply
-here too. To help someone set up a site for their church, follow the guides in `docs/` at
-the top of the repository, starting with `docs/getting-started.md`.
+Instructions for agents using or changing the Sermon Indexer, the tool in
+`tools/sermon-index/`. It is one tool in Sermon Kit. Read `AGENTS.md` at the top of the
+repository first; its rules apply here too. To help someone set up a site for their
+church, follow the guides in `docs/` at the top of the repository, starting with
+`docs/getting-started.md`.
+
+An agent working for a church uses this tool and does not change it. The parts below
+about the code are for the people who maintain it.
 
 Run every command below from this folder (`tools/sermon-index`).
 
 ## What this is
 
-A static-site generator that turns a church's sermons (a podcast RSS feed or a YouTube
+The tool that gathers a church's sermons and builds its website: a static-site generator
+that turns a church's sermons (a podcast RSS feed or a YouTube
 playlist) into a searchable archive: full transcripts, AI summaries, topics, a Scripture
 index, and a player that jumps to the moment a passage or phrase was spoken. No server and
 no database. Hosted on GitHub Pages, rebuilt by GitHub Actions. Audio and video are never
@@ -17,7 +22,8 @@ stored; they play from the podcast host or from YouTube.
 
 Each church has its own copy of the whole repository and edits `church.toml` at its top.
 The church's sermons are in `data/` there, in the format described in
-`docs/data-format.md` at the top of the repository. This tool reads them; other tools and agents may write them.
+`docs/data-format.md` at the top of the repository. Other tools and agents may read and
+write them too.
 
 ## Stack
 
@@ -60,7 +66,7 @@ church's folder, then from the repository this tool sits in.
 SERMONS_HOME=../../../another-church uv run python -m sermons.sync
 ```
 
-In the starter repository itself, `data/` holds only `topics.json`.
+In the Sermon Kit repository itself, `data/` holds only `topics.json`.
 
 ## YouTube sources
 
@@ -145,7 +151,7 @@ Paths are inside `tools/sermon-index/` unless they start with `../../`, the top 
 | `sermons/templates/`, `sermons/static/` | Jinja templates, `style.css`, `search.js`, `sermon.js`, icons, share image. |
 | `bible/` | The three public-domain Bibles, one JSON file each. |
 | `../../data/` | `sermons/`, `transcripts/`, `summaries/` (one JSON file per sermon), `topics.json`, `overrides.json`. |
-| `../../docs/` | The guides for churches, and `data-format.md`, the format every tool shares. |
+| `../../docs/` | The guides for churches, and `data-format.md`, the format every tool shares. Published at solafide.dev/sermon-kit. |
 | `../../branding/` | The church's own icons, logo, stylesheet and templates. |
 | `tests/` | pytest tests for the reference parser, the reading detection, the config loader, the YouTube source, transcribe's handling of failed downloads, the data check, and `SERMONS_HOME`. |
 | `../../.github/workflows/site.yml` | Reads `[weekly] run_by`; sync, transcribe, summarize and commit when it is `actions`; then check, build and deploy to Pages. |

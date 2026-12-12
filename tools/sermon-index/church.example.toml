@@ -1,10 +1,11 @@
-# Settings for this church. Everything church-specific lives here, and every tool in
-# tools/ reads this one file. Keys marked "required" must be set. Any other key can be left
+# Settings for this church's Sermon Kit. Everything church-specific lives here, and every
+# tool in tools/ reads this one file. Keys marked "required" must be set. Any other key can be left
 # out to use its default.
 #
 # [church], [weekly], [source], [transcription], [inference] and [summarize] describe the
 # church and how its sermons are gathered. [site], [branding], [bible] and [features]
-# belong to the site builder in tools/sermon-index/.
+# belong to the website the Sermon Indexer (tools/sermon-index/) builds. The guides are
+# in docs/, starting with docs/getting-started.md.
 
 # Version of this file's layout. Do not change it by hand.
 schema = 1
@@ -24,7 +25,7 @@ timezone = "America/Chicago"
 #   "actions"  GitHub does it on a schedule, with no one involved (the default). Suits a
 #              podcast feed. See docs/weekly.md.
 #   "agent"    An AI agent, or a person, does the work and pushes the results. GitHub only
-#              rebuilds the site when something is pushed.
+#              rebuilds the site when something is pushed. See docs/agents.md.
 run_by = "actions"
 
 [site]
@@ -125,8 +126,8 @@ speaker = ""
 # transcribe for a YouTube source must run on a home or office connection.
 
 [bible]
-# Translation shown on the site: tools/sermon-index/bible/<display>.json. It must be public domain or
-# licensed for this use. Never ESV.
+# Translation shown on the site: tools/sermon-index/bible/<display>.json. It must be
+# public domain or licensed for this use. Never ESV.
 display = "bsb"
 # How the displayed translation is credited.
 display_name = "Berean Standard Bible"
@@ -155,7 +156,7 @@ hint = ""
 
 [inference]
 # Default language model for every task: "gemini" (free tier, needs GEMINI_API_KEY), or
-# "agent" (an AI agent answers prompt files; see docs/weekly.md).
+# "agent" (an AI agent answers prompt files; see docs/agents.md).
 provider = "gemini"
 model = "gemini-4-hydrogen"
 

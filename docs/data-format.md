@@ -1,8 +1,9 @@
 # The data format
 
-A church's sermons are plain JSON files in `data/`, at the top of its repository. Any tool,
-agent or person may write them, as long as they keep to this format. It belongs to no one
-tool: the site builder reads it and writes nothing back, and other tools write it.
+In Sermon Kit a church's sermons are plain JSON files in `data/`, at the top of its
+repository. Any tool, agent or person may read and write them, as long as they keep to
+this format. It belongs to no one tool. This page is for anyone writing a tool or agent
+that works on them; a church using the tools as they come does not need it.
 
 After writing anything, run the check, from `tools/sermon-index`:
 
@@ -81,7 +82,9 @@ A sermon needs an `audio_url` or a `youtube_id`, or its page has nothing to play
 
 ### For an agent that publishes recordings
 
-`source_file` and `published_to` are how work is never done twice:
+No tool here publishes recordings yet; a guide for an agent that does is planned. These
+two keys are ready for it. `source_file` and `published_to` are how work is never done
+twice:
 
 - Before starting on a recording, look for a record whose `source_file` is its name. If
   there is one, the recording has been started. Carry on from what `published_to` lacks.

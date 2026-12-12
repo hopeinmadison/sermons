@@ -1,6 +1,13 @@
-# Sermon sources
+# Where your sermons come from
 
-A site has one source, set in `[source]` in `church.toml`.
+Sermon Kit reads your sermons from one place, set in `[source]` in `church.toml`: a
+podcast feed or a YouTube playlist.
+
+## Which to choose
+
+If your sermons are in both places, use the podcast feed: everything can then run on
+GitHub with nobody's computer involved. Choose YouTube if that is the only place they are,
+or if you want video on the page.
 
 ## A podcast feed
 
@@ -12,11 +19,9 @@ listen_label = "Spotify"
 listen_url = "https://open.spotify.com/show/your-show-id"
 ```
 
-This is the easier path. Everything can run on GitHub with nobody's computer involved, and
-the site plays the audio straight from your podcast host.
-
-Your podcast host shows the feed address in its settings (in Spotify for Creators it is
-under Settings → Availability → RSS distribution).
+The website plays the audio straight from your podcast host. Your host shows the feed
+address in its settings (in Spotify for Creators: Settings → Availability → RSS
+distribution).
 
 ### Speaker and passage
 
@@ -41,48 +46,42 @@ playlist = "https://www.youtube.com/playlist?list=PLxxxxxxxxxxxxxxxx"
 speaker = ""
 ```
 
-The site shows the video, and clicking the transcript moves the video to that moment.
+The website shows the video, and clicking the transcript moves the video to that moment.
 Private, deleted, members-only, upcoming and live videos are skipped and tried again on
-the next run.
+the next run. YouTube's own captions are not used: the audio is downloaded, transcribed
+and deleted.
 
-**The catch:** YouTube refuses requests for videos from GitHub's servers (and other
-hosting companies'). So for a YouTube source, finding and transcribing new videos has to
-happen on a home or office internet connection. In practice someone runs one command on
-their own computer after each new sermon; see [Week to week](weekly.md). Running it from
-GitHub through a home connection (with Tailscale) is planned but not built.
+**The catch:** YouTube refuses requests for videos from GitHub's servers, and from other
+hosting companies'. So finding and transcribing new videos has to happen on a home or
+office internet connection. In practice someone runs one short job on their own computer
+after each sermon ([Week to week](weekly.md)). An AI agent's computer is usually in a data
+centre too, so expect the same limit there until you have tried it.
 
-YouTube's own captions are not used. The audio is downloaded, transcribed and deleted.
-
-A playlist of whole services works. Set
+### When the video is the whole service
 
 ```toml
 [features]
 sermon_only = true
 ```
 
-and the summary step finds where the sermon starts and ends in each recording. The page
-then opens the player at the sermon and shows the sermon's transcript, with the rest of
-the service folded away and left out of search. If it gets one wrong, correct it in
+The summary step then finds where the sermon starts and ends in each recording. The page
+opens the player at the sermon and shows the sermon's transcript, with the rest of the
+service folded away and left out of search. If it gets one wrong, correct it in
 `data/overrides.json` (times in seconds):
 
 ```json
 { "<sermon id>": { "sermon": { "start": 1680, "end": 4370 } } }
 ```
 
-## Which to choose
+### When every video has the same title
 
-If your sermons are in both places, use the podcast feed: it needs no one's computer week
-to week. Choose YouTube if that is the only place they are, or if you want video on the page.
-
-## When every video has the same title
-
-Some churches name every video alike ("Sunday Service - June 14") and put the sermon's real
-title in the thumbnail picture. Set
+Some churches name every video alike ("Sunday Service - June 14") and put the sermon's
+real title in the thumbnail picture.
 
 ```toml
 [summarize]
 title_from = "image"
 ```
 
-and the summary step reads the title from the picture. When the picture shows no sermon
-title, the video's own title is tidied and used as before.
+The summary step then reads the title from the picture. When the picture shows no sermon
+title, the video's own title is tidied and used.

@@ -1,9 +1,31 @@
 # Changelog
 
-What changed in each version of the tools, newest first, and what a church has to do when
-updating. See `docs/updating.md` for how to update.
+What changed in each version of Sermon Kit, newest first, and what a church has to do
+when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
+
+### The project is now called Sermon Kit
+
+The project as a whole is Sermon Kit: a church's sermons as plain files, and the tools
+that work on them. The Sermon Indexer keeps its name and is one of those tools, in
+`tools/sermon-index/`. The project's repository moved to
+`github.com/solafide-dev/sermon-kit`; GitHub redirects the old address.
+
+**What a church does:** nothing is required. If you added an `upstream` remote by hand,
+point it at the new address:
+`git remote set-url upstream https://github.com/solafide-dev/sermon-kit.git`.
+
+### The guides are rewritten
+
+Every guide in `docs/`, the `README.md` and both `AGENTS.md` files were rewritten for the
+new shape of the project.
+
+| Before | Now |
+| --- | --- |
+| `docs/look.md` | `docs/website.md`, which also describes the site's pages and Scripture. |
+| "An agent does it" in `docs/weekly.md` | `docs/agents.md` |
+| (none) | `docs/how-it-works.md`, an overview. |
 
 ### The repository is rearranged around the church's data
 
@@ -41,7 +63,7 @@ came out file-for-file the same before and after.
 - `[weekly] run_by` in `church.toml`: `"actions"` (GitHub gathers, transcribes and
   summarizes on a schedule; the default, and how every site worked before) or `"agent"`
   (an AI agent or a person does that work and pushes; GitHub only rebuilds). The workflow
-  reads it. See `docs/weekly.md`.
+  reads it. See `docs/weekly.md` and `docs/agents.md`.
 - `uv run python -m sermons.check`: checks `church.toml` and every data file, and changes
   nothing. The workflow runs it before each build, so a broken data file stops the deploy
   and leaves the published site as it was.

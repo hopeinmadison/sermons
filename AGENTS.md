@@ -1,11 +1,12 @@
 # AGENTS.md
 
-Instructions for an AI agent working in a church's repository. Read this first, every
-session. Then read the guide for the tool you are about to use.
+Instructions for an AI agent working in a church's Sermon Kit repository. Read this
+first, every session. Then read the guide for the job you are about to do.
 
 ## What this repository is
 
-One church's sermons, and the tools that work on them. No server and no database.
+One church's sermons, kept as plain files, and the tools that work on them. There is no
+server and no database. `docs/how-it-works.md` is the overview.
 
 | Path | What it is | May you change it? |
 | --- | --- | --- |
@@ -13,15 +14,29 @@ One church's sermons, and the tools that work on them. No server and no database
 | `data/` | The sermons: details, transcripts and summaries, one JSON file each. | Yes, in the format in `docs/data-format.md`. |
 | `branding/` | The church's logo, icons, stylesheet and page templates. | Yes, when the church asks. |
 | `docs/` | The guides, and `data-format.md`, the format every tool reads and writes. | No. |
-| `tools/` | The tools. Each has its own `AGENTS.md` and guides. | No. See "Leave the tools alone". |
+| `tools/` | The tools. Each has its own `AGENTS.md`. | No. See "Leave the tools alone". |
 | `.github/workflows/` | What GitHub runs. | Only the schedule times. |
-| `CHANGELOG.md` | What changed in each version of the tools. | No. |
+| `README.md`, `CHANGELOG.md` | What the project is, and what changed in each version. | No. |
+
+## What you can do here
+
+| Job | Guide |
+| --- | --- |
+| Set the church up from nothing | `docs/getting-started.md` |
+| Bring in a back catalogue of sermons | `docs/backfill.md` |
+| Add each week's sermon | `docs/agents.md` |
+| Correct a speaker, passage, summary or transcript; hide a sermon; edit topics | `docs/fixing-things.md` |
+| Change how the website looks | `docs/website.md` |
+| Update the tools to a newer version | `docs/updating.md` and `CHANGELOG.md` |
+| Write sermon files from a tool of your own | `docs/data-format.md` |
 
 ## The tools
 
-| Tool | What it does | Start with |
+| Tool | What it does | Its instructions |
 | --- | --- | --- |
-| `tools/sermon-index/` | Gathers sermons from a podcast feed or YouTube playlist, transcribes and summarizes them, and builds the searchable website. | `tools/sermon-index/AGENTS.md` |
+| Sermon Indexer, `tools/sermon-index/` | Gathers sermons from a podcast feed or YouTube playlist, transcribes and summarizes them, checks the data, and builds the searchable website. | `tools/sermon-index/AGENTS.md` |
+
+Run its commands from `tools/sermon-index`, as `uv run python -m sermons.<command>`.
 
 ## Who does the weekly work
 
@@ -29,7 +44,7 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
 
 - `"actions"`: GitHub gathers, transcribes and summarizes new sermons on a schedule. Do not
   do that work yourself unless a person asks; you would be doing it twice.
-- `"agent"`: you do it. Follow "An agent does it" in `docs/weekly.md`.
+- `"agent"`: you do it. Follow "What the agent does each week" in `docs/agents.md`.
 
 ## Rules that must not be broken
 
@@ -51,10 +66,10 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
 
 ## Leave the tools alone
 
-Do not edit anything in `tools/`. An update replaces those files, and your change would be
-lost or would block the update. To change how the site looks, use `church.toml` and
-`branding/`. If a tool is wrong or cannot do what the church needs, tell a person, with
-the command you ran and what it printed.
+Do not edit anything in `tools/` or `docs/`. An update replaces those files, and your
+change would be lost or would block the update. To change how the site looks, use
+`church.toml` and `branding/`. If a tool is wrong or cannot do what the church needs, tell
+a person, with the command you ran and what it printed.
 
 ## When to stop and ask a person
 
@@ -69,12 +84,13 @@ Say plainly what you did, what you checked and what you did not check.
 
 ## Updating the tools
 
-See `docs/updating.md` and `CHANGELOG.md`. When a merge has conflicts:
-`church.toml`, `data/`, `branding/` and the schedule in `.github/workflows/site.yml` are
-the church's; everything in `tools/` and `docs/` is the project's.
+See `docs/updating.md` and `CHANGELOG.md`. When a merge has conflicts: `church.toml`,
+`data/`, `branding/` and the schedule in `.github/workflows/site.yml` are the church's;
+everything in `tools/` and `docs/`, and `AGENTS.md`, `README.md` and `CHANGELOG.md`, are
+the project's.
 
 ## Working on the tools themselves
 
-This file is for a church's agent. The people who maintain the tools keep their notes and
-decisions in a separate, private repository (`solafide-dev/agents`), so that none of it
-lands in a church's copy.
+This file is for a church's agent. The people who maintain Sermon Kit keep their notes
+and decisions in a separate, private repository (`solafide-dev/agents`), so that none of
+it lands in a church's copy.
