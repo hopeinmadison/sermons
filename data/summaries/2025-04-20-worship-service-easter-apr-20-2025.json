@@ -1,0 +1,23 @@
+{
+ "model": "grok-bot",
+ "summary": "In this Easter sermon on John 11, Andy looks at the death and raising of Lazarus and draws five truths about death: death is for the glory of God, death is not the end, death is inevitable, death is horrible, and death is defeated. He points to Jesus weeping with the grieving family and to his declaration, I am the resurrection and the life. Andy asks listeners whether they believe in Jesus, and calls them to face their mortality, trust Christ, and live now as people of hope.",
+ "title": "Easter",
+ "anchor": "John 11",
+ "title_from": "image",
+ "sermon": {
+  "start": 1625,
+  "end": 4370
+ },
+ "topics": [
+  "Resurrection",
+  "Easter"
+ ],
+ "sections": [
+  {
+   "topic": "Suffering and Trials",
+   "start": 2792,
+   "end": 3019,
+   "note": "Jesus weeps with those who grieve"
+  }
+ ]
+}
