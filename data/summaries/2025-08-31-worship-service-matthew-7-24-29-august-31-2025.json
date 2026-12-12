@@ -1,0 +1,23 @@
+{
+ "model": "grok-bot",
+ "summary": "In this sermon on Matthew 7:24-29, Andy closes the Sermon on the Mount with Jesus' picture of the wise and foolish builders. Both builders hear Jesus' words, but only the one who does them builds on the rock and stands when the storms come. Andy describes saving faith as understanding, affirming, and depending on Christ, a faith shown in obedience, and points to Jesus' authority as the Creator who speaks. He calls listeners to ask which road they are on and what they are building on.",
+ "title": "Building Wisely",
+ "anchor": "Matthew 7:24-29",
+ "title_from": "image",
+ "sermon": {
+  "start": 1478,
+  "end": 4551
+ },
+ "topics": [
+  "Faith",
+  "Following Jesus"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 3470,
+   "end": 4034,
+   "note": "The crowds were amazed at Jesus' authority as the Creator who speaks"
+  }
+ ]
+}
