@@ -1,0 +1,28 @@
+{
+ "model": "grok-bot",
+ "summary": "In this sermon on Matthew 11:25-30, Andy shows that Jesus reveals the path to rest. The Father reveals these things to little children, the humble and receptive, and that revelation is grace; the Son alone knows the Father and reveals him. Jesus invites those weighed down by religious burdens to come, take his yoke and learn from him, finding rest for their souls in a loving relationship rather than a checklist. Andy calls listeners to come to Jesus and rest in him, and ask whether their hearts have grown cold.",
+ "title": "The Path to Rest",
+ "anchor": "Matthew 11:25-30",
+ "title_from": "image",
+ "sermon": {
+  "start": 1668,
+  "end": 5352
+ },
+ "topics": [
+  "Rest and Priorities"
+ ],
+ "sections": [
+  {
+   "topic": "Grace",
+   "start": 2272,
+   "end": 2433,
+   "note": "God owes revelation to no one, so revealing himself to rebels is grace"
+  },
+  {
+   "topic": "Who Jesus Is",
+   "start": 2433,
+   "end": 2929,
+   "note": "The Father and the Son know each other fully, and only the Son reveals the Father"
+  }
+ ]
+}
