@@ -1,0 +1,33 @@
+{
+ "model": "grok-bot",
+ "summary": "In this Easter sermon on 1 Corinthians 15, Andy argues that the resurrection of Jesus Christ is a historical event with theological implications for now and for the future. He shows that the resurrection vindicated Jesus' identity, stamped our justification as complete, and proved that death is defeated, giving believers union with Christ and a living hope. Andy calls listeners to trust in Christ's finished work, live in the power of the risen Christ, and look forward to the day when he returns to set everything right.",
+ "title": "Resurrection: The Beginning of the End",
+ "anchor": "1 Corinthians 15:12-23",
+ "sermon": {
+  "start": 1894,
+  "end": 4448
+ },
+ "topics": [
+  "Resurrection"
+ ],
+ "sections": [
+  {
+   "topic": "Who Jesus Is",
+   "start": 2498,
+   "end": 2655,
+   "note": "The resurrection vindicates Jesus' claims and identity as the Son of God"
+  },
+  {
+   "topic": "Hope",
+   "start": 3406,
+   "end": 3677,
+   "note": "Because Christ defeated death, believers have a living hope no matter what they face"
+  },
+  {
+   "topic": "Heaven",
+   "start": 3710,
+   "end": 4008,
+   "note": "Christ is the firstfruits; his resurrection begins the end and the renewal of creation"
+  }
+ ]
+}

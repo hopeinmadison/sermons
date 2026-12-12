@@ -1,0 +1,29 @@
+{
+ "model": "grok-bot",
+ "summary": "In this sermon on Matthew 14:22-36, Andy reflects on Jesus walking on the water and coming to his disciples in the storm. He shows that Jesus reveals himself as the I AM, calms fearful disciples, rescues Peter when his gaze drifts from Jesus to the wind, and is worshipped as the Son of God. Andy calls listeners to fix their gaze on Jesus as Savior and King rather than treating him as a fixer, and to trust him and not be afraid in the storms of life.",
+ "title": "The King Walks on Water",
+ "anchor": "Matthew 14:22-36",
+ "title_from": "image",
+ "sermon": {
+  "start": 1691,
+  "end": 5047
+ },
+ "topics": [
+  "Who Jesus Is",
+  "Faith"
+ ],
+ "sections": [
+  {
+   "topic": "Prayer",
+   "start": 2224,
+   "end": 2425,
+   "note": "Jesus withdraws alone to pray, a pattern for bringing nighttime worries to the Father"
+  },
+  {
+   "topic": "Worship",
+   "start": 3668,
+   "end": 4016,
+   "note": "The disciples worship Jesus as the Son of God, unlike the crowd wanting a fixer"
+  }
+ ]
+}
