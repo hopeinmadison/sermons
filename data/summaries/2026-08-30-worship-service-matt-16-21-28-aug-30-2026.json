@@ -1,0 +1,29 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Matthew 16:21-28, the preacher sets Luther's theology of glory against the theology of the cross and listens to Jesus describe his mission. Jesus tells his disciples he must suffer and die, rebukes Peter for tempting him to glory without the cross, and calls his followers to deny themselves, take up their cross and lose their lives to find them. Listeners are urged to see Jesus as both glorious King and suffering Savior, and not to put glory before the cross.",
+ "title": "His Death, Our Death",
+ "anchor": "Matthew 16:21-28",
+ "title_from": "image",
+ "sermon": {
+  "start": 1382,
+  "end": 4712
+ },
+ "topics": [
+  "The Cross",
+  "Following Jesus"
+ ],
+ "sections": [
+  {
+   "topic": "Spiritual Warfare",
+   "start": 2477,
+   "end": 2664,
+   "note": "Jesus calls Peter Satan and a stumbling block"
+  },
+  {
+   "topic": "Christ's Return",
+   "start": 3663,
+   "end": 3873,
+   "note": "Glory comes after the cross when the Son of Man returns"
+  }
+ ]
+}

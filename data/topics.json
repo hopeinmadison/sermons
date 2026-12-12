@@ -780,6 +780,20 @@
      "deceit",
      "dishonesty"
     ]
+   },
+   {
+    "name": "Faith",
+    "about": "Trusting Jesus and coming to him in dependence, even in desperation.",
+    "synonyms": [
+     "trust",
+     "believing",
+     "belief",
+     "great faith",
+     "desperate faith",
+     "dependence on Jesus",
+     "doubt",
+     "unbelief"
+    ]
    }
   ]
  }

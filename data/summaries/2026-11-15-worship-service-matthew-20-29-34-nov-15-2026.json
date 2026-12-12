@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Matthew 20:29-34, Andy watches Jesus stop on the road to Jerusalem, in spite of the crowd and his mission, to show mercy to two blind beggars who cry out to him in desperation. The men receive their sight and follow him. The sermon calls listeners to see people, to be compassionate and wise, to remember the greatest need is spiritual, and to follow Jesus as those who have received mercy.",
+ "title": "The Merciful King",
+ "anchor": "Matthew 20:29-34",
+ "title_from": "image",
+ "sermon": {
+  "start": 1820,
+  "end": 4734
+ },
+ "topics": [
+  "God's Love and Mercy",
+  "Love for Others"
+ ],
+ "sections": [
+  {
+   "topic": "Faith",
+   "start": 2466,
+   "end": 2724,
+   "note": "The beggars cry out to the Lord in desperate dependence"
+  },
+  {
+   "topic": "Following Jesus",
+   "start": 3321,
+   "end": 3674,
+   "note": "The healed men follow Jesus as the one who showed mercy"
+  },
+  {
+   "topic": "Sharing the Gospel",
+   "start": 4050,
+   "end": 4174,
+   "note": "Meeting physical needs while remembering the greatest, spiritual need"
+  }
+ ]
+}

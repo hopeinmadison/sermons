@@ -1,0 +1,29 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Zephaniah, Lynn walks through the prophet's warnings about the day of the Lord: wrath on compromised, complacent Judah, wrath on the surrounding nations, and then hope and restoration for a humble remnant. God did exactly what he said, and repentance hides us from judgment even though it does not stop it. Listeners are asked whether they are complacent or have let culture water down their worship, and are urged to repent and take refuge in the coming King.",
+ "title": "Zephaniah",
+ "anchor": "Zephaniah 1-3",
+ "sermon": {
+  "start": 1248,
+  "end": 3491
+ },
+ "topics": [
+  "Judgment and Hell",
+  "Repentance",
+  "God's Sovereignty"
+ ],
+ "sections": [
+  {
+   "topic": "False Teaching",
+   "start": 1873,
+   "end": 1997,
+   "note": "Syncretism: blending religions as Judah and today's culture do"
+  },
+  {
+   "topic": "Hope",
+   "start": 2826,
+   "end": 3063,
+   "note": "After the wrath God restores a humble remnant from all nations"
+  }
+ ]
+}

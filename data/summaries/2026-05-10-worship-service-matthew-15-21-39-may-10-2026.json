@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Matthew 15:21-39, Andy shows Jesus, the King, on a kind of state visit outside Israel, where he heals a Canaanite woman's daughter, praises her desperate faith, and then heals and feeds a crowd of Gentiles. Her persistence is held up as faith that has nowhere else to turn, and the feeding of the four thousand shows him as king over all. Listeners are called to come to Christ's table in the same dependence, trusting him alone.",
+ "title": "The King's State Visit",
+ "anchor": "Matthew 15:21-39",
+ "title_from": "image",
+ "sermon": {
+  "start": 1794,
+  "end": 5242
+ },
+ "topics": [
+  "Who Jesus Is",
+  "Faith"
+ ],
+ "sections": [
+  {
+   "topic": "God's Love and Mercy",
+   "start": 3609,
+   "end": 3753,
+   "note": "Jesus cares for physical needs and points people to the provider"
+  },
+  {
+   "topic": "The Gospel",
+   "start": 4239,
+   "end": 4470,
+   "note": "Gentiles are included in the Jewish king's banquet through faith in Christ"
+  },
+  {
+   "topic": "Baptism and the Lord's Supper",
+   "start": 4515,
+   "end": 4663,
+   "note": "Communion as a picture of the banquet, open to the desperate"
+  }
+ ]
+}

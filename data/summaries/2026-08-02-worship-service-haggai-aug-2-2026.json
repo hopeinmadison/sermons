@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Haggai, Jacob shows how a returned people neglected the temple while building their own comfortable houses, and how sin creates a barrier that keeps us from true worship. God draws near to his people with his promise to be with them, and the sermon points to Christ as the place where God's presence now dwells. Listeners are called to see that worship in spirit and truth rests on a God who comes to us first.",
+ "title": "Haggai",
+ "anchor": "Haggai 1:1-2:23",
+ "sermon": {
+  "start": 714,
+  "end": 3571
+ },
+ "topics": [
+  "Worship",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {
+   "topic": "Sin and Temptation",
+   "start": 2073,
+   "end": 2686,
+   "note": "Judah's neglect of the temple and how sin blocks worship"
+  },
+  {
+   "topic": "God's Promises",
+   "start": 2686,
+   "end": 2915,
+   "note": "God's repeated promise \"I am with you\" and call to be strong"
+  }
+ ]
+}

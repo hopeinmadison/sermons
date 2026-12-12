@@ -1,0 +1,35 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Hosea, which opens a series on the Minor Prophets, Andy shows how the prophet's marriage to an unfaithful wife pictures Israel's unfaithfulness to a jealous God who judges sin yet pursues and redeems his people. It points to the new covenant and to Christ, who changes hearts from the inside. The sermon calls listeners to examine how single-hearted their devotion to God is, resting in the love they have received in Christ.",
+ "title": "Permiscuous People Faithful God",
+ "anchor": "Hosea",
+ "title_from": "image",
+ "sermon": {
+  "start": 1381,
+  "end": 4567
+ },
+ "topics": [
+  "God's Love and Mercy",
+  "Marriage"
+ ],
+ "sections": [
+  {
+   "topic": "Judgment and Hell",
+   "start": 2754,
+   "end": 3042,
+   "note": "God's jealousy over idolatry brings judgment, sowing wind and reaping whirlwind"
+  },
+  {
+   "topic": "Grace",
+   "start": 3147,
+   "end": 3411,
+   "note": "Hosea buys back Gomer; God allures and redeems unfaithful Israel"
+  },
+  {
+   "topic": "Holiness",
+   "start": 3764,
+   "end": 4043,
+   "note": "Examining single-hearted fidelity to God in light of Christ's love"
+  }
+ ]
+}

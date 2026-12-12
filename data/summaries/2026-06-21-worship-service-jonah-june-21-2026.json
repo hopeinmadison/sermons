@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Jonah, we trace God's grace through every chapter: the storm that pursues a fleeing prophet, the psalm from the fish, the revival in Nineveh and the plant that exposes Jonah's anger. Andy shows that Jonah struggled to give grace to people he thought did not deserve it. The sermon calls listeners to look long at what Christ has done for them, so that grace changes how they treat those around them.",
+ "title": "Jonah",
+ "anchor": "Jonah 1-4",
+ "sermon": {
+  "start": 1479,
+  "end": 4659
+ },
+ "topics": [
+  "Grace",
+  "God's Love and Mercy"
+ ],
+ "sections": [
+  {
+   "topic": "Suffering and Trials",
+   "start": 2599,
+   "end": 2982,
+   "note": "Jonah's psalm of distress and the cry that salvation belongs to the Lord"
+  },
+  {
+   "topic": "Repentance",
+   "start": 3266,
+   "end": 3481,
+   "note": "Nineveh's repentance and the great revival under Jonah's preaching"
+  }
+ ]
+}

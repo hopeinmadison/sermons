@@ -1,0 +1,22 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Matthew 20:1-16, we hear Jesus' parable of the landowner who hires workers throughout the day and pays them all a denarius. The grumbling of those hired first exposes our economics of fairness, which forgets who God is and that salvation is all of grace. The sermon calls listeners to find contentment in the gospel, to rejoice in the grace God gives others, and to be generous and gracious people themselves.",
+ "title": "The Economics of Grace",
+ "anchor": "Matthew 20:1-16",
+ "title_from": "image",
+ "sermon": {
+  "start": 1378,
+  "end": 4248
+ },
+ "topics": [
+  "Grace"
+ ],
+ "sections": [
+  {
+   "topic": "God's Sovereignty",
+   "start": 3022,
+   "end": 3285,
+   "note": "God chooses to show mercy to whom he will"
+  }
+ ]
+}

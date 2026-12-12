@@ -1,0 +1,28 @@
+{
+ "model": "claude-sonnet",
+ "summary": "In this sermon on Nahum, we see the prophet foretell the fall of proud, cruel Nineveh a century after it repented under Jonah. The book shows God as sovereign, majestic and a refuge for his people, while his judgment on Nineveh is decreed, described and deserved. Nineveh's walls were nothing against him. The sermon calls listeners to take warning from God's righteous judgment, to remember the mercy received through Christ, and to rest in him as our hope and refuge.",
+ "title": "Nahum",
+ "anchor": "Nahum 1-3",
+ "sermon": {
+  "start": 1470,
+  "end": 3947
+ },
+ "topics": [
+  "God's Sovereignty",
+  "Judgment and Hell"
+ ],
+ "sections": [
+  {
+   "topic": "God's Greatness",
+   "start": 2751,
+   "end": 3142,
+   "note": "God overthrows Nineveh's mighty walls and defenses with a flood"
+  },
+  {
+   "topic": "Heaven",
+   "start": 3726,
+   "end": 3854,
+   "note": "Saved from judgment for eternal life in God's presence"
+  }
+ ]
+}
