@@ -1,5 +1,9 @@
 # Your existing sermons
 
+A coding agent on your computer can do everything on this page for you: open your copy
+of the repository in it and ask it to follow this guide
+([Working with an AI agent](ai-agents.md)). The steps are the same either way.
+
 Transcribing years of sermons is too much for GitHub's free machines, and for a YouTube
 playlist it cannot happen there at all. So the first run happens on your own computer.
 You do this once.
@@ -52,7 +56,8 @@ Whisper mishears names it has not seen. List your preachers and any unusual word
 ## 3. Summarize
 
 Two ways. Both write a summary, topics and a tidied title for each sermon, using only
-what is in the transcript.
+what is in the transcript. For a back catalogue we recommend the agent: it has worked
+very well in our testing, and it is not held to a daily free quota.
 
 **With a Gemini key (the default).** At the top of your repository, copy `.env.example`
 to `.env` and put your key in it. `.env` is never committed.

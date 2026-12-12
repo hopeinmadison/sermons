@@ -1,4 +1,7 @@
-# Week to week
+# Week to week without an agent
+
+This page is for a church with no AI agent doing the weekly work. With one, see
+[Working with an AI agent](ai-agents.md). [Ways to run it](setups.md) compares the two.
 
 How each new sermon gets onto the site depends on two settings in `church.toml`: where
 your sermons come from (`[source]`) and who does the weekly work (`[weekly] run_by`).
@@ -7,7 +10,7 @@ your sermons come from (`[source]`) and who does the weekly work (`[weekly] run_
 | --- | --- | --- |
 | A podcast feed | `"actions"` | Nothing for you to do. GitHub does it. |
 | A YouTube playlist | `"actions"` | Someone runs one short job on their own computer. |
-| Either | `"agent"` | An AI agent does it. See [Running it with an AI agent](agents.md). |
+| Either | `"agent"` | An AI agent does it. See [Working with an AI agent](ai-agents.md). |
 
 ## A podcast feed: nothing to do
 

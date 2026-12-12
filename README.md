@@ -1,7 +1,11 @@
 # Sermon Kit
 
-Free tools for a church's sermons. Your sermons live as plain files in a repository your
-church owns, and the tools in it turn them into something people can use.
+A free kit for a church's sermons, made to be worked by an AI agent and to cost little or
+nothing to run.
+
+Your sermons live as plain files in a repository your church owns. The kit gives an agent
+(or GitHub, or a person) the tools to gather them, transcribe them, summarize them and
+publish them as a searchable website, and the instructions to do it well.
 
 ## What it can do
 
@@ -9,23 +13,46 @@ church owns, and the tools in it turn them into something people can use.
   a short summary, its topics and the Scripture it refers to. Click any sentence and the
   recording plays from there. People can search every word ever preached, or browse by
   book of the Bible, topic and speaker.
-- **Gather new sermons by itself.** Point it at your podcast feed or YouTube playlist. It
-  finds each new sermon, transcribes it and writes the summary.
-- **Run with nobody involved, or be run by an AI agent.** GitHub can do the weekly work on
-  a schedule. Or an AI agent with its own computer can do it, and tell you when something
-  looks wrong.
+- **Gather new sermons.** From your podcast feed or YouTube playlist, each new sermon is
+  found, transcribed and summarized.
+- **Give an AI agent a job it can do properly.** `AGENTS.md` tells an agent what the
+  repository is, what it may change, the rules it must keep and when to stop and ask a
+  person. Each job has a guide. A check catches a broken file before it is published.
 - **Keep your sermons in a format any tool can use.** One small file per sermon, written
   down in [the data format](docs/data-format.md), so other tools and agents can add to it.
 
 Planned, not built yet: an agent that takes one recording dropped in a folder and
 publishes it to YouTube, Spotify and Facebook with a description written from the sermon.
 
-## What it costs
+## Use it how you want
 
-Nothing. The website is plain files hosted free on GitHub Pages. There is no server and no
-database. Recordings are never copied; they play from your podcast host or from YouTube.
-Transcription runs on your own computer or on GitHub's, and summaries use Google's free
-Gemini tier or an AI agent you already have.
+The kit does not care who runs it. These are the setups we have run ourselves, and what
+we found. [Ways to run it](docs/setups.md) has the detail.
+
+| Setup | Good for | Where it stands |
+| --- | --- | --- |
+| A coding agent on your own computer | A back catalogue of sermons; YouTube playlists; no API key at all | Tested on about 410 sermons. What we recommend for a first run. |
+| GitHub alone, no agent | A podcast feed, week to week, with nobody involved | Tested on a live site. |
+| An agent with its own computer | Week to week, with someone watching for mistakes | Being tested. |
+
+They mix: a common arrangement is a coding agent for the back catalogue, then GitHub
+week to week.
+
+## What it costs, and how that is kept down
+
+The kit itself is free, and it is built so that the things around it cost as little as
+possible:
+
+- **The tools do the mechanical work; a model is used only for judgement.** Gathering,
+  transcribing, checking and building the site are ordinary programs that cost nothing to
+  run. A language model reads each sermon once, to write its summary and topics.
+- **Work is never done twice.** Every step does only what is missing, and stops and
+  resumes cleanly.
+- **Hosting is free.** The website is plain files on GitHub Pages. No server, no database.
+- **Recordings are never copied.** They play from your podcast host or from YouTube.
+- **Transcription runs on a computer you already have,** or on GitHub's.
+- **Summaries use what you already have:** Google's free Gemini tier, or the agent you
+  already use, with no API key.
 
 ## What is in your copy
 
@@ -36,9 +63,9 @@ Your church forks this repository. Your copy holds:
 | `church.toml` | Every setting for your church. The one file you edit. |
 | `data/` | Your sermons: details, transcripts and summaries, one small file each. |
 | `branding/` | Your logo, icons and any styling of your own. |
-| `tools/` | The tools. You should not need to change anything in here. |
-| `docs/` | These guides. |
 | `AGENTS.md` | Instructions for an AI agent working in your repository. |
+| `docs/` | These guides. |
+| `tools/` | The tools. You should not need to change anything in here. |
 | `CHANGELOG.md` | What changed in each version, and what to do when updating. |
 
 ## The tools
@@ -56,12 +83,13 @@ at [solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/).
 
 | Guide | What it covers |
 | --- | --- |
-| [How it fits together](docs/how-it-works.md) | The pieces, the steps a sermon goes through, and the two ways to run them. |
-| [Getting started](docs/getting-started.md) | What you need, and the steps from nothing to a live site. |
+| [How it fits together](docs/how-it-works.md) | The kit's parts, who does which work, and what a sermon goes through. |
+| [Ways to run it](docs/setups.md) | The setups we have tested, what each costs, and how to choose. |
+| [Getting started](docs/getting-started.md) | The steps from nothing to a live site. |
 | [Where your sermons come from](docs/sources.md) | Podcast feed or YouTube playlist, and what each needs from you. |
 | [Your existing sermons](docs/backfill.md) | Transcribing and summarizing your back catalogue on your own computer. |
-| [Week to week](docs/weekly.md) | How each new sermon gets onto the site. |
-| [Running it with an AI agent](docs/agents.md) | Handing the weekly work to an agent, and what it needs. |
+| [Working with an AI agent](docs/ai-agents.md) | What an agent needs, what to ask it, and what it does each week. |
+| [Week to week without an agent](docs/weekly.md) | GitHub's schedule, or one short job by hand. |
 | [The website](docs/website.md) | Its pages, and making it look like your church. |
 | [Fixing things](docs/fixing-things.md) | Correcting a speaker, passage, summary or transcript; hiding a sermon; topics. |
 | [Updating](docs/updating.md) | Picking up improvements later. |

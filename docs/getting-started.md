@@ -3,8 +3,18 @@
 This takes you from nothing to a live, searchable sermon website for your church. For the
 picture of what you are setting up, read [How it fits together](how-it-works.md) first.
 
-If commands and text files are not for you, an AI coding agent can follow these guides for
-you: open your copy of the project in it and ask it to set up Sermon Kit for your church.
+**The easy way is to let an AI agent do it.** Do step 1 yourself, open your copy in a
+coding agent such as Claude Code, and ask it to set up Sermon Kit for your church by
+following this guide. It will ask you for what it needs. See
+[Working with an AI agent](ai-agents.md).
+
+## Before you start: choose how to run it
+
+[Ways to run it](setups.md) compares the setups we have tested. In short:
+
+- **A back catalogue, or a YouTube playlist:** a coding agent on your own computer.
+- **A podcast feed, week to week, nobody involved:** GitHub alone, with a free Gemini key.
+- Both together is common: the agent for the first run, GitHub after.
 
 ## What you need
 
@@ -41,7 +51,7 @@ is explained beside it. The ones that matter first:
 
 - `[church]`: name, town, website and time zone.
 - `[weekly]`: who gathers new sermons each week. Leave it as `"actions"` unless an AI
-  agent will run things for you ([Running it with an AI agent](agents.md)).
+  agent will do the weekly work ([Working with an AI agent](ai-agents.md)).
 - `[site]`: the website's title and its public address (step 5).
 - `[branding]`: the name in the header. Leave the look for later
   ([The website](website.md)).
@@ -77,23 +87,25 @@ Put the address you chose in `[site] url` in `church.toml`.
 - **A few sermons, from a podcast:** open the **Actions** tab, choose **Gather sermons and
   publish the site**, and press **Run workflow**. Each run handles up to three sermons.
 - **A back catalogue, or a YouTube playlist:** follow [Your existing sermons](backfill.md)
-  on your own computer, then push.
+  on your own computer, or ask your coding agent to, then push.
 
 When the run finishes, the site is live.
 
 ## 7. Leave it running
 
 From here new sermons arrive without your help (podcast), with one short job a week
-(YouTube), or through an AI agent. See [Week to week](weekly.md).
+(YouTube), or through an AI agent. See [Week to week without an agent](weekly.md) or
+[Working with an AI agent](ai-agents.md).
 
 ## What has and has not been tested
 
 This is young software. If something here is wrong, please open an issue.
 
 - **Tested:** a podcast archive of about 370 sermons; YouTube playlists of 22 sermons and
-  of 20 whole services; transcription on an NVIDIA card; publishing to GitHub Pages from a
+  of 20 whole services; summaries of about 410 sermons written by a coding agent on a
+  home computer; transcription on an NVIDIA card; publishing to GitHub Pages from a
   fork, in both `"actions"` and `"agent"` settings; a custom address.
 - **Not yet tested:** a scheduled run that transcribes and summarizes since the project
-  was rearranged into `tools/`; an AI agent doing a whole week by itself; updating a fork
+  was rearranged into `tools/`; an agent with its own computer doing a whole week by itself; updating a fork
   with "Sync fork"; Cloudflare Pages as a host; the `paper` and `bold` themes beyond
   building; replacement page templates.

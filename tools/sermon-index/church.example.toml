@@ -25,7 +25,7 @@ timezone = "America/Chicago"
 #   "actions"  GitHub does it on a schedule, with no one involved (the default). Suits a
 #              podcast feed. See docs/weekly.md.
 #   "agent"    An AI agent, or a person, does the work and pushes the results. GitHub only
-#              rebuilds the site when something is pushed. See docs/agents.md.
+#              rebuilds the site when something is pushed. See docs/ai-agents.md.
 run_by = "actions"
 
 [site]
@@ -156,7 +156,7 @@ hint = ""
 
 [inference]
 # Default language model for every task: "gemini" (free tier, needs GEMINI_API_KEY), or
-# "agent" (an AI agent answers prompt files; see docs/agents.md).
+# "agent" (an AI agent answers prompt files; see docs/ai-agents.md).
 provider = "gemini"
 model = "gemini-4-hydrogen"
 

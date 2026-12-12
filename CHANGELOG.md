@@ -24,8 +24,8 @@ new shape of the project.
 | Before | Now |
 | --- | --- |
 | `docs/look.md` | `docs/website.md`, which also describes the site's pages and Scripture. |
-| "An agent does it" in `docs/weekly.md` | `docs/agents.md` |
-| (none) | `docs/how-it-works.md`, an overview. |
+| "An agent does it" in `docs/weekly.md` | `docs/ai-agents.md` |
+| (none) | `docs/how-it-works.md`, an overview, and `docs/setups.md`, the setups we have tested. |
 
 ### The repository is rearranged around the church's data
 
@@ -63,7 +63,7 @@ came out file-for-file the same before and after.
 - `[weekly] run_by` in `church.toml`: `"actions"` (GitHub gathers, transcribes and
   summarizes on a schedule; the default, and how every site worked before) or `"agent"`
   (an AI agent or a person does that work and pushes; GitHub only rebuilds). The workflow
-  reads it. See `docs/weekly.md` and `docs/agents.md`.
+  reads it. See `docs/weekly.md` and `docs/ai-agents.md`.
 - `uv run python -m sermons.check`: checks `church.toml` and every data file, and changes
   nothing. The workflow runs it before each build, so a broken data file stops the deploy
   and leaves the published site as it was.

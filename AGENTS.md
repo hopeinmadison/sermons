@@ -13,7 +13,7 @@ server and no database. `docs/how-it-works.md` is the overview.
 | `church.toml` | Every setting for this church. | Yes, when the church asks. |
 | `data/` | The sermons: details, transcripts and summaries, one JSON file each. | Yes, in the format in `docs/data-format.md`. |
 | `branding/` | The church's logo, icons, stylesheet and page templates. | Yes, when the church asks. |
-| `docs/` | The guides, and `data-format.md`, the format every tool reads and writes. | No. |
+| `docs/` | The guides (none of them is an instruction file like this one), and `data-format.md`, the format every tool reads and writes. | No. |
 | `tools/` | The tools. Each has its own `AGENTS.md`. | No. See "Leave the tools alone". |
 | `.github/workflows/` | What GitHub runs. | Only the schedule times. |
 | `README.md`, `CHANGELOG.md` | What the project is, and what changed in each version. | No. |
@@ -22,9 +22,10 @@ server and no database. `docs/how-it-works.md` is the overview.
 
 | Job | Guide |
 | --- | --- |
+| Understand the kit and the ways to run it | `docs/how-it-works.md`, `docs/setups.md` |
 | Set the church up from nothing | `docs/getting-started.md` |
 | Bring in a back catalogue of sermons | `docs/backfill.md` |
-| Add each week's sermon | `docs/agents.md` |
+| Add each week's sermon | `docs/ai-agents.md` |
 | Correct a speaker, passage, summary or transcript; hide a sermon; edit topics | `docs/fixing-things.md` |
 | Change how the website looks | `docs/website.md` |
 | Update the tools to a newer version | `docs/updating.md` and `CHANGELOG.md` |
@@ -44,7 +45,7 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
 
 - `"actions"`: GitHub gathers, transcribes and summarizes new sermons on a schedule. Do not
   do that work yourself unless a person asks; you would be doing it twice.
-- `"agent"`: you do it. Follow "What the agent does each week" in `docs/agents.md`.
+- `"agent"`: you do it. Follow "What the agent does each week" in `docs/ai-agents.md`.
 
 ## Rules that must not be broken
 

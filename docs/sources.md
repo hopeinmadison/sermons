@@ -54,7 +54,7 @@ and deleted.
 **The catch:** YouTube refuses requests for videos from GitHub's servers, and from other
 hosting companies'. So finding and transcribing new videos has to happen on a home or
 office internet connection. In practice someone runs one short job on their own computer
-after each sermon ([Week to week](weekly.md)). An AI agent's computer is usually in a data
+after each sermon ([Week to week without an agent](weekly.md)). An AI agent's computer is usually in a data
 centre too, so expect the same limit there until you have tried it.
 
 ### When the video is the whole service
