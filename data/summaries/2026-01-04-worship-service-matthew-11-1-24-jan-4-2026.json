@@ -1,0 +1,28 @@
+{
+ "model": "grok-bot",
+ "summary": "In this sermon on Matthew 11:1-15, the preacher considers John the Baptist asking from prison whether Jesus is the one who is to come, an honest doubt brought to Jesus rather than away from him. Jesus answers by pointing John back to God's Word and the works that fulfill it, and blesses the one not offended by him. He honors John as the promised Elijah, yet says the least in the kingdom is greater. Listeners are called to bring their doubts to Jesus and see the privilege of knowing him.",
+ "title": "Disappointment with Jesus",
+ "anchor": "Matthew 11:1-15",
+ "title_from": "image",
+ "sermon": {
+  "start": 1778,
+  "end": 4849
+ },
+ "topics": [
+  "Faith"
+ ],
+ "sections": [
+  {
+   "topic": "The Bible",
+   "start": 2539,
+   "end": 2852,
+   "note": "Jesus points John back to God's Word and the testimony of his works"
+  },
+  {
+   "topic": "Who Jesus Is",
+   "start": 3040,
+   "end": 4252,
+   "note": "Jesus identifies John as the promised Elijah and explains greatness in the kingdom"
+  }
+ ]
+}
