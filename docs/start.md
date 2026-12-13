@@ -205,11 +205,12 @@ and ask if it is right.
    writes a record for each sermon it finds there.
    - **The church posts its own sermons and you build the website from them:** that
      place is where every sermon comes from. Run `sync` each week.
-   - **You post the sermons:** you are where new sermons come from, not `[source]`. You
-     write each new sermon's record yourself ([Posting a sermon everywhere](publishing.md)).
-     `[source]` is then only where the past sermons are, for bringing them in once
-     (stage 8). Do not run `sync` as a weekly step; it would overwrite parts of the
-     records you wrote. Note this in `agent/flow.md`.
+   - **You post the sermons:** you are where new sermons come from, not `[source]`.
+     `[source]` is then where the past sermons are, for bringing them in once (stage 8),
+     and the place the tools look to fill in a sermon's public links after you have
+     posted it. Set it to the podcast feed or playlist you post to, and run `sync` only
+     at the point [Posting a sermon everywhere](publishing.md) says to. Note this in
+     `agent/flow.md`.
    - **Nothing is online yet:** the tools will not run until `[source]` names a real
      feed or playlist. Post the first sermon, then set `[source]` to the podcast feed or
      playlist it went to. This is a gap in the kit that we mean to close.

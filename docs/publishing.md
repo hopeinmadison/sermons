@@ -101,17 +101,28 @@ dropped approval for that place. When a post succeeds, write its link in the log
 
 ### 6. Add it to the sermon website
 
-- Write the sermon's record, transcript and summary in `data/`, in the format in
-  [The data format](data-format.md). Put each place's link in the record's
-  `published_to`, and the original file's name in `source_file`.
-- Run `uv run python -m sermons.check`. Push when it reports 0 errors. The push publishes
-  the page.
-- Open the page and make sure it plays.
+The kit's tools were first made to read sermons from a podcast feed or playlist that
+someone else posts to (`[source]` in `church.toml`). Here you did the posting, so the
+steps are in this order for now:
 
-**A known fault, as of 2026-12-13.** The record's `youtube_id` is not kept when `sync`
-next updates the record from the church's podcast feed, and the page then shows the
-podcast audio instead of the YouTube video. Until that is fixed, also put the sermon's
-`youtube_id` in `data/overrides.json`, under the sermon's id.
+1. Wait until the sermon appears in the place `[source]` names (for a podcast, a few
+   minutes after Spotify publishes it).
+2. Run `uv run python -m sermons.sync`. It writes the sermon's record from the feed or
+   playlist, with its public audio link. Use the record it makes; do not write a second
+   one for the same sermon by hand.
+3. Add to that record `source_file` (the original file's name) and `published_to` (each
+   place's link). `sync` keeps those two when it runs again.
+4. Anything else you add to a record, `sync` removes the next time it updates it. That
+   includes `youtube_id`, without which the page plays the podcast audio and not the
+   video. Put it in `data/overrides.json` under the sermon's id instead; `sync` applies
+   that file every time.
+5. Put your transcript and summary in `data/transcripts/` and `data/summaries/` under the
+   record's id, in the format in [The data format](data-format.md).
+6. Run `uv run python -m sermons.check`. Push when it reports 0 errors. The push
+   publishes the page. Open the page and make sure it plays.
+
+We mean to change this, so that the record begins with you and the tools only fill in
+what the feed knows. Until then, this order avoids two records for one sermon.
 
 ### 7. Finish
 
