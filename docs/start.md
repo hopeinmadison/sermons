@@ -198,13 +198,26 @@ and ask if it is right.
 
 1. Fill in `church.toml`. Every setting is explained beside it. Set `[weekly] run_by` to
    `"agent"` and `[inference] provider` to `"agent"`: you do the weekly work and write
-   the summaries, so no API key is needed. Set `[source]` to their podcast feed or
-   YouTube playlist ([Where your sermons come from](sources.md)).
-2. Make it look like their church: the name in the header, the logo and the colours
+   the summaries, so no API key is needed.
+2. Set `[source]` with care, because its name misleads. It means **where the church's
+   sermons are already online**: a podcast feed or a YouTube playlist
+   ([Where your sermons come from](sources.md)). The `sync` command reads that place and
+   writes a record for each sermon it finds there.
+   - **The church posts its own sermons and you build the website from them:** that
+     place is where every sermon comes from. Run `sync` each week.
+   - **You post the sermons:** you are where new sermons come from, not `[source]`. You
+     write each new sermon's record yourself ([Posting a sermon everywhere](publishing.md)).
+     `[source]` is then only where the past sermons are, for bringing them in once
+     (stage 8). Do not run `sync` as a weekly step; it would overwrite parts of the
+     records you wrote. Note this in `agent/flow.md`.
+   - **Nothing is online yet:** the tools will not run until `[source]` names a real
+     feed or playlist. Post the first sermon, then set `[source]` to the podcast feed or
+     playlist it went to. This is a gap in the kit that we mean to close.
+3. Make it look like their church: the name in the header, the logo and the colours
    ([The website](website.md)). Ask for the logo; take the colours from their website
    and show them the result.
-3. Run `uv run python -m sermons.check`. Commit and push.
-4. The website is now at `https://<organisation>.github.io/sermonkit/`. Give the person
+4. Run `uv run python -m sermons.check`. Commit and push.
+5. The website is now at `https://<organisation>.github.io/sermonkit/`. Give the person
    the link. An address of their own, such as `sermons.theirchurch.org`, is free if the
    church owns its domain; [Getting started](getting-started.md), step 5, has what to ask
    whoever manages it.
