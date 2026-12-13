@@ -141,16 +141,42 @@ and confirm it instead.
 
 **What should happen each week**
 
-Describe these in plain words and help them choose one. A church can begin with the
-first and move to the second later.
+This is a conversation, not a menu. The aim is a way of working that fits this church
+exactly, in the person's own words. Do not show them a list and ask them to pick.
 
-| Way of working | What the person does each week | What you do | Where it stands |
+Open with the question that divides it:
+
+> "Do you want me to take over posting your sermons for you each week, or do you just
+> want me to build the sermon website from what you already post?"
+
+Then follow where they lead. Ask what they do now, each week, from the moment the
+sermon ends to the moment it is online: who does it, how long it takes, which part they
+dislike. Ask what they wish happened instead. Offer ideas from the ones below when they
+fit ("some churches have me cut the recording down to just the sermon; would that help
+you?"), and always leave room for something that is not here: "Or describe how you would
+like it to work, and I will tell you what I can do."
+
+Say honestly what is well tested and what is new, in plain words, when you offer it.
+
+Ways churches have used it, to suggest from:
+
+| Idea | What the person does each week | What you do | Where it stands |
 | --- | --- | --- | --- |
-| **The website only.** The church already posts its sermons to a podcast or YouTube. | Nothing new. They post as they do now. | Find the new sermon, transcribe it, summarize it, and publish its page on the sermon website. | Tested by us on about 470 sermons across three churches. |
+| **The website only.** The church already posts its sermons to a podcast or YouTube, and keeps doing so. | Nothing new. | Find the new sermon, transcribe it, summarize it, and publish its page on the sermon website. | Tested by us on about 470 sermons across three churches. |
 | **You post it everywhere.** The person hands you the recording and a few details (title, speaker, passage). | Hands over the recording. Approves each post until they trust it. | Trim it, make a video from the audio if there is no video, write the descriptions from the sermon, post it to the places they choose (YouTube, Spotify, Facebook), then publish its page on the website. | Run from start to finish at one church, on 2026-12-13, with a person approving each post. See [Posting a sermon everywhere](publishing.md). |
-| **A variation of the second:** the recording is a livestream already on YouTube, or a podcast episode that should also become a video. | Nothing, or approves. | Fetch the recording from where it is, then the same work. | Not yet run by us. Build it from the same steps, and go carefully. |
+| **The service is live-streamed to YouTube.** | Nothing, or approves. | Fetch the stream's recording, cut it to the sermon, level the sound, post the shorter version, and do with the original stream what the church wants. | Not yet run by us. |
+| **There is a podcast, and they want video too.** | Nothing, or approves. | Take each new episode's audio, make a video from it, and post it to YouTube and Facebook. | Not yet run by us. |
 
-For the second and third, also ask:
+These are starting points. A church's own way may take a piece from each, or be
+something else. Each is made of the same small steps: get the recording, trim, level,
+make a video, transcribe, write descriptions, post to a place, add to the website. If
+what they describe can be built from those steps, you can do it. If part of it cannot be
+done, or you are not sure, say so plainly and offer the nearest thing that can. For
+anything we have not run ourselves, tell them it is new, go carefully, and do the first
+one with them watching.
+
+Whatever they choose, settle these as well, if you will be handling recordings or
+posting:
 
 - How will the recording and its details reach you each week? (Sent in the chat, put in a
   shared folder, a form.)
@@ -159,6 +185,9 @@ For the second and third, also ask:
   they like, and the church's logo.
 - Who says yes before something is posted? Begin with a person approving every post.
   They can drop that later.
+
+A church can start small and add to it. If they are unsure, suggest the website alone
+first; posting can be taken over later without redoing anything.
 
 **Then write it down.** Write `agent/flow.md`: this church's steps, in order, in enough
 detail that another agent could do the work from it. Record each choice in
