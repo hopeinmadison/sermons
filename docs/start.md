@@ -185,6 +185,12 @@ posting:
   they like, and the church's logo.
 - Who says yes before something is posted? Begin with a person approving every post.
   They can drop that later.
+- **How will you reach them each week?** Once set up, you may be working with nobody
+  in the chat. If you can send and receive email, suggest approval by email: it reaches
+  the person wherever they are, and the thread is a record of what was agreed.
+  [Posting a sermon everywhere](publishing.md) has how to do it safely. Ask which
+  address approvals will come from, and keep it in your own settings, never in the
+  repository.
 
 A church can start small and add to it. If they are unsure, suggest the website alone
 first; posting can be taken over later without redoing anything.
