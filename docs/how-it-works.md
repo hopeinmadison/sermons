@@ -13,6 +13,7 @@ tools that work on them, and instructions an AI agent can follow. This page is t
 | Your sermons | `data/` | One small file per sermon for its details, one for its transcript, one for its summary. See [The data format](data-format.md). |
 | Your branding | `branding/` | Logo, icons and any styling of your own. |
 | The agent's instructions | `AGENTS.md` and `docs/` | What an agent may change, the rules it must keep, when to ask a person, and a guide for each job. |
+| The agent's own notes | `agent/` | Written by your agent: how your church's work is done, what was decided, tools it wrote, and a log of each run. A new agent can carry on from it. See [Working with an AI agent](ai-agents.md). |
 | The tools | `tools/` | Programs that do the mechanical work. Today there is one, the Sermon Indexer. |
 | The website | published by GitHub Pages | Built fresh from `data/` whenever something changes. Nothing on it is edited by hand. |
 

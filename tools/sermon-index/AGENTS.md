@@ -41,7 +41,7 @@ uv run pytest                                  # tests
 uv run python -m sermons.sync                  # feed or playlist -> data/sermons/
 uv run python -m sermons.transcribe --limit 1  # audio -> data/transcripts/
 uv run python -m sermons.summarize --only <id> --dry-run
-uv run python -m sermons.check                 # data/ against the format in docs/; changes nothing
+uv run python -m sermons.check                 # data/ against the format in docs/, and agent/ for private details; changes nothing
 uv run python -m sermons.build                 # -> dist/, then Pagefind
 uv run python -m sermons.build --no-pagefind   # faster, no search index
 uv run python -m http.server -d ../../dist 8000   # view the built site
@@ -147,7 +147,7 @@ Paths are inside `tools/sermon-index/` unless they start with `../../`, the top 
 | `sermons/readings.py` | Detects Scripture read aloud, by comparing against the translations in `[bible] match` (BSB, KJV, ASV). |
 | `sermons/topics.py` | Reads the topic list and the tags the summarizer returns. |
 | `sermons/fetch_bible.py` | Downloads the three public-domain Bibles to `bible/`. |
-| `sermons/check.py` | Checks `church.toml` and every data file against `../../docs/data-format.md`. |
+| `sermons/check.py` | Checks `church.toml` and every data file against `../../docs/data-format.md`. Reads every text file in `../../agent/` for keys, passwords, sign-in codes, email addresses, phone numbers and private links (`PRIVATE`), and reports each as an error without repeating it. |
 | `sermons/templates/`, `sermons/static/` | Jinja templates, `style.css`, `search.js`, `sermon.js`, icons, share image. |
 | `bible/` | The three public-domain Bibles, one JSON file each. |
 | `../../data/` | `sermons/`, `transcripts/`, `summaries/` (one JSON file per sermon), `topics.json`, `overrides.json`. |

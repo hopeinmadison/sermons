@@ -63,6 +63,7 @@ Your church forks this repository. Your copy holds:
 | `church.toml` | Every setting for your church. The one file you edit. |
 | `data/` | Your sermons: details, transcripts and summaries, one small file each. |
 | `branding/` | Your logo, icons and any styling of your own. |
+| `agent/` | What your AI agent knows about doing your church's work: how it is done, what was decided, tools it wrote, and a log of each run. |
 | `AGENTS.md` | Instructions for an AI agent working in your repository. |
 | `docs/` | These guides. |
 | `tools/` | The tools. You should not need to change anything in here. |

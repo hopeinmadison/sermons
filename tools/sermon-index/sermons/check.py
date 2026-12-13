@@ -7,6 +7,11 @@ Run it after anything writes to data/ by hand or by an agent, and before a commi
 
 A problem that would break the site or lose a sermon is an error, and the command exits
 with 1. Anything odd but harmless is a warning. Nothing is changed.
+
+It also reads every text file in agent/ (the agent's notes, tools and logs) for things
+that must never be in a public repository: keys, passwords, sign-in codes, email
+addresses, phone numbers and links to private files. Each one found is an error. It finds
+the obvious ones only, so it does not replace care.
 """
 
 from __future__ import annotations
@@ -30,6 +35,28 @@ RECORD = {
 }
 # Places a sermon can be published to, as named in a record's "published_to".
 DESTINATIONS = ("youtube", "spotify", "facebook")
+
+# What must not be written in agent/, which anyone can read once it is pushed. Each is a
+# name for the report and a pattern. The report never repeats what was found.
+_VALUE = r"(?=\S*\d)\S{6,}"  # six or more characters with a digit among them
+PRIVATE = (
+    ("a key or token", re.compile(
+        r"AIza[0-9A-Za-z_-]{30,}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_\w{20,}"
+        r"|sk-[A-Za-z0-9_-]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}|ya29\.[\w-]{20,}"
+        r"|EAA[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----")),
+    ("what looks like a password, key or sign-in code", re.compile(
+        r"(?i)\b(?:password|passcode|passwd|pass phrase|passphrase|pin|otp|secret|token"
+        r"|api[ _-]?key|(?:sign[ -]?in|log[ -]?in|verification|security|one[ -]time|2fa) code)\b"
+        r"\s*(?:is|was|[:=])\s*[\"'`]?" + _VALUE)),
+    ("an email address", re.compile(
+        r"(?i)\b(?!no-?reply@)[\w.+-]+@(?!example\.(?:org|com|net)\b)[\w-]+(?:\.[\w-]+)+")),
+    ("a phone number", re.compile(
+        r"(?<![\w-])(?:\+?1[-. ])?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}(?![\w-])|(?<!\w)\+\d[\d ()-]{8,}\d")),
+    ("a link to a private file or folder", re.compile(
+        r"(?i)https?://(?:(?:drive|docs|sheets|forms|photos)\.google\.com|forms\.gle"
+        r"|(?:www\.)?dropbox\.com|1drv\.ms|onedrive\.live\.com|[\w-]+\.sharepoint\.com"
+        r"|(?:app\.)?box\.com)/\S+")),
+)
 
 
 class Report:
@@ -227,6 +254,26 @@ def check_topics(path: Path, report: Report) -> set[str]:
     return names
 
 
+def check_agent_folder(folder: Path, report: Report) -> None:
+    """Report anything in the agent's folder that should not be in a public repository."""
+    if not folder.is_dir():
+        return
+    for path in sorted(p for p in folder.rglob("*") if p.is_file()):
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue  # not a text file
+        for number, line in enumerate(text.splitlines(), 1):
+            for what, pattern in PRIVATE:
+                if pattern.search(line):
+                    report.error(
+                        path,
+                        f"line {number} has {what}. This folder is public once pushed. "
+                        "Take it out and describe it in words (\"the church mailbox\", "
+                        "\"the upload folder\").",
+                    )
+
+
 def check(report: Report | None = None) -> Report:
     report = report or Report()
     settings()  # stops with a plain message if church.toml has a problem
@@ -268,6 +315,7 @@ def check(report: Report | None = None) -> Report:
                 report.error(overrides_path, f"{sermon_id!r} should map to an object of corrections.")
             elif sermon_id not in records:
                 report.warn(overrides_path, f"{sermon_id!r} is not a sermon in data/sermons/.")
+    check_agent_folder(ROOT / "agent", report)
     return report
 
 

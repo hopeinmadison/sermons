@@ -6,10 +6,10 @@ version and anything you need to do. Read it before updating.
 
 Your files and the project's are kept apart so that updates are easy:
 
-- **Yours:** `church.toml`, everything in `data/`, everything in `branding/`, and the
-  schedule in `.github/workflows/site.yml`.
-- **The project's:** everything in `tools/` and `docs/`, and `AGENTS.md`, `README.md` and
-  `CHANGELOG.md`.
+- **Yours:** `church.toml`, everything in `data/`, everything in `branding/`, what your
+  agent wrote in `agent/`, and the schedule in `.github/workflows/site.yml`.
+- **The project's:** everything in `tools/` and `docs/`, and `AGENTS.md`, `README.md`,
+  `CHANGELOG.md` and `agent/README.md`.
 
 If you have only changed your own files, an update cannot collide with them.
 

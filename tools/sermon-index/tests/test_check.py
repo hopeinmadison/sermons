@@ -134,3 +134,53 @@ def test_sync_keeps_what_a_publishing_agent_added(site):
     saved = json.loads((site / "sermons" / f"{RECORD['id']}.json").read_text(encoding="utf-8"))
     assert saved["title"] == "The Good Shepherd, Part 1"
     assert saved["source_file"] == "a.mp4" and saved["published_to"] == places
+
+
+# --- agent/: nothing private in a folder anyone can read -------------------------------
+
+PRIVATE_LINES = [
+    "Gemini key AIza" + "x" * 35,
+    "token ghp_" + "a1" * 20,
+    "The sign-in code is 483920",
+    "password: hunter2024",
+    "API_KEY=abc123def456",
+    "Codes arrive at pastor.john@firstchurch.org",
+    "Call 256-555-0143 if it fails",
+    "Call (256) 555-0143 if it fails",
+    "Upload folder: https://drive.google.com/drive/folders/1gNAtExample",
+    "The form is https://forms.gle/abc123",
+]
+PLAIN_LINES = [
+    "Posted to YouTube: https://youtu.be/eGIWKk1LMQ0",
+    "Publish run 49166781387 succeeded on 2026-12-13 at 20:09:24.",
+    "The sign-in code is read from the church mailbox; it is never written here.",
+    "The key is in .env as GEMINI_API_KEY. The token is stored by the connector.",
+    "Co-Authored-By: An Agent <noreply@example.com>",
+    "Transcribe took 1844 s for 378 segments (large-v3-turbo, int8).",
+    "Spotify episode 621ZTYxLyQrl5zmdGTnqvx; guid 3da887a3-c8ad-47c1-bec1-22acfdfb8d4d.",
+]
+
+
+@pytest.mark.parametrize("line", PRIVATE_LINES)
+def test_agent_folder_private_detail_is_an_error(site, line):
+    log = site.parent / "agent" / "log" / "2026-03-08-the-good-shepherd.md"
+    log.parent.mkdir(parents=True)
+    log.write_text(f"# A run\n\n{line}\n", encoding="utf-8")
+    report = check.check()
+    assert len(report.errors) == 1
+    assert "agent/log/2026-03-08-the-good-shepherd.md: line 3" in report.errors[0]
+    # The report says where and what kind, and never repeats the thing itself.
+    assert line.split()[-1] not in report.errors[0]
+
+
+def test_agent_folder_ordinary_notes_pass(site):
+    flow = site.parent / "agent" / "flow.md"
+    flow.parent.mkdir(parents=True)
+    flow.write_text("\n".join(PLAIN_LINES) + "\n", encoding="utf-8")
+    (flow.parent / "tools").mkdir()
+    (flow.parent / "tools" / "slide.png").write_bytes(b"\x89PNG\xff\xfe\x00")  # not text: skipped
+    assert check.check().errors == []
+
+
+def test_no_agent_folder_is_fine(site):
+    assert check.check().errors == []

@@ -5,6 +5,23 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### The agent keeps what it knows in `agent/`
+
+A new top-level folder, `agent/`, holds what a church's AI agent knows about doing that
+church's work: how the work is done (`flow.md`), what was decided and by whom
+(`decisions.md`), tools the agent wrote (`tools/`), and a log of each run (`log/`).
+`AGENTS.md` tells the agent to read it at the start of a session and to write it as it
+works. `agent/README.md` has the formats. This is so a church can change agents without
+losing how its work is done, and so someone can see what happened when a thing goes
+wrong.
+
+Because a church's repository is public, `check` now reads every text file in `agent/`
+and reports a key, password, sign-in code, email address, phone number or link to a
+private file as an error. It finds the obvious ones only.
+
+**What a church does:** nothing is required. If you use an agent, ask it to read
+`AGENTS.md` again. Its next run will start the folder.
+
 ### The project is now called Sermon Kit
 
 The project as a whole is Sermon Kit: a church's sermons as plain files, and the tools

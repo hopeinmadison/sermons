@@ -1,7 +1,8 @@
 # AGENTS.md
 
 Instructions for an AI agent working in a church's Sermon Kit repository. Read this
-first, every session. Then read the guide for the job you are about to do.
+first, every session. Then read what is in `agent/` (see "Keep what you know in
+`agent/`"), and the guide for the job you are about to do.
 
 ## What this repository is
 
@@ -13,6 +14,7 @@ server and no database. `docs/how-it-works.md` is the overview.
 | `church.toml` | Every setting for this church. | Yes, when the church asks. |
 | `data/` | The sermons: details, transcripts and summaries, one JSON file each. | Yes, in the format in `docs/data-format.md`. |
 | `branding/` | The church's logo, icons, stylesheet and page templates. | Yes, when the church asks. |
+| `agent/` | What you know about doing this church's work: how it is done, what was decided, tools you wrote, and a log of each run. | Yes. You write it. Leave `agent/README.md` alone. |
 | `docs/` | The guides (none of them is an instruction file like this one), and `data-format.md`, the format every tool reads and writes. | No. |
 | `tools/` | The tools. Each has its own `AGENTS.md`. | No. See "Leave the tools alone". |
 | `.github/workflows/` | What GitHub runs. | Only the schedule times. |
@@ -39,6 +41,29 @@ server and no database. `docs/how-it-works.md` is the overview.
 
 Run its commands from `tools/sermon-index`, as `uv run python -m sermons.<command>`.
 
+## Keep what you know in `agent/`
+
+How this church's work is done must be in the repository, not only in your memory or on
+your machine. The church may move to another agent, and the church or the people who
+maintain Sermon Kit may need to see what was done when something goes wrong.
+`agent/README.md` has the layout and the format of each file.
+
+- **At the start of a session,** read `agent/flow.md`, `agent/decisions.md` and the
+  newest file in `agent/log/`, if they exist.
+- **`agent/flow.md`:** how this church's sermons are handled, step by step. Write it when
+  the church is set up. Change it when the way of working changes.
+- **`agent/decisions.md`:** every decision about how the work is done, with the date, the
+  reason, and who decided: a person (by role) or you.
+- **`agent/tools/`:** tools you write. Use the kit's tools in `tools/` wherever one does
+  the job, so that the work is done the same way each time. Write your own only when
+  none does, and say what it is for at the top of the file.
+- **`agent/log/`:** one file for each run of the work, written step by step as you go:
+  what was handed over, what each step did and how long it took, what was decided and by
+  whom, what was posted where, and what went wrong. Read it before repeating a step.
+
+Commit and push `agent/` with the work it describes. Work that is not written down here
+is not finished.
+
 ## Who does the weekly work
 
 Read `[weekly] run_by` in `church.toml` before doing anything:
@@ -61,16 +86,26 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
 - **Use only what is in the transcript.** A summary or description adds no doctrine, quote
   or detail the preacher did not say. Never reword a sermon's title.
 - **Never change a published sermon's id.** Links to its page would break.
+- **Nothing private in `agent/`, or anywhere else.** The repository is public, and what
+  is pushed stays in its history after the file is deleted. Never write a password, key,
+  token, sign-in code, email address, phone number, or a link to or the id of a private
+  file, folder or form. Describe it in words ("the church mailbox", "the upload folder").
+  Name a person by their role unless the church has said names may be written. If
+  something private is pushed, tell a person at once; a password, key or code that was
+  pushed must be changed.
 - **Check before you push.** From `tools/sermon-index`, run
-  `uv run python -m sermons.check`. Push only when it reports 0 errors.
+  `uv run python -m sermons.check`. Push only when it reports 0 errors. It checks the
+  data, and it reads `agent/` for the obvious private details. GitHub runs it too, but
+  by then the push has happened.
 - **Do not send people's personal details** (names, email addresses) to outside services.
 
 ## Leave the tools alone
 
 Do not edit anything in `tools/` or `docs/`. An update replaces those files, and your
 change would be lost or would block the update. To change how the site looks, use
-`church.toml` and `branding/`. If a tool is wrong or cannot do what the church needs, tell
-a person, with the command you ran and what it printed.
+`church.toml` and `branding/`. If a tool is wrong, tell a person, with the command you ran
+and what it printed. If the church needs something no tool does, write a tool of your own
+in `agent/tools/`, and record why in `agent/decisions.md`.
 
 ## When to stop and ask a person
 
@@ -87,8 +122,8 @@ Say plainly what you did, what you checked and what you did not check.
 
 See `docs/updating.md` and `CHANGELOG.md`. When a merge has conflicts: `church.toml`,
 `data/`, `branding/` and the schedule in `.github/workflows/site.yml` are the church's;
-everything in `tools/` and `docs/`, and `AGENTS.md`, `README.md` and `CHANGELOG.md`, are
-the project's.
+everything in `tools/` and `docs/`, and `AGENTS.md`, `README.md`, `CHANGELOG.md` and
+`agent/README.md`, are the project's. Everything else in `agent/` is the church's.
 
 ## Working on the tools themselves
 
