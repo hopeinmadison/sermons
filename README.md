@@ -21,8 +21,14 @@ publish them as a searchable website, and the instructions to do it well.
 - **Keep your sermons in a format any tool can use.** One small file per sermon, written
   down in [the data format](docs/data-format.md), so other tools and agents can add to it.
 
-Planned, not built yet: an agent that takes one recording dropped in a folder and
-publishes it to YouTube, Spotify and Facebook with a description written from the sermon.
+- **Be set up by an agent, for someone who is not technical.** A person hands
+  [one message](docs/start.md) to an agent that has its own computer. The agent makes the
+  church's copy with them, asks about the church, and writes down how its sermons will
+  be handled.
+- **Post a sermon everywhere.** A guide for an agent that takes one recording and posts it
+  to YouTube, Spotify and Facebook with descriptions written from the sermon. It has been
+  run once, at one church; the kit does not yet have tools for trimming or making the
+  video. See [Posting a sermon everywhere](docs/publishing.md).
 
 ## Use it how you want
 
@@ -79,17 +85,20 @@ More tools will sit beside it in `tools/`, all working on the same `data/`.
 
 ## Guides
 
-Start with **[Getting started](docs/getting-started.md)**. The same guides are published
+Start with **[Start here](docs/start.md)**: it is one message to hand to your AI agent.
+The same guides are published
 at [solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/).
 
 | Guide | What it covers |
 | --- | --- |
+| [Start here](docs/start.md) | One message to give your AI agent, and the whole set-up procedure the agent follows with you. |
 | [How it fits together](docs/how-it-works.md) | The kit's parts, who does which work, and what a sermon goes through. |
 | [Ways to run it](docs/setups.md) | The setups we have tested, what each costs, and how to choose. |
 | [Getting started](docs/getting-started.md) | The steps from nothing to a live site. |
 | [Where your sermons come from](docs/sources.md) | Podcast feed or YouTube playlist, and what each needs from you. |
 | [Your existing sermons](docs/backfill.md) | Transcribing and summarizing your back catalogue on your own computer. |
 | [Working with an AI agent](docs/ai-agents.md) | What an agent needs, what to ask it, and what it does each week. |
+| [Posting a sermon everywhere](docs/publishing.md) | For the agent: one recording to YouTube, Spotify and Facebook, then the website. Run once so far. |
 | [Week to week without an agent](docs/weekly.md) | GitHub's schedule, or one short job by hand. |
 | [The website](docs/website.md) | Its pages, and making it look like your church. |
 | [Fixing things](docs/fixing-things.md) | Correcting a speaker, passage, summary or transcript; hiding a sermon; topics. |

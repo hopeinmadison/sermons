@@ -2,7 +2,8 @@
 
 The kit is made to be worked by an AI agent. The agent runs the tools, writes the
 summaries itself with no API key, and tells you when something about a sermon looks
-wrong. [Ways to run it](setups.md) compares this with the other setups.
+wrong. [Ways to run it](setups.md) compares this with the other setups. To have an agent
+set everything up with you from nothing, begin at [Start here](start.md).
 
 ## Two kinds of agent
 
@@ -117,9 +118,8 @@ week's sermon is three small text files and the run's log.
 Set `run_by = "actions"` and `provider = "gemini"`, and add a `GEMINI_API_KEY` secret
 ([Getting started](getting-started.md)). Nothing in `data/` changes.
 
-## Planned
+## Posting a sermon everywhere
 
-A guide for an agent that takes one recording dropped in a shared folder and publishes it
-to YouTube, Spotify and Facebook, with descriptions written from the sermon. The sermon
-files already have a place to record that work ([The data format](data-format.md)); the
-guide is not written yet.
+An agent with its own computer and browser can take one recording and post it to YouTube,
+Spotify and Facebook, with descriptions written from the sermon, then add it to the
+website. [Posting a sermon everywhere](publishing.md) is the guide. It has been run once.

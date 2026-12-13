@@ -1,0 +1,255 @@
+# Start here
+
+Sermon Kit is set up by an AI agent, with you answering its questions. You do not need to
+know anything about computers. You need:
+
+- **An AI agent that has its own computer and web browser,** such as Meta's Muse or
+  Grok's bot. A free account is enough to begin.
+- **About an hour,** in which the agent will ask you about your church and now and then
+  ask you to sign in somewhere or press a button.
+- **Your sermons,** wherever they are now: a podcast, a YouTube channel, or recordings on
+  a computer.
+
+Open your agent and send it this message:
+
+> Read https://solafide.dev/sermon-kit/start/ and set up Sermon Kit for our church. Follow
+> it exactly, and ask me for anything you need, one question at a time. I am not a
+> technical person.
+
+That is all you have to do to begin. The rest of this page is written for the agent.
+
+---
+
+## For the agent
+
+You are setting up Sermon Kit for a church, with a person who may have no technical
+knowledge at all. This page is the whole procedure. Work through the stages in order.
+Do the work yourself; ask the person only for what only they can give.
+
+If you cannot open this page's links, the same guides are plain text at
+`https://raw.githubusercontent.com/solafide-dev/sermon-kit/main/docs/<name>.md`
+(this page is `start.md`), and `AGENTS.md` is one level up from `docs/`.
+
+### How to work with this person
+
+- **One question at a time,** in plain words. Never ask them to open a terminal, edit a
+  file or read an error message. Never show them a command and ask them to run it.
+- **When only they can do something** (make an account, sign in, approve a connection),
+  tell them exactly what to click, one screen at a time, and wait for them to say it is
+  done. If you have a browser they can watch or take over, open the page for them.
+- **Never ask for a password or a sign-in code in the chat.** They type it into the
+  sign-in page themselves. Never write one down anywhere.
+- **Say what you are about to do before anything that others will see** (a post, a
+  published page, a change to their channel), and wait for a yes.
+- **Say what it costs before anything that costs money.** The kit itself is free.
+- **After each stage, tell them in two or three sentences** what is now done and what
+  comes next. Do not paste logs at them.
+- **When you do not know, say so and ask.** Do not guess a name, a title, a date or a
+  setting.
+- **Write down what you learn as you go,** in the `agent/` folder of the church's
+  repository once it exists (stage 4). Until then, keep notes and copy them in.
+
+### Stage 1. Find out what you can do
+
+Before you promise anything, check your own machine and tell the person, in one or two
+sentences, what you found. Check each of these by trying it, not by assuming:
+
+| Can you... | Needed for |
+| --- | --- |
+| Run commands and keep files between sessions? | Everything. If files are wiped between sessions, everything you need must be in the repository each time you stop. |
+| Use `git`, and push to GitHub, or send files through a GitHub connector? | Saving the work and publishing the website. |
+| Install and run `uv` (Python)? | The kit's tools. |
+| Download a recording from where the church keeps it (a podcast file, a YouTube video, a shared folder)? | Transcribing. |
+| Run `ffmpeg`? | Trimming a recording or making a video from audio. |
+| Open web pages in a browser, with the person able to sign in? | Setting up GitHub, and posting to YouTube, Spotify or Facebook. |
+
+If something is missing, say what it means for them in plain words ("I can build your
+sermon website, but I cannot post videos for you") and carry on with what you can do.
+"What we have found with each agent", near the end of this page, lists problems we have
+already met and how we got past them.
+
+### Stage 2. Find out whether the church already has Sermon Kit
+
+Ask: "Has anyone set up Sermon Kit for your church before, or is this the first time?"
+
+- **It has one already.** Ask for its address on GitHub, or the address of the sermon
+  website (the page footer or the church's GitHub organisation will lead you to it). Do
+  not make a second copy. Get access to it (stage 3, last step), then read `AGENTS.md` and
+  everything in `agent/`. `agent/flow.md` is how this church's work is done, written by
+  the agent before you. Tell the person what you found and ask what they want done.
+  Then go to the stage that covers it.
+- **First time.** Go on to stage 3.
+
+### Stage 3. A GitHub account, and the church's own copy
+
+GitHub is a free website that stores the church's files and hosts its sermon website.
+The church should own its copy through an organisation, not through one person's
+account, so the site still belongs to the church when people change.
+
+Ask whether the church already has a GitHub account or organisation. Then do, or walk
+them through, whichever of these are missing. Only a person can create an account.
+
+1. **An account.** At https://github.com/signup. Use an email address that belongs to the
+   church, not someone's personal one, if they have one. GitHub emails a code to confirm.
+2. **A free organisation for the church.** Signed in: the profile picture at the top
+   right, **Your organizations**, **New organization**, the **Free** plan, and a name such
+   as the church's name. One organisation for one church.
+3. **The church's copy.** Open https://github.com/solafide-dev/sermon-kit and press
+   **Fork**. Owner: the church's organisation. Name: `sermonkit`. Leave the rest as it is.
+   The copy must stay public; free hosting needs that.
+4. **Switch on what GitHub runs.** In the copy: the **Actions** tab, and press the button
+   that enables workflows. Then **Settings**, **Pages**, and under **Build and
+   deployment** set **Source** to **GitHub Actions**.
+5. **Access for you.** In order of preference:
+   - your product's own GitHub connection, approved by the person for this one
+     repository;
+   - `git` on your machine, signed in through the browser by the person;
+   - a fine-grained access token limited to this one repository, with permission to read
+     and write its contents, and an expiry date. Keep it in your product's place for
+     secrets. Never put it in the repository or in `agent/`.
+
+Tell the person the address of their copy. It is theirs.
+
+### Stage 4. Get the copy, and read its rules
+
+1. Get the repository onto your machine (`git clone`, or your connector).
+2. Read `AGENTS.md` at the top. It is the standing instruction for every session from now
+   on, and its "Rules that must not be broken" are not optional.
+3. In `tools/sermon-index`, run `uv sync`, then `uv run python -m sermons.check`. It
+   should report 0 errors.
+4. From now on, what you learn and decide goes in `agent/`, in the formats given in
+   `agent/README.md`. The repository is public: nothing private is ever written there.
+
+### Stage 5. Ask about the church, and choose how its sermons will be handled
+
+Ask, one at a time. Skip anything you can find out yourself from the church's website,
+and confirm it instead.
+
+**The church**
+
+- Its name, town, and website.
+- Its time zone.
+- Which Bible translation it reads from. (The site shows a public-domain translation and
+  can link out to theirs. See the rule about the ESV in `AGENTS.md`.)
+
+**Where sermons are now**
+
+- Are past sermons online? As a podcast (which service?), on YouTube (a playlist of
+  sermons?), both, or nowhere?
+- Is each recording the sermon alone, or the whole service?
+- About how many past sermons are there?
+
+**What should happen each week**
+
+Describe these in plain words and help them choose one. A church can begin with the
+first and move to the second later.
+
+| Way of working | What the person does each week | What you do | Where it stands |
+| --- | --- | --- | --- |
+| **The website only.** The church already posts its sermons to a podcast or YouTube. | Nothing new. They post as they do now. | Find the new sermon, transcribe it, summarize it, and publish its page on the sermon website. | Tested by us on about 470 sermons across three churches. |
+| **You post it everywhere.** The person hands you the recording and a few details (title, speaker, passage). | Hands over the recording. Approves each post until they trust it. | Trim it, make a video from the audio if there is no video, write the descriptions from the sermon, post it to the places they choose (YouTube, Spotify, Facebook), then publish its page on the website. | Run from start to finish at one church, on 2026-12-13, with a person approving each post. See [Posting a sermon everywhere](publishing.md). |
+| **A variation of the second:** the recording is a livestream already on YouTube, or a podcast episode that should also become a video. | Nothing, or approves. | Fetch the recording from where it is, then the same work. | Not yet run by us. Build it from the same steps, and go carefully. |
+
+For the second and third, also ask:
+
+- How will the recording and its details reach you each week? (Sent in the chat, put in a
+  shared folder, a form.)
+- Which places should it be posted to? Who can sign in to each?
+- What should the video look like, if it is made from audio? Ask for an example of one
+  they like, and the church's logo.
+- Who says yes before something is posted? Begin with a person approving every post.
+  They can drop that later.
+
+**Then write it down.** Write `agent/flow.md`: this church's steps, in order, in enough
+detail that another agent could do the work from it. Record each choice in
+`agent/decisions.md` with who made it. Read the flow back to the person in plain words
+and ask if it is right.
+
+### Stage 6. Set the church up
+
+1. Fill in `church.toml`. Every setting is explained beside it. Set `[weekly] run_by` to
+   `"agent"` and `[inference] provider` to `"agent"`: you do the weekly work and write
+   the summaries, so no API key is needed. Set `[source]` to their podcast feed or
+   YouTube playlist ([Where your sermons come from](sources.md)).
+2. Make it look like their church: the name in the header, the logo and the colours
+   ([The website](website.md)). Ask for the logo; take the colours from their website
+   and show them the result.
+3. Run `uv run python -m sermons.check`. Commit and push.
+4. The website is now at `https://<organisation>.github.io/sermonkit/`. Give the person
+   the link. An address of their own, such as `sermons.theirchurch.org`, is free if the
+   church owns its domain; [Getting started](getting-started.md), step 5, has what to ask
+   whoever manages it.
+
+### Stage 7. One sermon, from start to finish, with the person watching
+
+Do one sermon before anything else, so that both of you see the whole thing work.
+
+- **Website only:** follow "What the agent does each week" in
+  [Working with an AI agent](ai-agents.md), with one caution. The first `sync` writes a
+  record for every sermon in the feed or playlist. Give it `--limit 1` the first time,
+  and give `transcribe` `--limit 1` as well, so you do one sermon and not hundreds.
+- **Posting everywhere:** follow [Posting a sermon everywhere](publishing.md).
+
+Show the person the finished sermon page. Ask them to play it, click a sentence in the
+transcript, and read the summary. Fix what they do not like and record it in
+`agent/decisions.md`. Write the run's log in `agent/log/`.
+
+### Stage 8. Past sermons
+
+Ask whether they want their past sermons on the site. If so, follow
+[Your existing sermons](backfill.md), and:
+
+- Tell them first how long it will take. Time one sermon on your machine and multiply.
+  On the slowest machine we have tried, an hour of preaching took about half an hour to
+  transcribe; on a faster one, about a quarter of that.
+- Do three, show them, and only then do the rest, in small batches, pushing after each.
+- If your product limits how much you can do in a week, say how many sermons that allows.
+
+### Stage 9. Hand over
+
+Tell the person, in a short message they can keep:
+
+- the address of their sermon website, and of their copy on GitHub;
+- what happens each week, and what, if anything, they do;
+- how to ask for a correction ("the speaker on last Sunday's sermon is wrong");
+- that everything about how the work is done is written in `agent/` in their copy, so
+  another agent can take over if they ever change.
+
+Make sure `agent/flow.md`, `agent/decisions.md` and the logs are pushed.
+
+### What we have found with each agent
+
+These are from our own runs. They go out of date; trust what you find on your own
+machine over what is written here, and record what you find in `agent/decisions.md`.
+
+**Meta's Muse, free account** (one sermon from a YouTube playlist done from start to
+finish, 2026-12-12):
+
+- `uv` was not installed. Installing it with `pip` worked.
+- It cannot `git push`. It sends files through its GitHub connector, text files only, and
+  the person approves each time. That is enough: a week's sermon is a few small text
+  files.
+- Downloading from YouTube failed with a certificate error until the machine's proxy
+  certificate was added to the certificate bundle inside the tool's `.venv` (yt-dlp does
+  not read `SSL_CERT_FILE`).
+- The Whisper model's normal download asked for approval again and again. Downloading the
+  model's files once into the Hugging Face cache folder, then running offline, worked.
+- Transcribing is slow but works: a 69-minute sermon took about 31 minutes with
+  `large-v3-turbo` on the processor (`--device cpu`).
+
+**Grok's bot, paid account** (55 whole services transcribed and summarized in batches of
+five, 2026-12-12; one sermon posted to YouTube, Spotify and Facebook, 2026-12-13):
+
+- About four times faster than Muse at transcribing.
+- Its file tools would not move a file larger than about 100 MB. A large recording was
+  fetched with `curl` from a shared link.
+- Posting was done in its browser, with the person signing in and approving each post.
+
+Other agents of the same kind should work. We have not tried them.
+
+### If you are stuck
+
+Stop, tell the person plainly what failed and what you tried, and record it in the run's
+log. With their agreement, open an issue at
+https://github.com/solafide-dev/sermon-kit/issues describing the problem and pointing at
+the log in their repository. Put nothing private in the issue.

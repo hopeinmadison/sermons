@@ -25,9 +25,11 @@ server and no database. `docs/how-it-works.md` is the overview.
 | Job | Guide |
 | --- | --- |
 | Understand the kit and the ways to run it | `docs/how-it-works.md`, `docs/setups.md` |
-| Set the church up from nothing | `docs/getting-started.md` |
+| Set the church up from nothing, with a person who is not technical | `docs/start.md` |
+| The same set-up, by hand | `docs/getting-started.md` |
 | Bring in a back catalogue of sermons | `docs/backfill.md` |
 | Add each week's sermon | `docs/ai-agents.md` |
+| Post a recording to YouTube, Spotify and Facebook | `docs/publishing.md` |
 | Correct a speaker, passage, summary or transcript; hide a sermon; edit topics | `docs/fixing-things.md` |
 | Change how the website looks | `docs/website.md` |
 | Update the tools to a newer version | `docs/updating.md` and `CHANGELOG.md` |

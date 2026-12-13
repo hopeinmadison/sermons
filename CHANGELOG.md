@@ -5,6 +5,19 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### Start here: set-up by an agent, for someone who is not technical
+
+A new guide, `docs/start.md`, is the way in. A person sends one message to an AI agent
+that has its own computer; the agent reads the guide and does the set-up with them: a
+GitHub account and the church's copy, questions about the church, a choice of how its
+sermons will be handled, one sermon from start to finish, then the back catalogue. It
+also says what we have found with each agent we have tried.
+
+A second new guide, `docs/publishing.md`, is for an agent that takes one recording and
+posts it to YouTube, Spotify and Facebook. It comes from one real run.
+
+**What a church does:** nothing is required.
+
 ### The agent keeps what it knows in `agent/`
 
 A new top-level folder, `agent/`, holds what a church's AI agent knows about doing that

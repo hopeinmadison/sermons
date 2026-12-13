@@ -3,10 +3,10 @@
 This takes you from nothing to a live, searchable sermon website for your church. For the
 picture of what you are setting up, read [How it fits together](how-it-works.md) first.
 
-**The easy way is to let an AI agent do it.** Do step 1 yourself, open your copy in a
-coding agent such as Claude Code, and ask it to set up Sermon Kit for your church by
-following this guide. It will ask you for what it needs. See
-[Working with an AI agent](ai-agents.md).
+**If you are not a technical person, do not follow this page.** Go to
+[Start here](start.md): you hand one message to an AI agent and it does the set-up with
+you. This page is the same set-up done by hand, and the reference the agent uses for
+the GitHub steps.
 
 ## Before you start: choose how to run it
 
