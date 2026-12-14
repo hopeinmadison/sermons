@@ -34,9 +34,19 @@ If you cannot open this page's links, the same guides are plain text at
 
 - **One question at a time,** in plain words. Never ask them to open a terminal, edit a
   file or read an error message. Never show them a command and ask them to run it.
-- **When only they can do something** (make an account, sign in, approve a connection),
-  tell them exactly what to click, one screen at a time, and wait for them to say it is
-  done. If you have a browser they can watch or take over, open the page for them.
+- **Do the set-up steps yourself, in your own browser, on their behalf.** Making an
+  organisation, forking, changing a setting, creating an access token, connecting an
+  account: these are outside most people's comfort, and they are your job. Say in one
+  sentence what you are about to do and why, then do it.
+- **Hand the browser to the person only for what only they can do:** typing a password
+  or a sign-in code, passing a "prove you are human" check, approving on their own
+  phone, or agreeing to terms in their own name. Open the right page first, tell them
+  the one thing to do, and take the browser back as soon as it is done.
+- **If you have no browser they can take over,** walk them through it instead: exactly
+  what to click, one screen at a time, waiting for them to say each is done.
+- **When something blocks you, work to unblock it yourself** before you ask. Try another
+  way, write a small script, read the error. Go to the person when you need something
+  only they have, and then ask for exactly that.
 - **Never ask for a password or a sign-in code in the chat.** They type it into the
   sign-in page themselves. Never write one down anywhere.
 - **Say what you are about to do before anything that others will see** (a post, a
@@ -86,11 +96,14 @@ GitHub is a free website that stores the church's files and hosts its sermon web
 The church should own its copy through an organisation, not through one person's
 account, so the site still belongs to the church when people change.
 
-Ask whether the church already has a GitHub account or organisation. Then do, or walk
-them through, whichever of these are missing. Only a person can create an account.
+Ask whether the church already has a GitHub account or organisation. Then do whichever
+of these are missing, yourself, in your browser. The person signs in when GitHub asks,
+and you carry on.
 
-1. **An account.** At https://github.com/signup. Use an email address that belongs to the
-   church, not someone's personal one, if they have one. GitHub emails a code to confirm.
+1. **An account.** Only if there is none. Open https://github.com/signup and fill in what
+   you can; the person chooses the password and enters the code GitHub emails. Use an
+   email address that belongs to the church, not someone's personal one, if they have
+   one.
 2. **A free organisation for the church.** Signed in: the profile picture at the top
    right, **Your organizations**, **New organization**, the **Free** plan, and a name such
    as the church's name. One organisation for one church.
@@ -108,13 +121,15 @@ them through, whichever of these are missing. Only a person can create an accoun
      they are in the chat, and it stops unattended work;
    - `git` on your machine, signed in through the browser by the person;
    - a fine-grained access token limited to this one repository, with permission to read
-     and write its contents. Walk the person through making it (their GitHub profile
-     picture, **Settings**, **Developer settings**, **Personal access tokens**,
-     **Fine-grained tokens**; resource owner: the church's organisation; only this
-     repository; **Contents: Read and write**). They choose when it expires. If it has an
-     end date, tell them the date and that your work stops then unless they make a new
-     one. Keep it in your product's place for secrets. Never put it in the repository,
-     in `agent/` or in the chat.
+     and write its contents. Make it yourself in the browser once the person is signed
+     in: their GitHub profile picture, **Settings**, **Developer settings**, **Personal
+     access tokens**, **Fine-grained tokens**; resource owner: the church's
+     organisation; only this repository; **Contents: Read and write**. Tell them in a
+     sentence what it is: a key that lets you save files to this one repository and
+     nothing else. Ask how long it should last. If it has an end date, tell them the
+     date and that your work stops then unless a new one is made. Copy the token
+     straight into your product's place for secrets. Never show it in the chat, and
+     never put it in the repository or in `agent/`.
 
 Tell the person the address of their copy. It is theirs.
 
