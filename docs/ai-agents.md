@@ -10,7 +10,7 @@ set everything up with you from nothing, begin at [Start here](start.md).
 - **A coding agent on your own computer,** such as Claude Code, opened in your copy of
   the repository. You start it when there is work. This is tested and is what we
   recommend for a back catalogue.
-- **An agent with its own computer,** such as Meta's Muse or Grok's bot, which can do the
+- **An agent with its own computer,** such as Meta's Muse or xAI's GrokBot, which can do the
   week's work without you starting it. This is being tested; watch the first few weeks.
 
 Both follow the same instructions and run the same commands.

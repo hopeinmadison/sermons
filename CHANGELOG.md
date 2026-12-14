@@ -8,7 +8,7 @@ when updating. See `docs/updating.md` for how to update.
 ### A page for each agent, and three rules from the first agent-led set-up
 
 - What we have found with each agent has moved out of `docs/start.md` into
-  `docs/with-muse.md` and `docs/with-grok.md`. Start here is still the one link a person
+  `docs/with-muse.md` and `docs/with-grokbot.md`. Start here is still the one link a person
   gives their agent; stage 1 now sends the agent to its own page.
 - `agent/flow.md` is now the only place a step of the work is described.
   `agent/decisions.md` records changes and why, and each entry names the parts of

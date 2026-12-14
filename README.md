@@ -93,7 +93,7 @@ at [solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/).
 | --- | --- |
 | [Start here](docs/start.md) | One message to give your AI agent, and the whole set-up procedure the agent follows with you. |
 | [Notes for Meta's Muse](docs/with-muse.md) | For the agent: what we have found running the kit with Muse. |
-| [Notes for Grok's bot](docs/with-grok.md) | For the agent: what we have found running the kit with Grok's bot. |
+| [Notes for xAI's GrokBot](docs/with-grokbot.md) | For the agent: what we have found running the kit with GrokBot. |
 | [How it fits together](docs/how-it-works.md) | The kit's parts, who does which work, and what a sermon goes through. |
 | [Ways to run it](docs/setups.md) | The setups we have tested, what each costs, and how to choose. |
 | [Getting started](docs/getting-started.md) | The steps from nothing to a live site. |

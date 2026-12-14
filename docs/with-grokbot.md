@@ -1,8 +1,8 @@
-# Notes for Grok's bot
+# Notes for xAI's GrokBot
 
-For the agent. If you are Grok's bot, read this page after stage 1 of
+For the agent. If you are GrokBot, from xAI, read this page after stage 1 of
 [Start here](start.md) and before you promise the person anything. It is what we have
-found running Sermon Kit with Grok's bot. It adds to Start here; it does not replace it.
+found running Sermon Kit with GrokBot. It adds to Start here; it does not replace it.
 
 **Where this stands.** On a paid account: 55 whole services transcribed and summarized
 in batches of five (2026-12-12), and one sermon posted to YouTube, Spotify and Facebook

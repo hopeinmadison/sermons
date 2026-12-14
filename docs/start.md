@@ -4,7 +4,7 @@ Sermon Kit is set up by an AI agent, with you answering its questions. You do no
 know anything about computers. You need:
 
 - **An AI agent that has its own computer and web browser,** such as Meta's Muse or
-  Grok's bot. A free account is enough to begin.
+  xAI's GrokBot. A free account is enough to begin.
 - **About an hour,** in which the agent will ask you about your church and now and then
   ask you to sign in somewhere or press a button.
 - **Your sermons,** wherever they are now: a podcast, a YouTube channel, or recordings on
@@ -98,7 +98,7 @@ out in front of the person.
 | If you are | Read |
 | --- | --- |
 | Meta's Muse | [Notes for Meta's Muse](with-muse.md) |
-| Grok's bot | [Notes for Grok's bot](with-grok.md) |
+| xAI's GrokBot | [Notes for xAI's GrokBot](with-grokbot.md) |
 | Any other agent | There is no page yet. Take extra care over the table above, try everything in stage 9 before relying on it, and write what you find in `agent/hurdles.md`. |
 
 **How to read these guides.** A sentence that says what happened ("Facebook showed it

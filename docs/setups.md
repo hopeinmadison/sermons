@@ -50,17 +50,17 @@ involved after the first run.
 ## An agent with its own computer
 
 An AI agent that has its own machine and can work without you starting it, such as Meta's
-Muse or Grok's bot. It does the week's work and tells you what it added and what looked
+Muse or GrokBot. It does the week's work and tells you what it added and what looked
 wrong.
 
 - **Where it stands:** being tested now. The commands are the same ones the setups above
   use, but we have not yet seen one of these agents do a whole week by itself.
-- **Cost:** depends on the agent. Muse has a free account; Grok's bot is paid.
+- **Cost:** depends on the agent. Muse has a free account; GrokBot is paid.
 
 What we know so far comes from asking two of these agents to test their own machines in
 December 2026. These are their results, not ours, and neither has yet run the kit itself:
 
-| | Muse, free account | Grok's bot |
+| | Muse, free account | GrokBot |
 | --- | --- | --- |
 | Transcribing a 5-minute clip with `large-v3-turbo`, no graphics card | 218 seconds | 51 seconds |
 | So an hour-long sermon takes about | 45 minutes | 10 minutes |
