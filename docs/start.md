@@ -100,13 +100,21 @@ them through, whichever of these are missing. Only a person can create an accoun
 4. **Switch on what GitHub runs.** In the copy: the **Actions** tab, and press the button
    that enables workflows. Then **Settings**, **Pages**, and under **Build and
    deployment** set **Source** to **GitHub Actions**.
-5. **Access for you.** In order of preference:
+5. **Access for you.** You need to be able to save files to the copy, and, if you will
+   work with nobody watching, to do it without a person pressing "approve" each time.
+   Find out which of these your product can do, and test it by pushing a small change:
    - your product's own GitHub connection, approved by the person for this one
-     repository;
+     repository. Some ask the person to approve every single push. That is fine while
+     they are in the chat, and it stops unattended work;
    - `git` on your machine, signed in through the browser by the person;
    - a fine-grained access token limited to this one repository, with permission to read
-     and write its contents, and an expiry date. Keep it in your product's place for
-     secrets. Never put it in the repository or in `agent/`.
+     and write its contents. Walk the person through making it (their GitHub profile
+     picture, **Settings**, **Developer settings**, **Personal access tokens**,
+     **Fine-grained tokens**; resource owner: the church's organisation; only this
+     repository; **Contents: Read and write**). They choose when it expires. If it has an
+     end date, tell them the date and that your work stops then unless they make a new
+     one. Keep it in your product's place for secrets. Never put it in the repository,
+     in `agent/` or in the chat.
 
 Tell the person the address of their copy. It is theirs.
 
@@ -245,7 +253,11 @@ Do one sermon before anything else, so that both of you see the whole thing work
   [Working with an AI agent](ai-agents.md), with one caution. The first `sync` writes a
   record for every sermon in the feed or playlist. Give it `--limit 1` the first time,
   and give `transcribe` `--limit 1` as well, so you do one sermon and not hundreds.
-- **Posting everywhere:** follow [Posting a sermon everywhere](publishing.md).
+- **Posting everywhere:** follow [Posting a sermon everywhere](publishing.md), if there
+  is a new recording to post. Often there is not one on the day of set-up. Do not post
+  an old sermon again to practise. Do the website part with a sermon that is already
+  online, rehearse the rest in stage 9, and do the first real week with the person
+  watching.
 
 Show the person the finished sermon page. Ask them to play it, click a sentence in the
 transcript, and read the summary. Fix what they do not like and record it in
@@ -262,7 +274,53 @@ Ask whether they want their past sermons on the site. If so, follow
 - Do three, show them, and only then do the rest, in small batches, pushing after each.
 - If your product limits how much you can do in a week, say how many sermons that allows.
 
-### Stage 9. Hand over
+### Stage 9. Rehearse the week, and look for what will trip you up
+
+Set-up rarely ends on the day a new sermon arrives. Before you hand over, prove that
+every part of `agent/flow.md` can be reached, without posting or changing anything
+public. The person may not be technical, so finding trouble now is your job, not theirs.
+
+**Go through the flow step by step and try each thing it depends on:**
+
+- **Saving to the repository with nobody approving.** Push a small change (a line in
+  `agent/log/`) the way you will each week. If a person had to press something, that
+  step will stop you when they are not there. Fix it now (stage 3, step 5).
+- **Every site you will post to.** Sign in to each one, including any you have not
+  opened yet. Get as far as the page where an upload starts, and make sure you are
+  acting as the church (its channel, its show, its Page) and not as a person. Stop
+  there. Upload and post nothing.
+- **Where the recording comes from.** Open the folder, form or feed. If recordings are
+  large, fetch a large file from there, to be sure your tools allow the size.
+- **How you reach the person.** If approvals go by email, send a test message and have
+  them reply, and make sure you can read the reply.
+- **The tools.** Run each command the flow uses on a real file: transcribing, `ffmpeg`,
+  your own tools in `agent/tools/`, `check`.
+- **Starting by yourself.** If you are meant to begin each week without being asked,
+  show that you can: a schedule, a reminder, or whatever your product has.
+
+**Then think ahead.** Ask yourself what will be different in a week, and in three
+months:
+
+- Which sign-ins expire, and how soon? Which will ask a person for a code, or to approve
+  on their own phone, when they do?
+- Does any token, password or share have an end date?
+- Is anything tied to one person's own account that should belong to the church?
+- Will your machine still have its files, tools and sign-ins next week? If it may be
+  wiped, is everything you need in the repository?
+- Does your product limit how much you can do in a week, or how large a file you can
+  move? Is one sermon comfortably inside that?
+- Does anything cost money, or will it once a free allowance runs out?
+
+**Tell the person what you found,** in plain words, as a short list in three parts:
+what works; what needs them to do something now, with the exact steps; and what may stop
+working later, when, and what they will need to do then. Do not bury a problem in good
+news.
+
+Record the result in the run's log, and add to `agent/flow.md` a short section, "What
+this depends on": each account, connection and sign-in the flow needs, described in
+words, and when each has to be renewed. Put no address, code or token in it.
+
+### Stage 10. Hand over
 
 Tell the person, in a short message they can keep:
 
@@ -270,7 +328,8 @@ Tell the person, in a short message they can keep:
 - what happens each week, and what, if anything, they do;
 - how to ask for a correction ("the speaker on last Sunday's sermon is wrong");
 - that everything about how the work is done is written in `agent/` in their copy, so
-  another agent can take over if they ever change.
+  another agent can take over if they ever change;
+- anything from stage 9 that they will have to do again later, and when.
 
 Make sure `agent/flow.md`, `agent/decisions.md` and the logs are pushed.
 
@@ -284,8 +343,12 @@ finish, 2026-12-12):
 
 - `uv` was not installed. Installing it with `pip` worked.
 - It cannot `git push`. It sends files through its GitHub connector, text files only, and
-  the person approves each time. That is enough: a week's sermon is a few small text
-  files.
+  the person approves each time. That is enough while the person is there: a week's
+  sermon is a few small text files.
+- For work with nobody watching, the connector's approval was in the way. At one church
+  (2026-12-13) a fine-grained access token limited to the church's repository was
+  needed as well, so that the week's files could be saved without a person. Treat this
+  as a required part of setting Muse up, and test it in stage 9.
 - Downloading from YouTube failed with a certificate error until the machine's proxy
   certificate was added to the certificate bundle inside the tool's `.venv` (yt-dlp does
   not read `SSL_CERT_FILE`).
