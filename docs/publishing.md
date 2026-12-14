@@ -106,7 +106,11 @@ Do this before posting, from the trimmed audio, so the descriptions come from th
 
 ### 5. Post
 
-One place at a time, in the browser. Stop before the final button unless the church has
+Post through your product's own connection to each place where it has one, or in the
+browser. Those are the first choice: there is nothing to build, and nothing of yours to
+break when a site changes.
+
+One place at a time. Stop before the final button unless the church has
 dropped approval for that place. When a post succeeds, write its link in the log at once.
 
 **YouTube** (YouTube Studio)
@@ -129,6 +133,26 @@ dropped approval for that place. When a post succeeds, write its link in the log
 - Signing in on a new machine asked the account's owner to approve on their own phone
   and to pass a passkey check themselves. A Page admin account that belongs to the
   church avoids that.
+
+### When a connection asks every time
+
+Some agents' own connections show the person an approval in the agent's app every time
+something is posted, and cannot be told to stop asking. That is separate from the
+church's own yes to the post.
+
+- **If someone is content to press approve each week** (a person who runs this alone, or
+  one who keeps the agent's app on their phone), leave it so. It is the simplest
+  arrangement and it is a real check.
+- **If nobody will be there, the approval blocks the week.** Then a small tool of your own
+  is allowed, as the fallback: a script that does that one step through the site's own
+  programming interface, with a key that can do that one job and nothing else. Keep the
+  tool in `agent/tools/`, the key in your secure store, and the reason in
+  `agent/decisions.md`.
+- **A tool that posts must refuse to post twice.** Before it sends anything it checks the
+  sermon's record and the run's log for that place. It reports the link of what it
+  posted, so the record can be filled in. Try it first in a way that publishes nothing
+  (a draft, or an unlisted or private post), with a real sermon-length file.
+- Write the snag and the way round it in `agent/hurdles.md`.
 
 ### 6. Add it to the sermon website
 

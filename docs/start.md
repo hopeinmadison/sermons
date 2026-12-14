@@ -46,7 +46,8 @@ If you cannot open this page's links, the same guides are plain text at
   what to click, one screen at a time, waiting for them to say each is done.
 - **When something blocks you, work to unblock it yourself** before you ask. Try another
   way, write a small script, read the error. Go to the person when you need something
-  only they have, and then ask for exactly that.
+  only they have, and then ask for exactly that. Once the repository exists, write the
+  snag and the way round it in `agent/hurdles.md`.
 - **Never ask for a password or a sign-in code in the chat.** They type it into the
   sign-in page themselves. Never write one down anywhere.
 - **Keys and tokens are your job, not theirs.** When set-up makes a key, a token or
@@ -321,6 +322,14 @@ public. The person may not be technical, so finding trouble now is your job, not
 - **Starting by yourself.** If you are meant to begin each week without being asked,
   show that you can: a schedule, a reminder, or whatever your product has.
 
+**If a step needs someone to approve it in your app every time,** find out whether that
+suits this church. Some of your product's own connections show the person an approval
+each time you post or save, and cannot be told to stop. If one person is glad to have
+your app on their phone and press approve each week, that is a fine way to work, and
+the simplest. If nobody will be there, that step will stop you. Then, and only then,
+write a small tool of your own that does that one step with a key limited to that one
+job ([Posting a sermon everywhere](publishing.md), "When a connection asks every time").
+
 **Then think ahead.** Ask yourself what will be different in a week, and in three
 months:
 
@@ -339,7 +348,8 @@ what works; what needs them to do something now, with the exact steps; and what 
 working later, when, and what they will need to do then. Do not bury a problem in good
 news.
 
-Record the result in the run's log, and add to `agent/flow.md` a short section, "What
+Write every snag you found, and the way round it, in `agent/hurdles.md`. Record the
+result in the run's log, and add to `agent/flow.md` a short section, "What
 this depends on": each account, connection and sign-in the flow needs, described in
 words, and when each has to be renewed. Put no address, code or token in it.
 

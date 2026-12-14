@@ -50,12 +50,15 @@ your machine. The church may move to another agent, and the church or the people
 maintain Sermon Kit may need to see what was done when something goes wrong.
 `agent/README.md` has the layout and the format of each file.
 
-- **At the start of a session,** read `agent/flow.md`, `agent/decisions.md` and the
-  newest file in `agent/log/`, if they exist.
+- **At the start of a session,** read `agent/flow.md`, `agent/decisions.md`,
+  `agent/hurdles.md` and the newest file in `agent/log/`, if they exist.
 - **`agent/flow.md`:** how this church's sermons are handled, step by step. Write it when
   the church is set up. Change it when the way of working changes.
 - **`agent/decisions.md`:** every decision about how the work is done, with the date, the
   reason, and who decided: a person (by role) or you.
+- **`agent/hurdles.md`:** every snag you hit, and what to do instead. When something
+  blocks you and you find the way round it, write both down here the same day, so that
+  neither you nor the next agent meets it twice.
 - **`agent/tools/`:** tools you write. Use the kit's tools in `tools/` wherever one does
   the job, so that the work is done the same way each time. Write your own only when
   none does, and say what it is for at the top of the file.

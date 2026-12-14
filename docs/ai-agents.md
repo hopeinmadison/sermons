@@ -65,6 +65,7 @@ at the start of each session:
 | --- | --- |
 | `agent/flow.md` | How your sermons are handled, step by step. |
 | `agent/decisions.md` | What was decided about the work, why, and who decided. |
+| `agent/hurdles.md` | Every snag the agent has hit, and the way round it. |
 | `agent/tools/` | Any tool the agent wrote for your church. |
 | `agent/log/` | One file for each run: what was done, how long each step took, what was posted where, and what went wrong. |
 

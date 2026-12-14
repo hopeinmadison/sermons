@@ -18,6 +18,7 @@ formats.
 | --- | --- | --- |
 | `agent/flow.md` | How this church's sermons are handled, step by step: where a recording comes from, what is done to it, where it is posted, and who approves what. | At set-up, and whenever the way of working changes. |
 | `agent/decisions.md` | Each decision about how the work is done: the date, what was decided, why, and who decided. | When the decision is made. |
+| `agent/hurdles.md` | Every snag the agent has hit doing this church's work, and what to do instead. | The day the snag is met. |
 | `agent/tools/` | Tools the agent wrote for this church, each with a few lines at the top saying what it is for and how to run it. | When a tool is written or changed. |
 | `agent/log/` | One file for each run of the work. | During the run, step by step. |
 
@@ -64,6 +65,23 @@ What changes: the recording is cut to the sermon before it is posted anywhere.
 
 "Decided by" is a person's role, or "the agent". When the agent decides something itself,
 it says so here; it does not leave the choice to be found in a log.
+
+## `hurdles.md`
+
+Things that got in the way, and the way round each. A new agent reads it before its
+first run, so that nothing is discovered twice. Group it by the thing concerned (saving
+to the repository, each site posted to, the recording's folder, email, the tools). For
+each snag say what was tried, what happened, what works instead, and the date. Keep a
+snag that has been solved, with its solution; mark it solved. When the way round is a
+tool, name the tool in `agent/tools/`.
+
+```markdown
+## Saving to the repository
+
+- 2026-03-08. The built-in GitHub connection asks a person to approve every save, and
+  cannot be told to stop asking. Works instead: a token limited to this repository,
+  kept in the agent's secure store, used by `agent/tools/push/`. Solved.
+```
 
 ## `log/`
 

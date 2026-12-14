@@ -5,6 +5,18 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### `agent/hurdles.md`, and when an agent may write a tool that posts
+
+The agent's folder has one more file, `agent/hurdles.md`: every snag it has hit doing the
+church's work and the way round it, read at the start of each session.
+
+`docs/publishing.md` now says what to do when an agent's own connection asks a person to
+approve every post. If someone is content to approve each week, leave it. If nobody will
+be there, the agent may write a small tool for that one step, which must refuse to post
+twice.
+
+**What a church does:** nothing is required.
+
 ### A rule for agents: the tools decide how the website's content is made
 
 `AGENTS.md` now says that a sermon page's transcript, summary, topics and timed sections
