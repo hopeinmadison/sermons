@@ -5,6 +5,21 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### A page for each agent, and three rules from the first agent-led set-up
+
+- What we have found with each agent has moved out of `docs/start.md` into
+  `docs/with-muse.md` and `docs/with-grok.md`. Start here is still the one link a person
+  gives their agent; stage 1 now sends the agent to its own page.
+- `agent/flow.md` is now the only place a step of the work is described.
+  `agent/decisions.md` records changes and why, and each entry names the parts of
+  `flow.md` rewritten for it, in the same commit.
+- Stage 9 of `docs/start.md` says what counts as proven: the real action, with a file of
+  the real size, with nobody helping, stopping only short of what the public sees.
+- `docs/publishing.md` has more of what we found at each site.
+
+**What a church does:** nothing is required. If an agent already runs your work, ask it
+to read `AGENTS.md` and `agent/README.md` again.
+
 ### `agent/setup.md`: an agent keeps itself replaceable
 
 The agent's folder has one more file, `agent/setup.md`: everything outside the

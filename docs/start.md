@@ -90,8 +90,21 @@ sentences, what you found. Check each of these by trying it, not by assuming:
 
 If something is missing, say what it means for them in plain words ("I can build your
 sermon website, but I cannot post videos for you") and carry on with what you can do.
-"What we have found with each agent", near the end of this page, lists problems we have
-already met and how we got past them.
+
+**Then read the page for your own product,** before you go on. It holds what we have
+already met with an agent like you and how we got past it, so that you do not find it
+out in front of the person.
+
+| If you are | Read |
+| --- | --- |
+| Meta's Muse | [Notes for Meta's Muse](with-muse.md) |
+| Grok's bot | [Notes for Grok's bot](with-grok.md) |
+| Any other agent | There is no page yet. Take extra care over the table above, try everything in stage 9 before relying on it, and write what you find in `agent/hurdles.md`. |
+
+**How to read these guides.** A sentence that says what happened ("Facebook showed it
+as a Reel", "this took ten minutes") is what we saw. It is not a step, and it does not
+tell you which button or programming interface to use. The steps are the sentences
+that tell you to do something.
 
 ### Stage 2. Find out whether the church already has Sermon Kit
 
@@ -328,8 +341,19 @@ public. The person may not be technical, so finding trouble now is your job, not
   them reply, and make sure you can read the reply.
 - **The tools.** Run each command the flow uses on a real file: transcribing, `ffmpeg`,
   your own tools in `agent/tools/`, `check`.
+- **Deleting and renaming.** Save a file to the repository, rename it, then delete it,
+  the way you will each week. Some ways of saving can only add.
 - **Starting by yourself.** If you are meant to begin each week without being asked,
   show that you can: a schedule, a reminder, or whatever your product has.
+
+**What counts as proven.** A step is proven when you have done the real thing: the real
+action, with a file of the real size and kind, with nobody helping, stopping only short
+of what the public would see. Reading from a site does not prove you can write to it. A
+small test file does not prove a half-hour video. A message sent while the person
+watched does not prove one sent on a schedule. For anything that posts, the proof is a
+real sermon-length file posted as a draft, or unlisted, or private, and then removed.
+In the run's log, list each step as proven or not proven, and tell the person plainly
+which are not, and that the first real week will be their test.
 
 **If a step needs someone to approve it in your app every time, plan to remove that.**
 Some of your product's own connections show the person an approval card each time you
@@ -404,62 +428,6 @@ Tell the person, in a short message they can keep:
 - anything from stage 9 that they will have to do again later, and when.
 
 Make sure everything in `agent/` is pushed.
-
-### What we have found with each agent
-
-These are from our own runs. They go out of date; trust what you find on your own
-machine over what is written here, and record what you find in `agent/decisions.md`.
-
-**Meta's Muse, free account** (one sermon from a YouTube playlist done from start to
-finish, 2026-12-12):
-
-- `uv` was not installed. Installing it with `pip` worked.
-- It cannot `git push`. It sends files through its GitHub connector, text files only, and
-  the person approves each time. That is enough while the person is there: a week's
-  sermon is a few small text files.
-- For work with nobody watching, the connector's approval was in the way. At one church
-  (2026-12-13) a fine-grained access token limited to the church's repository was
-  needed as well, so that the week's files could be saved without a person. Treat this
-  as a required part of setting Muse up, and test it in stage 9.
-- The connector also has to be installed on the church's organisation with the
-  repository selected, or saving fails with "Resource not accessible by integration".
-  SSH to GitHub did not work from its machine at all.
-- **A yes by email is not permission in the app.** Some of its built-in connections ask
-  the person to approve in the app every single time, and cannot be told to stop asking:
-  saving to GitHub, posting to a Facebook Page, moving a file in Google Drive. For a
-  flow that runs with nobody there, each of those needs another route. At that church
-  the agent wrote a small tool for each and keeps them in `agent/tools/`.
-- Loading the Whisper model by name opened many downloads at once, and each one asked
-  for approval. One plain download of the model file into the cache, then loading it
-  offline, is the way.
-- Copying text out of its browser did not work, and handing a code from the person to
-  the agent failed more than once. Plan for keys and codes to be read and saved by the
-  agent directly.
-- Nothing outside can call it. To start when a form is submitted, a small script on the
-  form emails the agent, and the agent also checks on a schedule in case the email is
-  missed.
-- **Posting sites:** Spotify for Creators signed in more reliably with the church
-  account's password than with an emailed code. YouTube Studio can open on an identity
-  with no channel and offer to create one; never create one, switch to the church's
-  channel. The Facebook connection lists only Pages the connected profile has full
-  control of, and the browser route into a Page failed repeatedly.
-- Downloading from YouTube failed with a certificate error until the machine's proxy
-  certificate was added to the certificate bundle inside the tool's `.venv` (yt-dlp does
-  not read `SSL_CERT_FILE`).
-- The Whisper model's normal download asked for approval again and again. Downloading the
-  model's files once into the Hugging Face cache folder, then running offline, worked.
-- Transcribing is slow but works: a 69-minute sermon took about 31 minutes with
-  `large-v3-turbo` on the processor (`--device cpu`).
-
-**Grok's bot, paid account** (55 whole services transcribed and summarized in batches of
-five, 2026-12-12; one sermon posted to YouTube, Spotify and Facebook, 2026-12-13):
-
-- About four times faster than Muse at transcribing.
-- Its file tools would not move a file larger than about 100 MB. A large recording was
-  fetched with `curl` from a shared link.
-- Posting was done in its browser, with the person signing in and approving each post.
-
-Other agents of the same kind should work. We have not tried them.
 
 ### If you are stuck
 

@@ -53,10 +53,16 @@ maintain Sermon Kit may need to see what was done when something goes wrong.
 - **At the start of a session,** read `agent/flow.md`, `agent/decisions.md`,
   `agent/hurdles.md`, `agent/setup.md` and the newest file in `agent/log/`, if they
   exist.
-- **`agent/flow.md`:** how this church's sermons are handled, step by step. Write it when
-  the church is set up. Change it when the way of working changes.
-- **`agent/decisions.md`:** every decision about how the work is done, with the date, the
-  reason, and who decided: a person (by role) or you.
+- **`agent/flow.md`:** how this church's sermons are handled, step by step, as it is
+  done today. It is the only place a step is described. Write it when the church is set
+  up.
+- **`agent/decisions.md`:** each change to how the work is done: the date, what
+  changed, why, and who decided (a person, by role, or you). It does not describe the
+  work; `flow.md` does.
+- **A decision that changes a step changes `flow.md` in the same commit.** Writing the
+  decision down is not the change. Before you push, read `flow.md` from the top and
+  make sure nothing in it, or in `agent/hurdles.md` or a tool's own notes, still
+  describes the old way.
 - **`agent/hurdles.md`:** every snag you hit, and what to do instead. When something
   blocks you and you find the way round it, write both down here the same day, so that
   neither you nor the next agent meets it twice.

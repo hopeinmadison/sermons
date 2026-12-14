@@ -116,20 +116,33 @@ dropped approval for that place. When a post succeeds, write its link in the log
 **YouTube** (YouTube Studio)
 
 - Make sure you are acting as the church's channel, not the signed-in person's own.
+  YouTube Studio can open on an identity with no channel and offer to create one.
+  Never create one. Switch to the church's channel.
 - The subtitles button is greyed out during the upload. Publish or save first, then add
   the `.srt` from the video's Subtitles page.
 - YouTube's own checks take about ten minutes after upload.
 
 **Spotify** (Spotify for Creators)
 
+- It is a website only; there is no programming interface to post through.
+- Sign in with "Log in with a password", using the church's account. The emailed
+  sign-in code was unreliable for an agent. Signing in with a person's own Google
+  account does not reach the church's show.
 - It takes the video file, the same one as YouTube.
 - It must finish processing before it will publish. Do the next place after it, not at
   the same time, if you have one browser.
 
 **Facebook**
 
-- Post the video from the church's Page, not from a person's profile. Facebook turns it
-  into a Reel.
+- Post the video from the church's Page, not from a person's profile, as an ordinary
+  Page video. Facebook may show it as a Reel afterwards; that is Facebook's choice and
+  needs nothing from you.
+- If you post with a tool of your own, send it to the Page's videos, not to the Reels
+  interface, which accepts only upright video of 3 to 90 seconds.
+- If the Page does not appear in your product's Facebook connection, the connected
+  profile probably lacks "full control" of the Page in Meta Business settings. That is
+  not the same as being able to manage the Page in a browser, and it is the Page
+  owner's step.
 - Signing in on a new machine asked the account's owner to approve on their own phone
   and to pass a passkey check themselves. A Page admin account that belongs to the
   church avoids that.
@@ -152,6 +165,8 @@ church's own yes to the post.
 - **Keep the card only if someone wants it.** A person who runs this alone, or one who
   keeps the agent's app on their phone, may be glad to press approve each week. That is
   a real check. Write in `agent/decisions.md` that they chose it.
+- **A tool that posts is proven only by posting.** Reading from the site with the key
+  proves the key, not the upload.
 - **A tool that posts must refuse to post twice.** Before it sends anything it checks the
   sermon's record and the run's log for that place. It reports the link of what it
   posted, so the record can be filled in. Try it first in a way that publishes nothing

@@ -16,8 +16,8 @@ formats.
 
 | Path | What it is | When it is written |
 | --- | --- | --- |
-| `agent/flow.md` | How this church's sermons are handled, step by step: where a recording comes from, what is done to it, where it is posted, and who approves what. | At set-up, and whenever the way of working changes. |
-| `agent/decisions.md` | Each decision about how the work is done: the date, what was decided, why, and who decided. | When the decision is made. |
+| `agent/flow.md` | How this church's sermons are handled today, step by step: where a recording comes from, what is done to it, where it is posted, and who approves what. The only place a step is described. | At set-up, and in the same commit as any decision that changes a step. |
+| `agent/decisions.md` | Each change to how the work is done: the date, what changed, why, and who decided. Not a description of the work. | When the decision is made. |
 | `agent/hurdles.md` | Every snag the agent has hit doing this church's work, and what to do instead. | The day the snag is met. |
 | `agent/setup.md` | Everything outside this repository that the work depends on, and how to put each back: the agent's own set-up, accounts, connections, keys (by name), programs, files kept elsewhere, and what starts the work each week. | At set-up, and whenever any of it changes. |
 | `agent/tools/` | Tools the agent wrote for this church, each with a few lines at the top saying what it is for and how to run it. | When a tool is written or changed. |
@@ -52,6 +52,11 @@ Written so that an agent which has never seen this church could do the work from
 For each step, in order: what starts it, which tool or command does it, what it produces,
 and where the agent stops for a person.
 
+It says how the work is done today, and nothing else does. It has no history in it: no
+"we used to", no "changed on". When a step changes, rewrite the step here, and put the
+change and the reason in `decisions.md`. If `flow.md` and another file disagree,
+`flow.md` is meant to be right, so fix whichever is wrong the day you notice.
+
 ## `decisions.md`
 
 Newest last. One entry each:
@@ -62,7 +67,12 @@ Newest last. One entry each:
 Decided by: the pastor.
 Why: visitors look for the sermon, and the songs cannot be posted.
 What changes: the recording is cut to the sermon before it is posted anywhere.
+Changed in flow.md: "Trim to the sermon" (new step), "Post" (posts the trimmed file).
 ```
+
+The last line names the parts of `flow.md` that were rewritten for this decision, in
+the same commit. An entry with nothing to put there changed nothing about the work, and
+does not belong in this file.
 
 "Decided by" is a person's role, or "the agent". When the agent decides something itself,
 it says so here; it does not leave the choice to be found in a log.
