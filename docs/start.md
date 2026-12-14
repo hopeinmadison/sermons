@@ -103,7 +103,9 @@ Ask: "Has anyone set up Sermon Kit for your church before, or is this the first 
   website (the page footer or the church's GitHub organisation will lead you to it). Do
   not make a second copy. Get access to it (stage 3, last step), then read `AGENTS.md` and
   everything in `agent/`. `agent/flow.md` is how this church's work is done, written by
-  the agent before you. Tell the person what you found and ask what they want done.
+  the agent before you, and `agent/setup.md` lists what you must put back before you
+  can do it: accounts, connections, keys, programs. Work through that list, and correct
+  it wherever it turns out to be wrong. Tell the person what you found and ask what they want done.
   Then go to the stage that covers it.
 - **First time.** Go on to stage 3.
 
@@ -371,9 +373,27 @@ working later, when, and what they will need to do then. Do not bury a problem i
 news.
 
 Write every snag you found, and the way round it, in `agent/hurdles.md`. Record the
-result in the run's log, and add to `agent/flow.md` a short section, "What
-this depends on": each account, connection and sign-in the flow needs, described in
-words, and when each has to be renewed. Put no address, code or token in it.
+result in the run's log.
+
+**Last, make yourself replaceable.** You may lose your machine or your memory, and the
+church may change agents. Write `agent/setup.md`, in the format in `agent/README.md`:
+everything outside the repository that this work depends on, and how to put each back.
+That is your own set-up, each account and who owns it, each connection and key by name
+with when it ends and how to make another, the programs you installed, any file kept
+outside the repository, and what starts the work each week. Put no address, code or
+token in it.
+
+Then test it. Read `agent/` as a stranger would, and ask: with this repository and this
+person, and nothing from me, could another agent do next Sunday's sermon? Look for
+these in particular:
+
+- a file the work needs that exists only on your machine;
+- a tool in `agent/tools/` that would not run from a fresh copy of the repository;
+- a key that nobody could make again from what is written;
+- an account in your name, or in one person's, that should be the church's;
+- anything you are relying on remembering.
+
+Fix each one, or write it in `agent/setup.md` and tell the person.
 
 ### Stage 10. Hand over
 
@@ -382,11 +402,12 @@ Tell the person, in a short message they can keep:
 - the address of their sermon website, and of their copy on GitHub;
 - what happens each week, and what, if anything, they do;
 - how to ask for a correction ("the speaker on last Sunday's sermon is wrong");
-- that everything about how the work is done is written in `agent/` in their copy, so
-  another agent can take over if they ever change;
+- that everything about how the work is done, and what it depends on, is written in
+  `agent/` in their copy, so another agent can take over if they ever change, or if
+  you have to be set up again;
 - anything from stage 9 that they will have to do again later, and when.
 
-Make sure `agent/flow.md`, `agent/decisions.md` and the logs are pushed.
+Make sure everything in `agent/` is pushed.
 
 ### What we have found with each agent
 

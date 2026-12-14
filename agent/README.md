@@ -19,6 +19,7 @@ formats.
 | `agent/flow.md` | How this church's sermons are handled, step by step: where a recording comes from, what is done to it, where it is posted, and who approves what. | At set-up, and whenever the way of working changes. |
 | `agent/decisions.md` | Each decision about how the work is done: the date, what was decided, why, and who decided. | When the decision is made. |
 | `agent/hurdles.md` | Every snag the agent has hit doing this church's work, and what to do instead. | The day the snag is met. |
+| `agent/setup.md` | Everything outside this repository that the work depends on, and how to put each back: the agent's own set-up, accounts, connections, keys (by name), programs, files kept elsewhere, and what starts the work each week. | At set-up, and whenever any of it changes. |
 | `agent/tools/` | Tools the agent wrote for this church, each with a few lines at the top saying what it is for and how to run it. | When a tool is written or changed. |
 | `agent/log/` | One file for each run of the work. | During the run, step by step. |
 
@@ -82,6 +83,68 @@ tool, name the tool in `agent/tools/`.
   cannot be told to stop asking. Works instead: a token limited to this repository,
   kept in the agent's secure store, used by `agent/tools/push/`. Solved.
 ```
+
+## `setup.md`
+
+The other files say how the work is done. This one says what has to exist before it can
+be done at all, so that the work can be started again from nothing: by a different
+agent, or by the same one after it has lost its machine, its memory or its account.
+The test is this: a new agent, given this repository and one person from the church,
+gets a sermon from recording to website without asking the old agent anything.
+
+Describe everything in words, as everywhere in this folder. Name a key; never write it.
+
+```markdown
+# What this work depends on
+
+Last checked: 2026-03-08, by doing each step below.
+
+## The agent
+
+Which product and plan. Which of its features the work uses (its own email address, a
+schedule, a secure store, a browser) and how each was turned on.
+
+## Accounts
+
+| Account | Belongs to | Used for | If the sign-in is lost |
+| --- | --- | --- | --- |
+| GitHub organisation | the church mailbox | the repository and the website | reset by email to the church mailbox |
+
+## Connections and keys
+
+| Name | What it can do | Where it is kept | Ends | How to make another |
+| --- | --- | --- | --- | --- |
+| Repository token | save files to this repository only | the agent's secure store | never | GitHub, Settings, Developer settings, fine-grained tokens: this repository, Contents read and write |
+
+## Programs on the agent's machine
+
+Each program and model, the version that worked, and the command that installs it.
+
+## Kept outside the repository
+
+| What | Where | How to make it again |
+| --- | --- | --- |
+| Slide background and fonts | the church's storage, folder "Sermon assets" | `agent/tools/slide/fetch_assets.sh` |
+
+## What starts the work each week
+
+The schedule, reminder or message that begins a run, and where it is set.
+
+## Starting again from nothing
+
+The steps, in order, that take a new agent from this repository to a finished sermon.
+```
+
+Three things keep this true:
+
+- **Nothing the work needs is only on the agent's machine.** A file the work uses is in
+  the repository, or in the church's storage and listed above, or made again by a
+  script in `agent/tools/`.
+- **A tool runs from a fresh copy of the repository.** If it leans on something only
+  one product has, the top of the file says what, and what another agent would use.
+- **Accounts belong to the church, not to the agent or to one person.** A key in the
+  agent's secure store dies with the agent. That is acceptable only because the table
+  says how to make another.
 
 ## `log/`
 

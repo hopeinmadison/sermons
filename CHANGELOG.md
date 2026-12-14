@@ -5,6 +5,18 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### `agent/setup.md`: an agent keeps itself replaceable
+
+The agent's folder has one more file, `agent/setup.md`: everything outside the
+repository that the work depends on (the agent's own set-up, accounts, connections, keys
+by name, programs, files kept elsewhere, what starts the work each week) and how to put
+each back. `AGENTS.md` has a new section, "Stay replaceable", and stage 9 of
+`docs/start.md` ends with a test: could another agent do next Sunday's sermon from the
+repository and one person alone?
+
+**What a church does:** nothing is required. If an agent already runs your work, ask it
+to read `AGENTS.md` again and write `agent/setup.md`.
+
 ### A safe home for what an agent must keep
 
 `AGENTS.md` and `docs/start.md` now say where an agent keeps what it cannot put in its

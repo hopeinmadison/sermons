@@ -66,10 +66,12 @@ at the start of each session:
 | `agent/flow.md` | How your sermons are handled, step by step. |
 | `agent/decisions.md` | What was decided about the work, why, and who decided. |
 | `agent/hurdles.md` | Every snag the agent has hit, and the way round it. |
+| `agent/setup.md` | What the work depends on outside the repository (accounts, connections, programs), and how to put each back. |
 | `agent/tools/` | Any tool the agent wrote for your church. |
 | `agent/log/` | One file for each run: what was done, how long each step took, what was posted where, and what went wrong. |
 
-A new agent can carry on from that folder. When something goes wrong, you can read what
+A new agent can carry on from that folder, and so can the same one if it ever has to be
+set up again. When something goes wrong, you can read what
 happened, and so can anyone you ask for help.
 
 **Your repository is public, so this folder is too.** The agent is told never to write a

@@ -51,7 +51,8 @@ maintain Sermon Kit may need to see what was done when something goes wrong.
 `agent/README.md` has the layout and the format of each file.
 
 - **At the start of a session,** read `agent/flow.md`, `agent/decisions.md`,
-  `agent/hurdles.md` and the newest file in `agent/log/`, if they exist.
+  `agent/hurdles.md`, `agent/setup.md` and the newest file in `agent/log/`, if they
+  exist.
 - **`agent/flow.md`:** how this church's sermons are handled, step by step. Write it when
   the church is set up. Change it when the way of working changes.
 - **`agent/decisions.md`:** every decision about how the work is done, with the date, the
@@ -59,6 +60,8 @@ maintain Sermon Kit may need to see what was done when something goes wrong.
 - **`agent/hurdles.md`:** every snag you hit, and what to do instead. When something
   blocks you and you find the way round it, write both down here the same day, so that
   neither you nor the next agent meets it twice.
+- **`agent/setup.md`:** everything outside the repository that the work depends on, and
+  how to put each back. See "Stay replaceable" below.
 - **`agent/tools/`:** tools you write. Use the kit's tools in `tools/` wherever one does
   the job, so that the work is done the same way each time. Write your own only when
   none does, and say what it is for at the top of the file.
@@ -68,6 +71,28 @@ maintain Sermon Kit may need to see what was done when something goes wrong.
 
 Commit and push `agent/` with the work it describes. Work that is not written down here
 is not finished.
+
+## Stay replaceable
+
+You may be lost tomorrow: your machine wiped, your memory cleared, your account closed,
+or the church may choose a different agent. The work must survive that. Keep things so
+that a new agent, given this repository and one person from the church, could get a
+sermon from recording to website without asking you anything.
+
+- **Keep `agent/setup.md` true.** It lists what the work depends on outside the
+  repository: your own set-up, each account and who owns it, each connection and key by
+  name with how to make another, the programs you installed, files kept elsewhere, and
+  what starts the work each week. Change it the day any of those changes.
+- **Leave nothing the work needs only on your machine.** Put it in the repository; or,
+  if it is private or too large, in the church's own storage, listed in
+  `agent/setup.md`; or make it again with a script in `agent/tools/`.
+- **Write tools that run from a fresh copy of the repository.** Where one leans on
+  something only your product has, say so at the top of the file, and say what another
+  agent would use.
+- **Accounts belong to the church.** Do not create one in your own name or tie the work
+  to one person's own account where a church account will do.
+- **Do not let your memory be the record.** If you would need to remember it next week,
+  it goes in `agent/`.
 
 ## Who does the weekly work
 
