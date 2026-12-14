@@ -5,6 +5,16 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### A rule for agents: the tools decide how the website's content is made
+
+`AGENTS.md` now says that a sermon page's transcript, summary, topics and timed sections
+are made by the kit's commands and prompts, that an agent answers a prompt exactly as
+written, and that it does not ask the church how those should be done. A church's say
+over them is the settings in `church.toml` and the list in `data/topics.json`.
+
+**What a church does:** nothing is required. If you use an agent, ask it to read
+`AGENTS.md` again.
+
 ### Start here: set-up by an agent, for someone who is not technical
 
 A new guide, `docs/start.md`, is the way in. A person sends one message to an AI agent

@@ -195,6 +195,14 @@ posting:
 A church can start small and add to it. If they are unsure, suggest the website alone
 first; posting can be taken over later without redoing anything.
 
+**What not to ask about.** How the sermon website's own content is made is fixed by the
+kit: the transcript, the summary, the topics and the timed sections come from the kit's
+tools and their prompts, the same for every church. Do not ask the person to choose or
+approve how those are done, and do not read the kit's rules back to them as a question.
+Tell them what each sermon page will have, and move on. If they later dislike
+something, [Fixing things](fixing-things.md) covers what can be changed. Ask about what
+is theirs to decide: the look of the site, and anything you will make or post for them.
+
 **Then write it down.** Write `agent/flow.md`: this church's steps, in order, in enough
 detail that another agent could do the work from it. Record each choice in
 `agent/decisions.md` with who made it. Read the flow back to the person in plain words

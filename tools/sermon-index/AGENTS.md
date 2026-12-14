@@ -167,6 +167,10 @@ The rules in `AGENTS.md` at the top of the repository apply. These are this tool
 - **A failed summary must not block a deploy.** The summarize step is `continue-on-error`.
 - **A broken data file must block a deploy.** The check step runs before the build, so the
   published site stays as it was until the file is fixed.
+- **The prompts are the tool's, not the agent's.** With `[inference] provider = "agent"`
+  an agent answers each prompt file exactly as written. It does not rewrite the prompt,
+  add its own instructions, or ask the church how summaries, topics or sections should
+  be done. What a church may vary is in `church.toml` and `data/topics.json`.
 - **Summaries use only what is in the transcript.** No added doctrine, quotes or details.
   The same pass may trim a title (remove a Scripture reference or the church's name) and
   name the anchor passage or mark the sermon topical; it must not reword a title. With

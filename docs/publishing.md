@@ -147,8 +147,11 @@ steps are in this order for now:
    includes `youtube_id`, without which the page plays the podcast audio and not the
    video. Put it in `data/overrides.json` under the sermon's id instead; `sync` applies
    that file every time.
-5. Put your transcript and summary in `data/transcripts/` and `data/summaries/` under the
-   record's id, in the format in [The data format](data-format.md).
+5. Put your transcript in `data/transcripts/` under the record's id, in the format in
+   [The data format](data-format.md). Then run `uv run python -m sermons.summarize` and
+   answer the prompt it writes, exactly as written. The website's summary, topics and
+   sections always come from that prompt, never from a summary you wrote your own way;
+   the descriptions you wrote for YouTube, Spotify and Facebook are separate things.
 6. Run `uv run python -m sermons.check`. Push when it reports 0 errors. The push
    publishes the page. Open the page and make sure it plays.
 

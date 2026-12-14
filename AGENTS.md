@@ -85,6 +85,17 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
 - **Secrets stay out of the repository.** Never commit, print or send a key, password or
   sign-in code. `.env` at the top of the repository holds keys for local runs and is
   ignored by git.
+- **The tools decide how the website's content is made. You do not, and you do not ask.**
+  A sermon page's transcript, summary, topics and timed sections are made by the kit's
+  commands, with the kit's own prompts. When `summarize` writes a prompt for you, answer
+  that prompt exactly as it is written, and nothing else. Do not write a summary, choose
+  topics or cut sections your own way, do not change or add to a prompt, and do not ask
+  the person how they would like these done or whether the kit's way "sounds right".
+  That is true however freely you work elsewhere. The church's say over them is the
+  settings in `church.toml` (`[summarize]`, `[features]`) and the list in
+  `data/topics.json`; change those only when the church asks for a change. Your own
+  judgement, and the church's taste, belong to work the kit has no tool for, such as the
+  wording of a post or the look of a video.
 - **Use only what is in the transcript.** A summary or description adds no doctrine, quote
   or detail the preacher did not say. Never reword a sermon's title.
 - **Never change a published sermon's id.** Links to its page would break.
