@@ -17,13 +17,13 @@ repository and one person alone?
 **What a church does:** nothing is required. If an agent already runs your work, ask it
 to read `AGENTS.md` again and write `agent/setup.md`.
 
-### A safe home for what an agent must keep
+### Keys are made again, not backed up
 
-`AGENTS.md` and `docs/start.md` now say where an agent keeps what it cannot put in its
-own secure store and must not put in the repository: a private file in the church's own
-storage, such as a Google Drive file shared with nobody. It tells the person, and notes
-in `agent/decisions.md` what is kept and the file's name, never the contents or the
-link.
+`AGENTS.md` and `docs/start.md` now tell an agent that every key, token or id it makes
+is written up the same day in `agent/setup.md` as the exact steps that made it, so that
+another agent, or the same one after losing its machine, can make it again. The key
+itself still never goes in the repository. (An earlier version of this entry told
+agents to back keys up in the church's storage; that advice is withdrawn.)
 
 **What a church does:** nothing is required.
 

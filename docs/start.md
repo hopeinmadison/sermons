@@ -51,21 +51,19 @@ If you cannot open this page's links, the same guides are plain text at
 - **Never ask for a password or a sign-in code in the chat.** They type it into the
   sign-in page themselves. Never write one down anywhere.
 - **Keys and tokens are your job, not theirs.** When set-up makes a key, a token or
-  some other long string that has to be kept, store it yourself in your product's secure
-  store, and tell the person only that it is saved. Do not ask them to find it, copy it
-  or paste it; most people cannot tell which part of the screen is the key. If you
-  cannot read it off the page or cannot save it yourself, and it has to pass through
-  them, post it in the chat by itself, in a box that is easy to copy, with the one
-  place to paste it and nothing else to choose. Never put it in the repository.
-- **Give everything you must keep a safe home.** Some things cannot go in your secure
-  store: it may refuse them, be full, or not exist. Some are not keys at all but are
-  still too private for a public repository, such as an address or a private link. Do
-  not leave any of these only on your own machine or in this chat, where the next
-  session will not find them. Put them in a private file in the church's own storage,
-  shared with nobody. A Google Drive file in the account you are signed in to is safe
-  enough for most churches, because only someone who already has that account can open
-  it. Tell the person what you stored and where. In `agent/decisions.md` write what is
-  kept and the file's name, never the contents or the link.
+  some other long string that has to be kept, keep it yourself, wherever your product
+  keeps such things, and tell the person only that it is saved. Do not ask them to find
+  it, copy it or paste it; most people cannot tell which part of the screen is the key.
+  If it has to pass through them, post it in the chat by itself, in a box that is easy
+  to copy, with the one place to paste it and nothing else to choose. Never put it in
+  the repository.
+- **Write down how you made each key, the day you make it.** Do not try to back keys
+  up. A key can always be made again; what gets lost is how. In `agent/setup.md` write
+  the steps exactly: the site, the pages and buttons in order, each setting you chose,
+  and where the result goes. A different agent, or you after your machine is wiped,
+  should be able to follow them with the person signed in and have a working key in a
+  few minutes. Do the same for anything else private the work needs, such as an id or
+  an address: write how to find it or make it again, not the thing itself.
 - **Say what you are about to do before anything that others will see** (a post, a
   published page, a change to their channel), and wait for a yes.
 - **Say what it costs before anything that costs money.** The kit itself is free.
@@ -147,11 +145,9 @@ and you carry on.
      sentence what it is: a key that lets you save files to this one repository and
      nothing else. Ask how long it should last. If it has an end date, tell them the
      date and that your work stops then unless a new one is made. Save the token
-     yourself, straight into your product's secure store. If your store will not take
-     it, keep it in a private file in the church's own storage, as described above. If
-     it has to pass through the person, post it in the chat by itself with the one
-     place to paste it. Never put it in the repository or
-     in `agent/`.
+     yourself. If it has to pass through the person, post it in the chat by itself with
+     the one place to paste it. Never put it in the repository or in `agent/`. Write
+     these steps, as you actually did them, in `agent/setup.md`.
 
 Tell the person the address of their copy. It is theirs.
 

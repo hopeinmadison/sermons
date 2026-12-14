@@ -81,7 +81,7 @@ tool, name the tool in `agent/tools/`.
 
 - 2026-03-08. The built-in GitHub connection asks a person to approve every save, and
   cannot be told to stop asking. Works instead: a token limited to this repository,
-  kept in the agent's secure store, used by `agent/tools/push/`. Solved.
+  made by the steps in `agent/setup.md`, used by `agent/tools/push/`. Solved.
 ```
 
 ## `setup.md`
@@ -102,7 +102,7 @@ Last checked: 2026-03-08, by doing each step below.
 ## The agent
 
 Which product and plan. Which of its features the work uses (its own email address, a
-schedule, a secure store, a browser) and how each was turned on.
+schedule, a place for keys, a browser) and how each was turned on.
 
 ## Accounts
 
@@ -112,9 +112,22 @@ schedule, a secure store, a browser) and how each was turned on.
 
 ## Connections and keys
 
-| Name | What it can do | Where it is kept | Ends | How to make another |
-| --- | --- | --- | --- | --- |
-| Repository token | save files to this repository only | the agent's secure store | never | GitHub, Settings, Developer settings, fine-grained tokens: this repository, Contents read and write |
+One entry for each key, token, id or other private value. The steps are the part that
+matters: exact enough that another agent could follow them and have a working key in a
+few minutes.
+
+### Repository token
+
+- What it can do: save files to this repository, and nothing else.
+- Ends: never.
+- Used by: `agent/tools/push/`.
+- To make it again, with the person signed in to GitHub as the organisation's owner:
+  1. Profile picture, Settings, Developer settings, Personal access tokens,
+     Fine-grained tokens, Generate new token.
+  2. Resource owner: the church's organisation. Repository access: only this
+     repository. Permissions: Contents, read and write.
+  3. Generate, and give the token to the agent's push tool the way the tool's own
+     notes say.
 
 ## Programs on the agent's machine
 
@@ -142,9 +155,9 @@ Three things keep this true:
   script in `agent/tools/`.
 - **A tool runs from a fresh copy of the repository.** If it leans on something only
   one product has, the top of the file says what, and what another agent would use.
-- **Accounts belong to the church, not to the agent or to one person.** A key in the
-  agent's secure store dies with the agent. That is acceptable only because the table
-  says how to make another.
+- **Accounts belong to the church, not to the agent or to one person.** Keys are not
+  backed up anywhere. A key that is lost with the agent is made again from the steps
+  above, which is why the steps have to be exact.
 
 ## `log/`
 
