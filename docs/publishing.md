@@ -140,14 +140,18 @@ Some agents' own connections show the person an approval in the agent's app ever
 something is posted, and cannot be told to stop asking. That is separate from the
 church's own yes to the post.
 
-- **If someone is content to press approve each week** (a person who runs this alone, or
-  one who keeps the agent's app on their phone), leave it so. It is the simplest
-  arrangement and it is a real check.
-- **If nobody will be there, the approval blocks the week.** Then a small tool of your own
-  is allowed, as the fallback: a script that does that one step through the site's own
-  programming interface, with a key that can do that one job and nothing else. Keep the
-  tool in `agent/tools/`, the key in your secure store, and the reason in
-  `agent/decisions.md`.
+- **A card that blocks the work does not suit most churches for long.** The week stops
+  until someone opens the agent's app and presses approve, and often the person who set
+  the agent up never opens it again. Do not leave such a step in the weekly work unless
+  the person has asked for it.
+- **Use a tool that does the step without a card.** Look first in the kit's `tools/`. If
+  the kit has none, write a small one of your own: a script that does that one step
+  through the site's own programming interface, with a key that can do that one job and
+  nothing else. Keep the tool in `agent/tools/`, the key in your secure store, and the
+  reason in `agent/decisions.md`.
+- **Keep the card only if someone wants it.** A person who runs this alone, or one who
+  keeps the agent's app on their phone, may be glad to press approve each week. That is
+  a real check. Write in `agent/decisions.md` that they chose it.
 - **A tool that posts must refuse to post twice.** Before it sends anything it checks the
   sermon's record and the run's log for that place. It reports the link of what it
   posted, so the record can be filled in. Try it first in a way that publishes nothing

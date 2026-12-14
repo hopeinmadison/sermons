@@ -10,10 +10,12 @@ when updating. See `docs/updating.md` for how to update.
 The agent's folder has one more file, `agent/hurdles.md`: every snag it has hit doing the
 church's work and the way round it, read at the start of each session.
 
-`docs/publishing.md` now says what to do when an agent's own connection asks a person to
-approve every post. If someone is content to approve each week, leave it. If nobody will
-be there, the agent may write a small tool for that one step, which must refuse to post
-twice.
+`docs/publishing.md` and `docs/start.md` now say what to do when an agent's own
+connection shows a person an approval card for every post or save. A card that blocks
+the work does not suit most churches for long, so the agent finds each such step at
+set-up and replaces it: with a tool from the kit if there is one, otherwise with a small
+tool of its own for that one step, which must refuse to post twice. A card stays only
+where the person has asked to keep it.
 
 **What a church does:** nothing is required.
 

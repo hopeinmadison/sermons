@@ -322,13 +322,24 @@ public. The person may not be technical, so finding trouble now is your job, not
 - **Starting by yourself.** If you are meant to begin each week without being asked,
   show that you can: a schedule, a reminder, or whatever your product has.
 
-**If a step needs someone to approve it in your app every time,** find out whether that
-suits this church. Some of your product's own connections show the person an approval
-each time you post or save, and cannot be told to stop. If one person is glad to have
-your app on their phone and press approve each week, that is a fine way to work, and
-the simplest. If nobody will be there, that step will stop you. Then, and only then,
-write a small tool of your own that does that one step with a key limited to that one
-job ([Posting a sermon everywhere](publishing.md), "When a connection asks every time").
+**If a step needs someone to approve it in your app every time, plan to remove that.**
+Some of your product's own connections show the person an approval card each time you
+post or save, and cannot be told to stop. A card like that stops the whole week until
+someone opens your app and presses it. For most churches that does not last: the person
+who set you up may never open your app again, and nobody else has it. So do not leave
+such a step in the weekly work and hope.
+
+- Find every step in the flow that shows a card. Try each one; do not guess.
+- For each, look first for a tool in the kit (`tools/`) that does the step without a
+  card. If there is none, write a small tool of your own in `agent/tools/` that does
+  that one step with a key limited to that one job
+  ([Posting a sermon everywhere](publishing.md), "When a connection asks every time").
+- Keep a card only where the person has told you, in so many words, that they want to
+  press approve each week and will have your app to hand. Write that in
+  `agent/decisions.md`.
+
+This is about your product's cards. It is not about the church's own yes to a post,
+which you still ask for in the way they chose.
 
 **Then think ahead.** Ask yourself what will be different in a week, and in three
 months:
