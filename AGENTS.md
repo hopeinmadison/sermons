@@ -82,9 +82,13 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
   esv.org. Scripture a preacher reads aloud stays in the transcript as spoken. Do not
   suggest YouVersion or bible.com either.
 - **It must stay free to run.** Do not add a paid service, a server or a database.
-- **Secrets stay out of the repository.** Never commit, print or send a key, password or
-  sign-in code. `.env` at the top of the repository holds keys for local runs and is
-  ignored by git.
+- **Secrets stay out of the repository.** Never commit a key, token, password or sign-in
+  code, never write one in `agent/` or a log, and never send one to an outside service.
+  `.env` at the top of the repository holds keys for local runs and is ignored by git.
+  A key or token you create for the church is yours to store: put it in your own secure
+  store yourself. If you cannot, show it to the person once in your private chat with
+  them, by itself, with the one place to paste it. Never ask a person to type their
+  password or a sign-in code into the chat.
 - **The tools decide how the website's content is made. You do not, and you do not ask.**
   A sermon page's transcript, summary, topics and timed sections are made by the kit's
   commands, with the kit's own prompts. When `summarize` writes a prompt for you, answer

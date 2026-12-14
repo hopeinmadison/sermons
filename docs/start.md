@@ -49,6 +49,13 @@ If you cannot open this page's links, the same guides are plain text at
   only they have, and then ask for exactly that.
 - **Never ask for a password or a sign-in code in the chat.** They type it into the
   sign-in page themselves. Never write one down anywhere.
+- **Keys and tokens are your job, not theirs.** When set-up makes a key, a token or
+  some other long string that has to be kept, store it yourself in your product's secure
+  store, and tell the person only that it is saved. Do not ask them to find it, copy it
+  or paste it; most people cannot tell which part of the screen is the key. If you
+  cannot read it off the page or cannot save it yourself, and it has to pass through
+  them, post it in the chat by itself, in a box that is easy to copy, with the one
+  place to paste it and nothing else to choose. Never put it in the repository.
 - **Say what you are about to do before anything that others will see** (a post, a
   published page, a change to their channel), and wait for a yes.
 - **Say what it costs before anything that costs money.** The kit itself is free.
@@ -127,9 +134,10 @@ and you carry on.
      organisation; only this repository; **Contents: Read and write**. Tell them in a
      sentence what it is: a key that lets you save files to this one repository and
      nothing else. Ask how long it should last. If it has an end date, tell them the
-     date and that your work stops then unless a new one is made. Copy the token
-     straight into your product's place for secrets. Never show it in the chat, and
-     never put it in the repository or in `agent/`.
+     date and that your work stops then unless a new one is made. Save the token
+     yourself, straight into your product's secure store. If you cannot, post it in the
+     chat by itself with the one place to paste it. Never put it in the repository or
+     in `agent/`.
 
 Tell the person the address of their copy. It is theirs.
 
@@ -364,6 +372,28 @@ finish, 2026-12-12):
   (2026-12-13) a fine-grained access token limited to the church's repository was
   needed as well, so that the week's files could be saved without a person. Treat this
   as a required part of setting Muse up, and test it in stage 9.
+- The connector also has to be installed on the church's organisation with the
+  repository selected, or saving fails with "Resource not accessible by integration".
+  SSH to GitHub did not work from its machine at all.
+- **A yes by email is not permission in the app.** Some of its built-in connections ask
+  the person to approve in the app every single time, and cannot be told to stop asking:
+  saving to GitHub, posting to a Facebook Page, moving a file in Google Drive. For a
+  flow that runs with nobody there, each of those needs another route. At that church
+  the agent wrote a small tool for each and keeps them in `agent/tools/`.
+- Loading the Whisper model by name opened many downloads at once, and each one asked
+  for approval. One plain download of the model file into the cache, then loading it
+  offline, is the way.
+- Copying text out of its browser did not work, and handing a code from the person to
+  the agent failed more than once. Plan for keys and codes to be read and saved by the
+  agent directly.
+- Nothing outside can call it. To start when a form is submitted, a small script on the
+  form emails the agent, and the agent also checks on a schedule in case the email is
+  missed.
+- **Posting sites:** Spotify for Creators signed in more reliably with the church
+  account's password than with an emailed code. YouTube Studio can open on an identity
+  with no channel and offer to create one; never create one, switch to the church's
+  channel. The Facebook connection lists only Pages the connected profile has full
+  control of, and the browser route into a Page failed repeatedly.
 - Downloading from YouTube failed with a certificate error until the machine's proxy
   certificate was added to the certificate bundle inside the tool's `.venv` (yt-dlp does
   not read `SSL_CERT_FILE`).
