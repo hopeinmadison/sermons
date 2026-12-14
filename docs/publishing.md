@@ -147,8 +147,9 @@ church's own yes to the post.
 - **Use a tool that does the step without a card.** Look first in the kit's `tools/`. If
   the kit has none, write a small one of your own: a script that does that one step
   through the site's own programming interface, with a key that can do that one job and
-  nothing else. Keep the tool in `agent/tools/`, the key in your secure store, and the
-  reason in `agent/decisions.md`.
+  nothing else. Keep the tool in `agent/tools/`, the key in your secure store (or, if it
+  will not take it, in a private file in the church's own storage), and the reason in
+  `agent/decisions.md`.
 - **Keep the card only if someone wants it.** A person who runs this alone, or one who
   keeps the agent's app on their phone, may be glad to press approve each week. That is
   a real check. Write in `agent/decisions.md` that they chose it.

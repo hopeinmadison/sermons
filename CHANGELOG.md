@@ -5,6 +5,16 @@ when updating. See `docs/updating.md` for how to update.
 
 ## Unreleased
 
+### A safe home for what an agent must keep
+
+`AGENTS.md` and `docs/start.md` now say where an agent keeps what it cannot put in its
+own secure store and must not put in the repository: a private file in the church's own
+storage, such as a Google Drive file shared with nobody. It tells the person, and notes
+in `agent/decisions.md` what is kept and the file's name, never the contents or the
+link.
+
+**What a church does:** nothing is required.
+
 ### `agent/hurdles.md`, and when an agent may write a tool that posts
 
 The agent's folder has one more file, `agent/hurdles.md`: every snag it has hit doing the

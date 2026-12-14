@@ -86,12 +86,22 @@ Read `[weekly] run_by` in `church.toml` before doing anything:
   suggest YouVersion or bible.com either.
 - **It must stay free to run.** Do not add a paid service, a server or a database.
 - **Secrets stay out of the repository.** Never commit a key, token, password or sign-in
-  code, never write one in `agent/` or a log, and never send one to an outside service.
+  code, never write one in `agent/` or a log, and never send one to an outside service
+  other than the one it belongs to.
   `.env` at the top of the repository holds keys for local runs and is ignored by git.
   A key or token you create for the church is yours to store: put it in your own secure
   store yourself. If you cannot, show it to the person once in your private chat with
   them, by itself, with the one place to paste it. Never ask a person to type their
   password or a sign-in code into the chat.
+- **Whatever you must keep and cannot put in your secure store still needs a safe
+  home.** That covers a key your store will not take, and anything else too private for
+  this public repository that you will need again: an address, a private link, a file
+  of settings. Do not leave it only on your own machine, in the chat, or in your memory
+  of this session. A private file in the church's own storage, such as a Google Drive
+  file in the account you are signed in to, shared with nobody, is safe enough for most
+  churches: only someone who already has that account can open it. Tell the person what
+  you stored and where, and write in `agent/decisions.md` what is kept there and under
+  what file name, never the contents or the link.
 - **The tools decide how the website's content is made. You do not, and you do not ask.**
   A sermon page's transcript, summary, topics and timed sections are made by the kit's
   commands, with the kit's own prompts. When `summarize` writes a prompt for you, answer

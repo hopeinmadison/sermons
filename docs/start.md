@@ -57,6 +57,15 @@ If you cannot open this page's links, the same guides are plain text at
   cannot read it off the page or cannot save it yourself, and it has to pass through
   them, post it in the chat by itself, in a box that is easy to copy, with the one
   place to paste it and nothing else to choose. Never put it in the repository.
+- **Give everything you must keep a safe home.** Some things cannot go in your secure
+  store: it may refuse them, be full, or not exist. Some are not keys at all but are
+  still too private for a public repository, such as an address or a private link. Do
+  not leave any of these only on your own machine or in this chat, where the next
+  session will not find them. Put them in a private file in the church's own storage,
+  shared with nobody. A Google Drive file in the account you are signed in to is safe
+  enough for most churches, because only someone who already has that account can open
+  it. Tell the person what you stored and where. In `agent/decisions.md` write what is
+  kept and the file's name, never the contents or the link.
 - **Say what you are about to do before anything that others will see** (a post, a
   published page, a change to their channel), and wait for a yes.
 - **Say what it costs before anything that costs money.** The kit itself is free.
@@ -136,8 +145,10 @@ and you carry on.
      sentence what it is: a key that lets you save files to this one repository and
      nothing else. Ask how long it should last. If it has an end date, tell them the
      date and that your work stops then unless a new one is made. Save the token
-     yourself, straight into your product's secure store. If you cannot, post it in the
-     chat by itself with the one place to paste it. Never put it in the repository or
+     yourself, straight into your product's secure store. If your store will not take
+     it, keep it in a private file in the church's own storage, as described above. If
+     it has to pass through the person, post it in the chat by itself with the one
+     place to paste it. Never put it in the repository or
      in `agent/`.
 
 Tell the person the address of their copy. It is theirs.
