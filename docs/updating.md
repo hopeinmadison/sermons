@@ -159,7 +159,13 @@ The whole update, the merge and then the move, has been rehearsed on copies of t
 churches' repositories (22, 247 and 374 sermons), with the website built from each
 afterwards. In all three the only file the merge asked about was `church.toml`.
 
-One of the three, the church with 22 sermons, has since been moved for real, by the
-steps on this page. The check found no errors, the push rebuilt its website on GitHub,
-and every page that was there before is there now at the same address. On a sermon's
-page the only change was the player's wrapper. The other two have been rehearsed only.
+Two of the three, the churches with 22 and 247 sermons, have since been moved for
+real, by the steps on this page. For each, the check found no errors, the push rebuilt
+its website on GitHub, and every page that was there before is there now at the same
+address. On a sermon's page the only change was the player's wrapper. The third has
+been rehearsed only.
+
+At the second of them GitHub refused to publish the site that had just been built,
+which is how the website's workflow came to build and publish in two jobs
+([The website](website.md#how-it-gets-published)). If the `publish` job fails after
+your push, choose **Re-run failed jobs**.

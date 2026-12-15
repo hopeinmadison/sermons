@@ -170,7 +170,8 @@ This is young software, and each tool says whether it has been tested
 ([the tools](docs/tools.md)). In short, as of December 2026:
 
 - **The website** has been built from three churches' real data, more than 600 sermons,
-  and one church's live site is checked, built and published by this version on GitHub.
+  and two churches' live sites are checked, built and published by this version on
+  GitHub.
 - **Importing** from a podcast feed and from a YouTube playlist, **fetching** a
   recording, **transcribing** (on a graphics card and on a processor), **reading a
   transcript**, **writing posts**, **levelling**, **slides**, **videos** and
