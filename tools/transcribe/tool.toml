@@ -5,7 +5,6 @@ title = "Transcribe with Whisper"
 about = "Turns the recording into a transcript of timed sentences, with the Whisper speech-to-text model running on this machine. Uses a graphics card when there is one, and the processor otherwise."
 best = "Any machine with a few gigabytes of memory. With a graphics card an hour of preaching takes about a minute; on a processor alone, from a quarter of the recording's length on a recent laptop to all of it on a small hosted machine."
 cost = "Free. The first run downloads the model (about 1.6 GB for the default)."
-tested = "Yes: on real sermons, on a graphics card and on a processor."
 
 [settings.model]
 about = "The Whisper model."

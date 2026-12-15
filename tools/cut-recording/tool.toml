@@ -5,7 +5,6 @@ title = "Cut the recording to the sermon"
 about = "Trims a recording of a whole service down to the sermon, using the start and stop that were found in the transcript. The transcript and the topic sections are moved to match, so nothing has to be transcribed again, and each place that still holds the whole service is given the offset that keeps the website's times right there."
 best = "A church that records or streams whole services and wants the sermon by itself."
 cost = "Free. A video is encoded again, which takes a few minutes to half an hour for an hour of video, depending on the machine."
-tested = "Yes: in tests/, on a short video and a short audio file made for the test. Not yet on a real service."
 
 [settings.lead_in]
 about = "Seconds to keep before the sermon's start."

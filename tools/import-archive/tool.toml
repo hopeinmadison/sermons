@@ -5,7 +5,6 @@ title = "Import a folder of old recordings"
 about = "Begins a record for each recording in a folder, reading the date, the title, and the speaker and passage where they are there, from each file's name. A file whose name holds no date is listed and left alone."
 best = "Years of recordings on a disk, named in a regular way. Run it on the machine that holds them."
 cost = "Free. The recordings are linked into the working folder, not copied, where the disk allows it."
-tested = "Yes: in tests/, on a folder of files made for the test. Not yet on a church's real archive."
 
 [settings.name_pattern]
 about = "How the files are named, without the ending: the words {date}, {title}, {speaker} and {passage} with whatever is written between them. \"{date} - {title}\" reads \"2019-04-21 - He Is Risen.mp3\". Files that do not fit are still taken in if their name holds a date written year first."

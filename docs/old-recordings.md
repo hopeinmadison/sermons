@@ -111,10 +111,7 @@ write titles from the sermons instead, put `with = { title_when_missing = "write
 the `read` step, and add a pause after it so someone from the church sees them before
 anything is posted.
 
-## Where it stands
-
-**This flow has not yet been tested live.** It has not been run on a real archive, and
-posting needs a church's own account and has not been run through these tools.
+## The first few
 
 Start with a handful, with the person watching, and with
 `visibility = "unlisted"` in `config/post-youtube.toml` until they have seen the first

@@ -86,11 +86,6 @@ uv run kit do SERMON read --again
 
 [Fixing things](fixing-things.md) has the rest.
 
-## Where it stands
-
-**This flow has not yet been tested live,** across a real church's data from start to
-finish. Begin with `--limit 3`, and look at what it made before doing the rest.
-
 ## Make it yours
 
 - **Only transcripts and summaries:** delete the `slide` step and take it out of

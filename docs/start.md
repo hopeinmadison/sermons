@@ -219,8 +219,7 @@ fit ("some churches have me cut the recording down to just the sermon; would tha
 you?"), and always leave room for something that is not here: "Or describe how you would
 like it to work, and I will tell you what I can do."
 
-Say honestly what is well tested and what is new, in plain words, when you offer it.
-Each guide below ends with "Where it stands"; read it before you offer that way.
+Read a way's guide before you offer it.
 
 | What they say | The way to start from |
 | --- | --- |
@@ -236,8 +235,7 @@ These are starting points. A church's own way may take a piece from each, or be
 something else. Every one is made of the same small steps, each done by a tool
 ([the tools](tools.md)). If what they describe can be built from those tools, you can do
 it. If part of it cannot be done, or you are not sure, say so plainly and offer the
-nearest thing that can. For anything we have not run ourselves, tell them it is new, go
-carefully, and do the first one with them watching.
+nearest thing that can. Do the first one of anything with them watching.
 
 Whatever they choose, settle these as well, if you will be handling recordings or
 posting:

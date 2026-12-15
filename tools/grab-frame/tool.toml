@@ -5,7 +5,6 @@ title = "Grab a frame from the video"
 about = "Saves one frame of the sermon's video as its picture. Useful when the video opens on a slide that shows the title, speaker and passage, for a step that reads them."
 best = "A church whose video shows a title slide at a known moment."
 cost = "Free. Takes a second."
-tested = "Yes: in tests/, on a short video made for the test. Not yet on a real service."
 
 [settings.at]
 about = "How far into the video the frame is, in seconds."

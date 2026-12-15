@@ -5,7 +5,6 @@ title = "Level the audio"
 about = "Brings the recording's loudness to a steady, standard level, so quiet and loud sermons play alike. Measures first, then corrects in a second pass. A video keeps its picture untouched."
 best = "Any recording that was not already mastered. Do it before making a video or posting."
 cost = "Free. A few minutes for an hour of sound."
-tested = "Yes: on a real sermon's audio, and in tests/ on a short video."
 
 [settings.target]
 about = "The loudness to bring it to, in LUFS. -16 is the usual level for speech and podcasts; YouTube plays at about -14."

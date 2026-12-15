@@ -79,7 +79,6 @@ title = "Use the picture for the book"
 about = "The sermon's picture is the church's own picture for the book of the Bible it is preached from. The pictures are kept in resources/slide-by-book/ and named for the book: john.jpg, 1-corinthians.jpg."
 best = "A church that preaches through books and has artwork for each series."
 cost = "Free."
-tested = "Yes: on this church's own sermons."
 
 [settings.fallback]
 about = "The picture for a sermon with no passage, or from a book with no picture of its own: a file's name in resources/slide-by-book/, without .jpg."
@@ -151,13 +150,12 @@ uv run kit flows write
 | `about` | What it does, in a sentence or two, for someone choosing between tools. |
 | `best` | Where it works best. |
 | `cost` | What it costs to run, in money and time. |
-| `tested` | Whether it has been run for real, and on what. Be honest: the next reader relies on it. |
 | `answer` | For an agent's tool: `"json"` (the default) or `"text"`, when the agent writes prose that the tool's code then reads. |
 | `service` | For an agent's tool: `true` lets the church choose a language-model service to answer in the agent's place. The tool then also has the settings `answered_by` and `model`. |
 | `place` | For a tool that posts: the name the place has in a sermon's record. |
 
-`title`, `about`, `task` and `kind` are required. `best`, `cost` and `tested` are what a
-church reads when it chooses, so fill them in.
+`title`, `about`, `task` and `kind` are required. `best` and `cost` are what a church
+reads when it chooses, so fill them in.
 
 **Settings.** Each is a table, `[settings.<name>]`:
 
@@ -295,8 +293,7 @@ shown.
 
 1. Copy `tools/post-youtube/` to `tools/post-vimeo/`.
 2. In its `tool.toml`, change `name` to `post-vimeo`, `place` and the default of
-   `[settings.place]` to `vimeo`, and the title, the `about` and the `tested` line to say
-   Vimeo. Take out any setting the place does not have.
+   `[settings.place]` to `vimeo`, and the title and the `about` to say Vimeo. Take out any setting the place does not have.
 3. In its `prompt.md`, say what posting to that place involves, and what comes back:
    under the place's name, an `id`, a `url` that begins `https://`, and `at`, the time it
    went up.
@@ -372,8 +369,7 @@ Write the steps that made the key in `agent/setup.md`, and why the tool exists i
 - `uv run kit tool NAME` shows the settings in force and each set-up item, done or to do.
 - `uv run kit use NAME SERMON` runs it on one sermon outside any flow. Add
   `--setting value` to try a setting for that run.
-- Run it on a real sermon, of the real size, before the flow depends on it. Then say so
-  in `tested`.
+- Run it on a real sermon, of the real size, before the flow depends on it.
 
 Never change a tool that came with the kit: an update replaces it, and your change with
 it. Copy it under a new name and change the copy.

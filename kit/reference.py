@@ -96,7 +96,7 @@ def _tool_section(tool: tools.Tool) -> list[str]:
     task = tool.contract
     out = ["", f"### {tool.title}", "", f"`{tool.name}`. {tool.about}", ""]
     out.append(f"- **Task:** [{task.title}](tasks.md#{task.title.lower().replace(' ', '-')})." if task else f"- **Task:** {tool.task}.")
-    for label, value in (("Works best for", tool.best), ("Cost", tool.cost), ("Tested", tool.tested)):
+    for label, value in (("Works best for", tool.best), ("Cost", tool.cost)):
         if value:
             out.append(f"- **{label}:** {value}")
     if tool.takes:
@@ -130,7 +130,7 @@ def tools_page() -> str:
         "# The tools",
         "",
         "A tool does one [task](tasks.md). Every tool has a name of its own, and a flow's step names the exact tool that does it. "
-        "Each tool says what it does, where it works best, what it costs, whether it has been tested, the settings it has, "
+        "Each tool says what it does, where it works best, what it costs, the settings it has, "
         "and the set-up it needs before it can run. `uv run kit tools` lists them with whether each is set up here, and "
         "`uv run kit tool NAME` shows one with the settings in force.",
         "",
@@ -140,13 +140,12 @@ def tools_page() -> str:
         "",
         "A church can add tools of its own in `tools/`, beside these: [your own tool](contributing.md).",
         "",
-        "| Tool | Does | Who does it | Tested |",
-        "| --- | --- | --- | --- |",
+        "| Tool | Does | Who does it |",
+        "| --- | --- | --- |",
     ]
     who = {"program": "code", "agent": "the agent", "person": "a person"}
     for tool in every:
-        tested = "yes" if tool.tested.lower().startswith("yes") else "partly" if tool.tested.lower().startswith("partly") else "no"
-        out.append(f"| [{tool.name}](#{tool.name}) | {_cell(tool.title)} | {who[tool.kind]} | {tested} |")
+        out.append(f"| [{tool.name}](#{tool.name}) | {_cell(tool.title)} | {who[tool.kind]} |")
     for kind, (heading, words) in KIND.items():
         mine = [t for t in every if t.kind == kind]
         if not mine:

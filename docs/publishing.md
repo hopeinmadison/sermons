@@ -4,11 +4,10 @@ How a sermon gets from the church's machine to YouTube, a podcast and Facebook, 
 its data gets to GitHub. It is written for the agent doing the work, and for whoever
 sets it up.
 
-**Where this stands.** The kit's posting tools **have not yet posted for real**: each
-needs a church's own accounts, so each is first proven in that church's set-up, by the
-trial post this page describes. What is recorded below about each site is what an agent
-with its own computer and browser met posting a sermon by hand, with a person approving
-each post. Expect this page to change as churches run it.
+Each posting tool needs the church's own accounts, so each is first proven in that
+church's set-up, by the trial post this page describes. What is recorded below about
+each site is what an agent with its own computer and browser met posting a sermon, with
+a person approving each post.
 
 ## How posting works in the kit
 
@@ -140,7 +139,7 @@ A church can drop the pause once it trusts the result
 
 An agent that runs by itself each week is not on anyone's phone. If you have an email
 address of your own, approval by email works better than waiting in a chat nobody is
-reading. We have not yet seen a full week of it.
+reading.
 
 - **Do the work the way the flow says, then ask once.** Reach the pause with everything
   made. Do not send a question for each small choice.
@@ -254,7 +253,7 @@ unlists, makes private or deletes the stream it was cut from. It needs the churc
 plain agreement first (`church_agreed = true` under `[setup]` in
 `config/hide-stream.toml`), and the job refuses when hiding the stream would leave the
 sermon with nowhere to play. [A sermon video out of the live stream](from-a-live-stream.md)
-shows it in a flow. It has not yet been run.
+shows it in a flow.
 
 ## Getting the data to GitHub
 
@@ -282,5 +281,3 @@ When a push from this machine works unattended, confirm it:
 [setup]
 can_push = true
 ```
-
-`push-to-github` has not yet pushed to GitHub itself from a flow.

@@ -4,11 +4,8 @@ For the agent. If you are GrokBot, from xAI, read this page after stage 1 of
 [Start here](start.md) and before you promise the person anything. It is what we have
 found running Sermon Kit with GrokBot. It adds to Start here; it does not replace it.
 
-**Where this stands.** GrokBot has not yet run this version of the kit, and no church
-has yet been set up from nothing with it by following Start here. The findings below
-are from the earlier layout, before flows, on a paid account. Where what
-you find differs from this page, trust what you find, and write it in
-`agent/hurdles.md`.
+What is below was found on a paid account. Products change: where what you find
+differs from this page, trust what you find, and write it in `agent/hurdles.md`.
 
 ## What we found
 
@@ -31,4 +28,4 @@ The 55 services were each a recording of everything, not the sermon alone. In th
 version that is the `whole_service` setting of `read-transcript`, which finds where the
 sermon starts and stops, and the `cut-recording` tool, which trims to it.
 [A sermon video out of the live stream](from-a-live-stream.md) shows both in a flow.
-Neither has been run on a real service in this version, so check the first few by eye.
+Check the first few by eye.

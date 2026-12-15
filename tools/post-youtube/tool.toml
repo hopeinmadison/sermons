@@ -6,7 +6,6 @@ title = "Post to YouTube"
 about = "The agent puts the video up on YouTube with the title and words written for it, in the way this church posts there, and brings back the link. The kit does not hold the account: the agent uses the connection or the tool the church gave it."
 best = "A church whose agent has been given a way to post to YouTube: a connector, or a small tool of the church's own in tools/."
 cost = "The agent's own effort. YouTube is free to post to."
-tested = "No. It needs the church's own account, so it can only be tried in a church's set-up."
 
 [settings.place]
 about = "The name this place has in a sermon's record."

@@ -6,7 +6,6 @@ title = "Write the posts"
 about = "Writes the title and the words to post with the sermon in each place the church posts to, from the sermon's summary and details. The words are kept with the sermon, under each place."
 best = "A church that posts sermons to places that each want a title and a description."
 cost = "The agent's own effort for a short piece of writing, or nothing on Gemini's free tier."
-tested = "Yes: by an agent answering the job and with Gemini, on a real sermon."
 
 [settings.places]
 about = "The places to write for, by the names they have in a sermon's record, such as [\"youtube\", \"facebook\"]."

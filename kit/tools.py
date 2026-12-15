@@ -54,7 +54,6 @@ class Tool:
     about: str
     best: str = ""
     cost: str = ""
-    tested: str = ""
     answer: str = "json"
     service: bool = False
     place: str = ""
@@ -108,7 +107,7 @@ def _read(folder: Path) -> Tool:
     return Tool(
         name=folder.name, folder=folder, task=raw.get("task", ""), kind=kind,
         title=raw.get("title", folder.name), about=raw.get("about", ""), best=raw.get("best", ""),
-        cost=raw.get("cost", ""), tested=raw.get("tested", ""), answer=raw.get("answer", "json"),
+        cost=raw.get("cost", ""), answer=raw.get("answer", "json"),
         service=bool(raw.get("service")), place=raw.get("place", ""), settings=settings,
         takes=takes, setup=setup, problems=problems,
     )

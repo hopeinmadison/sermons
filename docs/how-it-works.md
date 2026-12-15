@@ -58,7 +58,7 @@ More than one tool can do the same task. `slide-plain` draws the same clean layo
 week with no set-up. `slide-designed` has the agent make each slide in a style the church
 has agreed with it. Both do "make a slide"; a church's flow names the one it wants.
 
-Every tool says where it works best, what it costs, whether it has been tested, the
+Every tool says where it works best, what it costs, the
 settings it has, and the set-up it needs before it can run. Set-up can be a program to
 install, a setting only the church can give, or a conversation to have (a church's
 design language for slides). [The tools](tools.md) lists all of them.

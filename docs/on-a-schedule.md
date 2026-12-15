@@ -83,8 +83,7 @@ church's switched on. It suits one case well: **a podcast feed, with Gemini doin
 reading.** It cannot fetch from YouTube, which refuses GitHub's machines, and it cannot
 post.
 
-**This example has not yet been tested live.** The file has not run on GitHub. Run it
-by hand the first time (the **Run workflow** button) and read its log.
+Run it by hand the first time (the **Run workflow** button) and read its log.
 
 The kit does not come with this file, on purpose: a schedule that ran in every church's
 copy and did nothing in most of them would be noise. A church that wants it adds it.

@@ -5,7 +5,6 @@ title = "Make subtitles from the transcript"
 about = "Writes a subtitle file from the transcript's timed sentences, with long sentences split into captions short enough to read."
 best = "Any sermon with a transcript that is going to a place that shows captions, such as YouTube or Facebook."
 cost = "Free. Instant."
-tested = "Yes: in tests/, and on a real transcript."
 
 [settings.format]
 about = "The kind of subtitle file: \"srt\" (taken by nearly every place) or \"vtt\" (for web players)."

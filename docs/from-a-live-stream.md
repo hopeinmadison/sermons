@@ -121,12 +121,7 @@ Until the stream is hidden, the website can play the sermon straight from the st
 record keeps how far into the stream the sermon starts, so clicking a sentence still
 plays the right moment.
 
-## Where it stands
-
-**This flow has not yet been tested live.** Cutting the sermon out and grabbing a
-frame have been run only on short videos made for the kit's tests, and finding the
-sermon inside a whole service only in tests on this version. Posting to YouTube and
-hiding a stream need a church's own channel, and have not been run.
+## The first one
 
 Do the first one with the person watching, with `visibility = "unlisted"` in
 `config/post-youtube.toml`, and leave the `hide` step until the posted sermon has been

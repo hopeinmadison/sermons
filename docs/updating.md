@@ -69,8 +69,8 @@ Then `git push`. The push rebuilds the website. If the run's `publish` job fails
 choose **Re-run failed jobs** ([The website](website.md#how-it-gets-published)).
 
 GitHub also offers **Sync fork** on your repository's page, which does the fetch and the
-merge when nothing collides. It cannot run the checks, and we have not tried it on a
-church's repository. Use the commands above until someone has.
+merge when nothing collides. It cannot run the checks or write your flows' pages again,
+so the commands above are the way to update.
 
 A copy made with "Use this template" instead of Fork shares no history with the project,
 and needs `git merge upstream/main --allow-unrelated-histories` the first time.

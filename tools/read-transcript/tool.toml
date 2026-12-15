@@ -7,7 +7,6 @@ title = "Read the transcript"
 about = "Reads the sermon's transcript and writes a short summary, tags it with topics from the church's list, marks the stretches that teach on a topic, names the passage it is preached from, and tidies the title. For a recording of a whole service it also finds where the sermon starts and stops. Everything comes from the transcript; nothing is guessed."
 best = "Every sermon with a transcript. The agent running the kit can do it itself, or the kit can ask Gemini, which is free at this size."
 cost = "The agent's own effort (about 15,000 words of reading for an hour's sermon), or nothing on Gemini's free tier."
-tested = "Yes: by an agent answering the job and with Gemini, on a real sermon. The version before this one read several hundred real sermons with Gemini."
 
 [settings.preacher]
 about = "How summaries refer to the preacher. It completes the sentence \"Refer to the preacher ...\"."
