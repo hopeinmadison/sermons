@@ -174,9 +174,11 @@ sermons through another.
 
 A step can only name a tool that exists. If the church needs something the kit does not
 do, or needs it done its own way (posting through a particular service, a slide made
-with a particular program), write a tool of the church's own. It is a folder in
-`tools/` with a small file that says which task it does.
-[Your own tool](contributing.md) shows how.
+with a particular program), make a tool of the church's own. It is a folder in
+`custom/tools/` with a small file that says which task it does, and a step names it with
+`custom-` in front. When the job is one the kit has no task for at all (filing the
+recording in the church's archive, emailing the preacher the transcript), the church
+makes the task too. [Make your own](custom.md) shows how.
 
 ## Running it
 

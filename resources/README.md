@@ -1,6 +1,7 @@
 # resources/
 
-Files a tool's settings point at, one folder a tool: `resources/<tool>/`.
+Files a tool's settings point at, one folder a tool: `resources/<tool>/`. For a tool the
+church made for itself, the folder is `resources/custom-<name>/`.
 
 A tool that needs more than words keeps it here: example slides that show the church's
 design language (`resources/slide-designed/`), a background picture or a font for plain

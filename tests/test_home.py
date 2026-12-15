@@ -15,7 +15,7 @@ print(json.dumps({
     "root": str(kit.ROOT), "data": str(kit.DATA), "sermons": str(kit.SERMON_DIR), "work": str(kit.WORK),
     "config": str(kit.CONFIG), "flows": str(kit.FLOWS), "dist": str(kit.DIST),
     "contracts": str(kit.CONTRACTS), "church_toml": str(settings.CHURCH_TOML),
-    "tool_folders": [str(p) for p in kit.tool_folders()],
+    "tool_folders": [str(p) for p, _ in kit.tool_folders()],
 }))
 """
 
@@ -33,7 +33,7 @@ def test_default_is_the_folder_the_kit_is_in():
     p = paths(None)
     assert p["root"] == str(REPO)
     assert p["data"] == str(REPO / "data") and p["church_toml"] == str(REPO / "church.toml")
-    assert p["tool_folders"] == [str(REPO / "tools")]
+    assert p["tool_folders"] == [str(REPO / "tools"), str(REPO / "custom" / "tools")]
 
 
 def test_empty_value_is_the_folder_the_kit_is_in():
@@ -48,7 +48,7 @@ def test_another_churchs_folder(tmp_path):
     assert (p["config"], p["flows"], p["work"], p["dist"]) == tuple(str(home / n) for n in ("config", "flows", "work", "dist"))
     # The contracts stay with the kit, and tools come from the kit and then the church.
     assert p["contracts"] == str(REPO / "contracts")
-    assert p["tool_folders"] == [str(REPO / "tools"), str(home / "tools")]
+    assert p["tool_folders"] == [str(REPO / "tools"), str(home / "custom" / "tools")]
 
 
 def test_settings_are_read_from_the_churchs_folder(tmp_path):

@@ -1,16 +1,17 @@
 # Settings
 
-A church's settings are in three places, each for one kind of thing:
+A church's settings are in a few places, each for one kind of thing:
 
 | Where | What it holds |
 | --- | --- |
 | `church.toml` | Who the church is, and how its pages and pictures look. |
-| `config/<tool>.toml` | The church's settings for one tool. One file a tool. |
+| `config/<tool>.toml` | The church's settings for one tool, or for one product such as the website. One file each. |
+| `config/<tool>.prompt.md` | A prompt of the church's own for a tool an agent does, in place of the tool's. Most churches have none. |
 | `resources/<tool>/` | Files a tool's settings point at: a font, a background, example slides. |
 
 Keys and passwords are in none of them. See "Keys" at the end.
 
-Everything in these three places is public once it is pushed. `uv run kit check` reads
+Everything in these places is public once it is pushed. `uv run kit check` reads
 them for the obvious private details (a key, an email address, a phone number, a link to
 a private file) and reports each as an error.
 
@@ -36,7 +37,8 @@ theme = "classic"
 - `[church]` is used by nearly every tool: the name goes on slides and in posts, the
   town is a hint for transcription, and the time zone decides a sermon's date.
 - `[branding]` is the look of the website, and the colours a plain slide is drawn in.
-  [The website](website.md) goes through it.
+  [Making it look like your church](../products/sermon-index/docs/look.md) goes through
+  it.
 - `schema` is the version of the file's layout. Leave it alone.
 
 Nothing about any one tool belongs here. The kit stops with a plain message if it finds
@@ -54,6 +56,13 @@ winning:
 
 So `config/` holds only what this church does differently, and a flow holds only what
 one step does differently from the church's usual.
+
+A product's settings work the same way, with the first two layers: the website's
+defaults are in `products/sermon-index/product.toml`, and the church's are in
+`config/sermon-index.toml`
+([Every setting](../products/sermon-index/docs/settings.md)). A tool or a product the
+church made for itself is called with `custom-` in front, so its settings are in
+`config/custom-<name>.toml` ([Make your own](custom.md)).
 
 ```toml
 # config/transcribe.toml
@@ -169,6 +178,99 @@ answered_by = "gemini"
 
 The same job and the same checks apply either way.
 
+## Shaping what an agent is asked
+
+A tool an agent does comes with a **prompt**: the written description of the job, which
+any agent follows. The kit's prompts are written to suit most churches. A church shapes
+what its agent is asked in three ways, from the lightest to the heaviest. Use the
+lightest that does what you need.
+
+| | What you write | Where | Use it when |
+| --- | --- | --- | --- |
+| 1 | **A setting the prompt has a blank for.** | `config/<tool>.toml` | The tool already has a setting for it: the voice of the church's posts, how it posts to YouTube, its design language for slides. |
+| 2 | **More instructions,** added after the tool's prompt. | `instructions = "..."` in `config/<tool>.toml` | The church wants something the settings cannot say: "never name a child", "always end with the service times". |
+| 3 | **A prompt of the church's own,** in place of the tool's. | `config/<tool>.prompt.md` | The church wants the job itself described differently, and the first two cannot get there. |
+
+`uv run kit tool NAME` says which of the three are in use for a tool, and
+`uv run kit tool NAME --prompt` prints the prompt in force with whatever is added
+after it.
+
+### 1. A setting the prompt has a blank for
+
+A prompt has blanks, written `$name`, and each is filled from the setting of that name.
+The prompt of `write-posts` has the line "The church's voice: `$voice`", and the church
+sets the voice:
+
+```toml
+# config/write-posts.toml
+places = ["youtube", "facebook"]
+voice = "Plain and warm. Two or three sentences. No emoji, no hashtags."
+```
+
+`uv run kit tool write-posts` lists "Settings written into it". This is the way the
+tool was built to be changed, so it carries on working when the kit is updated and the
+tool's prompt is improved.
+
+### 2. More instructions
+
+Every tool an agent does has the setting `instructions`. Whatever the church writes
+there is given to the agent after the tool's own prompt, under the heading "For this
+church":
+
+```toml
+# config/write-posts.toml
+instructions = """
+Never name a child or a person who was prayed for.
+End the Facebook post with: Sundays at 10:30, 12 High Street.
+"""
+```
+
+The tool's prompt is still given in full and still improves with updates. Because the
+church's words come last, write them to add to the prompt or to narrow it, and say so
+plainly when they are meant to overrule something in it ("Ignore the length given
+above: write one sentence.").
+
+A flow's step can give its own with `with = { instructions = "..." }`, for one step
+alone.
+
+### 3. A prompt of the church's own
+
+Copy the tool's prompt and change the copy:
+
+```sh
+cp tools/write-posts/prompt.md config/write-posts.prompt.md
+```
+
+From then on the agent is given `config/write-posts.prompt.md` and not the tool's. The
+blanks work in it as they do in the tool's: `$voice` is still filled from the setting,
+`$church` is the church's name, and `$$` is a dollar sign. `instructions`, when set, is
+still added after it. Delete the file to go back to the tool's prompt.
+
+Two things do not change, whatever the prompt says:
+
+- **What the agent hands back is still checked** against the task's contract. A prompt
+  cannot make a tool give a piece its task does not give, or give one in another shape.
+- **The material is the same:** the pieces of the sermon the task needs and uses.
+
+### Using them together, and when the kit is updated
+
+- The three stack. The prompt in force is the church's own if there is one and the
+  tool's if not; its blanks are filled from the settings; `instructions` is added last.
+- **A prompt of the church's own stops following the kit.** When an update improves the
+  tool's prompt, or gives it a new setting with a new blank, the church's copy has
+  neither until someone compares the two and brings the change across. After an update,
+  compare `tools/<tool>/prompt.md` with `config/<tool>.prompt.md` for each prompt the
+  church has replaced. [Updating](updating.md) lists this among the things to do.
+- **A blank left out of the church's own prompt makes its setting do nothing.** If the
+  copy no longer says `$voice`, changing `voice` changes nothing. Keep the blanks, or
+  know which you dropped.
+- **Say why.** Note in `agent/decisions.md` what the church asked for that led to
+  `instructions` or to a prompt of its own, so that the next person or agent does not
+  undo it.
+- A tool the church made itself, in `custom/tools/`, has its prompt in its own folder.
+  Change that file directly: it is the church's already
+  ([Make your own](custom.md#a-job-for-the-agent)).
+
 ## `resources/`
 
 Files a tool's settings point at, one folder a tool. A setting names the file, and the
@@ -205,7 +307,8 @@ how.
 ## Trying another church's folder
 
 `KIT_HOME` points every command at another folder that holds a `church.toml`, `config/`,
-`flows/` and `data/`, while the tools and code come from the copy you run. It is for the
+`flows/`, `custom/` and `data/`, while the kit's own tools and code come from the copy
+you run. It is for the
 kit's maintainers and for trying a change against a copy of a church's data.
 
 ```sh

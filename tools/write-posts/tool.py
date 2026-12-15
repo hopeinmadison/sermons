@@ -12,7 +12,15 @@ from kit.text import marked
 
 def prepare(job) -> dict:
     settings = job.settings
-    values = {**settings, "places": ", ".join(settings["places"]), "church": job.church["church"]["name"]}
+    own = []
+    for place, rules in (settings.get("per_place") or {}).items():
+        if place in settings["places"] and isinstance(rules, dict):
+            said = [f"its voice: {rules['voice']}" for _ in [0] if rules.get("voice")]
+            said += [f"its title pattern: `{rules['title']}`" for _ in [0] if rules.get("title")]
+            if said:
+                own.append(f"- `{place}`: " + "; ".join(said))
+    values = {**settings, "places": ", ".join(settings["places"]), "church": job.church["church"]["name"],
+              "per_place": "\n".join(own) or "None. Every place follows what is above."}
     parts = []
     for piece, value in job.needs.items():
         title = contracts.pieces()[piece].title

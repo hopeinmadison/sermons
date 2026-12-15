@@ -102,8 +102,34 @@ def cmd_check(args) -> int:
 
 
 def cmd_build(args) -> int:
-    module = tools.module(tools.get("sermon-index"))
-    module.build(args.base, run_pagefind=not args.no_pagefind)
+    from . import products
+
+    # The website first: it empties dist/, and anything else is built into it.
+    names = [args.product] if args.product else sorted(products.every(), key=lambda n: n != "sermon-index")
+    for name in names:
+        products.build(name, base=args.base, search=not args.no_pagefind)
+    return 0
+
+
+def cmd_products(args) -> int:
+    from . import products
+
+    for product in products.every().values():
+        state = "has problems" if product.problems else "set up" if tools.ready(product) else "needs set-up"
+        print(f"{product.name:24} {state:13} {product.title}")
+    return 0
+
+
+def cmd_checks(args) -> int:
+    from . import rules
+
+    if not rules.every():
+        print("This church has no checks of its own. One is a file in custom/checks/. See docs/custom.md.")
+    for rule in rules.every().values():
+        state = "has problems" if rule.problems else rule.level
+        print(f"{rule.name:28} {state:13} {rule.title}")
+        for problem in rule.problems:
+            print(f"    {problem}")
     return 0
 
 
@@ -114,10 +140,11 @@ def cmd_migrate(args) -> int:
 
 
 def cmd_pieces(args) -> int:
+    wide = max(12, *(len(name) for name in contracts.pieces()))
     for piece in contracts.pieces().values():
-        print(f"{piece.name:12} {piece.about}")
+        print(f"{piece.name:{wide}} {piece.about}")
         if args.schema:
-            print(f"{'':12} {json.dumps(piece.schema, ensure_ascii=False)}")
+            print(f"{'':{wide}} {json.dumps(piece.schema, ensure_ascii=False)}")
     return 0
 
 
@@ -146,15 +173,33 @@ def cmd_tasks(args) -> int:
 def cmd_tools(args) -> int:
     for tool in tools.every().values():
         state = "has problems" if tool.problems else "set up" if tools.ready(tool) else "needs set-up"
-        print(f"{tool.name:16} {tool.kind:8} {state:13} {tool.title}")
+        print(f"{tool.name:24} {tool.kind:8} {state:13} {tool.title}")
     return 0
 
 
 def cmd_tool(args) -> int:
-    tool = tools.get(args.name)
-    task = tool.contract
-    print(f"{tool.title} ({tool.name})\n{tool.about}\n")
-    print(f"Fulfils: {task.title if task else tool.task}    Kind: {tool.kind}")
+    from . import products
+
+    if args.name in products.every():
+        tool, task = products.get(args.name), None
+        if args.prompt:
+            raise SystemExit(f"{tool.name} is a product, and has no prompt.")
+        print(f"{tool.title} ({tool.name})\n{tool.about}\n")
+        print(f"A product: it reads the sermon data and never changes it.    In: {tool.where}/")
+        print(f"Reads: {', '.join(tool.reads) or 'nothing declared'}")
+    else:
+        tool = tools.get(args.name)
+        task = tool.contract
+        if args.prompt:
+            if tool.kind != "agent":
+                raise SystemExit(f"{tool.name} is not done by an agent, so it has no prompt.")
+            print(tools.prompt(tool).rstrip())
+            more = str(tools.settings_for(tool).get("instructions") or "").strip()
+            if more:
+                print(f"\n### For this church\n\n{more}")
+            return 0
+        print(f"{tool.title} ({tool.name})\n{tool.about}\n")
+        print(f"Fulfils: {task.title if task else tool.task}    Kind: {tool.kind}    In: {tool.where}/")
     for label, value in (("Works best", tool.best), ("Cost", tool.cost)):
         print(f"{label}: {value}")
     for problem in tool.problems:
@@ -178,6 +223,13 @@ def cmd_tool(args) -> int:
             if item["done"] is None:
                 key = item["check"].partition(":")[2]
                 print(f"      When it is so, write `{key} = true` under [setup] in config/{tool.name}.toml.")
+    if tool.kind == "agent":
+        path = tools.prompt_path(tool)
+        own = path.parent.name == "config"
+        print("\nWhat the agent is asked (`uv run kit tool " + tool.name + " --prompt` prints it):")
+        print(f"  The prompt: {'the church\'s own, config/' + path.name + ', in place of the tool\'s' if own else 'the tool\'s, ' + tool.where + '/prompt.md'}")
+        print(f"  Settings written into it: {', '.join(tools.blanks(tool)) or 'none'}")
+        print(f"  Added after it (the setting `instructions`): {'yes' if str(values.get('instructions') or '').strip() else 'nothing'}")
     return 0
 
 
@@ -478,7 +530,8 @@ def commands() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True, metavar="COMMAND")
 
     sub.add_parser("check", help="check the settings, data, tools and flows").set_defaults(run=cmd_check)
-    p = sub.add_parser("build", help="build the website into dist/")
+    p = sub.add_parser("build", help="build the website, and any other product, into dist/")
+    p.add_argument("product", nargs="?", help="one product's name; every product when left out")
     p.add_argument("--base", default="/", help="URL path the site is served from, e.g. /sermons/")
     p.add_argument("--no-pagefind", action="store_true", help="skip the search index (faster, for a look)")
     p.set_defaults(run=cmd_build)
@@ -493,9 +546,12 @@ def commands() -> argparse.ArgumentParser:
     p.add_argument("--schema", action="store_true", help="print the JSON Schema of the task's input and output")
     p.set_defaults(run=cmd_tasks)
     sub.add_parser("tools", help="every tool, and whether it is set up").set_defaults(run=cmd_tools)
-    p = sub.add_parser("tool", help="one tool: what it does, its settings and its set-up")
+    p = sub.add_parser("tool", help="one tool or product: what it does, its settings and its set-up")
     p.add_argument("name")
+    p.add_argument("--prompt", action="store_true", help="print what an agent's tool asks, as this church has it")
     p.set_defaults(run=cmd_tool)
+    sub.add_parser("products", help="every product made from the sermon data").set_defaults(run=cmd_products)
+    sub.add_parser("checks", help="the church's own checks").set_defaults(run=cmd_checks)
     p = sub.add_parser("flows", help="list the flows, or write their pages")
     p.add_argument("action", nargs="?", choices=["list", "write"], default="list")
     p.set_defaults(run=cmd_flows)

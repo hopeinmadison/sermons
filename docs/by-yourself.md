@@ -51,7 +51,7 @@ uv run kit check
 
 Open `church.toml`. Every setting is explained beside it. The two that must be set are
 the church's `name` and its `timezone`. The look of the site can wait
-([The website](website.md)).
+([Making it look like your church](../products/sermon-index/docs/look.md)).
 
 Then name the website in `config/sermon-index.toml`: its `title`, and its `url` (step 7
 has how to choose the address).
@@ -145,6 +145,8 @@ Without doing anything, the site is served at
    once the certificate is ready, tick **Enforce HTTPS**.
 
 Put the address you chose in `url` in `config/sermon-index.toml`.
+[Putting it online](../products/sermon-index/docs/online.md) has more, including linking
+to the site from the church's main website.
 
 ## 8. Keep it going
 

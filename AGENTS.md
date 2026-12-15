@@ -12,7 +12,7 @@ server and no database. `docs/how-it-works.md` is the overview.
 | Path | What it is | May you change it? |
 | --- | --- | --- |
 | `church.toml` | Who the church is, and how its pages and pictures look. | Yes, when the church asks. |
-| `config/` | The church's settings for each tool: `config/<tool>.toml`. | Yes. See `docs/settings.md`. |
+| `config/` | The church's settings for each tool and for the website: `config/<tool>.toml`. A prompt of the church's own for a tool you do: `config/<tool>.prompt.md`. | Yes. See `docs/settings.md`. |
 | `flows/*.toml` | The church's flows: its jobs, step by step. | Yes, with the church. Then run `uv run kit flows write`. |
 | `flows/*.md`, `flows/README.md` | Each flow's page, written by `uv run kit flows write`. | No. Change the `.toml` and run that again. |
 | `flows/examples/` | The example flows that come with the kit. | No. Copy one into `flows/` to use it. |
@@ -21,7 +21,8 @@ server and no database. `docs/how-it-works.md` is the overview.
 | `resources/` | Files a tool's settings point at. | Yes. |
 | `branding/` | The church's logo, icons, stylesheet and page templates. | Yes, when the church asks. |
 | `agent/` | What you know about doing this church's work. | Yes. You write it. Leave `agent/README.md` alone. |
-| `tools/` | The tools. | The kit's own: no. A tool of the church's own, in a folder of its own: yes. See "Leave the kit alone". |
+| `custom/` | What the church has made for itself: pieces of sermon data, tasks, tools, checks and products, each called with `custom-` in front of its name. | Yes. This is where anything you build goes. See `docs/custom.md`. |
+| `tools/`, `products/` | The kit's tools, and what is made from the sermon data (the website is `products/sermon-index/`). | No. See "Leave the kit alone". |
 | `kit/`, `contracts/`, `docs/` | The kit's code, its contracts and its guides. | No. |
 | `.github/workflows/site.yml` | Checks the data and publishes the website on every push. | No. A schedule of the church's own goes in another file there (`docs/on-a-schedule.md`). |
 | `work/` | Recordings and working files. Never committed. | Yes. It is yours to work in. |
@@ -37,12 +38,12 @@ server and no database. `docs/how-it-works.md` is the overview.
 | Do one of the kit's jobs yourself (summarize, write posts, read a slide) | `docs/ai-agents.md` |
 | Post a sermon to YouTube, a podcast or Facebook | `docs/publishing.md` |
 | Change how the church's work is done | `docs/your-own-flow.md`, `docs/flows.md` |
-| Change a tool's settings | `docs/settings.md`, `uv run kit tool NAME` |
+| Change a tool's settings, or what you are asked to do in one of the kit's jobs | `docs/settings.md`, `uv run kit tool NAME` |
 | Correct a title, speaker, passage or summary; hide a sermon; do a step again | `docs/fixing-things.md` |
 | Bring in old sermons | `docs/old-recordings.md`, `docs/website-from-posts.md`, `docs/fill-the-gaps.md` |
-| Change how the website looks | `docs/website.md` |
+| Change how the website looks, what it plays, or what is on a sermon's page | `products/sermon-index/README.md` and the guides in `products/sermon-index/docs/` |
 | Start the work without being asked | `docs/on-a-schedule.md` |
-| Write a tool for something the kit does not do | `docs/contributing.md` |
+| Make something the kit does not have: a tool, a task, a piece of sermon data, a rule every sermon must pass, another product | `docs/custom.md` |
 | Update to a newer version of the kit | `docs/updating.md` and `CHANGELOG.md` |
 | Read or write sermon files from a program of your own | `docs/data-format.md` |
 
@@ -121,7 +122,7 @@ sermon from recording to website without asking you anything.
   name with how to make another, the programs you installed, files kept elsewhere, and
   what starts the work each week. Change it the day any of those changes.
 - **Leave nothing the work needs only on your machine.** Settings go in `config/`, files
-  a tool needs go in `resources/`, and a tool you write goes in `tools/`. What is private
+  a tool needs go in `resources/`, and whatever you build goes in `custom/`. What is private
   or too large goes in the church's own storage, listed in `agent/setup.md`.
 - **Write tools that run from a fresh copy of the repository.** Where one leans on
   something only your product has, its `tool.toml` says so under `best`, and says what
@@ -184,16 +185,44 @@ sermon from recording to website without asking you anything.
 
 ## Leave the kit alone
 
-Do not edit anything in `kit/`, `contracts/` or `docs/`, or any tool that came with the
-kit (`docs/tools.md` lists them). An update replaces those files, and your change would
-be lost or would block the update.
+Do not edit anything in `kit/`, `contracts/`, `tools/`, `products/` or `docs/`. An
+update replaces those files, and your change would be lost or would block the update.
 
 - To change how a tool behaves, change its settings in `config/<tool>.toml`.
-- To change how the site looks, use `church.toml` and `branding/`.
+- To change what you are asked in one of the kit's jobs, use the lightest of three ways:
+  a setting the prompt has a blank for, the setting `instructions`, or a prompt of the
+  church's own in `config/<tool>.prompt.md`. `docs/settings.md`, "Shaping what an agent
+  is asked", says when to use each.
+- To change how the site looks, use `church.toml`, `branding/` and
+  `config/sermon-index.toml`.
 - If a tool is wrong, tell a person, with the command you ran and what it printed.
-- If the church needs something no tool does, or needs it done another way, write a tool
-  of the church's own: a new folder in `tools/` with a name no other tool has, following
-  `docs/contributing.md`. Name it in the flow, and record why in `agent/decisions.md`.
+
+## Build what the church needs, in `custom/`
+
+When the church needs something the kit does not do, or needs it done another way,
+build it. Do not work around the kit with a script kept somewhere else, and do not do
+the job by hand each week and leave no trace: what you build in the kit's formats is
+checked by the kit, named in the flow, and there for the next agent.
+
+`docs/custom.md` shows how each is made:
+
+- **A tool** for one of the kit's tasks, done the church's way: `custom/tools/<name>/`.
+- **A task** when the kit has none for the job (filing the recording away, say):
+  `custom/tasks/<name>.json`, and a tool that does it.
+- **A piece of sermon data** for something the church keeps about each sermon that the
+  kit does not: `custom/pieces/<name>.json`.
+- **A check** for a rule every sermon must pass before the website is published. Reach
+  for one when the church says "this must never go out without...", or after a mistake
+  that should not happen twice: `custom/checks/<name>.toml`.
+- **A product** for something else made from the sermon data: `custom/products/<name>/`.
+
+Each is called with `custom-` in front of its name: the tool in
+`custom/tools/slide-church/` is `custom-slide-church` in a flow, on the command line and
+in `config/custom-slide-church.toml`. Name it in the flow, run `uv run kit check`, and
+record why it exists in `agent/decisions.md`.
+
+When an update brings a tool of the kit's that does what one of yours does, yours
+carries on. Try the kit's, and tell the church which you recommend and why.
 
 ## When to stop and ask a person
 
@@ -211,7 +240,7 @@ Say plainly what you did, what you checked and what you did not check.
 
 See `docs/updating.md` and `CHANGELOG.md`. When a merge has conflicts: `church.toml`,
 `config/`, the church's own flows in `flows/`, `data/`, `resources/`, `branding/`, the
-church's own tools in `tools/`, any workflow the church added, and everything in `agent/`
+everything in `custom/`, any workflow the church added, and everything in `agent/`
 except `agent/README.md`, are the church's. Everything else is the project's.
 
 ## Working on the kit itself

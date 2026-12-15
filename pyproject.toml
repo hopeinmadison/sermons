@@ -1,6 +1,6 @@
 [project]
 name = "sermon-kit"
-version = "0.2.0"
+version = "0.3.0"
 description = "A kit for a church's sermon data: tasks, tools and flows for taking in, transcribing, reading, posting and indexing sermons"
 license = "MIT"
 requires-python = ">=3.12,<3.13"

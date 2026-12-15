@@ -212,8 +212,8 @@ def church_text(text: str) -> str:
         if name.split(".")[0] not in MOVED:
             kept.append("\n".join(lines[first:last]).rstrip("\n") + "\n")
     out = "\n".join(kept).rstrip("\n") + "\n"
-    out = out.replace("tools/sermon-index/sermons/templates/", "tools/sermon-index/templates/")
-    out = out.replace("tools/sermon-index/sermons/static/", "tools/sermon-index/static/")
+    out = out.replace("tools/sermon-index/sermons/templates/", "products/sermon-index/templates/")
+    out = out.replace("tools/sermon-index/sermons/static/", "products/sermon-index/static/")
     return re.sub(r"\n{3,}", "\n\n", out)
 
 
@@ -381,6 +381,90 @@ def is_old(record: dict) -> bool:
     return "places" not in record and any(key in record for key in ("guid", "audio_url", "link", "youtube_id"))
 
 
+# What a church made for itself moves to custom/ -------------------------------------
+
+
+def _only_cache(folder: Path) -> bool:
+    return all(p.name == "__pycache__" or "__pycache__" in p.parts for p in folder.rglob("*"))
+
+
+def own_tools() -> list[Path]:
+    """Folders in tools/ that did not come with the kit: a church's own, from before
+    custom/ existed."""
+    from .check import KIT_TOOLS
+
+    base = ROOT / "tools"
+    if not base.is_dir():
+        return []
+    return [p for p in sorted(base.iterdir())
+            if p.is_dir() and p.name not in KIT_TOOLS and p.name != "__pycache__" and not _only_cache(p)]
+
+
+def move_custom(dry_run: bool) -> bool:
+    """Move a church's own tools from tools/ to custom/tools/, and call them custom-<name>
+    everywhere they are named. Returns whether there was anything to do."""
+    from . import CUSTOM, CUSTOM_PREFIX
+
+    def say(line: str) -> None:
+        print(("would: " if dry_run else "") + line)
+
+    did = False
+    stale = ROOT / "tools" / "sermon-index"  # the website is a product now; only caches are left behind
+    if stale.is_dir() and _only_cache(stale) and not dry_run:
+        shutil.rmtree(stale)
+    for name in ("church.toml", "config/sermon-index.toml"):
+        path = ROOT / name
+        if path.exists() and "tools/sermon-index/" in (text := path.read_text(encoding="utf-8")):
+            did = True
+            say(f"point {name} at products/sermon-index/, where the website's files now are")
+            if not dry_run:
+                path.write_text(text.replace("tools/sermon-index/", "products/sermon-index/"), encoding="utf-8", newline="\n")
+    moved = own_tools()
+    for folder in moved:
+        did = True
+        old, new = folder.name, CUSTOM_PREFIX + folder.name
+        say(f"move tools/{old}/ to custom/tools/{old}/. It is called {new} from now on")
+        if not (folder / "tool.toml").exists():
+            print(f"note: tools/{old}/ has no tool.toml, so it is not a tool yet and no flow can name it. Give it one, "
+                  "for one of the kit's tasks or a task of your own in custom/tasks/ (docs/custom.md).")
+        renames = [(CONFIG / f"{old}.toml", CONFIG / f"{new}.toml"), (CONFIG / f"{old}.prompt.md", CONFIG / f"{new}.prompt.md"),
+                   (ROOT / "resources" / old, ROOT / "resources" / new)]
+        for was, now in renames:
+            if was.exists():
+                say(f"rename {was.relative_to(ROOT).as_posix()} to {now.relative_to(ROOT).as_posix()}")
+        if dry_run:
+            continue
+        (CUSTOM / "tools").mkdir(parents=True, exist_ok=True)
+        shutil.move(str(folder), str(CUSTOM / "tools" / old))
+        for was, now in renames:
+            if was.exists():
+                was.rename(now)
+    names = {p.name for p in moved}
+    if names:
+        named = re.compile(r'''^(\s*tool\s*=\s*)(["\'])(''' + "|".join(map(re.escape, sorted(names))) + r''')\2''', re.M)
+        for path in sorted(FLOWS.glob("*.toml")):
+            text = path.read_text(encoding="utf-8")
+            new_text = named.sub(lambda m: f"{m[1]}{m[2]}{CUSTOM_PREFIX}{m[3]}{m[2]}", text)
+            if new_text != text:
+                say(f"name them so in flows/{path.name}")
+                if not dry_run:
+                    path.write_text(new_text, encoding="utf-8", newline="\n")
+        touched = 0
+        for path in sorted(SERMON_DIR.glob("*.json")):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            notes = [*(record.get("filled") or {}).values(), *((record.get("flow") or {}).get("steps") or {}).values()]
+            mine = [n for n in notes if isinstance(n, dict) and n.get("tool") in names]
+            for note in mine:
+                note["tool"] = CUSTOM_PREFIX + note["tool"]
+            if mine:
+                touched += 1
+                if not dry_run:
+                    records.save(record)
+        if touched:
+            say(f"name them so in {touched} sermons' records")
+    return did
+
+
 # The whole move ----------------------------------------------------------------------
 
 
@@ -395,12 +479,18 @@ def main(dry_run: bool = False) -> int:
     old_data = (SUMMARY_DIR.is_dir() or OVERRIDES.exists() or bool(old_transcripts)
                 or (records.data_format() is None and bool(sermon_files)))
     if not old_settings and not old_data:
+        did = move_custom(dry_run)
         if records.data_format() is None:
             if not dry_run:
                 records.mark_format()
-            print("Nothing to move: this church is already in the new layout. Marked the data as format 2.")
-        else:
+            print("Marked the data as format 2.")
+        if not did:
             print("Nothing to move: this church is already in the new layout.")
+        elif dry_run:
+            print("Nothing was changed. Run `uv run kit migrate` to do it.")
+        else:
+            _write_pages()
+            print("Done. Now run `uv run kit check`, then `uv run kit build` and look at the site before pushing.")
         return 0
 
     def say(line: str) -> None:
@@ -502,18 +592,29 @@ def main(dry_run: bool = False) -> int:
               "reads agent/flow.md. Write its steps into a flow with the church (docs/your-own-flow.md), move what it "
               "says about each tool into config/, then delete it.")
     if (ROOT / "agent" / "tools").is_dir():
-        print("note: agent/tools/ holds tools the agent wrote. The kit now looks for a church's own tools in tools/, "
-              "each in a folder with a tool.toml (docs/contributing.md). Move them there.")
+        print("note: agent/tools/ holds tools the agent wrote. A church's own tools now live in custom/tools/, "
+              "each in a folder with a tool.toml (docs/custom.md). Move them there.")
+    move_custom(dry_run)
 
     if dry_run:
         print("Nothing was changed. Run `uv run kit migrate` to do it.")
         return 0
-    # Write the flow pages with the new settings in force.
-    from . import flows, settings, tools
+    _write_pages()
+    print("Done. Now run `uv run kit check`, then `uv run kit build` and look at the site before pushing.")
+    return 0
+
+
+def _write_pages() -> None:
+    """Write the flows' pages with the new settings and names in force."""
+    from . import contracts, flows, settings, tools
 
     settings.settings.cache_clear()
     tools.config.cache_clear()
+    tools.every.cache_clear()
+    contracts.pieces.cache_clear()
+    contracts.tasks.cache_clear()
+    for cached in (getattr(flows, "every", None), getattr(flows, "get", None)):
+        if hasattr(cached, "cache_clear"):
+            cached.cache_clear()
     for path in flows.write_pages():
         print(f"wrote {flows.name_of(path)}")
-    print("Done. Now run `uv run kit check`, then `uv run kit build` and look at the site before pushing.")
-    return 0

@@ -26,7 +26,7 @@ def test_the_starters_own_file_loads():
 
 
 def test_the_starters_branding_leaves_the_stylesheet_as_it_is():
-    css = (REPO / "tools" / "sermon-index" / "static" / "style.css").read_text(encoding="utf-8")
+    css = (REPO / "products" / "sermon-index" / "static" / "style.css").read_text(encoding="utf-8")
     assert themed_css(css, load(REPO / "church.toml")["branding"]) == css
 
 
@@ -82,7 +82,7 @@ def test_theme_colour_replaced():
 @pytest.mark.parametrize("theme", ["classic", "midnight", "paper", "bold"])
 def test_every_theme_applies_to_the_stylesheet(tmp_path, theme):
     cfg = load(write(tmp_path, CHURCH_TOML + f'\n[branding]\ntheme = "{theme}"\n'))
-    css = themed_css((REPO / "tools" / "sermon-index" / "static" / "style.css").read_text(encoding="utf-8"), cfg["branding"])
+    css = themed_css((REPO / "products" / "sermon-index" / "static" / "style.css").read_text(encoding="utf-8"), cfg["branding"])
     assert css.count(":root {") == 3  # light, dark, and the print block the theme leaves alone
     if theme == "midnight":
         assert "--on-accent: #141204;" in css.split("@media (prefers-color-scheme: dark)")[1]

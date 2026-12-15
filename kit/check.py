@@ -8,7 +8,8 @@ Run it after anything changes, and before a commit:
 A problem that would break the website, lose a sermon or stop a flow is an error, and
 the command exits with 1. Anything odd but harmless is a warning. Nothing is changed.
 
-It also reads every text file in agent/, config/, flows/ and resources/ for things that
+It also holds every sermon to the church's own checks in custom/checks/, and reads every
+text file in agent/, config/, custom/, flows/ and resources/ for things that
 must never be in a public repository: keys, passwords, sign-in codes, email addresses,
 phone numbers and links to private files. Each one found is an error. It finds the
 obvious ones only, so it does not replace care.
@@ -20,8 +21,8 @@ import json
 import re
 from pathlib import Path
 
-from . import CONFIG, DATA, FLOWS, FORMAT, PICTURE_DIR, RESOURCES, ROOT, SERMON_DIR, TRANSCRIPT_DIR
-from . import contracts, flows, records, tools
+from . import CONFIG, CUSTOM_PREFIX, DATA, FLOWS, FORMAT, KIT, PICTURE_DIR, RESOURCES, ROOT, SERMON_DIR, TRANSCRIPT_DIR
+from . import contracts, flows, products, records, rules, tools
 from .settings import settings
 
 # Pieces that sit on the record under their own name, in the shape the contract gives.
@@ -52,7 +53,17 @@ PRIVATE = (
         r"|(?:app\.)?box\.com)/\S+")),
 )
 # Folders a church or its agent writes in, which are public once pushed.
-PUBLIC_FOLDERS = ("agent", "config", "flows", "resources")
+PUBLIC_FOLDERS = ("agent", "config", "custom", "flows", "resources")
+
+# The tools that come with the kit. Anything else in tools/ is a church's own from before
+# custom/ existed, and `uv run kit migrate` moves it there. tests/test_contracts.py holds
+# this list to the folder.
+KIT_TOOLS = (
+    "cut-recording", "fetch-recording", "grab-frame", "hide-stream", "import-archive", "import-podcast",
+    "import-youtube", "level-audio", "make-subtitles", "make-video", "post-facebook", "post-podcast",
+    "post-youtube", "push-to-github", "read-picture", "read-transcript", "slide-designed", "slide-plain",
+    "take-in", "transcribe", "write-posts",
+)
 
 
 class Report:
@@ -106,8 +117,12 @@ def check_record(path: Path, known_topics: set[str], known_flows: dict, report: 
         return None
     if not records.ID.fullmatch(record["id"]):
         report.error(path, "'id' should look like 2026-03-08-the-good-shepherd.")
-    for piece in ON_RECORD:
+    custom = [key for key in record if key.startswith(CUSTOM_PREFIX)]
+    for piece in (*ON_RECORD, *custom):
         if piece not in record:
+            continue
+        if piece not in contracts.pieces():
+            report.warn(path, f"has '{piece}', but {contracts.where(piece, 'pieces')} is not there to say what it is.")
             continue
         for problem in contracts.validate(piece, record[piece]):
             # A passage the kit cannot read still shows on the page; it just is not linked.
@@ -145,7 +160,8 @@ def check_record(path: Path, known_topics: set[str], known_flows: dict, report: 
         if not isinstance(flow, dict) or not isinstance(flow.get("name"), str) or not isinstance(flow.get("steps", {}), dict):
             report.error(path, "'flow' should hold the flow's name and the steps done.")
         elif flow["name"] not in known_flows:
-            report.warn(path, f"is on the flow {flow['name']!r}, which is not in flows/.")
+            if not flow.get("finished"):  # a sermon that finished a flow since removed has nothing left to do
+                report.warn(path, f"is on the flow {flow['name']!r}, which is not in flows/.")
         else:
             for step in flow.get("steps", {}):
                 if step not in known_flows[flow["name"]].steps:
@@ -161,7 +177,7 @@ def check_record(path: Path, known_topics: set[str], known_flows: dict, report: 
             if not isinstance(entry, dict) or entry.get("by") not in ("person", "tool", "agent"):
                 report.error(path, f"'filled' entry {key!r} should say who filled it: \"person\", \"tool\" or \"agent\".")
     for key in record:
-        if key not in records.KEYS:
+        if key not in records.KEYS and not key.startswith(CUSTOM_PREFIX):
             report.warn(path, f"has a key '{key}' that the kit does not know.")
     return record
 
@@ -245,21 +261,50 @@ def check_private(folder: Path, report: Report) -> None:
 def check_tools(report: Report) -> None:
     for tool in tools.every().values():
         for problem in tool.problems:
-            report.error(tool.folder / "tool.toml", problem)
+            report.error(f"{tool.where}/tool.toml", problem)
+    for product in products.every().values():
+        for problem in product.problems:
+            report.error(f"{product.where}/product.toml", problem)
+    known = {**tools.every(), **products.every()}
+    if (ROOT / "tools").is_dir():
+        for folder in sorted(p for p in (ROOT / "tools").iterdir() if p.is_dir() and p.name not in KIT_TOOLS and p.name != "__pycache__"):
+            if all("__pycache__" in f.parts for f in folder.rglob("*") if f.is_file()):
+                continue  # what is left of a folder that has moved
+            report.error(f"tools/{folder.name}", "did not come with the kit. What a church makes for itself lives in custom/tools/, "
+                         f"and is called {CUSTOM_PREFIX}{folder.name}. Run `uv run kit migrate` to move it.")
     if CONFIG.is_dir():
         for path in sorted(CONFIG.glob("*.toml")):
-            tool = tools.every().get(path.stem)
+            tool = known.get(path.stem)
             if tool is None:
-                report.error(path, f"is named for a tool, {path.stem!r}, that does not exist. `uv run kit tools` lists them.")
+                hint = (f" A tool of the church's own is called {CUSTOM_PREFIX}{path.stem}, so its settings are in "
+                        f"config/{CUSTOM_PREFIX}{path.stem}.toml." if (CUSTOM_PREFIX + path.stem) in known else "")
+                report.error(path, f"is named for {path.stem!r}, which is not a tool or a product. `uv run kit tools` lists the tools.{hint}")
                 continue
             for problem in tools.settings_problems(tool, tools.config(tool.name), _name(path)):
                 report.errors.append(problem)
         for path in sorted(p for p in CONFIG.iterdir() if p.is_file() and p.suffix != ".toml" and p.name != "README.md"):
-            report.warn(path, "is not a tool's settings file (config/<tool>.toml), so nothing reads it.")
+            if path.name.endswith(".prompt.md"):
+                tool = tools.every().get(path.name[: -len(".prompt.md")])
+                if tool is None or tool.kind != "agent":
+                    report.error(path, "is a prompt for a tool that is not there, or that no agent does. A prompt of the "
+                                 "church's own is config/<tool>.prompt.md, for a tool an agent does.")
+                continue
+            report.warn(path, "is not a settings file (config/<tool>.toml) or a prompt (config/<tool>.prompt.md), so nothing reads it.")
     if RESOURCES.is_dir():
         for folder in sorted(p for p in RESOURCES.iterdir() if p.is_dir()):
-            if folder.name not in tools.every():
-                report.warn(folder, f"is named for a tool, {folder.name!r}, that does not exist.")
+            if folder.name not in known:
+                report.warn(folder, f"is named for {folder.name!r}, which is not a tool or a product.")
+
+
+def check_rules(found: dict[str, dict], report: Report) -> None:
+    """Hold every sermon to the church's own checks."""
+    for rule in rules.every().values():
+        for problem in rule.problems:
+            report.error(rule.where, problem)
+        say = report.error if rule.level == "error" else report.warn
+        for sermon_id, record in found.items():
+            for line in rules.run(rule, record):
+                say(SERMON_DIR / f"{sermon_id}.json", f"{line} ({rule.name}: {rule.title})")
 
 
 def check_flows(report: Report) -> dict:
@@ -315,6 +360,8 @@ def check(report: Report | None = None) -> Report:
             else:
                 seen[key] = sermon_id
 
+    check_rules(found, report)
+
     pointed = {(r.get("transcript") or {}).get("file") for r in found.values() if isinstance(r.get("transcript"), dict)}
     for path in sorted(TRANSCRIPT_DIR.glob("*.json")):
         if f"transcripts/{path.name}" not in pointed:
@@ -344,7 +391,8 @@ def main() -> int:
     shown = f" ({public} on the website)" if public is not None else ""
     print(
         f"checked {counted} sermons{shown}, {len(list(TRANSCRIPT_DIR.glob('*.json')))} transcripts, "
-        f"{len(flows.every())} flows, {len(tools.every())} tools: "
+        f"{len(flows.every())} flows, {len(tools.every())} tools"
+        + (f", {len(rules.every())} checks of its own" if rules.every() else "") + ": "
         f"{len(report.errors)} errors, {len(report.warnings)} warnings"
     )
     return 1 if report.errors else 0

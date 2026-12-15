@@ -39,7 +39,7 @@ theme = "classic"
 stylesheet = ""
 # A folder (relative to this file) of page templates of your own, such as
 # "branding/templates". A file there with the same name as one in
-# tools/sermon-index/templates/ replaces it. Leave empty for none. Templates you
+# products/sermon-index/templates/ replaces it. Leave empty for none. Templates you
 # replace no longer pick up changes when the tool is updated.
 templates = ""
 
@@ -57,7 +57,7 @@ sermon_list = "rows"
 
 [branding.colors]
 # Any colour variable from the first :root block of the built-in style.css (in
-# tools/sermon-index/static/), by name.
+# products/sermon-index/static/), by name.
 # The values below are the defaults.
 accent = "#1a7fc8"
 accent-soft = "#e4f1fb"

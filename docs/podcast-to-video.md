@@ -86,7 +86,8 @@ uv run kit use slide-plain latest
 ```
 
 **Choose what the website shows first,** in `config/sermon-index.toml`: `player = "audio"`
-or `"video"`, and `switch = true` to offer a button for the other.
+or `"video"`, and `switch = true` to offer a button for the other
+([Listening and watching](../products/sermon-index/docs/players.md)).
 
 ```sh
 uv run kit flows

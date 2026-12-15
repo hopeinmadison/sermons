@@ -189,9 +189,9 @@ def test_tool_settings_and_files_are_checked(church):
     report = church.check.check()
     errors, warnings = "\n".join(report.errors), "\n".join(report.warnings)
     assert "config/transcribe.toml: 'colour' is not a setting of transcribe" in errors
-    assert "config/no-such-tool.toml: is named for a tool, 'no-such-tool', that does not exist" in errors
-    assert "config/notes.txt: is not a tool's settings file" in warnings
-    assert "resources/no-such-tool: is named for a tool" in warnings
+    assert "config/no-such-tool.toml: is named for 'no-such-tool', which is not a tool or a product" in errors
+    assert "config/notes.txt: is not a settings file" in warnings
+    assert "resources/no-such-tool: is named for 'no-such-tool', which is not a tool or a product" in warnings
 
 
 def test_flows_are_checked(church, capsys):

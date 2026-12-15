@@ -6,7 +6,9 @@ A tool does one [task](tasks.md). Every tool has a name of its own, and a flow's
 
 A tool's settings have defaults. A church changes one by writing it in `config/<tool>.toml`, and a flow's step can change it again for that step alone with `with = { ... }`. Files a tool needs from the church (a logo, a font, a design) go in `resources/<tool>/`. [Settings](settings.md) explains all three.
 
-A church can add tools of its own in `tools/`, beside these: [your own tool](contributing.md).
+A tool changes a sermon's data. What is made from the data for people to use, such as the website, is a **product**: `uv run kit products` lists them, and [how it works](how-it-works.md#a-product-is-made-from-the-data) says more.
+
+A church can make tools of its own in `custom/tools/`, called with `custom-` in front of their names: [make your own](custom.md).
 
 | Tool | Does | Who does it |
 | --- | --- | --- |
@@ -26,7 +28,6 @@ A church can add tools of its own in `tools/`, beside these: [your own tool](con
 | [push-to-github](#push-to-github) | Push to GitHub | code |
 | [read-picture](#read-picture) | Read the sermon's details from its picture | the agent |
 | [read-transcript](#read-transcript) | Read the transcript | the agent |
-| [sermon-index](#sermon-index) | Sermon Indexer: the website | code |
 | [slide-designed](#slide-designed) | Make a designed slide | the agent |
 | [slide-plain](#slide-plain) | Make a plain slide | code |
 | [take-in](#take-in) | Take in a recording | a person |
@@ -217,6 +218,7 @@ Settings (the church's go in `config/make-video.toml`):
 | `width` | The video's width in pixels. | `1920` |
 | `height` | The video's height in pixels. | `1080` |
 | `rate` | Frames a second. The picture does not move, so this only matters to places that refuse unusual rates. | `30` |
+| `keyframe_seconds` | The longest the video goes between whole frames (keyframes), in seconds. Some places refuse a video whose keyframes are far apart. | `10` |
 
 Set-up:
 
@@ -241,31 +243,6 @@ Set-up:
 
 - git is installed. Install git from git-scm.com.
 - This machine can push to the church's repository. Run `git push` in the church's folder once. If it asks to sign in, follow docs/publishing.md.
-
-### <a id="sermon-index"></a>Sermon Indexer: the website
-
-`sermon-index`. Builds the church's sermon website from its sermon data: a page for every sermon with its player, summary, topics and full transcript, search across every word preached, a Scripture index of every passage preached from or mentioned, and pages by topic and speaker. Recordings are never stored; they play from where the church posted them.
-
-- **Task:** [Build the website](tasks.md#build-the-website).
-- **Works best for:** Every church. GitHub builds and serves it for free each time the sermon data changes.
-- **Cost:** Free on GitHub Pages.
-
-Given when the website is built (`uv run kit build`):
-
-- `--base`: The path the site is served from, such as /sermons/. Leave out for the top of a domain.
-
-Settings (the church's go in `config/sermon-index.toml`):
-
-| Setting | What it is | Default |
-| --- | --- | --- |
-| `title` | The website's name, shown in the browser tab and in link previews. | none: the church gives it |
-| `url` | The website's full address, such as https://sermons.example.org. | none: the church gives it |
-| `player` | For a sermon that can be both listened to and watched, which the page shows first: "audio" or "video". | `"audio"` |
-| `switch` | For a sermon that can be both listened to and watched, offer a button that changes to the other. | `true` |
-| `listen_label` | The name of where people follow the church's sermons, such as "Spotify" or "YouTube". Shown as "Listen on ..." in the footer and "Open on ..." beside a sermon's audio player. | `""` |
-| `listen_url` | The address that goes with listen_label. Leave empty to hide the footer link. | `""` |
-| `credit` | Show the line "Created with the Sermon Indexer tool from solafide.dev" in the footer. | `true` |
-| `bible` | The Bible shown on the site, and the ones used to spot Scripture read aloud. 'display' names a file in tools/sermon-index/bible/ and must be public domain or licensed for this use (never the ESV); 'display_name', 'display_abbreviation', 'display_url' and 'display_license' credit it; 'match' lists the translations compared with the transcript, which are never shown; 'link' is an optional link to read a passage elsewhere, with 'label', 'url' ({ref} becomes the reference, like "John+3:16") and 'note'. | see `uv run kit tool sermon-index` |
 
 ### <a id="slide-plain"></a>Make a plain slide
 
@@ -332,6 +309,7 @@ Settings (the church's go in `config/hide-stream.toml`):
 | `place` | The name the live stream has in a sermon's record. | `"stream"` |
 | `action` | What is done to the stream: "unlist" (still reachable by its link), "private" (only the church can see it) or "delete". | `"unlist"` |
 | `how` | How this church's agent changes a video on the stream's site, written out when it was set up: which connection or tool is used, and on which account. | none: the church gives it |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 Set-up:
 
@@ -351,6 +329,7 @@ Settings (the church's go in `config/post-facebook.toml`):
 | --- | --- | --- |
 | `place` | The name this place has in a sermon's record. | `"facebook"` |
 | `how` | How this church posts to Facebook, written out step by step when it was set up: which connection or tool is used, which account or page, and anything that must be chosen on the way. | none: the church gives it |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 Set-up:
 
@@ -358,7 +337,7 @@ Set-up:
 
 ### <a id="post-podcast"></a>Post to the podcast
 
-`post-podcast`. The agent puts the audio up on the podcast with the title and words written for it, in the way this church posts there, and brings back the link. The kit does not hold the account: the agent uses the connection or the tool the church gave it.
+`post-podcast`. The agent puts the sermon up on the podcast with the title and words written for it, in the way this church posts there, and brings back the link. The kit does not hold the account: the agent uses the connection or the tool the church gave it.
 
 - **Task:** [Post to a place](tasks.md#post-to-a-place).
 - **Works best for:** A church whose agent has been given a way to post to the podcast: a connector, or a small tool of the church's own in tools/.
@@ -369,7 +348,9 @@ Settings (the church's go in `config/post-podcast.toml`):
 | Setting | What it is | Default |
 | --- | --- | --- |
 | `place` | The name this place has in a sermon's record. | `"podcast"` |
+| `send` | What goes up as the episode: "audio" (the recording's sound), or "video" for a podcast host that takes video. | `"audio"` |
 | `how` | How this church posts to the podcast, written out step by step when it was set up: which connection or tool is used, which account or page, and anything that must be chosen on the way. | none: the church gives it |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 Set-up:
 
@@ -391,6 +372,7 @@ Settings (the church's go in `config/post-youtube.toml`):
 | `how` | How this church posts to YouTube, written out step by step when it was set up: which connection or tool is used, which account or page, and anything that must be chosen on the way. | none: the church gives it |
 | `visibility` | Who can see the video once it is up: "public", "unlisted" or "private". | `"public"` |
 | `playlist` | A playlist to add the video to, by its address. Leave empty for none. | `""` |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 Set-up:
 
@@ -410,6 +392,7 @@ Settings (the church's go in `config/read-picture.toml`):
 | --- | --- | --- |
 | `answered_by` | Who answers: "agent" (the agent running the kit, which is also the language model) or a language-model service the kit calls itself ("gemini"). | `"agent"` |
 | `model` | With a service, the model to ask. With an agent, a label saved with the answer. | `""` |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 ### <a id="read-transcript"></a>Read the transcript
 
@@ -430,6 +413,7 @@ Settings (the church's go in `config/read-transcript.toml`):
 | `title_when_missing` | What to do when a sermon arrives with no title: "leave" gives none, and the sermon waits for a person to give one. "write" has the reader write one from the sermon (the preacher's own name for it when they say one). Use "write" only in a flow where someone from the church sees the title before it goes out. | `"leave"` |
 | `whole_service` | The recording is a whole service, so find where the sermon itself starts and stops. | `false` |
 | `new_topics` | When no topic on the church's list fits, a new one may be added to data/topics.json. | `true` |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 ### <a id="slide-designed"></a>Make a designed slide
 
@@ -446,6 +430,7 @@ Settings (the church's go in `config/slide-designed.toml`):
 | `design` | The church's design language for slides, written out in full with the church: style, colours, fonts, where the title, passage, speaker and date go, what artwork is wanted and what is never wanted. | none: the church gives it |
 | `width` | The slide's width in pixels. | `1920` |
 | `height` | The slide's height in pixels. | `1080` |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 Set-up:
 
@@ -469,7 +454,9 @@ Settings (the church's go in `config/write-posts.toml`):
 | `places` | The places to write for, by the names they have in a sermon's record, such as ["youtube", "facebook"]. | none: the church gives it |
 | `voice` | How the church's posts should sound, in a sentence or two. Written with the church. | see `uv run kit tool write-posts` |
 | `title` | How a post's title is made up, using {title}, {speaker}, {passage} and {date}. | `"{title} \| {passage}"` |
+| `per_place` | For a place whose posts differ from the rest: a table for that place with its own 'voice', its own 'title' pattern, or both. They stand in for the ones above for that place only. For example: per_place = { facebook = { voice = "Two short lines. No speaker, no link.", title = "{title}" } }. | `{}` |
 | `from_transcript` | Give the writer the whole transcript as well as the summary. Better words, for about fifty times the reading. | `false` |
+| `instructions` | More for the agent to follow, in the church's own words, given after the tool's own prompt. For what the tool's other settings cannot say. | `""` |
 
 ## Tools a person does
 

@@ -1,18 +1,21 @@
-"""Write the two reference guides that are read straight off the kit: `docs/tasks.md` (the
-pieces of sermon data and the task contracts) and `docs/tools.md` (every tool).
+"""Write the reference guides that are read straight off the kit: `docs/tasks.md` (the
+pieces of sermon data and the task contracts), `docs/tools.md` (every tool), and each
+product's `docs/settings.md` (every setting it takes).
 
-    uv run kit reference            write both pages
+    uv run kit reference            write the pages
     uv run kit reference --check    say whether they are up to date, and change nothing
 
-They are written from `contracts/` and from each tool's `tool.toml`, so they cannot drift
-from what the kit does. A test fails when they are stale.
+They are written from `contracts/`, each tool's `tool.toml` and each product's
+`product.toml`, so they cannot drift from what the kit does. A test fails when they are
+stale. Only what came with the kit is written up: what a church made for itself in
+`custom/` is shown by `uv run kit tools`, `uv run kit tasks` and `uv run kit pieces`.
 """
 
 from __future__ import annotations
 
 import json
 
-from . import ROOT, contracts, tools
+from . import KIT, contracts, products, tools
 
 KEPT = {
     "record": "In the sermon's record.",
@@ -43,7 +46,8 @@ def _cell(text) -> str:
 
 
 def tasks_page() -> str:
-    pieces, tasks = contracts.pieces(), contracts.tasks()
+    pieces = {n: p for n, p in contracts.pieces().items() if not contracts.is_custom(n)}
+    tasks = {n: t for n, t in contracts.tasks().items() if not contracts.is_custom(n)}
     out = [
         "<!-- Written by `uv run kit reference` from contracts/. Do not edit this page: change the contracts and run that again. -->",
         "",
@@ -60,7 +64,8 @@ def tasks_page() -> str:
         "- **What it hands back is checked** against the piece's shape before it is saved. An answer that does not fit is refused, with the reason.",
         "- **A person's word stands.** A piece a person gave is not replaced by a tool's, unless changing that piece is the task's whole purpose (a levelled recording).",
         "",
-        "This page is written from the files in `contracts/`. `uv run kit pieces` and `uv run kit tasks` print the same lists.",
+        "This page is written from the files in `contracts/`. `uv run kit pieces` and `uv run kit tasks` print the same lists, "
+        "with any pieces and tasks the church has made for itself: [make your own](custom.md).",
         "",
         "## The pieces of sermon data",
         "",
@@ -102,7 +107,6 @@ def _tool_section(tool: tools.Tool) -> list[str]:
     if tool.takes:
         begins = tool.contract is not None and tool.contract.scope == "start"
         how = ("Given when a sermon is begun (`uv run kit start FLOW --name value`):" if begins
-               else "Given when the website is built (`uv run kit build`):" if tool.name == "sermon-index"
                else "Given when it is run:")
         out += ["", how, ""]
         for key, spec in tool.takes.items():
@@ -123,7 +127,7 @@ def _tool_section(tool: tools.Tool) -> list[str]:
 
 
 def tools_page() -> str:
-    every = [t for t in tools.every().values() if not t.problems]
+    every = [t for t in tools.every().values() if not t.problems and not t.custom]
     out = [
         "<!-- Written by `uv run kit reference` from each tool's tool.toml. Do not edit this page: change the tool and run that again. -->",
         "",
@@ -138,7 +142,11 @@ def tools_page() -> str:
         "it again for that step alone with `with = { ... }`. Files a tool needs from the church (a logo, a font, a design) go in "
         "`resources/<tool>/`. [Settings](settings.md) explains all three.",
         "",
-        "A church can add tools of its own in `tools/`, beside these: [your own tool](contributing.md).",
+        "A tool changes a sermon's data. What is made from the data for people to use, such as the website, is a "
+        "**product**: `uv run kit products` lists them, and [how it works](how-it-works.md#a-product-is-made-from-the-data) says more.",
+        "",
+        "A church can make tools of its own in `custom/tools/`, called with `custom-` in front of their names: "
+        "[make your own](custom.md).",
         "",
         "| Tool | Does | Who does it |",
         "| --- | --- | --- |",
@@ -158,8 +166,54 @@ def tools_page() -> str:
     return "\n".join(out) + "\n"
 
 
+def _default(spec: dict, name: str) -> str:
+    default = spec.get("default")
+    if spec.get("required") and default in (None, "", [], {}):
+        return "none: the church gives it"
+    shown = f"`{json.dumps(default, ensure_ascii=False)}`"
+    return shown if len(shown) <= 80 else f"see `uv run kit tool {name}`"
+
+
+def product_page(product: products.Product) -> str:
+    pieces = contracts.pieces()
+    out = [
+        "<!-- Written by `uv run kit reference` from this product's product.toml. Do not edit this page: change product.toml and run that again. -->",
+        "",
+        "# Every setting",
+        "",
+        f"The settings of `{product.name}`. Each has a default. A church changes one by writing it in "
+        f"`config/{product.name}.toml` at the top of its copy of Sermon Kit. `uv run kit tool {product.name}` shows the settings "
+        "in force, and `uv run kit check` refuses a setting that is misspelt or has the wrong kind of value.",
+        "",
+        "| Setting | What it is | Default |",
+        "| --- | --- | --- |",
+    ]
+    for key, spec in product.settings.items():
+        out.append(f"| `{key}` | {_cell(spec['about'])} | {_cell(_default(spec, product.name))} |")
+    if product.setup:
+        out += ["", "## Set-up", ""]
+        for item in product.setup:
+            out.append(f"- {item['what']}. {item.get('how', '')}".rstrip())
+    out += [
+        "",
+        "## The sermon data it reads",
+        "",
+        "It reads these pieces of each sermon's data, and changes none of them.",
+        "",
+        "| Piece | Its name | What it is |",
+        "| --- | --- | --- |",
+    ]
+    for name in product.reads:
+        out.append(f"| {_cell(pieces[name].title)} | `{name}` | {_cell(pieces[name].about)} |")
+    return "\n".join(out) + "\n"
+
+
 def pages() -> dict:
-    return {ROOT / "docs" / "tasks.md": tasks_page(), ROOT / "docs" / "tools.md": tools_page()}
+    found = {KIT / "docs" / "tasks.md": tasks_page(), KIT / "docs" / "tools.md": tools_page()}
+    for product in products.every().values():
+        if not product.custom and not product.problems:
+            found[product.folder / "docs" / "settings.md"] = product_page(product)
+    return found
 
 
 def stale() -> list:
@@ -171,12 +225,12 @@ def main(check: bool = False) -> int:
     old = stale()
     if check:
         for path in old:
-            print(f"docs/{path.name} is out of date. Run `uv run kit reference`.")
+            print(f"{path.relative_to(KIT).as_posix()} is out of date. Run `uv run kit reference`.")
         return 1 if old else 0
     for path in old:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(pages()[path], encoding="utf-8", newline="\n")
-        print(f"wrote docs/{path.name}")
+        print(f"wrote {path.relative_to(KIT).as_posix()}")
     if not old:
-        print("docs/tasks.md and docs/tools.md already match the kit.")
+        print("The reference pages already match the kit.")
     return 0

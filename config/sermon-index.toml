@@ -1,5 +1,5 @@
-# This church's settings for the website (the tool `sermon-index`). Anything left out
-# takes the tool's default. `uv run kit tool sermon-index` shows every setting, what it
+# This church's settings for the website (the product `sermon-index`, the Sermon Indexer). Anything left out
+# takes its default. `uv run kit tool sermon-index` shows every setting, what it
 # means and what is in force.
 
 # Required. The website's name, used in page titles and link previews.
@@ -22,7 +22,7 @@ listen_url = "https://open.spotify.com/show/your-show-id"
 credit = true
 
 [bible]
-# Translation shown on the site: tools/sermon-index/bible/<display>.json. It must be
+# Translation shown on the site: products/sermon-index/bible/<display>.json. It must be
 # public domain or licensed for this use. Never the ESV.
 display = "bsb"
 # How the displayed translation is credited.

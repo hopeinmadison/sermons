@@ -4,9 +4,16 @@ A tool is a folder in tools/ with a tool.toml that says which task it fulfils, w
 of thing does the work (a program, an agent following a description, or a person
 handing something over), where it works best, what it costs, the settings it takes and
 the set-up it requires. The folder's name is the tool's name, so no two tools share one.
+A tool the church made for itself is a folder in custom/tools/, and is called by its
+folder's name with "custom-" in front.
 
 A tool's settings come from three places, the last one winning: the defaults in its
 tool.toml, the church's config/<tool>.toml, and what one step of a flow gives it.
+
+What an agent's tool asks of the agent can be shaped three ways, which add up: a setting
+that fills a blank in the tool's prompt; the setting `instructions`, which every agent's
+tool has, given to the agent after the prompt; and config/<tool>.prompt.md, a whole
+prompt of the church's own that stands in for the tool's.
 """
 
 from __future__ import annotations
@@ -21,7 +28,7 @@ from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
-from . import CONFIG, RESOURCES, tool_folders
+from . import CONFIG, CUSTOM_PREFIX, RESOURCES, tool_folders
 from . import contracts
 from .settings import ConfigError, merge, secret
 
@@ -39,6 +46,15 @@ _SERVICE_SETTINGS = {
     },
     "model": {
         "about": "With a service, the model to ask. With an agent, a label saved with the answer.",
+        "default": "",
+    },
+}
+
+# A setting every agent's tool has: what this church adds to what the tool asks.
+_AGENT_SETTINGS = {
+    "instructions": {
+        "about": "More for the agent to follow, in the church's own words, given after the tool's own prompt. "
+        "For what the tool's other settings cannot say.",
         "default": "",
     },
 }
@@ -66,16 +82,27 @@ class Tool:
     def contract(self) -> contracts.Task | None:
         return contracts.tasks().get(self.task)
 
+    @property
+    def custom(self) -> bool:
+        return self.name.startswith(CUSTOM_PREFIX)
 
-def _read(folder: Path) -> Tool:
+    @property
+    def where(self) -> str:
+        """The tool's folder, as a guide or a message names it."""
+        return f"custom/tools/{self.folder.name}" if self.custom else f"tools/{self.folder.name}"
+
+
+def _read(folder: Path, prefix: str = "") -> Tool:
     path = folder / "tool.toml"
     problems: list[str] = []
+    called = prefix + folder.name
     try:
         raw = tomllib.loads(path.read_text(encoding="utf-8"))
     except (OSError, tomllib.TOMLDecodeError) as err:
-        return Tool(folder.name, folder, "", "", folder.name, "", problems=[f"tool.toml cannot be read ({err})."])
+        return Tool(called, folder, "", "", folder.name, "", problems=[f"tool.toml cannot be read ({err})."])
     if raw.get("name", folder.name) != folder.name:
-        problems.append(f"'name' is {raw['name']!r} but its folder is {folder.name!r}. A tool's name is its folder's name.")
+        problems.append(f"'name' is {raw['name']!r} but its folder is {folder.name!r}. A tool's name is its folder's name"
+                        + (f"; the kit puts {prefix!r} in front itself." if prefix else "."))
     for key in ("task", "kind", "title", "about"):
         if not raw.get(key):
             problems.append(f"missing '{key}'.")
@@ -83,12 +110,16 @@ def _read(folder: Path) -> Tool:
     if kind and kind not in KINDS:
         problems.append(f"'kind' is {kind!r}. Known: {', '.join(KINDS)}.")
     if raw.get("task") and raw["task"] not in contracts.tasks():
-        problems.append(f"fulfils a task {raw['task']!r} that is not in contracts/tasks/.")
+        hint = (f" A task of the church's own is named with {CUSTOM_PREFIX!r} in front: {CUSTOM_PREFIX + raw['task']!r}."
+                if (CUSTOM_PREFIX + raw["task"]) in contracts.tasks() else " `uv run kit tasks` lists them.")
+        problems.append(f"fulfils a task {raw['task']!r} that does not exist.{hint}")
     if raw.get("answer", "json") not in ("json", "text"):
         problems.append("'answer' should be \"json\" or \"text\".")
     settings = dict(raw.get("settings", {}))
     if kind == "agent" and raw.get("service"):
         settings = {**_SERVICE_SETTINGS, **settings}
+    if kind == "agent":
+        settings = {**settings, **{k: v for k, v in _AGENT_SETTINGS.items() if k not in settings}}
     for key, spec in settings.items():
         if not isinstance(spec, dict) or not spec.get("about"):
             problems.append(f"setting '{key}' needs an 'about' that says what it is.")
@@ -105,7 +136,7 @@ def _read(folder: Path) -> Tool:
     if kind == "agent" and not (folder / "prompt.md").exists():
         problems.append("an agent tool needs a prompt.md beside its tool.toml: the description the agent follows.")
     return Tool(
-        name=folder.name, folder=folder, task=raw.get("task", ""), kind=kind,
+        name=called, folder=folder, task=raw.get("task", ""), kind=kind,
         title=raw.get("title", folder.name), about=raw.get("about", ""), best=raw.get("best", ""),
         cost=raw.get("cost", ""), answer=raw.get("answer", "json"),
         service=bool(raw.get("service")), place=raw.get("place", ""), settings=settings,
@@ -115,14 +146,13 @@ def _read(folder: Path) -> Tool:
 
 @lru_cache(maxsize=1)
 def every() -> dict[str, Tool]:
-    """Every tool, by name. The kit's own come first; a church's folder cannot take a name
-    the kit already uses."""
+    """Every tool, by name: the kit's own, then the church's, whose names begin "custom-"."""
     found: dict[str, Tool] = {}
-    for base in tool_folders():
+    for base, prefix in tool_folders():
         if not base.is_dir():
             continue
         for folder in sorted(p for p in base.iterdir() if p.is_dir() and (p / "tool.toml").exists()):
-            found.setdefault(folder.name, _read(folder))
+            found.setdefault(prefix + folder.name, _read(folder, prefix))
     return found
 
 
@@ -278,5 +308,24 @@ def module(tool: Tool):
     return loaded
 
 
+def prompt_path(tool: Tool) -> Path:
+    """Where the prompt in force is: the church's own, config/<tool>.prompt.md, when it
+    has written one, and the tool's otherwise."""
+    own = CONFIG / f"{tool.name}.prompt.md"
+    return own if own.exists() else tool.folder / "prompt.md"
+
+
 def prompt(tool: Tool) -> str:
-    return (tool.folder / "prompt.md").read_text(encoding="utf-8")
+    return prompt_path(tool).read_text(encoding="utf-8")
+
+
+def blanks(tool: Tool) -> list[str]:
+    """The settings whose values are written into the tool's prompt (`$name` in it)."""
+    import re
+
+    try:
+        text = (tool.folder / "prompt.md").read_text(encoding="utf-8")
+    except OSError:
+        return []
+    named = set(re.findall(r"\$\{?([a-z_][a-z0-9_]*)", text))
+    return [key for key in tool.settings if key in named]

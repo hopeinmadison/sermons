@@ -155,7 +155,17 @@ What to expect at each place is in [Posting to places](publishing.md).
   `config/read-transcript.toml` and `config/write-posts.toml`, and `go` does them too
   ([Settings](settings.md)).
 - **The recording is the whole service:** add the steps that find and cut out the
-  sermon, from [A sermon video out of the live stream](from-a-live-stream.md).
+  sermon. Set `whole_service = true` on the `read` step, so that it finds where the
+  sermon begins and ends, and add a step with the tool `cut-recording` after it and
+  before levelling. [A sermon video out of the live stream](from-a-live-stream.md) shows
+  both steps; they work the same on a recording that was handed over.
+- **A podcast host that takes video,** as Spotify does: `send = "video"` in
+  `config/post-podcast.toml`. Spotify refuses a video whose key frames are 15 seconds or
+  more apart; `make-video` puts one every 10 seconds (its setting `keyframe_seconds`).
+- **Places whose posts should differ:** `per_place` in `config/write-posts.toml` gives
+  one place its own voice, its own title pattern, or both.
+- **Something the kit has no tool for,** such as filing the recording in the church's
+  archive afterwards: [Make your own](custom.md).
 - **No pause,** once the church trusts the result: delete the `approve` step and take it
   out of each `after`. Or move it, so that only the posts wait for a yes.
 - **Anything else:** [Your own flow](your-own-flow.md).
