@@ -45,7 +45,7 @@ SEGMENTS = [
 
 
 def _forget_the_kit() -> None:
-    for name in [n for n in sys.modules if n == "kit" or n.startswith(("kit.", "kit_tool_"))]:
+    for name in [n for n in sys.modules if n == "kit" or n.startswith(("kit.", "kit_tool_", "kit_product_", "kit_check_"))]:
         del sys.modules[name]
 
 
@@ -57,8 +57,14 @@ def tool(name: str):
 
 
 def tool_file(name: str, file: str):
-    """Another code file of a tool, beside its tool.py: tool_file("sermon-index", "build")."""
-    package = tool(name).__name__
+    """Another code file of a tool or a product, beside its tool.py or product.py:
+    tool_file("sermon-index", "build")."""
+    from kit import products
+
+    if name in products.every():
+        package = products.module(products.get(name)).__name__
+    else:
+        package = tool(name).__name__
     return importlib.import_module(f"{package}.{file}")
 
 
@@ -86,12 +92,12 @@ class Church:
         return self.flows.get(name)
 
     def own_tool(self, name: str, toml: str, code: str = "", prompt: str = "") -> None:
-        """A tool of the church's own, in its tools/ folder."""
-        self.write(f"tools/{name}/tool.toml", f'name = "{name}"\n' + toml)
+        """A tool of the church's own, in custom/tools/. It is called custom-<name>."""
+        self.write(f"custom/tools/{name}/tool.toml", f'name = "{name}"\n' + toml)
         if code:
-            self.write(f"tools/{name}/tool.py", code)
+            self.write(f"custom/tools/{name}/tool.py", code)
         if prompt:
-            self.write(f"tools/{name}/prompt.md", prompt)
+            self.write(f"custom/tools/{name}/prompt.md", prompt)
         self.tools.every.cache_clear()
 
     def sermon(self, sermon_id: str = "2026-03-08-the-good-shepherd", flow: str = "", transcript: bool = False, **pieces) -> dict:

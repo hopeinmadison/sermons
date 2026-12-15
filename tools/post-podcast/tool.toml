@@ -3,13 +3,18 @@ task = "post-to-a-place"
 kind = "agent"
 place = "podcast"
 title = "Post to the podcast"
-about = "The agent puts the audio up on the podcast with the title and words written for it, in the way this church posts there, and brings back the link. The kit does not hold the account: the agent uses the connection or the tool the church gave it."
+about = "The agent puts the sermon up on the podcast with the title and words written for it, in the way this church posts there, and brings back the link. The kit does not hold the account: the agent uses the connection or the tool the church gave it."
 best = "A church whose agent has been given a way to post to the podcast: a connector, or a small tool of the church's own in tools/."
 cost = "The agent's own effort. Whatever the church already pays its podcast host."
 
 [settings.place]
 about = "The name this place has in a sermon's record."
 default = "podcast"
+
+[settings.send]
+about = "What goes up as the episode: \"audio\" (the recording's sound), or \"video\" for a podcast host that takes video."
+default = "audio"
+choices = ["audio", "video"]
 
 [settings.how]
 about = "How this church posts to the podcast, written out step by step when it was set up: which connection or tool is used, which account or page, and anything that must be chosen on the way."

@@ -21,7 +21,7 @@ There is one task, `post-to-a-place`, and a tool for each place that comes with 
 | Tool | Posts | Hands back |
 | --- | --- | --- |
 | `post-youtube` | The sermon's video, with its title, description, thumbnail and subtitles. | The video's `id`, its `url`, and when it went up. |
-| `post-podcast` | The sermon's audio, as an episode. | The episode's `id`, its page's `url`, the `audio` file's address, and when. |
+| `post-podcast` | The sermon as an episode: its audio, or its video for a host that takes video (the setting `send`). | The episode's `id`, its page's `url`, the `audio` file's address, and when. |
 | `post-facebook` | The sermon's video, to the church's Page. | The post's `id`, its `url`, and when. |
 
 Each is a step in a flow. When it is the step's turn:
@@ -184,8 +184,8 @@ From the one run described at the top. These are what happened, not steps.
 - It must finish processing an episode before it will publish it. With one browser, do
   the next place after it, not at the same time.
 - It rejected a video whose key frames were 15 seconds or more apart, and warned about a
-  low frame rate. A video from `make-video` at its default 30 frames a second has a key
-  frame about every 8 seconds.
+  low frame rate. `make-video` puts a key frame every 10 seconds (its setting
+  `keyframe_seconds`), at 30 frames a second.
 - A new episode appeared in the show's feed a few minutes after it was published.
 
 **Facebook**
@@ -221,8 +221,8 @@ the church's own yes at a pause.
 - **Replace the step with a tool that needs no card.** Write a tool of the church's own
   for the same task: a program that does that one upload through the site's own
   programming interface, with a key that can do that one job and nothing else. It goes
-  in `tools/`, under a name of its own, and the flow names it in place of the kit's
-  ([Your own tool](contributing.md)). The key stays out of the repository, the steps
+  in `custom/tools/`, and the flow names it in place of the kit's
+  ([Make your own](custom.md#a-program-that-posts-or-sends-the-data)). The key stays out of the repository, the steps
   that made the key go in `agent/setup.md`, and the reason goes in
   `agent/decisions.md`.
 - **Keep the card only if someone wants it.** A person who runs this alone, or one who
@@ -238,10 +238,11 @@ the church's own yes at a pause.
 ## Another place
 
 A place can have any name. To post somewhere the kit has no tool for, copy one of the
-posting tools' folders in `tools/` under a new name (`post-vimeo`), change its `place`,
-its words and its `prompt.md`, name the place in the `write-posts` step
-(`with = { places = ["youtube", "vimeo"] }`), and add the step to the flow.
-[Your own tool](contributing.md) has the details.
+posting tools' folders from `tools/` into `custom/tools/` under a new name
+(`post-vimeo`), change its `place`, its words and its `prompt.md`, name the place in the
+`write-posts` step (`with = { places = ["youtube", "vimeo"] }`), and add the step to the
+flow as `tool = "custom-post-vimeo"`.
+[Make your own](custom.md#another-place-to-post) has the details.
 
 The website can play from any place that has an `audio` address or is a YouTube video.
 A link to any other place is kept in the record but is not played.

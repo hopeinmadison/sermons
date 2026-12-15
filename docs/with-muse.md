@@ -40,11 +40,14 @@ has not worked from Muse. What we found:
   `git push`. Write a tool of the church's own for the task `publish-the-data` that
   sends the changed files through GitHub's programming interface with that token, and
   name it in the flow's last step in place of `push-to-github`
-  ([Your own tool](contributing.md)). Treat this as a required part of setting up.
+  ([Make your own](custom.md#a-program-that-posts-or-sends-the-data)). Treat this as a
+  required part of setting up.
 - Make sure your way of saving can also delete and rename a file, not only add one, and
   that it sends pictures (`data/pictures/`), which are not text.
-- Try `git push` over HTTPS with the token first, all the same. If it works for you,
-  use the kit's tool and write that in `agent/hurdles.md`.
+- `git push` cannot be given a token that is kept in your secure store: the store hands
+  a script a stand-in, and git needs the real value. So `git push` works only where the
+  token is somewhere git itself can read it. If it does work for you, use the kit's
+  tool and write that in `agent/hurdles.md`.
 
 ## Keys and codes
 

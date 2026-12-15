@@ -20,6 +20,10 @@ default = "Plain and warm. Say what the sermon is about and invite people to lis
 about = "How a post's title is made up, using {title}, {speaker}, {passage} and {date}."
 default = "{title} | {passage}"
 
+[settings.per_place]
+about = "For a place whose posts differ from the rest: a table for that place with its own 'voice', its own 'title' pattern, or both. They stand in for the ones above for that place only. For example: per_place = { facebook = { voice = \"Two short lines. No speaker, no link.\", title = \"{title}\" } }."
+default = {}
+
 [settings.from_transcript]
 about = "Give the writer the whole transcript as well as the summary. Better words, for about fifty times the reading."
 default = false

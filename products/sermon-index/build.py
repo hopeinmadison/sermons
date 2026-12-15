@@ -15,7 +15,7 @@ from jinja2 import ChoiceLoader, Environment, FileSystemLoader, select_autoescap
 from markupsafe import Markup, escape
 
 from kit import DATA, DIST, ROOT
-from kit import records, tools, topics
+from kit import contracts, products, records, topics
 from kit.bible import BOOK_NAMES, CHAPTERS, TESTAMENT, Ref, book_aliases, find_refs, slug
 from kit.settings import ConfigError, settings
 from kit.text import clock, paragraphs
@@ -27,14 +27,59 @@ HERE = Path(__file__).parent
 
 
 def site() -> dict:
-    """This tool's settings in force: its defaults, then config/sermon-index.toml."""
-    found = tools.settings_for(tools.get("sermon-index"))
+    """The website's settings in force: its defaults, then config/sermon-index.toml."""
+    found = products.settings_for("sermon-index")
     for key in ("title", "url"):
         if not found.get(key):
             raise ConfigError(f"missing '{key}'. The website needs its title and its address.", "config/sermon-index.toml")
     if not found["bible"].get("match"):
         raise ConfigError("[bible] match needs at least one translation.", "config/sermon-index.toml")
+    for n, block in enumerate(found.get("blocks") or [], 1):
+        if not isinstance(block, dict) or not block.get("title") or not block.get("piece"):
+            raise ConfigError(f"block {n} needs a 'title' and the 'piece' it shows.", "config/sermon-index.toml")
+        if block["piece"] not in contracts.pieces():
+            raise ConfigError(f"block {n} shows {block['piece']!r}, which is not a piece of sermon data. "
+                              "`uv run kit pieces` lists them.", "config/sermon-index.toml")
+        if block.get("after", "summary") not in BLOCK_PLACES:
+            raise ConfigError(f"block {n}: 'after' is {block['after']!r}. It is one of: {', '.join(BLOCK_PLACES)}.",
+                              "config/sermon-index.toml")
     return found
+
+
+# Where on a sermon's page a block of the church's own can go: after this part of it.
+BLOCK_PLACES = ("player", "scripture", "summary", "transcript")
+
+
+def _link(value) -> dict | None:
+    if isinstance(value, dict) and isinstance(value.get("url"), str) and value["url"].startswith("https://"):
+        return {"url": value["url"], "label": str(value.get("label") or value.get("title") or value["url"])}
+    return None
+
+
+def blocks_for(record: dict, chosen: dict) -> dict[str, list[dict]]:
+    """The church's own sections for one sermon's page, by the part each comes after. A
+    block shows one piece of the sermon's data: text, a list, a link or a list of links.
+    A sermon without the piece does not get the block."""
+    out: dict[str, list[dict]] = {place: [] for place in BLOCK_PLACES}
+    for block in chosen.get("blocks") or []:
+        value = record.get(block["piece"])
+        if value in (None, "", [], {}):
+            continue
+        shown: dict = {"title": block["title"]}
+        if isinstance(value, bool):
+            shown.update(kind="text", paragraphs=["Yes" if value else "No"])
+        elif isinstance(value, (str, int, float)):
+            shown.update(kind="text", paragraphs=[p.strip() for p in str(value).split("\n\n") if p.strip()])
+        elif _link(value):
+            shown.update(kind="links", links=[_link(value)])
+        elif isinstance(value, list) and all(_link(v) for v in value):
+            shown.update(kind="links", links=[_link(v) for v in value])
+        elif isinstance(value, list) and all(isinstance(v, (str, int, float)) for v in value):
+            shown.update(kind="list", items=[str(v) for v in value])
+        else:
+            continue  # a shape a block cannot show; a page template of the church's own can
+        out[block.get("after", "summary")].append(shown)
+    return out
 
 
 def long_date(iso: str) -> str:
@@ -237,6 +282,7 @@ def load() -> list[dict]:
         d = date.fromisoformat(s["date"])
         s["date_short"] = f"{d:%b} {d.day}"
         s["players"] = players(s, chosen)
+        s["blocks"] = blocks_for(s, chosen)
         # The names the page templates have always used, kept for a church's own templates.
         main = s["players"][0]
         s["youtube_id"] = main["id"] if main["kind"] == "youtube" else ""

@@ -15,7 +15,7 @@ from functools import lru_cache
 
 from jsonschema import Draft202012Validator, FormatChecker
 
-from . import CONTRACTS
+from . import CONTRACTS, CUSTOM, CUSTOM_PREFIX
 from .bible import find_refs
 
 
@@ -76,43 +76,99 @@ def _is_scripture(value) -> bool:
     return not isinstance(value, str) or bool(find_refs(value, strict=True))
 
 
-def _read(folder: str) -> list[dict]:
-    return [json.loads(p.read_text(encoding="utf-8")) for p in sorted((CONTRACTS / folder).glob("*.json"))]
+_PIECE_KEYS = ("name", "title", "about", "kept", "on_record", "schema")
+_TASK_KEYS = ("name", "title", "about", "scope", "needs", "uses", "gives", "may_give", "changes")
+_broken: list[str] = []  # custom contract files that could not be used, for problems()
+
+
+def where(name: str, folder: str) -> str:
+    """The file a piece or task is written in, for a message: contracts/pieces/title.json,
+    or custom/pieces/questions.json for one the church made."""
+    if name.startswith(CUSTOM_PREFIX):
+        return f"custom/{folder}/{name[len(CUSTOM_PREFIX):]}.json"
+    return f"contracts/{folder}/{name}.json"
+
+
+def _read(folder: str, keys: tuple[str, ...]) -> list[dict]:
+    """The kit's contracts of one kind, then the church's own. A church's file is named
+    for the piece or task without the prefix; the kit puts the prefix on."""
+    found = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((CONTRACTS / folder).glob("*.json"))]
+    for path in sorted((CUSTOM / folder).glob("*.json")) if (CUSTOM / folder).is_dir() else []:
+        spot = f"custom/{folder}/{path.name}"
+        try:
+            raw = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as err:
+            _broken.append(f"{spot}: cannot be read as JSON ({err}).")
+            continue
+        if not isinstance(raw, dict) or raw.get("name", path.stem) != path.stem:
+            _broken.append(f"{spot}: 'name' should be {path.stem!r}, the file's name. The kit puts {CUSTOM_PREFIX!r} in front itself.")
+            continue
+        missing = [k for k in ("title", "about") if not raw.get(k)]
+        extra = [k for k in raw if k not in keys]
+        if missing or extra:
+            _broken.append(f"{spot}: " + "; ".join(filter(None, [
+                missing and "is missing " + ", ".join(f"'{k}'" for k in missing),
+                extra and "has what the kit does not know: " + ", ".join(f"'{k}'" for k in extra)])) + ".")
+            continue
+        raw["name"] = CUSTOM_PREFIX + path.stem
+        found.append(raw)
+    return found
 
 
 @lru_cache(maxsize=1)
 def pieces() -> dict[str, Piece]:
-    return {p["name"]: Piece(**p) for p in _read("pieces")}
+    out = {}
+    for p in _read("pieces", _PIECE_KEYS):
+        if p["name"].startswith(CUSTOM_PREFIX):
+            # A church's piece is kept on the record, under its own name.
+            p.setdefault("kept", "record")
+            p.setdefault("on_record", f"Under `{p['name']}`.")
+            p.setdefault("schema", {})
+        out[p["name"]] = Piece(**p)
+    return out
 
 
 @lru_cache(maxsize=1)
 def tasks() -> dict[str, Task]:
     out = {}
-    for t in _read("tasks"):
+    for t in _read("tasks", _TASK_KEYS):
+        t.setdefault("scope", "sermon")
         for key in ("needs", "uses", "gives", "may_give", "changes"):
             t[key] = tuple(t.get(key, ()))
         out[t["name"]] = Task(**t)
     return out
 
 
+def is_custom(name: str) -> bool:
+    return name.startswith(CUSTOM_PREFIX)
+
+
 def problems() -> list[str]:
     """Anything wrong with the contract files themselves."""
-    found = []
-    known = pieces()
+    known, jobs = pieces(), tasks()
+    found = list(dict.fromkeys(_broken))
     for piece in known.values():
+        spot = where(piece.name, "pieces")
         try:
             Draft202012Validator.check_schema(piece.schema)
         except Exception as err:  # jsonschema.SchemaError
-            found.append(f"contracts/pieces/{piece.name}.json: its schema is not valid ({err}).")
+            found.append(f"{spot}: its schema is not valid ({err}).")
         if piece.kept not in ("record", "file", "work", "derived"):
-            found.append(f"contracts/pieces/{piece.name}.json: 'kept' is {piece.kept!r}.")
-    for task in tasks().values():
+            found.append(f"{spot}: 'kept' is {piece.kept!r}.")
+        if is_custom(piece.name) and piece.kept != "record":
+            found.append(f"{spot}: 'kept' should be \"record\". A church's own piece is kept on the sermon's record.")
+        if is_custom(piece.name) and not piece.schema:
+            found.append(f"{spot}: needs a 'schema' that says what shape the piece has, such as {{\"type\": \"string\"}}.")
+    for task in jobs.values():
+        spot = where(task.name, "tasks")
         for group in (task.needs, task.uses, task.can_give, task.changes):
             for name in group:
                 if name not in known:
-                    found.append(f"contracts/tasks/{task.name}.json: names a piece {name!r} that is not in contracts/pieces/.")
+                    hint = (f" A piece of the church's own is named with {CUSTOM_PREFIX!r} in front."
+                            if (CUSTOM_PREFIX + name) in known else "")
+                    found.append(f"{spot}: names a piece {name!r} that is not a piece of sermon data.{hint}")
         if task.scope not in ("sermon", "start", "collection"):
-            found.append(f"contracts/tasks/{task.name}.json: 'scope' is {task.scope!r}.")
+            found.append(f"{spot}: 'scope' is {task.scope!r}. It should be \"sermon\", \"start\" or \"collection\".")
     return found
 
 

@@ -6,16 +6,20 @@ import re
 import tomllib
 from pathlib import Path
 
-from kit import KIT, contracts, tools
+from kit import KIT, contracts, products, tools
 from kit.cli import commands
 
+# Each set of guides: a README with tables that list the guides in the docs/ beside it.
+# Sermon Kit's own, and one for each product that ships with it.
+SETS = [KIT, *sorted(p for p in (KIT / "products").iterdir() if (p / "product.toml").exists())]
 PAGES = sorted([
     *(KIT / name for name in ("README.md", "AGENTS.md", "CHANGELOG.md")),
-    *(KIT / folder / "README.md" for folder in ("agent", "branding", "config", "flows", "resources")),
-    *(KIT / "docs").glob("*.md"),
+    *(KIT / folder / "README.md" for folder in ("agent", "branding", "config", "custom", "flows", "resources")),
     *(KIT / "flows" / "examples").glob("*.md"),
+    *(page for home in SETS for page in (home / "docs").glob("*.md")),
+    *(home / "README.md" for home in SETS[1:]),
 ])
-GUIDES = sorted(p for p in (KIT / "docs").glob("*.md"))
+GUIDES = sorted(page for home in SETS for page in (home / "docs").glob("*.md"))
 LINK = re.compile(r"(?<!!)\[[^\]]+\]\(([^)\s]+)\)")
 FENCE = re.compile(r"^```.*?^```", re.S | re.M)
 
@@ -50,12 +54,21 @@ def test_every_link_in_the_guides_leads_somewhere():
     assert broken == []
 
 
-def test_the_readme_lists_every_guide_once():
-    rows = re.findall(r"^\| \[([^\]]+)\]\(docs/([a-z0-9-]+)\.md\) \| (.+) \|$", (KIT / "README.md").read_text(encoding="utf-8"), re.M)
-    listed = [name for _, name, _ in rows]
-    assert sorted(listed) == sorted(p.stem for p in GUIDES), "README.md's tables and docs/ do not hold the same guides"
-    assert len(set(listed)) == len(listed)
-    assert all(about.strip() for _, _, about in rows)
+def test_each_readme_lists_every_guide_beside_it_once():
+    for home in SETS:
+        rows = re.findall(r"^\| \[([^\]]+)\]\(docs/([a-z0-9-]+)\.md\) \| (.+) \|$", (home / "README.md").read_text(encoding="utf-8"), re.M)
+        listed = [name for _, name, _ in rows]
+        beside = sorted(p.stem for p in (home / "docs").glob("*.md"))
+        assert sorted(listed) == beside, f"{name_of(home / 'README.md')}'s tables and its docs/ do not hold the same guides"
+        assert len(set(listed)) == len(listed)
+        assert all(about.strip() for _, _, about in rows)
+
+
+def test_every_product_has_guides_of_its_own():
+    """A product is found by people who have never heard of the kit, so it has a front
+    page and guides of its own, and is not written up inside the kit's."""
+    for home in SETS[1:]:
+        assert (home / "README.md").exists() and len(list((home / "docs").glob("*.md"))) > 1, home.name
 
 
 def test_no_guide_is_named_for_an_agents_own_instruction_file():
@@ -91,7 +104,7 @@ def test_every_command_in_the_guides_is_one_the_kit_has():
 
 
 def test_every_tool_task_and_settings_file_a_guide_names_exists():
-    every = tools.every()
+    every = {**tools.every(), **products.every()}
     wrong = []
     for page in PAGES:
         if page.name == "CHANGELOG.md":
@@ -99,7 +112,7 @@ def test_every_tool_task_and_settings_file_a_guide_names_exists():
         text = page.read_text(encoding="utf-8")
         for name in re.findall(r"config/([a-z0-9-]+)\.toml", text):
             if name not in every:
-                wrong.append(f"{name_of(page)}: config/{name}.toml is for a tool the kit does not have")
+                wrong.append(f"{name_of(page)}: config/{name}.toml is for a tool or a product the kit does not have")
         for name in re.findall(r"\btool = \"([a-z0-9-]+)\"", text):
             if name not in every:
                 wrong.append(f"{name_of(page)}: a flow step names the tool {name!r}, which the kit does not have")
@@ -107,7 +120,7 @@ def test_every_tool_task_and_settings_file_a_guide_names_exists():
             if name not in contracts.tasks():
                 wrong.append(f"{name_of(page)}: names the task {name!r}, which the kit does not have")
     # Tools a guide makes up as its worked examples.
-    examples = {"post-vimeo", "slide-by-book", "send-by-copy"}
+    examples = {"post-vimeo", "slide-by-book", "send-by-copy", "slide-church", "custom-"}
     assert [w for w in wrong if not any(f"{e}" in w for e in examples)] == []
 
 
@@ -124,14 +137,15 @@ def test_settings_shown_in_toml_blocks_are_settings_of_the_tool_named_above_them
     for page in PAGES:
         for block in re.findall(r"^```toml\n(.*?)^```", page.read_text(encoding="utf-8"), re.S | re.M):
             first = re.match(r"# config/([a-z0-9-]+)\.toml\n", block)
-            if not first or first.group(1) not in tools.every():
+            every = {**tools.every(), **products.every()}
+            if not first or first.group(1) not in every:
                 continue
             try:
                 given = tomllib.loads(block)
             except tomllib.TOMLDecodeError as err:
                 wrong.append(f"{name_of(page)}: a block for config/{first.group(1)}.toml is not valid TOML ({err})")
                 continue
-            wrong += [f"{name_of(page)}: {w}" for w in tools.settings_problems(tools.get(first.group(1)), given, f"config/{first.group(1)}.toml")]
+            wrong += [f"{name_of(page)}: {w}" for w in tools.settings_problems(every[first.group(1)], given, f"config/{first.group(1)}.toml")]
     assert wrong == []
 
 

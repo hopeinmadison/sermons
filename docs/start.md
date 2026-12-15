@@ -271,7 +271,7 @@ who says yes. Each of those is a setting of a tool, and you write their answer t
 1. **The church.** Fill in `church.toml`. Every setting is explained beside it.
 2. **The website.** In `config/sermon-index.toml`, set its `title` and `url`. Make it
    look like their church: the name in the header, the logo and the colours
-   ([The website](website.md)). Ask for the logo; take the colours from their website
+   ([Making it look like your church](../products/sermon-index/docs/look.md)). Ask for the logo; take the colours from their website
    and show them the result.
 3. **The flow.** Copy the nearest example into `flows/` under a name that suits, or have
    the kit draft one (`uv run kit plan`), and change it until it is exactly what was
@@ -388,9 +388,9 @@ who set you up may never open your app again, and nobody else has it. So do not 
 such a step in the weekly work and hope.
 
 - Find every step in the flow that shows a card. Try each one; do not guess.
-- For each, write a small tool of the church's own in `tools/` that does that one step
-  with a key limited to that one job, and name it in the flow in place of the kit's
-  ([Your own tool](contributing.md);
+- For each, write a small tool of the church's own in `custom/tools/` that does that one
+  step with a key limited to that one job, and name it in the flow in place of the kit's
+  ([Make your own](custom.md);
   [Posting to places](publishing.md), "When a connection asks every time").
 - Keep a card only where the person has told you, in so many words, that they want to
   press approve each week and will have your app to hand. Write that in

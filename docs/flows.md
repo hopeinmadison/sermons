@@ -163,6 +163,13 @@ uv run kit start archive --folder "D:\Sermons" --limit 10
 any time: it adds what is new and leaves the rest alone. `uv run kit go --start` runs
 each flow's import and then every step a program can do.
 
+**A church with more than one flow that begins sermons** should name the flow:
+`uv run kit go --start --flow weekly`. Without `--flow`, every flow's starting step is
+run. If one flow takes in Sunday's recording and posts it, and another imports from the
+podcast that recording was posted to, the import can begin a second record for the same
+sermon before the first has been posted. Keep the importing flow for the back catalogue
+and give its import a `since` date, or leave it out of the weekly run.
+
 A recording taken in with no title gets a stand-in id made from the date. When the
 sermon gets its title, and before it is public, it takes its real id.
 

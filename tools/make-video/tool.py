@@ -30,6 +30,7 @@ def run(job) -> dict:
     media.ffmpeg("-loop", "1", "-framerate", "1", "-i", still, "-i", recording["file"],
                  "-map", "0:v", "-map", "1:a", "-vf", fit, "-r", str(settings["rate"]),
                  "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage",
+                 "-g", str(max(1, round(settings["rate"] * settings["keyframe_seconds"]))),
                  "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-t", f"{length:.2f}", "-movflags", "+faststart", target)
     made = media.probe(target)  # stops here if what was written does not play
     if abs(made["duration"] - length) > 2:

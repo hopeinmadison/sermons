@@ -9,6 +9,11 @@ For each place give:
 
 The church's voice: $voice
 
+Places with a voice or a title pattern of their own, which stand in for the ones above
+for that place only:
+
+$per_place
+
 Rules:
 
 - Use only what is in the material below. Do not add doctrine, quotes or details the

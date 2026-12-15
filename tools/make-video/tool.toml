@@ -18,6 +18,10 @@ default = 1080
 about = "Frames a second. The picture does not move, so this only matters to places that refuse unusual rates."
 default = 30
 
+[settings.keyframe_seconds]
+about = "The longest the video goes between whole frames (keyframes), in seconds. Some places refuse a video whose keyframes are far apart."
+default = 10
+
 [[setup]]
 what = "ffmpeg is installed"
 check = "program:ffmpeg"

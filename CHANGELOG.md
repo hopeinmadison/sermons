@@ -3,6 +3,75 @@
 What changed in each version of Sermon Kit, newest first, and what a church has to do
 when updating. See `docs/updating.md` for how to update.
 
+## 0.3.0: a church's own, and products (December 2026)
+
+A church can now make its own pieces of sermon data, tasks, tools, checks and products,
+in the kit's formats and in a folder of its own. The website has been set apart from
+the tools as a product, with guides of its own. `docs/updating.md`, "Moving from 0.2 to
+0.3", says what to do; for most churches it is `uv run kit migrate` and nothing else.
+
+### What a church has to do
+
+- Run `uv run kit migrate` after merging. It moves any tool of the church's own from
+  `tools/` to `custom/tools/`, renames its settings and resources, and changes its name
+  in the church's flows and records. A church with no tools of its own has nothing
+  moved.
+- A tool of the church's own is now called with `custom-` in front:
+  `tools/slide-church/` becomes the tool `custom-slide-church`. Tell the church's agent.
+- A flow step that named the tool `sermon-index` must be deleted. Building the website
+  is no longer a step of a flow.
+
+### What changed
+
+**`custom/`: what a church makes for itself** (`docs/custom.md`).
+
+- `custom/tools/`: the church's own tools. They were folders in `tools/` beside the
+  kit's; `tools/` now holds only the kit's, and `uv run kit check` reports anything
+  else there.
+- `custom/tasks/`: a task of the church's own, for a job the kit has no task for.
+  Before, a tool could only do one of the kit's tasks.
+- `custom/pieces/`: a piece of sermon data of the church's own, kept on the sermon's
+  record and held to its shape as strictly as the kit's.
+- `custom/checks/`: a rule of the church's own that `uv run kit check` holds every
+  sermon to, as an error or a warning. `uv run kit checks` lists them.
+- `custom/products/`: something else made from the sermon data.
+- Everything in `custom/` is called with `custom-` in front of its name, so it can never
+  collide with something the kit has or later gains.
+
+**Products** (`docs/how-it-works.md`). A tool changes a sermon's data; a product only
+reads it. The website, the Sermon Indexer, is a product: it has moved from
+`tools/sermon-index/` to `products/sermon-index/`, the task `build-the-website` is gone,
+and its guides are its own (`products/sermon-index/README.md`), published at
+solafide.dev/sermon-indexer. `uv run kit build` builds every product, and
+`uv run kit build NAME` one. `uv run kit products` lists them.
+
+**Sections of your own on a sermon's page.** `[[blocks]]` in `config/sermon-index.toml`
+adds a section to every sermon's page that shows one piece of the sermon's data, the
+church's own pieces included (`products/sermon-index/docs/sections.md`).
+
+**Shaping what an agent is asked** (`docs/settings.md`). Beside the settings a prompt
+has blanks for, every tool an agent does now has the setting `instructions`, given to
+the agent after the tool's prompt, and a church can replace a tool's prompt with its
+own in `config/<tool>.prompt.md`. `uv run kit tool NAME --prompt` prints what the agent
+is asked.
+
+**Tools.**
+
+- `make-video` has the setting `keyframe_seconds` (10 by default), for podcast hosts
+  that refuse a video whose key frames are far apart.
+- `write-posts` has the setting `per_place`, which gives one place its own voice, its
+  own title pattern, or both.
+- `post-podcast` has the setting `send`: `"audio"`, or `"video"` for a host that takes
+  video.
+
+**The check.** A sermon that finished a flow the church has since deleted is no longer
+warned about.
+
+**Guides.** `docs/contributing.md` is now `docs/custom.md`, rewritten. `docs/website.md`
+has become the Sermon Indexer's guides. `docs/with-muse.md` no longer says to try
+`git push` first; `docs/flows.md` warns about `go --start` with more than one starting
+flow; `docs/automate-the-week.md` says how to cut a whole service.
+
 ## 0.2.0: tasks, tools and flows (December 2026)
 
 The kit has been rebuilt around the whole of what a church does with a sermon, not only

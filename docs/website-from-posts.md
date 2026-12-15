@@ -10,6 +10,11 @@ browse by book of the Bible, topic and speaker, and click any sentence to hear i
 This is the example flow `website`. Its page, with a picture, is
 [flows/examples/website.md](../flows/examples/website.md).
 
+If you are not the person who posts the sermons, and want the website without
+disturbing how they are posted, read
+[Add it beside what your church already does](../products/sermon-index/docs/beside-what-you-have.md)
+first. It covers the same set-up from that side.
+
 ## What happens, and who does it
 
 | Step | What it does | Who |
@@ -64,8 +69,9 @@ playlist = "https://www.youtube.com/playlist?list=..."
 ```
 
 **Name the website** in `config/sermon-index.toml`: its `title`, its `url`, and where
-people follow your sermons (`listen_label`, `listen_url`). [The website](website.md) has
-the rest, including making it look like your church.
+people follow your sermons (`listen_label`, `listen_url`). The website is the
+[Sermon Indexer](../products/sermon-index/README.md), which has guides of its own for
+making it look like your church and putting it online.
 
 ```sh
 uv run kit flows          # "ready", or what is still needed

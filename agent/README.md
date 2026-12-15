@@ -21,7 +21,7 @@ formats.
 | `agent/setup.md` | Everything outside this repository that the work depends on, and how to put each back. | At set-up, and whenever any of it changes. |
 | `agent/log/` | One file for each run of the work. | During the run, as things happen. |
 
-Four things that an agent might expect to keep here live elsewhere, where the kit reads
+Some things that an agent might expect to keep here live elsewhere, where the kit reads
 them:
 
 | What | Where it lives |
@@ -29,7 +29,8 @@ them:
 | How the work is done, step by step | `flows/<name>.toml`, and the page the kit writes beside it. |
 | How a tool is set for this church (a voice for posts, a design for slides, how to post to a place) | `config/<tool>.toml` |
 | Files a tool needs (example slides, a font, a background) | `resources/<tool>/` |
-| A tool the agent wrote | `tools/<name>/`, made as `docs/contributing.md` says |
+| A tool the agent wrote, and anything else it built for the church (a task, a piece of sermon data, a check) | `custom/`, made as `docs/custom.md` says |
+| What the agent is asked in one of the kit's jobs, when the church wants it changed | `instructions` in `config/<tool>.toml`, or `config/<tool>.prompt.md` (`docs/settings.md`) |
 
 ## Nothing private, ever
 
@@ -161,7 +162,7 @@ The steps, in order, that take a new agent from this repository to a finished se
 Three things keep this true:
 
 - **Nothing the work needs is only on the agent's machine.** Settings are in `config/`,
-  files a tool uses are in `resources/`, tools are in `tools/`, and anything private or
+  files a tool uses are in `resources/`, what the agent built is in `custom/`, and anything private or
   large is in the church's storage and listed above.
 - **A tool runs from a fresh copy of the repository.** If it leans on something only one
   product has, its `tool.toml` says what, and what another agent would use.

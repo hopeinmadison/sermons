@@ -26,7 +26,7 @@ the shape, and note what filled each piece:
 
 - `uv run kit set SERMON PIECE VALUE` for a person's word.
 - A tool, run by a flow or by `uv run kit use`, for anything a program or an agent works
-  out. [Your own tool](contributing.md) says how to make one.
+  out. [Make your own](custom.md) says how to make one.
 
 A program that writes records directly must keep the rules in "What filled each piece"
 below, and should run `uv run kit check` afterwards.

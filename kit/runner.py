@@ -240,8 +240,13 @@ def prepare(job: Job) -> dict:
     may build its own in a `prepare(job)` function."""
     module = tools.module(job.tool)
     if module is not None and hasattr(module, "prepare"):
-        return {"image": None, **module.prepare(job)}
-    return {"instructions": _instructions(job), "material": _material(job), "image": None}
+        asked = {"image": None, **module.prepare(job)}
+    else:
+        asked = {"instructions": _instructions(job), "material": _material(job), "image": None}
+    more = str(job.settings.get("instructions") or "").strip()
+    if more:  # what this church adds, after what the tool asks
+        asked["instructions"] = f"{asked['instructions'].rstrip()}\n\n### For this church\n\n{more}"
+    return asked
 
 
 def write_job(job: Job, asked: dict) -> Path:

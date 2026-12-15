@@ -10,7 +10,7 @@ Three rules hold for every task:
 - **What it hands back is checked** against the piece's shape before it is saved. An answer that does not fit is refused, with the reason.
 - **A person's word stands.** A piece a person gave is not replaced by a tool's, unless changing that piece is the task's whole purpose (a levelled recording).
 
-This page is written from the files in `contracts/`. `uv run kit pieces` and `uv run kit tasks` print the same lists.
+This page is written from the files in `contracts/`. `uv run kit pieces` and `uv run kit tasks` print the same lists, with any pieces and tasks the church has made for itself: [make your own](custom.md).
 
 ## The pieces of sermon data
 
@@ -41,15 +41,6 @@ This page is written from the files in `contracts/`. `uv run kit pieces` and `uv
 The exact shape of each piece is in `contracts/pieces/<name>.json`, and [the data format](data-format.md) shows a whole record.
 
 ## The tasks
-
-### Build the website
-
-`build-the-website`. Build the searchable website from every sermon that has a title, a date and somewhere to play.
-
-- **Works on:** every sermon it is run for, at once.
-- **Needs:** [title](#title), [date](#date), [somewhere to play it](#plays_at).
-- **Uses when the sermon has them:** [transcript](#transcript), [summary](#summary), [topics](#topics), [sections](#sections), [picture](#picture), [where the sermon is](#bounds).
-- **Tools that do it:** [sermon-index](tools.md#sermon-index).
 
 ### Cut the recording
 

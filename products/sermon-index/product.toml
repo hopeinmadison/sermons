@@ -1,10 +1,11 @@
 name = "sermon-index"
-task = "build-the-website"
-kind = "program"
 title = "Sermon Indexer: the website"
 about = "Builds the church's sermon website from its sermon data: a page for every sermon with its player, summary, topics and full transcript, search across every word preached, a Scripture index of every passage preached from or mentioned, and pages by topic and speaker. Recordings are never stored; they play from where the church posted them."
 best = "Every church. GitHub builds and serves it for free each time the sermon data changes."
 cost = "Free on GitHub Pages."
+# The pieces of a sermon's data the website shows. A sermon is on the website once it has
+# the first three. A block (below) can show any other piece, the church's own included.
+reads = ["title", "date", "plays_at", "speaker", "passage", "topical", "summary", "description", "topics", "sections", "transcript", "picture", "bounds", "duration", "places"]
 
 [settings.title]
 about = "The website's name, shown in the browser tab and in link previews."
@@ -38,7 +39,7 @@ about = "Show the line \"Created with the Sermon Indexer tool from solafide.dev\
 default = true
 
 [settings.bible]
-about = "The Bible shown on the site, and the ones used to spot Scripture read aloud. 'display' names a file in tools/sermon-index/bible/ and must be public domain or licensed for this use (never the ESV); 'display_name', 'display_abbreviation', 'display_url' and 'display_license' credit it; 'match' lists the translations compared with the transcript, which are never shown; 'link' is an optional link to read a passage elsewhere, with 'label', 'url' ({ref} becomes the reference, like \"John+3:16\") and 'note'."
+about = "The Bible shown on the site, and the ones used to spot Scripture read aloud. 'display' names a file in products/sermon-index/bible/ and must be public domain or licensed for this use (never the ESV); 'display_name', 'display_abbreviation', 'display_url' and 'display_license' credit it; 'match' lists the translations compared with the transcript, which are never shown; 'link' is an optional link to read a passage elsewhere, with 'label', 'url' ({ref} becomes the reference, like \"John+3:16\") and 'note'."
 
 [settings.bible.default]
 display = "bsb"
@@ -49,5 +50,6 @@ display_license = "public domain"
 match = ["bsb", "kjv", "asv"]
 link = { label = "", url = "", note = "" }
 
-[takes.base]
-about = "The path the site is served from, such as /sermons/. Leave out for the top of a domain."
+[settings.blocks]
+about = "Sections of the church's own on each sermon's page, each showing one piece of the sermon's data. Each is a table with 'title' (the heading), 'piece' (the piece it shows: text, a list, a link as {url, label}, or a list of links) and 'after' (the part of the page it follows: \"player\", \"scripture\", \"summary\" or \"transcript\"; \"summary\" when left out). A sermon without the piece does not get the section."
+default = []

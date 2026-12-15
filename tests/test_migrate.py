@@ -127,7 +127,7 @@ def test_a_church_is_moved(old, capsys):
     moved = tomllib.loads(text)
     assert moved["schema"] == 2 and set(moved) == {"schema", "church", "branding"}
     assert "# Who the church is." in text and "# How the site looks." in text and "weekly" not in text
-    assert moved["branding"]["templates"] == "tools/sermon-index/templates/"
+    assert moved["branding"]["templates"] == "products/sermon-index/templates/"
     config = lambda tool: tomllib.loads((home / "config" / f"{tool}.toml").read_text(encoding="utf-8"))  # noqa: E731
     assert config("sermon-index") == {
         "title": "Grace Chapel Sermons", "url": "https://sermons.example.org", "listen_label": "Spotify",

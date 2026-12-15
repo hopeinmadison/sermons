@@ -68,18 +68,18 @@ def start(job):
 FLOW = '''title = "Test"
 
 [steps.begin]
-tool = "fake-begin"
+tool = "custom-fake-begin"
 
 [steps.slide]
-tool = "fake-slide"
+tool = "custom-fake-slide"
 after = ["begin"]
 
 [steps.posts]
-tool = "fake-posts"
+tool = "custom-fake-posts"
 after = ["begin"]
 
 [steps.push]
-tool = "fake-push"
+tool = "custom-fake-push"
 after = ["slide", "posts"]
 '''
 
@@ -99,9 +99,9 @@ def state(church, flow, sermon_id):
 def test_a_church_can_add_tools_of_its_own(church, capsys):
     flow = set_up(church)
     assert church.flows.problems(flow) == []
-    assert church.tools.get("fake-slide").folder == church.home / "tools" / "fake-slide"
+    assert church.tools.get("custom-fake-slide").folder == church.home / "custom" / "tools" / "fake-slide"
     code, said = church.kit("tools", capsys=capsys)
-    assert "fake-slide" in said and "transcribe" in said  # the church's beside the kit's
+    assert "custom-fake-slide" in said and "transcribe" in said  # the church's beside the kit's
 
 
 def test_starting_a_sermon_checks_what_it_is_given(church, capsys):
@@ -120,7 +120,7 @@ def test_a_sermon_with_no_title_gets_a_stand_in_id_until_it_has_one(church, caps
     (record,) = church.records.every()
     assert record["id"] == "2026-03-08-sermon" and record["flow"]["stand_in_id"] is True
     assert (church.home / "work" / record["id"] / "sunday.mp3").read_bytes() == b"sound"
-    assert record["filled"]["recording"] == {"by": "person", "tool": "fake-begin", "at": record["filled"]["recording"]["at"]}
+    assert record["filled"]["recording"] == {"by": "person", "tool": "custom-fake-begin", "at": record["filled"]["recording"]["at"]}
     # The slide needs the title, so it is blocked; a person gives the title and the id settles.
     assert state(church, flow, record["id"])["slide"] == "blocked"
     code, said = church.kit("set", record["id"], "title", "The Good Shepherd", capsys=capsys)
@@ -139,7 +139,7 @@ def test_go_runs_code_and_leaves_the_agents_work_waiting(church, capsys):
     assert code == 0 and "ran 1 steps" in said and f"{sermon}  posts: the agent" in said
     record = church.records.read(sermon)
     assert record["picture"] == {"url": f"https://example.org/{sermon}.jpg"}
-    assert record["filled"]["picture"]["tool"] == "fake-slide"
+    assert record["filled"]["picture"]["tool"] == "custom-fake-slide"
     assert state(church, flow, sermon) == {"begin": "done", "slide": "done", "posts": "ready", "push": "waiting"}
 
 
@@ -211,7 +211,7 @@ def test_a_tool_that_fails_is_reported_and_the_rest_goes_on(church, capsys):
 def test_a_tool_run_by_itself_outside_any_flow(church, capsys):
     set_up(church)
     record = church.sermon()
-    code, said = church.kit("use", "fake-slide", record["id"], "--host", "https://pictures.example.org", capsys=capsys)
+    code, said = church.kit("use", "custom-fake-slide", record["id"], "--host", "https://pictures.example.org", capsys=capsys)
     assert code == 0
     record = church.records.read(record["id"])
     assert record["picture"]["url"].startswith("https://pictures.example.org/")
@@ -245,7 +245,7 @@ def test_a_sermon_that_has_finished_its_flow_stays_finished_when_the_flow_grows(
 
     # The church adds a step. It is not this sermon's to do: the sermon was already through.
     church.own_tool("fake-extra", POSTS.replace("Fake posts", "Fake extra"), prompt="Write more.")
-    flow = church.flow("test", FLOW + '\n[steps.extra]\ntool = "fake-extra"\nafter = ["push"]\n')
+    flow = church.flow("test", FLOW + '\n[steps.extra]\ntool = "custom-fake-extra"\nafter = ["push"]\n')
     where = church.flows.state(flow, church.records.read(sermon))
     assert where["extra"]["state"] == "skipped" and "had finished this flow" in where["extra"]["why"]
     code, said = church.kit("next", capsys=capsys)

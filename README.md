@@ -9,6 +9,11 @@ It is designed for an AI agent to run. It runs just as well from a person's keyb
 a schedule, and it works for one part of the week or all of it. Everything about a sermon
 is kept as plain files in a repository the church owns.
 
+Sermon Kit is a free product of [solafide.dev](https://solafide.dev). It makes and keeps
+a church's sermon data, and it ships with the products that are made from that data.
+The first is the **[Sermon Indexer](products/sermon-index/README.md)**, the sermon
+website, which has guides of its own.
+
 ## Who is this for?
 
 ### "I want to automate every part of my weekly sermon publishing."
@@ -26,7 +31,8 @@ Keep posting the way you do now. Each sermon on your podcast or your YouTube pla
 gets a transcript, a summary and topics, and a page on a website where people can search
 every word your church has preached.
 
-Read [A website from what you already post](docs/website-from-posts.md).
+Read [A website from what you already post](docs/website-from-posts.md). If the website
+is all you are after, start at the [Sermon Indexer](products/sermon-index/README.md).
 
 ### "We live stream, and I want a clean sermon video out of the stream."
 
@@ -63,6 +69,12 @@ the kit what you want to end with and have it draft the steps for you.
 
 Read [Your own flow](docs/your-own-flow.md).
 
+And when the kit has no tool for something your church does, your church or its agent
+makes one, in the kit's own formats: a tool, a job, something new to keep about each
+sermon, a rule every sermon must pass.
+
+Read [Make your own](docs/custom.md).
+
 **[Just take me to the documentation.](#the-documentation)**
 
 ## How it works, in a minute
@@ -78,6 +90,10 @@ Read [Your own flow](docs/your-own-flow.md).
 - **A flow puts tools in order.** It is one file a person can read and a program can
   follow, and the kit draws a picture of it. A flow is the church's actual job, not a
   description of one.
+- **A product is made from the data.** Tools change a sermon's data; a product only
+  reads it, and makes something for people to use. The website is a product.
+- **A church makes its own.** Pieces, tasks, tools and checks of the church's own live
+  in `custom/`, beside the kit's and in the same formats.
 
 Nothing in the kit runs by itself. An agent, a person or a schedule runs
 `uv run kit go`, which does every step a program can do, and `uv run kit next`, which
@@ -87,7 +103,9 @@ whole picture.
 ## The documentation
 
 The same guides are published at
-[solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/).
+[solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/). The website's guides are
+the [Sermon Indexer's](products/sermon-index/README.md), published at
+[solafide.dev/sermon-indexer](https://solafide.dev/sermon-indexer/).
 
 ### Ways to use it
 
@@ -114,19 +132,18 @@ The same guides are published at
 
 | Guide | What it covers |
 | --- | --- |
-| [How it fits together](docs/how-it-works.md) | Pieces, tasks, tools and flows, who does which work, and the commands. |
+| [How it fits together](docs/how-it-works.md) | Pieces, tasks, tools, flows and products, who does which work, and the commands. |
 | [Flows](docs/flows.md) | The flow file, every key in it, and how a sermon moves through one. |
 | [Pieces and tasks](docs/tasks.md) | Every piece of sermon data and every task's contract. |
 | [The tools](docs/tools.md) | Every tool: what it does, where it works best, what it costs, its settings and its set-up. |
-| [Settings](docs/settings.md) | `church.toml`, each tool's settings in `config/`, files in `resources/`, and keys. |
+| [Settings](docs/settings.md) | `church.toml`, each tool's settings in `config/`, shaping what an agent is asked, files in `resources/`, and keys. |
 | [The data format](docs/data-format.md) | The sermon files, for anyone writing a tool or an agent that reads or adds to them. |
-| [The website](docs/website.md) | Its pages, and making it look like your church. |
 | [Posting to places](docs/publishing.md) | How an agent posts to YouTube, a podcast and Facebook, approval by email, and what we found at each site. |
 | [Working with an AI agent](docs/ai-agents.md) | Which work needs an agent, how an agent does one of the kit's jobs, and what to ask of it. |
 | [Running it on a schedule](docs/on-a-schedule.md) | Starting the work with GitHub, a scheduler on your own computer, or an agent's own schedule. |
 | [Fixing things](docs/fixing-things.md) | Correcting a title, speaker, passage, summary or transcript; hiding a sermon; doing a step again; topics. |
-| [Updating](docs/updating.md) | Picking up a newer version of the kit, and moving a church from the earlier layout. |
-| [Your own tool](docs/contributing.md) | Writing a tool for something the kit does not do, or does differently from how your church needs it. |
+| [Make your own](docs/custom.md) | Pieces of sermon data, tasks, tools, checks and products of the church's own, for what the kit does not do or does differently from how your church needs it. |
+| [Updating](docs/updating.md) | Picking up a newer version of the kit, and moving a church from an earlier layout. |
 
 ## What is in your copy
 
@@ -141,8 +158,10 @@ A church forks this repository. Its copy holds:
 | `resources/` | Files a tool's settings point at, such as a slide background or a font. |
 | `branding/` | The church's logo, icons and any styling of its own for the website. |
 | `agent/` | What the church's AI agent has learned and decided, so another agent can take over. |
-| `tools/` | The tools. The church's own tools sit beside the kit's. |
-| `contracts/`, `kit/` | The contracts and the code that reads them. A church does not change these. |
+| `custom/` | What the church has made for itself: pieces, tasks, tools, checks and products. |
+| `tools/` | The kit's tools. |
+| `products/` | What is made from the sermon data. The website is `products/sermon-index/`. |
+| `contracts/`, `kit/` | The contracts and the code that reads them. A church does not change these, or `tools/` and `products/`. |
 | `docs/` | These guides. |
 | `AGENTS.md` | Standing instructions for an AI agent working in the repository. |
 | `CHANGELOG.md` | What changed in each version, and what to do when updating. |
@@ -167,17 +186,18 @@ The kit is free, and it is built so that what surrounds it costs as little as po
 ## Scripture text
 
 The website shows passages from the [Berean Standard Bible](https://berean.bible), which
-is in the public domain. The King James Version is included too, and any Bible a church
-has the right to publish can be added in the same format. A link out to another
+is in the public domain. The King James Version and the American Standard Version are
+included too, and any Bible a church has the right to publish can be added in the same
+format. A link out to another
 translation's own website is a setting. Copyrighted translations such as the ESV are not
 stored, shown or processed.
 
 ## For developers
 
 `uv sync`, then `uv run pytest` runs the tests and `uv run kit check` checks the starter
-itself. The contracts are in `contracts/`, the code that reads them in `kit/`, and each
-tool in its own folder in `tools/`. [Your own tool](docs/contributing.md) says how a tool
-is made. If something does not work as a guide says, please
+itself. The contracts are in `contracts/`, the code that reads them in `kit/`, each tool
+in its own folder in `tools/`, and each product in `products/`.
+[Make your own](docs/custom.md) says how each is made. If something does not work as a guide says, please
 [open an issue](https://github.com/solafide-dev/sermon-kit/issues).
 
 ## Licence

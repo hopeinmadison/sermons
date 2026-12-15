@@ -35,6 +35,20 @@
 </div>
 {% endblock %}
 {% block main %}
+{# A section of the church's own (a block in config/sermon-index.toml), after one part of the page. #}
+{% macro blocks(place) %}
+{% for b in s.blocks[place] %}
+<details class="fold block" open>
+  <summary>{{ b.title }}</summary>
+  <div class="scripture-body">
+    {% if b.kind == "text" %}{% for p in b.paragraphs %}<p>{{ p }}</p>{% endfor %}
+    {% elif b.kind == "list" %}<ul>{% for item in b["items"] %}<li>{{ item }}</li>{% endfor %}</ul>
+    {% else %}<ul>{% for l in b.links %}<li><a href="{{ l.url }}" rel="noopener">{{ l.label }}</a></li>{% endfor %}</ul>
+    {% endif %}
+  </div>
+</details>
+{% endfor %}
+{% endmacro %}
 {# One player for each way the sermon can be played: the church's first choice is shown,
    and a button changes to the other. data-offset is how much later a moment of the
    transcript falls in that place's recording. #}
@@ -62,7 +76,7 @@
 </div>
 {% endif %}
 {% endfor %}
-
+{{ blocks("player") }}
 {% if s.passage_text or s.mentions %}
 <details class="fold scripture">
   <summary>Scripture <span class="count">{{ s.passage }}{% if s.mentions %}{% if s.passage %} · {% endif %}{{ s.mentions|length }} passage{{ 's' if s.mentions|length != 1 }} referenced{% endif %}</span></summary>
@@ -85,7 +99,7 @@
   </div>
 </details>
 {% endif %}
-
+{{ blocks("scripture") }}
 <article {% if s.has_transcript %}data-pagefind-body{% endif %}>
   {# Not shown: gives the title and topics extra weight in search, ahead of transcript text. #}
   <div class="search-only">
@@ -119,7 +133,7 @@
     </div>
   </details>
   {% endif %}
-
+  {{ blocks("summary") }}
   {% if s.has_transcript %}
   <section class="transcript" id="transcript"{% if s.sermon_start %} data-start="{{ s.sermon_start }}"{% endif %}>
     <div class="section-head" data-pagefind-ignore><h2>Transcript</h2><span class="count">Click a time to {{ "play" if s.players[0].kind == "youtube" else "listen" }} from there{% if s.reading_count %} · <span class="reading">tinted text</span> is Scripture being read{% endif %}</span></div>
@@ -148,7 +162,7 @@
   <p class="notice">This sermon hasn't been transcribed yet. The {{ 'video' if s.players[0].kind == "youtube" else 'audio' }} is available above.</p>
   {% endif %}
 </article>
-
+{{ blocks("transcript") }}
 <nav class="pager">
   {% if older %}<a href="{{ base }}sermon/{{ older.id }}/"><small>← Previous</small>{{ older.title }}</a>{% else %}<span></span>{% endif %}
   {% if newer %}<a class="next" href="{{ base }}sermon/{{ newer.id }}/"><small>Next →</small>{{ newer.title }}</a>{% endif %}
