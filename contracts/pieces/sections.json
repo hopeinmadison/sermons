@@ -1,0 +1,36 @@
+{
+  "name": "sections",
+  "title": "Sections",
+  "about": "Stretches of the sermon that teach on a topic, with their times.",
+  "kept": "record",
+  "on_record": "A list under `sections`, each with `topic`, `start`, `end` and `note`.",
+  "schema": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": [
+        "topic",
+        "start",
+        "end"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end": {
+          "type": "number",
+          "minimum": 0
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

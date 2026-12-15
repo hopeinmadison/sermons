@@ -1,0 +1,21 @@
+{
+  "name": "write-the-posts",
+  "title": "Write the posts",
+  "about": "Write the title and words for each place the sermon will be posted, from the transcript and adding nothing the preacher did not say.",
+  "scope": "sermon",
+  "needs": [
+    "title"
+  ],
+  "uses": [
+    "summary",
+    "transcript",
+    "speaker",
+    "passage",
+    "sections"
+  ],
+  "gives": [
+    "wording"
+  ],
+  "may_give": [],
+  "changes": []
+}

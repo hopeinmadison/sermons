@@ -1,0 +1,52 @@
+name = "slide-plain"
+task = "make-a-slide"
+kind = "program"
+title = "Make a plain slide"
+about = "Draws the sermon's picture from its details: the title large, with the passage, the speaker and the date, on the church's colour or on a background picture of the church's. The same layout every week, with no one's judgement in it."
+best = "A church that wants a clean, consistent picture for every sermon with nothing to set up. For slides with their own artwork each week, use slide-designed."
+cost = "Free. Instant."
+tested = "Yes: in tests/, and with a real sermon's details."
+
+[settings.background]
+about = "The background colour, such as \"#0a0a0b\". Leave empty to use the band colour from [branding.colors] in church.toml."
+default = ""
+
+[settings.background_picture]
+about = "A picture to draw behind the words, as a file name in resources/slide-plain/. It is darkened so the words stay readable. Leave empty for a plain colour."
+default = ""
+
+[settings.darken]
+about = "How much a background picture is darkened, from 0 (not at all) to 1 (black)."
+default = 0.55
+
+[settings.text]
+about = "The colour of the words."
+default = "#ffffff"
+
+[settings.accent]
+about = "The colour of the line under the title and of the passage. Leave empty to use the accent colour from [branding.colors] in church.toml."
+default = ""
+
+[settings.show]
+about = "What is written under the title, in this order. Any of \"passage\", \"speaker\", \"date\"."
+default = ["passage", "speaker", "date"]
+
+[settings.font]
+about = "A font file (.ttf or .otf) for the words, as a file name in resources/slide-plain/. Leave empty for the built-in font."
+default = ""
+
+[settings.font_bold]
+about = "A font file for the title, as a file name in resources/slide-plain/. Leave empty to use 'font'."
+default = ""
+
+[settings.logo]
+about = "A logo to put in the corner, as a file name in resources/slide-plain/ (a PNG with a clear background works best). Leave empty for none."
+default = ""
+
+[settings.width]
+about = "The slide's width in pixels."
+default = 1920
+
+[settings.height]
+about = "The slide's height in pixels."
+default = 1080

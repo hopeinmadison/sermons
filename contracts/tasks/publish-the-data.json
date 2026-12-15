@@ -1,0 +1,13 @@
+{
+  "name": "publish-the-data",
+  "title": "Publish the data",
+  "about": "Send what has changed in the church's folder to its repository, so the website is rebuilt with it.",
+  "scope": "collection",
+  "needs": [],
+  "uses": [
+    "title"
+  ],
+  "gives": [],
+  "may_give": [],
+  "changes": []
+}

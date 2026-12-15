@@ -1,0 +1,19 @@
+{
+  "name": "transcribe",
+  "title": "Transcribe",
+  "about": "Turn the recording into timed sentences.",
+  "scope": "sermon",
+  "needs": [
+    "recording"
+  ],
+  "uses": [
+    "title",
+    "speaker",
+    "passage"
+  ],
+  "gives": [
+    "transcript"
+  ],
+  "may_give": [],
+  "changes": []
+}

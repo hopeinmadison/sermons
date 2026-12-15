@@ -1,0 +1,11 @@
+{
+  "name": "duration",
+  "title": "Length",
+  "about": "How long the sermon runs, in seconds.",
+  "kept": "record",
+  "on_record": "A number of seconds under `duration`.",
+  "schema": {
+    "type": "number",
+    "minimum": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "loudness",
+  "title": "Loudness",
+  "about": "The measured loudness of the recording, in LUFS.",
+  "kept": "record",
+  "on_record": "A number under `loudness`.",
+  "schema": {
+    "type": "number"
+  }
+}

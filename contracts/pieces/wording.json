@@ -1,0 +1,23 @@
+{
+  "name": "wording",
+  "title": "Wording",
+  "about": "The title and words to post in each place, written from the transcript.",
+  "kept": "record",
+  "on_record": "Kept inside `places`: each place's entry holds `title` and `words`.",
+  "schema": {
+    "type": "object",
+    "minProperties": 1,
+    "additionalProperties": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "words": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

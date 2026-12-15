@@ -1,0 +1,25 @@
+{
+  "name": "bounds",
+  "title": "Where the sermon is",
+  "about": "Where the sermon starts and stops inside a longer recording, in seconds of the transcript.",
+  "kept": "record",
+  "on_record": "`bounds` holds `start` and `end`.",
+  "schema": {
+    "type": "object",
+    "required": [
+      "start",
+      "end"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "start": {
+        "type": "number",
+        "minimum": 0
+      },
+      "end": {
+        "type": "number",
+        "minimum": 0
+      }
+    }
+  }
+}

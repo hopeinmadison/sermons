@@ -1,0 +1,17 @@
+{
+  "name": "read-details-from-a-picture",
+  "title": "Read details from a picture",
+  "about": "Read the title, speaker and passage that a picture shows. Anything it does not show comes back as not found.",
+  "scope": "sermon",
+  "needs": [
+    "picture"
+  ],
+  "uses": [],
+  "gives": [],
+  "may_give": [
+    "title",
+    "speaker",
+    "passage"
+  ],
+  "changes": []
+}

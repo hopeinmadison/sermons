@@ -1,0 +1,10 @@
+{
+  "name": "description",
+  "title": "Description",
+  "about": "The church's own words about the sermon, as it was posted.",
+  "kept": "record",
+  "on_record": "A string under `description`.",
+  "schema": {
+    "type": "string"
+  }
+}

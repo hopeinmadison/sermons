@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% block title %}{{ site_title }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}Search every {{ church_name }} sermon since {{ first_year }} by word, topic or Scripture passage. {{ 'Video' if video else 'Audio' }} and full transcripts.{% endblock %}">
+  {# Link previews (Facebook, iMessage, Slack and others) #}
+  <meta property="og:site_name" content="{{ site_title }}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}{{ self.title() }}{% endblock %}">
+  <meta property="og:description" content="{{ self.description() }}">
+  <meta property="og:url" content="{{ page_url }}">
+  {% block og_image %}
+  <meta property="og:image" content="{{ site_url }}/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ church_name }} sermon archive">
+  {% endblock %}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="{{ page_url }}">
+  <link rel="icon" href="{{ base }}assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{{ base }}favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="{{ base }}assets/apple-touch-icon.png">
+  {% if cfg.branding.fonts.stylesheet %}
+  {% if "fonts.googleapis.com" in cfg.branding.fonts.stylesheet %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {% endif %}
+  <link href="{{ cfg.branding.fonts.stylesheet|replace('"', '%22')|safe }}" rel="stylesheet">
+  {% endif %}
+  <link rel="stylesheet" href="{{ base }}assets/style.css">
+  {% if cfg.branding.stylesheet %}<link rel="stylesheet" href="{{ base }}assets/{{ cfg.branding.stylesheet }}">{% endif %}
+  <script>window.SITE_BASE = "{{ base }}";</script>
+</head>
+<body>
+  <header class="band">
+    <div class="wrap bar">
+      <a class="brand" href="{{ base }}" aria-label="{{ church_name }} sermon archive">
+        {% if cfg.branding.logo %}<img class="mark" src="{{ base }}assets/{{ cfg.branding.logo }}" alt="">{% endif %}
+        <span class="wordmark">{% if cfg.branding.wordmark_bold %}<b>{{ cfg.branding.wordmark_bold }}</b>{% endif %}{% if cfg.branding.wordmark_bold and cfg.branding.wordmark_plain %} {% endif %}{{ cfg.branding.wordmark_plain }}</span>
+      </a>
+      <nav>
+        <a href="{{ base }}">Search</a>
+        <a href="{{ base }}scripture/">Scripture</a>
+        <a href="{{ base }}topics/">Topics</a>
+        <a href="{{ base }}all/">Sermons</a>
+        {% if show_speakers %}<a href="{{ base }}speakers/">Speakers</a>{% endif %}
+      </nav>
+    </div>
+    {% block hero %}{% endblock %}
+  </header>
+  <main class="wrap">
+    {% block main %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>{% if cfg.church.url %}<a href="{{ cfg.church.url }}">{{ church_name }}</a>{% else %}{{ church_name }}{% endif %}{% if cfg.church.location %} · {{ cfg.church.location }}{% endif %}{% if cfg.site.listen_url %} · <a href="{{ cfg.site.listen_url }}">{{ "Watch" if video else "Listen" }} on {{ cfg.site.listen_label or "our channel" }}</a>{% endif %}</p>
+      <p class="fine bible-credit">Scripture text is from the {% if cfg.bible.display_url %}<a href="{{ cfg.bible.display_url }}">{{ cfg.bible.display_name }}</a>{% else %}{{ cfg.bible.display_name }}{% endif %}{% if cfg.bible.display_license %} ({{ cfg.bible.display_license }}){% endif %}.</p>
+      <p class="fine">Transcripts are machine-generated and may contain errors. {{ 'Watch the video' if video else 'Listen to the audio' }} to confirm a quote.</p>
+      {% if cfg.site.credit %}<p class="fine">Created with the Sermon Indexer tool from <a href="https://solafide.dev">solafide.dev</a>.</p>{% endif %}
+    </div>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

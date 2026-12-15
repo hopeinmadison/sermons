@@ -1,0 +1,28 @@
+name = "hide-stream"
+task = "retire-a-posting"
+kind = "agent"
+place = "stream"
+title = "Hide the live stream"
+about = "Once the sermon is up by itself, the agent hides the live stream it was cut from, in the way this church has chosen, so people find the sermon and not the whole service. The record then notes that the stream is hidden, and the website stops playing from it."
+best = "A church that streams its service live and then posts the sermon cut out of it."
+cost = "The agent's own effort."
+tested = "No. It needs the church's own account, so it can only be tried in a church's set-up."
+
+[settings.place]
+about = "The name the live stream has in a sermon's record."
+default = "stream"
+
+[settings.action]
+about = "What is done to the stream: \"unlist\" (still reachable by its link), \"private\" (only the church can see it) or \"delete\"."
+default = "unlist"
+choices = ["unlist", "private", "delete"]
+
+[settings.how]
+about = "How this church's agent changes a video on the stream's site, written out when it was set up: which connection or tool is used, and on which account."
+default = ""
+required = true
+
+[[setup]]
+what = "The church has said that its live streams may be hidden once the sermon is posted"
+check = "confirm:church_agreed"
+how = "Ask the church. Some churches keep the whole service up on purpose."

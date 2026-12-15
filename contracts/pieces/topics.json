@@ -1,0 +1,14 @@
+{
+  "name": "topics",
+  "title": "Topics",
+  "about": "What the sermon as a whole is about, from the church's topic list.",
+  "kept": "record",
+  "on_record": "A list of topic names under `topics`.",
+  "schema": {
+    "type": "array",
+    "items": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

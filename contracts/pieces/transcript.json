@@ -1,0 +1,48 @@
+{
+  "name": "transcript",
+  "title": "Transcript",
+  "about": "What was said, as timed sentences.",
+  "kept": "file",
+  "on_record": "`transcript` holds `file` (in data/transcripts/), `model` and `duration`. The file holds the sentences.",
+  "schema": {
+    "type": "object",
+    "required": [
+      "model",
+      "duration",
+      "segments"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "model": {
+        "type": "string",
+        "minLength": 1
+      },
+      "duration": {
+        "type": "number",
+        "minimum": 0
+      },
+      "segments": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "prefixItems": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "string"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

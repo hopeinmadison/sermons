@@ -1,0 +1,15 @@
+{
+  "name": "grab-a-frame",
+  "title": "Grab a frame",
+  "about": "Take one still picture out of a video recording.",
+  "scope": "sermon",
+  "needs": [
+    "recording"
+  ],
+  "uses": [],
+  "gives": [
+    "picture"
+  ],
+  "may_give": [],
+  "changes": []
+}

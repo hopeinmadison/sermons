@@ -1,0 +1,20 @@
+{
+  "name": "subtitles",
+  "title": "Subtitles",
+  "about": "A subtitle file made from the transcript.",
+  "kept": "work",
+  "on_record": "`subtitles` holds `file`, its name in work/<id>/.",
+  "schema": {
+    "type": "object",
+    "required": [
+      "file"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "file": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

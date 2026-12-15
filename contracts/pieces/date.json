@@ -1,0 +1,11 @@
+{
+  "name": "date",
+  "title": "Date",
+  "about": "The day the sermon was preached, in the church's time zone.",
+  "kept": "record",
+  "on_record": "A string under `date`, such as 2026-03-08.",
+  "schema": {
+    "type": "string",
+    "format": "date"
+  }
+}

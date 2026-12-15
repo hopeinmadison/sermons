@@ -1,0 +1,34 @@
+name = "take-in"
+task = "take-in-a-recording"
+kind = "person"
+title = "Take in a recording"
+about = "Someone hands over a recording, and the kit begins the sermon's record with it. Only the file is needed. The date, title, speaker and passage can be given at the same time, or found later by other steps."
+best = "A church whose sermon starts as a file: a camera's video, a sound desk's recording, a file dropped in a shared folder."
+cost = "Free."
+tested = "Yes: in tests/, and with a real recording."
+
+[settings.date_when_missing]
+about = "What the sermon's date is when none is given and the file's name holds none: \"ask\" leaves it empty for someone to give, \"last-sunday\" takes the Sunday on or before the day the file is handed over, \"today\" takes that day."
+default = "ask"
+choices = ["ask", "last-sunday", "today"]
+
+[takes.file]
+about = "The recording: an audio or video file on this machine."
+required = true
+
+[takes.date]
+about = "The day it was preached, such as 2026-03-08."
+
+[takes.title]
+about = "The sermon's title."
+
+[takes.speaker]
+about = "Who preached."
+
+[takes.passage]
+about = "The passage it was preached from, such as \"Ephesians 6:10-20\"."
+
+[[setup]]
+what = "ffmpeg is installed (it tells the kit what kind of file it was given)"
+check = "program:ffprobe"
+how = "Install ffmpeg from ffmpeg.org, or with the machine's package manager (`winget install ffmpeg`, `brew install ffmpeg`, `apt install ffmpeg`)."

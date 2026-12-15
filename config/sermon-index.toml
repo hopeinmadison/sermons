@@ -1,0 +1,42 @@
+# This church's settings for the website (the tool `sermon-index`). Anything left out
+# takes the tool's default. `uv run kit tool sermon-index` shows every setting, what it
+# means and what is in force.
+
+# Required. The website's name, used in page titles and link previews.
+title = "Grace Community Church Sermons"
+# Required. The website's public address, with no trailing slash.
+url = "https://sermons.example.org"
+
+# For a sermon that can be both listened to and watched, which the page shows first
+# ("audio" or "video"), and whether a button offers the other.
+player = "audio"
+switch = true
+
+# Where people follow the church's sermons. Shown as "Listen on <label>" in the footer
+# and "Open on <label>" beside a sermon's audio player. Leave the address empty to hide
+# the footer link.
+listen_label = "Spotify"
+listen_url = "https://open.spotify.com/show/your-show-id"
+
+# Show "Created with the Sermon Indexer tool from solafide.dev" in the footer.
+credit = true
+
+[bible]
+# Translation shown on the site: tools/sermon-index/bible/<display>.json. It must be
+# public domain or licensed for this use. Never the ESV.
+display = "bsb"
+# How the displayed translation is credited.
+display_name = "Berean Standard Bible"
+display_abbreviation = "BSB"
+display_url = "https://berean.bible"
+display_license = "public domain"
+# Translations compared with the transcript to spot Scripture read aloud. Never shown.
+match = ["bsb", "kjv", "asv"]
+
+[bible.link]
+# A link to read a passage elsewhere, for people who use another translation.
+# Leave url empty for no link. {ref} becomes the reference, like "John+3:16".
+label = "ESV"
+url = "https://www.esv.org/{ref}/"
+# Shown under the passage, next to the link. HTML is allowed.
+note = "Due to licensing from Crossway, the ESV can't be shown here."

@@ -1,0 +1,54 @@
+name = "sermon-index"
+task = "build-the-website"
+kind = "program"
+title = "Sermon Indexer: the website"
+about = "Builds the church's sermon website from its sermon data: a page for every sermon with its player, summary, topics and full transcript, search across every word preached, a Scripture index of every passage preached from or mentioned, and pages by topic and speaker. Recordings are never stored; they play from where the church posted them."
+best = "Every church. GitHub builds and serves it for free each time the sermon data changes."
+cost = "Free on GitHub Pages."
+tested = "Yes: three churches' real data, in tests/ and by eye."
+
+[settings.title]
+about = "The website's name, shown in the browser tab and in link previews."
+default = ""
+required = true
+
+[settings.url]
+about = "The website's full address, such as https://sermons.example.org."
+default = ""
+required = true
+
+[settings.player]
+about = "For a sermon that can be both listened to and watched, which the page shows first: \"audio\" or \"video\"."
+default = "audio"
+choices = ["audio", "video"]
+
+[settings.switch]
+about = "For a sermon that can be both listened to and watched, offer a button that changes to the other."
+default = true
+
+[settings.listen_label]
+about = "The name of where people follow the church's sermons, such as \"Spotify\" or \"YouTube\". Shown as \"Listen on ...\" in the footer and \"Open on ...\" beside a sermon's audio player."
+default = ""
+
+[settings.listen_url]
+about = "The address that goes with listen_label. Leave empty to hide the footer link."
+default = ""
+
+[settings.credit]
+about = "Show the line \"Created with the Sermon Indexer tool from solafide.dev\" in the footer."
+default = true
+
+[settings.bible]
+about = "The Bible shown on the site, and the ones used to spot Scripture read aloud. 'display' names a file in tools/sermon-index/bible/ and must be public domain or licensed for this use (never the ESV); 'display_name', 'display_abbreviation', 'display_url' and 'display_license' credit it; 'match' lists the translations compared with the transcript, which are never shown; 'link' is an optional link to read a passage elsewhere, with 'label', 'url' ({ref} becomes the reference, like \"John+3:16\") and 'note'."
+
+[settings.bible.default]
+display = "bsb"
+display_name = "Berean Standard Bible"
+display_abbreviation = "BSB"
+display_url = "https://berean.bible"
+display_license = "public domain"
+match = ["bsb", "kjv", "asv"]
+link = { label = "", url = "", note = "" }
+
+[takes.base]
+about = "The path the site is served from, such as /sermons/. Leave out for the top of a domain."
