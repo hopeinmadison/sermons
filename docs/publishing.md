@@ -4,12 +4,11 @@ How a sermon gets from the church's machine to YouTube, a podcast and Facebook, 
 its data gets to GitHub. It is written for the agent doing the work, and for whoever
 sets it up.
 
-**Where this stands.** An agent with its own computer and browser posted one sermon to
-YouTube, Spotify and Facebook by hand on 2026-12-13, with a person approving each post.
-What it met at each site is recorded below. The kit's posting tools were written
-afterwards, from that run, and **have not yet posted for real**: each needs a church's
-own accounts, so each is first proven in that church's set-up, by the trial post this
-page describes. Expect this page to change as churches run it.
+**Where this stands.** The kit's posting tools **have not yet posted for real**: each
+needs a church's own accounts, so each is first proven in that church's set-up, by the
+trial post this page describes. What is recorded below about each site is what an agent
+with its own computer and browser met posting a sermon by hand, with a person approving
+each post. Expect this page to change as churches run it.
 
 ## How posting works in the kit
 
@@ -141,8 +140,7 @@ A church can drop the pause once it trusts the result
 
 An agent that runs by itself each week is not on anyone's phone. If you have an email
 address of your own, approval by email works better than waiting in a chat nobody is
-reading. This was being tried at one church as of 2026-12-13; we have not yet seen a
-full week of it.
+reading. We have not yet seen a full week of it.
 
 - **Do the work the way the flow says, then ask once.** Reach the pause with everything
   made. Do not send a question for each small choice.
@@ -285,5 +283,4 @@ When a push from this machine works unattended, confirm it:
 can_push = true
 ```
 
-`push-to-github` has been run against a repository on the same machine, in the kit's
-tests. It has not yet pushed to GitHub itself from a flow.
+`push-to-github` has not yet pushed to GitHub itself from a flow.

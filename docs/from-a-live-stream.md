@@ -123,16 +123,10 @@ plays the right moment.
 
 ## Where it stands
 
-**This flow has not yet been run from start to finish.** What has been done:
-
-- Importing from one church's live playlist, and downloading real YouTube recordings as
-  audio, on a home connection.
-- Cutting, levelling, grabbing a frame and making subtitles, on short videos made for
-  the kit's tests. Not yet on a real service.
-- Finding the sermon inside a whole service was done by the earlier version of the kit
-  on twenty real services. On this version it is covered by tests only.
-- Posting to YouTube and hiding a stream need a church's own channel, and have not been
-  run.
+**This flow has not yet been tested live.** Cutting the sermon out and grabbing a
+frame have been run only on short videos made for the kit's tests, and finding the
+sermon inside a whole service only in tests on this version. Posting to YouTube and
+hiding a stream need a church's own channel, and have not been run.
 
 Do the first one with the person watching, with `visibility = "unlisted"` in
 `config/post-youtube.toml`, and leave the `hide` step until the posted sermon has been

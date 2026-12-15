@@ -88,10 +88,8 @@ uv run kit do SERMON read --again
 
 ## Where it stands
 
-The rules for skipping are covered by the kit's tests, and each tool in this flow has
-been run on real sermons. **The flow has not yet been run across a real church's data
-from start to finish.** Begin with `--limit 3`, and look at what it made before doing
-the rest.
+**This flow has not yet been tested live,** across a real church's data from start to
+finish. Begin with `--limit 3`, and look at what it made before doing the rest.
 
 ## Make it yours
 
