@@ -255,10 +255,12 @@ def has(record: dict, piece: str, settings: dict | None = None) -> bool:
     return value is not None and value != "" and value != [] and value != {}
 
 
-def get(record: dict, piece: str):
+def get(record: dict, piece: str, settings: dict | None = None):
     """A piece as a task receives it: the transcript's sentences, the recording's full
-    path, and so on. None when the sermon does not have it."""
-    if not has(record, piece) and piece != "topical":
+    path, and so on. None when the sermon does not have it. A tool's settings say which
+    place it works on, as for `has`: a tool that posts to one place needs the wording
+    for that place, and is given that wording only."""
+    if not has(record, piece, settings) and piece != "topical":
         return None
     if piece == "plays_at":
         return playable(record)[0]
@@ -272,10 +274,11 @@ def get(record: dict, piece: str):
     if piece in ("subtitles", "video"):
         return {"file": str(WORK / record["id"] / record[piece]["file"])}
     if piece == "wording":
+        only = (settings or {}).get("place")
         return {
             place: {"title": entry.get("title", ""), "words": entry["words"]}
             for place, entry in record["places"].items()
-            if entry.get("words")
+            if entry.get("words") and only in (None, "", place)
         }
     return record.get(piece)
 

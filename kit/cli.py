@@ -10,6 +10,7 @@
     uv run kit do SERMON STEP         do one step; for an agent's step, get the job or hand in the answer
     uv run kit pass SERMON STEP       record that a pause has happened
     uv run kit set SERMON PIECE VALUE a person's word for one piece of a sermon
+    uv run kit unset SERMON PIECE     take a piece off a sermon, so that it can be filled again
     uv run kit show SERMON            what a sermon has
     uv run kit join FLOW SERMON...    put sermons that already exist on a flow
     uv run kit use TOOL SERMON        run one tool on one sermon, outside any flow
@@ -27,7 +28,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import FLOWS, ROOT
+from . import DATA, FLOWS, ROOT
 from . import contracts, flows, records, runner, tools
 from .settings import ConfigError
 
@@ -356,6 +357,44 @@ def cmd_set(args) -> int:
     return 0
 
 
+def cmd_unset(args) -> int:
+    """Take one piece off a sermon's record, with the note of what filled it. The piece
+    is then missing, so a tool can fill it; a person's word no longer stands in the way."""
+    record = _sermon(args.sermon)
+    piece, _, place = args.piece.partition(".")
+    filled = record.get("filled") or {}
+    if piece in ("places", "wording"):
+        entries = record.get("places") or {}
+        if not place:
+            raise SystemExit(f"Say which place: `{piece}.youtube`. This sermon has: {', '.join(entries) or 'none'}.")
+        if place not in entries:
+            raise SystemExit(f"{record['id']} has nothing for the place {place!r}. It has: {', '.join(entries) or 'none'}.")
+        words = ("title", "words")
+        entries[place] = {k: v for k, v in entries[place].items() if (k in words) != (piece == "wording")}
+        if not entries[place]:
+            del entries[place]
+        if not entries:
+            record.pop("places", None)
+        filled.pop(args.piece, None)
+    elif piece not in contracts.pieces() or contracts.pieces()[piece].kept == "derived" or place:
+        raise SystemExit(f"{args.piece!r} is not a piece that can be taken off. `uv run kit pieces` lists them.")
+    elif piece not in record:
+        print(f"{record['id']}: has no {piece}")
+        return 0
+    else:
+        value = record.pop(piece)
+        filled.pop(piece, None)
+        if piece in ("transcript", "picture") and isinstance(value, dict) and value.get("file"):
+            kept = DATA / value["file"]  # its own file in data/ goes with it
+            if kept.is_file():
+                kept.unlink()
+    if not filled:
+        record.pop("filled", None)
+    records.save(record)
+    print(f"{record['id']}: {args.piece} taken off")
+    return 0
+
+
 def cmd_show(args) -> int:
     record = _sermon(args.sermon)
     print(f"{record['id']}: {record.get('title', '(no title yet)')}")
@@ -493,6 +532,10 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("piece")
     p.add_argument("value")
     p.set_defaults(run=cmd_set)
+    p = sub.add_parser("unset", help="take a piece off a sermon, so that it can be filled again")
+    p.add_argument("sermon")
+    p.add_argument("piece", help="a piece's name; for one place, places.NAME or wording.NAME")
+    p.set_defaults(run=cmd_unset)
     p = sub.add_parser("show", help="what a sermon has")
     p.add_argument("sermon")
     p.set_defaults(run=cmd_show)

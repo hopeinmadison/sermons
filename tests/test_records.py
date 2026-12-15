@@ -119,3 +119,19 @@ def test_new_ids_do_not_collide(church):
     records = church.records
     assert records.new_id("2026-03-08", "The Good Shepherd!", set()) == "2026-03-08-the-good-shepherd"
     assert records.new_id("2026-03-08", "The Good Shepherd", {"2026-03-08-the-good-shepherd"}) == "2026-03-08-the-good-shepherd-2"
+
+
+def test_a_tool_that_works_on_one_place_is_given_the_wording_for_that_place(church):
+    """A sermon cut from a live stream has a place with no wording (the stream), and that
+    must not stand in the way of posting it elsewhere."""
+    record = church.sermon()
+    church.records.put(record, "places", {"stream": {"id": "abc12345678", "url": "https://www.youtube.com/watch?v=abc12345678"}}, by="tool", tool="import-youtube")
+    church.records.put(record, "wording", {"youtube": {"title": "T", "words": "W"}, "facebook": {"title": "F", "words": "X"}}, by="agent", tool="write-posts")
+    get = church.records.get
+    assert get(record, "wording", {"place": "youtube"}) == {"youtube": {"title": "T", "words": "W"}}
+    assert get(record, "wording", {"place": "vimeo"}) is None  # nothing was written for that place
+    assert get(record, "wording", {"place": "stream"}) is None
+    assert set(get(record, "wording", {"places": ["youtube", "facebook"]})) == {"youtube", "facebook"}
+
+    step = church.flows.Step(id="youtube", tool="post-youtube", settings={"how": "By the church's connection."})
+    assert church.runner.make_job(step, record).needs["wording"] == {"youtube": {"title": "T", "words": "W"}}

@@ -83,6 +83,11 @@ def old(church):
     put(f"data/summaries/{SECOND}.json", {"model": "gemini-4-hydrogen", "summary": "Jesus is the shepherd.", "topics": ["Grace"],
                                           "anchor": "John 10:11-18", "title": "A Title The Reader Wrote", "sermon": {"start": 10, "end": 900}})
     put("data/overrides.json", {SECOND: {"title": "Good Shepherd (corrected)"}, "2020-01-01-gone": {"hidden": True}})
+    # What merging the newer kit brings with it: the kit's example settings for the website.
+    church.write("config/sermon-index.toml", 'title = "Grace Community Church Sermons"\nurl = "https://sermons.example.org"\n'
+                                             'listen_url = "https://open.spotify.com/show/your-show-id"\n')
+    church.write("agent/flow.md", "# How the work is done\n")
+    church.write("agent/tools/post.py", "print('posted')\n")
     return church
 
 
@@ -102,7 +107,8 @@ def test_a_dry_run_says_what_would_change_and_changes_nothing(old, capsys):
     before = {p: p.read_bytes() for p in old.home.rglob("*") if p.is_file()}
     code, said = old.kit("migrate", "--dry-run", capsys=capsys)
     assert code == 0
-    assert "would: write config/sermon-index.toml" in said and "would: move 3 sermon records to the new format (2 with their summary folded in)" in said
+    assert "would: replace config/sermon-index.toml, which holds the kit's examples" in said and "would: write config/import-podcast.toml" in said
+    assert "would: move 3 sermon records to the new format (2 with their summary folded in)" in said
     assert "would: rewrite 2 transcripts" in said and "Nothing was changed." in said
     assert {p: p.read_bytes() for p in old.home.rglob("*") if p.is_file()} == before
 
@@ -112,6 +118,7 @@ def test_a_church_is_moved(old, capsys):
     assert code == 0, said
     assert "note: data/overrides.json names 2020-01-01-gone, which has no record" in said
     assert "docs/on-a-schedule.md" in said  # GitHub ran the weekly job, and the kit ships no schedule now
+    assert "note: agent/flow.md described the work step by step" in said and "note: agent/tools/ holds tools the agent wrote" in said
     church = reload(old)
     home = church.home
 
@@ -204,6 +211,16 @@ def test_a_run_that_stopped_after_the_settings_is_finished_by_the_next(old, caps
     assert code == 0 and "leave config/import-podcast.toml as it is (it already exists)" in said
     assert (old.home / "config" / "import-podcast.toml").read_text(encoding="utf-8") == 'feed = "https://example.org/other.xml"\n'
     assert reload(old).records.read(FIRST)["title"] == "I Am the Door"
+
+
+def test_the_settings_file_the_kit_comes_with_is_known_as_its_example(church):
+    """The migration replaces that file with the church's own settings, and no other."""
+    from kit import KIT, migrate
+
+    assert migrate.is_example("sermon-index", KIT / "config" / "sermon-index.toml")
+    church.write("config/sermon-index.toml", 'title = "Grace Chapel Sermons"\nurl = "https://sermons.example.org"\n')
+    assert not migrate.is_example("sermon-index", church.home / "config" / "sermon-index.toml")
+    assert not migrate.is_example("import-podcast", church.home / "config" / "sermon-index.toml")
 
 
 def test_a_youtube_church_is_moved(old, capsys):

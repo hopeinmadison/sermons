@@ -171,6 +171,22 @@ def test_a_video_recording_is_cut_levelled_and_given_a_picture_and_subtitles(chu
     assert church.flows.finished(flow, record)
     assert church.kit("check", capsys=capsys)[0] == 0
 
+    # Levelled again, the levelled file is read and written in place.
+    code, said = church.kit("do", sermon, "level", "--again", capsys=capsys)
+    assert code == 0 and "Done." in said, said
+    again = church.records.read(sermon)
+    assert again["recording"]["file"] == "leveled.mp4" and -18.5 < again["loudness"] < -13.5
+    assert not (work / "leveling.mp4").exists()
+    assert {s["codec_type"] for s in probe(work / "leveled.mp4")["streams"]} == {"audio", "video"}
+
+    # Cut again, with bounds measured on the cut recording: it is trimmed further.
+    assert church.kit("set", sermon, "bounds", '{"start": 2, "end": 66}', capsys=capsys)[0] == 0
+    code, said = church.kit("do", sermon, "cut", "--again", capsys=capsys)
+    assert code == 0 and "Done." in said, said
+    again = church.records.read(sermon)
+    assert "bounds" not in again and again["recording"]["duration"] == pytest.approx(64, abs=1.5)
+    assert church.records.get(again, "transcript")["segments"] == [[8.0, 12.0, "Turn with me to John 10."], [38.0, 43.0, "The shepherd knows his sheep."]]
+
 
 @needs_ffmpeg
 def test_an_audio_recording_gets_a_slide_and_a_video(church, capsys, tmp_path):

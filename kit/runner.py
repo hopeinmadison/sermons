@@ -106,13 +106,14 @@ def close(record: dict) -> bool:
 def make_job(step: flows.Step, record: dict | None, args: dict | None = None) -> Job:
     tool = tools.get(step.tool)
     task = tool.contract
+    settings = tools.settings_for(tool, step.settings)
     needs = {}
     if record is not None and task is not None:
         for piece in (*task.needs, *task.uses):
-            value = records.get(record, piece)
+            value = records.get(record, piece, settings)
             if value is not None:
                 needs[piece] = value
-    return Job(tool=tool, settings=tools.settings_for(tool, step.settings), church=church_settings(), record=record,
+    return Job(tool=tool, settings=settings, church=church_settings(), record=record,
                needs=needs, gives=flows.gives(step), args=args or {}, step=step.id, at=records.now(),
                batch=[record] if record is not None else [])
 

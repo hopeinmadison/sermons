@@ -99,6 +99,24 @@ def config_text(tool: str, values: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+# The settings files the kit itself comes with, by what marks each as still the example.
+# A church that updates from the earlier layout gets them in the merge, before its own
+# settings have been moved out of church.toml.
+EXAMPLES = {"sermon-index": {"title": "Grace Community Church Sermons", "url": "https://sermons.example.org"}}
+
+
+def is_example(tool: str, path: Path) -> bool:
+    """Whether a file in config/ is the one the kit comes with, untouched where it counts."""
+    marks = EXAMPLES.get(tool)
+    if not marks:
+        return False
+    try:
+        held = tomllib.loads(path.read_text(encoding="utf-8"))
+    except (OSError, tomllib.TOMLDecodeError):
+        return False
+    return all(held.get(key) == value for key, value in marks.items())
+
+
 def configs(old: dict) -> dict[str, dict]:
     """Each tool's settings file, from the earlier church.toml: only what the church set
     differently from the tool's default, and what a tool cannot work without."""
@@ -413,10 +431,13 @@ def main(dry_run: bool = False) -> int:
     if old_settings:
         for tool, values in configs(old).items():
             path = CONFIG / f"{tool}.toml"
-            if path.exists():
+            if path.exists() and not is_example(tool, path):
                 say(f"leave config/{tool}.toml as it is (it already exists)")
                 continue
-            say(f"write config/{tool}.toml ({', '.join(values)})")
+            if path.exists():  # it came with the newer kit when the church updated
+                say(f"replace config/{tool}.toml, which holds the kit's examples, with this church's settings ({', '.join(values)})")
+            else:
+                say(f"write config/{tool}.toml ({', '.join(values)})")
             if not dry_run:
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(config_text(tool, values), encoding="utf-8", newline="\n")
@@ -475,6 +496,14 @@ def main(dry_run: bool = False) -> int:
             print("note: GitHub used to find, transcribe and summarize new sermons by itself on a schedule. The kit no "
                   "longer ships that schedule: GitHub rebuilds the website when something is pushed, and nothing else. "
                   "docs/on-a-schedule.md shows how to have GitHub run a flow on a clock again.")
+
+    if (ROOT / "agent" / "flow.md").exists():
+        print("note: agent/flow.md described the work step by step. The flow in flows/ is the job now, and nothing "
+              "reads agent/flow.md. Write its steps into a flow with the church (docs/your-own-flow.md), move what it "
+              "says about each tool into config/, then delete it.")
+    if (ROOT / "agent" / "tools").is_dir():
+        print("note: agent/tools/ holds tools the agent wrote. The kit now looks for a church's own tools in tools/, "
+              "each in a folder with a tool.toml (docs/contributing.md). Move them there.")
 
     if dry_run:
         print("Nothing was changed. Run `uv run kit migrate` to do it.")
