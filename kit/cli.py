@@ -342,7 +342,11 @@ def cmd_set(args) -> int:
         print("\n".join(problems))
         return 1
     outcome = records.put(record, args.piece, value, by="person")
+    was = record["id"]
+    runner.settle_id(record)  # a sermon taken in with no title takes its real id once it has one
     records.save(record)
+    if record["id"] != was:
+        print(f"{was} is now {record['id']}")
     print(f"{record['id']}: {args.piece} {outcome}")
     return 0
 

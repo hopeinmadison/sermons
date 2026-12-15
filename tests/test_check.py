@@ -1,142 +1,218 @@
-"""check: data files that would break the site are errors; odd but harmless ones are warnings."""
+"""kit check: what would break the website, lose a sermon or stop a flow is an error;
+anything odd but harmless is a warning. And nothing private in a folder anyone can read."""
 
 import json
 
 import pytest
 
-from sermons import check, sync
+from conftest import SEGMENTS
 
+ID = "2026-03-08-the-good-shepherd"
 RECORD = {
-    "id": "2026-03-08-the-good-shepherd",
-    "guid": "abc",
+    "id": ID,
     "title": "The Good Shepherd",
     "date": "2026-03-08",
-    "published": "2026-03-08T17:30:00+00:00",
     "speaker": "John Smith",
     "passage": "John 10:1-18",
-    "summary": "",
-    "duration": 1800,
-    "audio_url": "https://example.org/a.mp3",
-    "audio_bytes": 0,
-    "link": "https://example.org/a",
-    "image": "",
+    "summary": "A sermon.",
+    "topics": ["Grace"],
+    "sections": [{"topic": "Prayer", "start": 70, "end": 140, "note": ""}],
+    "duration": 204,
+    "published": "2026-03-08T17:30:00+00:00",
+    "places": {"podcast": {"id": "abc", "url": "https://example.org/a", "audio": "https://example.org/a.mp3"}},
+    "transcript": {"file": f"transcripts/{ID}.json", "model": "test", "duration": 204.0},
+    "filled": {"title": {"by": "tool", "tool": "import-podcast", "at": "2026-03-08T18:00:00+00:00"},
+               "places.podcast": {"by": "tool", "tool": "import-podcast", "at": "2026-03-08T18:00:00+00:00"},
+               "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-03-08T18:00:00+00:00"}},
 }
-TOPICS = [{"group": "Knowing God", "topics": [{"name": "Grace", "about": "", "synonyms": []}]}]
+TRANSCRIPT = {"model": "test", "duration": 204.0, "segments": SEGMENTS}
 
 
-@pytest.fixture
-def site(tmp_path, monkeypatch):
-    """An empty church folder that check, and sync, read and write."""
-    data = tmp_path / "data"
-    for name, value in (("ROOT", tmp_path), ("DATA", data), ("SERMON_DIR", data / "sermons"),
-                        ("TRANSCRIPT_DIR", data / "transcripts"), ("SUMMARY_DIR", data / "summaries")):
-        monkeypatch.setattr(check, name, value)
-    monkeypatch.setattr(check, "settings", lambda: {})
-    monkeypatch.setattr(sync, "SERMON_DIR", data / "sermons")
-    monkeypatch.setattr(sync, "OVERRIDES", data / "overrides.json")
-    monkeypatch.setattr(sync, "settings", lambda: {"source": {"speaker": ""}})
-    put(data / "topics.json", TOPICS)
-    return data
+def put(church, where: str, value) -> None:
+    church.write(where, value if isinstance(value, str) else json.dumps(value))
 
 
-def put(path, obj):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj), encoding="utf-8")
+def add(church, record=RECORD, transcript=TRANSCRIPT, name: str = "") -> None:
+    name = name or record["id"]
+    put(church, f"data/sermons/{name}.json", record)
+    if transcript is not None:
+        put(church, f"data/transcripts/{name}.json", transcript)
 
 
-def add(data, record=RECORD, transcript=True, summary=True):
-    put(data / "sermons" / f"{record['id']}.json", record)
-    if transcript:
-        put(data / "transcripts" / f"{record['id']}.json",
-            {"model": "large-v3-turbo", "duration": 1800.0, "segments": [[0.0, 2.5, "Hello."], [3.0, 5.0, "Welcome."]]})
-    if summary:
-        put(data / "summaries" / f"{record['id']}.json",
-            {"model": "m", "summary": "A sermon.", "topics": ["Grace"],
-             "sections": [{"topic": "Grace", "start": 60, "end": 300, "note": ""}]})
-
-
-def test_good_data_passes(site):
-    add(site)
-    report = check.check()
+def test_good_data_passes(church, capsys):
+    add(church)
+    report = church.check.check()
     assert report.errors == [] and report.warnings == []
+    code, said = church.kit("check", capsys=capsys)
+    assert code == 0 and "checked 1 sermons (1 on the website), 1 transcripts" in said and "0 errors, 0 warnings" in said
 
 
-def test_a_record_with_publisher_keys_passes(site):
-    add(site, {**RECORD, "audio_url": "", "youtube_id": "gXysadB3TbI", "source_file": "2026-03-08_Good-Shepherd.mp4",
-               "published_to": {"youtube": "https://www.youtube.com/watch?v=gXysadB3TbI", "spotify": ""}})
-    assert check.check().errors == []
+def test_an_empty_church_passes(church):
+    report = church.check.check()
+    assert report.errors == [] and report.warnings == []
 
 
 @pytest.mark.parametrize(
     "change, message",
     [
         ({"id": "other"}, "but the file is named"),
-        ({"date": "March 8"}, "is not a date"),
-        ({"published": "soon"}, "is not a time"),
-        ({"title": " "}, "'title' is empty"),
-        ({"duration": "1800"}, "'duration' has the wrong type"),
-        ({"audio_url": ""}, "nothing to play"),
-        ({"published_to": {"youtube": "youtu.be/x"}}, "not an https address"),
-        ({"sermon": {"start": 500, "end": 100}}, "start before end"),
+        ({"date": "March 8"}, "'March 8' is not a date"),
+        ({"published": "soon"}, "'soon' is not a date-time"),
+        ({"title": " "}, "title: is empty"),
+        ({"summary": ""}, "summary: is empty"),
+        ({"duration": "204"}, "duration: '204' should be a number"),
+        ({"places": {"youtube": {"url": "youtu.be/x"}}}, "'youtu.be/x' is not an https address"),
+        ({"bounds": {"start": 500, "end": 100}}, "'start' must come before 'end'"),
+        ({"sections": [{"topic": "Grace", "start": 300, "end": 60}]}, "sections[0]: 'start' must come before 'end'"),
+        ({"transcript": "yes"}, "'transcript' should point to its file"),
+        ({"transcript": {"file": "transcripts/nowhere.json"}}, "which is not in data/"),
+        ({"picture": {"file": "pictures/none.jpg"}}, "'picture' points to pictures/none.jpg, which is not in data/"),
+        ({"picture": {"url": "http://example.org/p.jpg"}}, "'picture' should hold either"),
+        ({"recording": {"file": "a.mp3"}}, "'recording' should hold the file's name"),
+        ({"hidden": "yes"}, "'hidden' should be true or false"),
+        ({"flow": "weekly"}, "'flow' should hold the flow's name"),
+        ({"filled": {"title": {"by": "robot"}}}, "should say who filled it"),
     ],
 )
-def test_a_broken_record_is_an_error(site, change, message):
-    put(site / "sermons" / f"{RECORD['id']}.json", {**RECORD, **change})
-    assert any(message in line for line in check.check().errors)
+def test_a_broken_record_is_an_error(church, capsys, change, message):
+    add(church, {**RECORD, **change}, name=ID)
+    errors = church.check.check().errors
+    assert any(message in line for line in errors), errors
+    assert all(line.startswith(f"data/sermons/{ID}.json: ") for line in errors)
+    assert church.kit("check", capsys=capsys)[0] == 1
 
 
-def test_a_missing_key_is_an_error(site):
-    put(site / "sermons" / f"{RECORD['id']}.json", {k: v for k, v in RECORD.items() if k != "guid"})
-    assert any("missing 'guid'" in line for line in check.check().errors)
+@pytest.mark.parametrize(
+    "change, message",
+    [
+        ({"passage": "the whole Bible"}, "is not read as a Scripture reference"),
+        ({"topics": ["Unlisted"]}, "topic 'Unlisted' is not in data/topics.json"),
+        ({"sections": [{"topic": "Unlisted", "start": 70, "end": 140, "note": ""}]}, "section topic 'Unlisted' is not in data/topics.json"),
+        ({"flow": {"name": "gone", "steps": {}}}, "is on the flow 'gone', which is not in flows/"),
+        ({"filled": {"shoe": {"by": "person"}}}, "'filled' names 'shoe'"),
+        ({"colour": "red"}, "has a key 'colour' that the kit does not know"),
+        ({"id": "sermon-one"}, "'id' does not start with the sermon's date"),
+    ],
+)
+def test_a_harmless_oddity_is_a_warning(church, change, message):
+    record = {**RECORD, **change}
+    add(church, {**record, "transcript": {**RECORD["transcript"], "file": f"transcripts/{record['id']}.json"}})
+    report = church.check.check()
+    assert any(message in line for line in report.warnings), report.warnings
+    assert [e for e in report.errors if "should look like" not in e] == []
 
 
-def test_one_file_recorded_twice_is_an_error(site):
-    add(site, {**RECORD, "source_file": "a.mp4"})
-    add(site, {**RECORD, "id": "2026-03-08-the-good-shepherd-2", "guid": "def", "source_file": "a.mp4"})
-    assert any("recorded twice" in line for line in check.check().errors)
+def test_a_record_from_the_earlier_format_is_named(church, capsys):
+    church.records.MARKER.unlink()
+    put(church, f"data/sermons/{ID}.json", {"id": ID, "guid": "abc", "title": "T", "date": "2026-03-08", "audio_url": "https://example.org/a.mp3"})
+    report = church.check.check()
+    assert report.errors == ["data: is in the earlier data format. Run `uv run kit migrate`."]
+    church.records.mark_format()
+    assert any("is in the earlier data format (it has 'guid')" in e for e in church.check.check().errors)
+    put(church, "data/kit.json", {"format": 3})
+    assert any("says format 3; this version of the kit reads format 2" in e for e in church.check.check().errors)
 
 
-def test_broken_transcript_and_summary_are_errors(site):
-    add(site)
-    put(site / "transcripts" / f"{RECORD['id']}.json", {"model": "m", "duration": 10, "segments": [[5, 2, "Backwards."]]})
-    put(site / "summaries" / f"{RECORD['id']}.json", {"model": "m", "summary": "", "anchor": "nowhere"})
-    errors = "\n".join(check.check().errors)
-    assert "ends before it starts" in errors
-    assert "'summary' is missing or empty" in errors
-    assert "'anchor'" in errors
+def test_summaries_left_from_the_earlier_format_stop_the_check(church):
+    add(church)
+    put(church, f"data/summaries/{ID}.json", {"model": "m", "summary": "A sermon."})
+    assert church.check.check().errors == ["data: is in the earlier data format. Run `uv run kit migrate`."]
 
 
-def test_unreadable_json_is_an_error(site):
-    (site / "sermons").mkdir()
-    (site / "sermons" / "2026-03-08-x.json").write_text("{", encoding="utf-8")
-    assert any("cannot be read as JSON" in line for line in check.check().errors)
+def test_one_sermon_recorded_twice_is_an_error(church):
+    second = "2026-03-08-the-good-shepherd-2"
+    add(church, {**RECORD, "recording": {"file": "a.mp4", "original": "a.mp4", "kind": "video"}})
+    add(church, {**RECORD, "id": second, "recording": {"file": "b.mp4", "original": "a.mp4", "kind": "video"},
+                 "places": {"youtube": {"id": "abc12345678", "url": "https://www.youtube.com/watch?v=abc12345678"}},
+                 "transcript": {**RECORD["transcript"], "file": f"transcripts/{second}.json"}})
+    errors = church.check.check().errors
+    assert errors == [f"data/sermons/{ID}.json: has the same original recording as {second}.json, so one sermon is recorded twice."]
+    add(church, {**RECORD, "id": second, "transcript": {**RECORD["transcript"], "file": f"transcripts/{second}.json"}})
+    assert church.check.check().errors == [f"data/sermons/{ID}.json: has the same id in place podcast as {second}.json, so one sermon is recorded twice."]
 
 
-def test_harmless_oddities_are_warnings(site):
-    add(site, {**RECORD, "passage": "the whole Bible"})
-    put(site / "transcripts" / "2020-01-01-gone.json", {"model": "m", "duration": 1, "segments": [[0, 1, "Hi."]]})
-    put(site / "summaries" / f"{RECORD['id']}.json", {"model": "m", "summary": "A sermon.", "topics": ["Unlisted"]})
-    put(site / "overrides.json", {"2020-01-01-gone": {"hidden": True}})
-    report = check.check()
+def test_unreadable_json_is_an_error(church):
+    put(church, "data/sermons/2026-03-08-x.json", "{")
+    put(church, "data/sermons/2026-03-15-y.json", "[]")
+    errors = "\n".join(church.check.check().errors)
+    assert "2026-03-08-x.json: cannot be read as JSON" in errors and "2026-03-15-y.json: should hold an object" in errors
+
+
+@pytest.mark.parametrize(
+    "transcript, message",
+    [
+        ({"duration": 10, "segments": [[0, 1, "Hi."]]}, "missing 'model'"),
+        ({"model": "m", "segments": [[0, 1, "Hi."]]}, "missing 'duration'"),
+        ({"model": "m", "duration": 10, "segments": []}, "and not empty"),
+        ({"model": "m", "duration": 10, "segments": [[0, "1", "Hi."]]}, "segment 0 should be [start seconds, end seconds, text]"),
+        ({"model": "m", "duration": 10, "segments": [[5, 2, "Backwards."]]}, "segment 0 ends before it starts"),
+    ],
+)
+def test_a_broken_transcript_is_an_error(church, transcript, message):
+    add(church, transcript=transcript)
+    assert any(message in line for line in church.check.check().errors)
+
+
+def test_files_nothing_points_to_are_warnings(church):
+    add(church)
+    put(church, "data/transcripts/2020-01-01-gone.json", {"model": "m", "duration": 3, "segments": [[2, 3, "Hi."], [0, 1, "Out of order."]]})
+    (church.home / "data" / "pictures").mkdir()
+    (church.home / "data" / "pictures" / "2020-01-01-gone.jpg").write_bytes(b"\xff\xd8" + b"0" * 100)
+    report = church.check.check()
     warnings = "\n".join(report.warnings)
     assert report.errors == []
-    assert "not read as a Scripture reference" in warnings
-    assert "has no sermon record" in warnings
-    assert "'Unlisted' is not in data/topics.json" in warnings
-    assert "is not a sermon in data/sermons/" in warnings
+    assert "transcripts/2020-01-01-gone.json: no sermon's record points to it" in warnings
+    assert "segment 1 starts before the one before it" in warnings
+    assert "pictures/2020-01-01-gone.jpg: no sermon's record points to it" in warnings
 
 
-def test_sync_keeps_what_a_publishing_agent_added(site):
-    places = {"youtube": "https://www.youtube.com/watch?v=x"}
-    add(site, {**RECORD, "source_file": "a.mp4", "published_to": places}, transcript=False, summary=False)
-    episode = {k: v for k, v in RECORD.items() if k != "id"} | {"title": "The Good Shepherd, Part 1"}
-    assert sync.sync([episode]) == (0, 1)
-    saved = json.loads((site / "sermons" / f"{RECORD['id']}.json").read_text(encoding="utf-8"))
-    assert saved["title"] == "The Good Shepherd, Part 1"
-    assert saved["source_file"] == "a.mp4" and saved["published_to"] == places
+def test_a_picture_too_large_to_keep_is_an_error(church):
+    (church.home / "data" / "pictures").mkdir()
+    (church.home / "data" / "pictures" / f"{ID}.jpg").write_bytes(b"\xff\xd8" + b"0" * 450_000)
+    add(church, {**RECORD, "picture": {"file": f"pictures/{ID}.jpg"}})
+    assert any("is larger than 400 KB" in line for line in church.check.check().errors)
 
 
-# --- agent/: nothing private in a folder anyone can read -------------------------------
+def test_the_topic_list_is_checked(church):
+    put(church, "data/topics.json", [{"group": "Knowing God", "topics": [{"name": "Grace"}, {"name": "Grace"}, {"about": "No name."}]}, "odd"])
+    errors = "\n".join(church.check.check().errors)
+    assert "topic 'Grace' is listed twice" in errors and "has no 'name'" in errors and 'each entry should be {"group": name' in errors
+    (church.home / "data" / "topics.json").unlink()
+    assert any("data/topics.json: not found" in line for line in church.check.check().errors)
+
+
+def test_tool_settings_and_files_are_checked(church):
+    put(church, "config/transcribe.toml", 'colour = "red"\n')
+    put(church, "config/no-such-tool.toml", "a = 1\n")
+    put(church, "config/notes.txt", "Remember the milk.\n")
+    put(church, "resources/no-such-tool/logo.txt", "A logo.\n")
+    report = church.check.check()
+    errors, warnings = "\n".join(report.errors), "\n".join(report.warnings)
+    assert "config/transcribe.toml: 'colour' is not a setting of transcribe" in errors
+    assert "config/no-such-tool.toml: is named for a tool, 'no-such-tool', that does not exist" in errors
+    assert "config/notes.txt: is not a tool's settings file" in warnings
+    assert "resources/no-such-tool: is named for a tool" in warnings
+
+
+def test_flows_are_checked(church, capsys):
+    church.flow("good", 'title = "Good"\nexpects = ["transcript"]\n[steps.subtitles]\ntool = "make-subtitles"\n')
+    report = church.check.check()
+    assert report.errors == []
+    assert any("flows/good.md" in line and "Run `uv run kit flows write`" in line for line in report.warnings)  # no page yet
+    assert church.kit("flows", "write", capsys=capsys)[0] == 0
+    assert church.check.check().warnings == []
+    put(church, "flows/bad.toml", 'title = "Bad"\n[steps.a]\ntool = "no-such-tool"\n')
+    assert any(line.startswith("flows/bad.toml: ") and "no-such-tool" in line for line in church.check.check().errors)
+
+
+def test_a_broken_church_toml_stops_the_check_with_a_plain_message(church, capsys):
+    church.write("church.toml", 'schema = 2\n[church]\nname = ""\n')
+    church.settings.settings.cache_clear()
+    code, said = church.kit("check", capsys=capsys)
+    assert code == 1 and "church.toml" in said
+
+
+# --- Nothing private in a folder anyone can read ----------------------------------------
 
 PRIVATE_LINES = [
     "Gemini key AIza" + "x" * 35,
@@ -162,25 +238,24 @@ PLAIN_LINES = [
 
 
 @pytest.mark.parametrize("line", PRIVATE_LINES)
-def test_agent_folder_private_detail_is_an_error(site, line):
-    log = site.parent / "agent" / "log" / "2026-03-08-the-good-shepherd.md"
-    log.parent.mkdir(parents=True)
-    log.write_text(f"# A run\n\n{line}\n", encoding="utf-8")
-    report = check.check()
+def test_a_private_detail_in_the_agents_notes_is_an_error(church, line):
+    church.write(f"agent/log/{ID}.md", f"# A run\n\n{line}\n")
+    report = church.check.check()
     assert len(report.errors) == 1
-    assert "agent/log/2026-03-08-the-good-shepherd.md: line 3" in report.errors[0]
+    assert f"agent/log/{ID}.md: line 3" in report.errors[0]
     # The report says where and what kind, and never repeats the thing itself.
     assert line.split()[-1] not in report.errors[0]
 
 
-def test_agent_folder_ordinary_notes_pass(site):
-    flow = site.parent / "agent" / "flow.md"
-    flow.parent.mkdir(parents=True)
-    flow.write_text("\n".join(PLAIN_LINES) + "\n", encoding="utf-8")
-    (flow.parent / "tools").mkdir()
-    (flow.parent / "tools" / "slide.png").write_bytes(b"\x89PNG\xff\xfe\x00")  # not text: skipped
-    assert check.check().errors == []
+@pytest.mark.parametrize("where", ["config/post-youtube.toml", "flows/weekly.toml", "resources/slide-designed/brief.md"])
+def test_every_folder_a_church_writes_in_is_read(church, where):
+    comment = "# " if where.endswith(".toml") else ""
+    church.write(where, f"{comment}Codes arrive at pastor.john@firstchurch.org\n")
+    assert any(line.startswith(f"{where}: line 1 has an email address") for line in church.check.check().errors)
 
 
-def test_no_agent_folder_is_fine(site):
-    assert check.check().errors == []
+def test_ordinary_notes_pass(church):
+    church.write("agent/flow.md", "\n".join(PLAIN_LINES) + "\n")
+    (church.home / "agent" / "tools").mkdir()
+    (church.home / "agent" / "tools" / "slide.png").write_bytes(b"\x89PNG\xff\xfe\x00")  # not text: skipped
+    assert church.check.check().errors == []

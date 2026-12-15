@@ -68,12 +68,17 @@ class Planner:
         have = {*self.expects, *self.gives}
         return piece in have or (piece == "plays_at" and "places" in have)
 
-    def choose(self, piece: str) -> tools.Tool:
-        """The tool to give a piece nothing in the flow gives yet."""
+    def pool(self, piece: str, sure: bool = False) -> list[tools.Tool]:
+        """The tools that can give a piece: the ones whose task always gives it, or, when
+        there is none (and `sure` is not asked for), the ones that give it when they can."""
         found = [(task, tool) for task in contracts.tasks().values() if task.scope == "sermon" and piece in task.can_give
                  for tool in tools.for_task(task.name)]
         always = [tool for task, tool in found if piece in task.gives]
-        pool = always or [tool for _, tool in found]
+        return always if always or sure else [tool for _, tool in found]
+
+    def choose(self, piece: str) -> tools.Tool:
+        """The tool to give a piece nothing in the flow gives yet."""
+        pool = self.pool(piece)
         title = contracts.pieces()[piece].title.lower()
         if not pool:
             raise SystemExit(f"No tool in the kit gives the {title} ({piece}). A tool of the church's own could: see docs/tools.md.")
@@ -98,6 +103,9 @@ class Planner:
             return self.gives[piece]
         if piece in self.expects:
             return None
+        asked = [tool for tool in self.pool(piece) if tool.name in self.prefer]
+        if asked:
+            return self.add(asked[0])  # the church named the tool to give this
         # A step already in the flow that may give it comes first: reading the transcript
         # can give the title, and that costs nothing more.
         for step_id in self.steps:
@@ -137,6 +145,15 @@ class Planner:
         elif goal in every:
             self.add(self.tool(goal))
         elif goal in contracts.pieces():
+            if goal in self.maybe and goal not in self.gives and self.pool(goal, sure=True):
+                # The first step gives it only when it is there to be found, and the church
+                # is counting on it: add the tool that gives it for every sermon.
+                first = next(iter(self.steps.values()))["tool"]
+                title = contracts.pieces()[goal].title.lower()
+                step_id = self.add(self.choose(goal))
+                self.said.append(f"{first} gives a sermon's {title} only when it finds one, so `{self.steps[step_id]['tool']}` was "
+                                 f"added to give every sermon one. Take that step out to use only what {first} finds.")
+                return
             step_id = self.need(goal)
             if step_id and goal not in self.task_of(step_id).gives:
                 step = self.steps[step_id]  # a piece the task may give: this flow counts on it
@@ -285,8 +302,22 @@ def draft(name: str, start: str, goals: list[str], prefer: list[str] | None = No
         planner.want(goal)
     planner.settle(approve, "website" in goals)
     said = list(planner.said)
+    used = {step.get("tool") for step in planner.steps.values()}
+    for name in prefer or []:
+        planner.tool(name)  # stops with a plain message when there is no such tool
+        if name not in used:
+            said.append(f"`--use {name}` changed nothing: no step of this flow had a choice that {name} could fill. "
+                        f"To have {name} as a step, add it to --want.")
+    for piece in sorted(p for i in planner.steps if not planner.steps[i].get("pause") for p in planner.task_of(i).needs
+                        if p in planner.maybe and p not in planner.gives and planner.pool(p, sure=True)):
+        title = contracts.pieces()[piece].title.lower()
+        first = next(iter(planner.steps.values()))["tool"]
+        line = (f"A step of this flow needs the sermon's {title}, and {first} gives one only when it finds one. "
+                f"A sermon without one waits there. Add `{piece}` to --want to have one made for every sermon.")
+        if line not in said:
+            said.append(line)
     takes_video = [g for g in goals if g in VIDEO_PLACES]
-    if takes_video and "video" not in planner.gives:
+    if takes_video and "video" not in planner.gives and start != "import-youtube":  # what YouTube holds is video already
         said.append(f"{_words(takes_video)} {'takes' if len(takes_video) == 1 else 'take'} video. If the church records audio only, add `video` to --want, "
                     "so a video is made from the audio and the sermon's picture.")
     if "website" in goals and not planner.has("places"):

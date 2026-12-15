@@ -63,7 +63,7 @@ For a church that posts to YouTube, name the tool `import-youtube` here instead.
 
 ### 5. Push to GitHub
 
-- **Tool:** `push-to-github`. Commits what has changed in the church's folder (the sermon data, flows, settings and the agent's notes) and pushes it to the church's repository with git. GitHub then rebuilds the website.
+- **Tool:** `push-to-github`. Commits what has changed in the church's folder (the sermon data, flows, settings, branding, the agent's notes and the church's own tools) and pushes it to the church's repository with git. GitHub then rebuilds the website.
 - **Who:** code runs it.
 - **Needs:** nothing (and uses, when there: title).
 - **Comes after:** Read the transcript.

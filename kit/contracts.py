@@ -116,6 +116,35 @@ def problems() -> list[str]:
     return found
 
 
+_TYPES = {"string": "text", "number": "a number", "integer": "a whole number", "boolean": "true or false",
+          "array": "a list", "object": "a group of named values", "null": "empty"}
+
+
+def _plain(err) -> str:
+    """What a schema found wrong, in words a person can act on."""
+    kind, want, got = err.validator, err.validator_value, err.instance
+    if kind == "type":
+        wanted = want if isinstance(want, list) else [want]
+        return f"{got!r} should be " + " or ".join(_TYPES.get(w, w) for w in wanted)
+    if (kind in ("minLength", "minProperties", "minItems") and want == 1) or (kind == "pattern" and want == r"\S"):
+        return "is empty"
+    if kind == "maxLength":
+        return f"is longer than {want} characters"
+    if kind == "pattern" and want.startswith("^https://"):
+        return f"{got!r} is not an https address"
+    if kind == "minimum":
+        return f"{got!r} should be {want} or more"
+    if kind == "enum":
+        return f"{got!r} should be one of: {', '.join(map(str, want))}"
+    if kind == "required":
+        missing = [name for name in want if name not in got]
+        return "is missing " + ", ".join(f"'{name}'" for name in missing)
+    if kind == "additionalProperties" and want is False:
+        extra = [name for name in got if name not in err.schema.get("properties", {})]
+        return "has what the kit does not know: " + ", ".join(f"'{name}'" for name in extra)
+    return err.message
+
+
 def validate(piece: str, value) -> list[str]:
     """What is wrong with a value offered for a piece, in plain words. Empty when it fits."""
     known = pieces().get(piece)
@@ -130,7 +159,9 @@ def validate(piece: str, value) -> list[str]:
         elif err.validator == "format":
             out.append(f"{piece}{where}: {err.instance!r} is not a {err.validator_value}.")
         else:
-            out.append(f"{piece}{where}: {err.message}.")
+            line = f"{piece}{where}: {_plain(err)}."
+            if line not in out:
+                out.append(line)
     if piece == "bounds" and not out and not value["start"] < value["end"]:
         out.append("bounds: 'start' must come before 'end'.")
     if piece == "sections" and not out:

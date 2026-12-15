@@ -1,7 +1,9 @@
+"""Finding Scripture references in transcripts, titles and descriptions."""
+
 import pytest
 
-from sermons.bible import find_refs
-from sermons.sync import parse_description
+from kit.bible import find_refs, narrows
+from kit.details import parse_description
 
 
 def labels(text, strict=False):
@@ -86,18 +88,29 @@ def test_parse_description(html, speaker, passage):
     assert (got["speaker"], got["passage"]) == (speaker, passage)
 
 
-def test_description_summary():
+def test_what_follows_the_speaker_and_passage_is_the_description():
     got = parse_description(
         "<p><strong>Chris Price - 1 Kings 19:1-18</strong></p><p>In this sermon on 1 Kings 19, "
         "we see Elijah's journey from fear and discouragement to restoration.</p>"
     )
     assert got["speaker"] == "Chris Price"
     assert got["passage"] == "1 Kings 19:1-18"
-    assert got["summary"].startswith("In this sermon on 1 Kings 19")
+    assert got["description"].startswith("In this sermon on 1 Kings 19")
 
 
 def test_period_between_chapter_and_verse():
     # Whisper often writes a period where a colon belongs.
-    assert [r.label for r in find_refs("as John 3.16 says, and Romans 8.34 too.")] == ["John 3:16", "Romans 8:34"]
-    assert [r.label for r in find_refs("We read Acts 2. 16 people came.")] == ["Acts 2"]
-    assert [r.label for r in find_refs("Look at Psalm 107.9-10 with me")] == ["Psalm 107:9-10"]
+    assert labels("as John 3.16 says, and Romans 8.34 too.") == ["John 3:16", "Romans 8:34"]
+    assert labels("We read Acts 2. 16 people came.") == ["Acts 2"]
+    assert labels("Look at Psalm 107.9-10 with me") == ["Psalm 107:9-10"]
+
+
+def test_a_more_exact_passage_narrows_a_whole_chapter():
+    assert narrows("Ephesians 6:10-20", "Ephesians 6")
+    assert narrows("Romans 8:28", "Romans")
+    assert narrows("Matthew 5:3-12", "Matthew 5-7")
+    assert not narrows("Ephesians 5:1-2", "Ephesians 6")  # another chapter
+    assert not narrows("Ephesians 6:10-20", "Ephesians 6:10-18")  # already has verses
+    assert not narrows("Ephesians 6", "Ephesians 6")  # no more exact
+    assert not narrows("Mark 4:1-34", "Ephesians 6")  # another book
+    assert not narrows("", "Ephesians 6")

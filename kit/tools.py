@@ -244,7 +244,7 @@ def ready(tool: Tool, step_with: dict | None = None) -> bool:
 
 @lru_cache(maxsize=None)
 def _lacking(name: str, step_with: str) -> tuple[str, ...]:
-    return tuple(f"{item['what'].rstrip('.')}. {item['how']}" for item in setup_state(get(name), json.loads(step_with))
+    return tuple(f"Needed first: {item['what'].rstrip('.')}. {item['how']}" for item in setup_state(get(name), json.loads(step_with))
                  if item["done"] is False)
 
 

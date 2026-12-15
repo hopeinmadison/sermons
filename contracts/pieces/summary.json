@@ -6,6 +6,7 @@
   "on_record": "A string under `summary`.",
   "schema": {
     "type": "string",
-    "minLength": 1
+    "minLength": 1,
+    "pattern": "\\S"
   }
 }

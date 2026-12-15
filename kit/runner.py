@@ -167,7 +167,7 @@ def accept(job: Job, output: dict, by: str, model: str = "", in_flow: bool = Tru
             each.setdefault("flow", {}).setdefault("steps", {})[job.step] = {"at": at, "tool": job.tool.name, "by": by}
             if each is not record:
                 records.save(each)
-    _settle_id(record)
+    settle_id(record)
     records.save(record)
     if owed:
         names = ", ".join(contracts.pieces()[p].title.lower() for p in owed)
@@ -176,7 +176,7 @@ def accept(job: Job, output: dict, by: str, model: str = "", in_flow: bool = Tru
     return notes
 
 
-def _settle_id(record: dict) -> None:
+def settle_id(record: dict) -> None:
     """A sermon taken in before its title was known got a stand-in id. Once it has a
     title, and before it is public, it takes its real one."""
     flow = record.get("flow") or {}
@@ -243,10 +243,13 @@ def write_job(job: Job, asked: dict) -> Path:
         picture.write_bytes(data)
         look = f"\nThe picture the instructions mention is the file `{picture.name}` in this folder. Look at it.\n"
     shape = "" if job.tool.answer == "text" else f"\n## What to hand back\n\n{_shape(job)}\n"
+    # A step of a flow is handed back with `do`; a tool run by itself, with `use` again.
+    again = (f"uv run kit do {sermon.get('id', '')} {job.step}" if job.in_flow
+             else f"uv run kit use {job.tool.name} {sermon.get('id', '')}")
     text = (
         f"# {job.tool.title}: {sermon.get('title') or sermon.get('id', '')}\n\n"
         f"Write your answer, and nothing else, to the file `{answer}` in this folder. "
-        f"Then run `uv run kit do {sermon.get('id', '')} {job.step}` so the kit can check it and save it.\n{look}\n"
+        f"Then run `{again}` so the kit can check it and save it.\n{look}\n"
         f"## What to do\n\n{asked['instructions'].strip()}\n{shape}\n"
         f"## The material\n\n{asked['material'].strip()}\n"
     )
