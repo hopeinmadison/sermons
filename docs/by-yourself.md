@@ -172,9 +172,10 @@ video and the subtitles are in `data/pictures/` and `work/<sermon>/`.
 
 - **Tested:** every command on this page, on Windows. Building the website from three
   churches' real data. A custom address, with the earlier version of the kit.
-- **Not yet tested:** the website workflow on GitHub since it was rewritten for this
-  version. Each command it runs has been run here; its first run on GitHub will be the
-  first church to push. If it fails, the run's log says where, and please
+- **Tested:** the website workflow on GitHub. It has checked, built and published one
+  church's website (22 sermons), on a `github.io` address. If it fails for you, the
+  run's log says where, and please
   [open an issue](https://github.com/solafide-dev/sermon-kit/issues).
-- **Not yet tested:** this version on macOS or Linux. The earlier version ran on
-  GitHub's Linux machines and on two agents' Linux machines.
+- **Not yet tested:** this version on macOS. On Linux, only checking and building the
+  website have been run (on GitHub's machines); the earlier version ran in full on two
+  agents' Linux machines.

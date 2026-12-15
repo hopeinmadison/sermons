@@ -157,6 +157,9 @@ playlist holds more than you have on the website.
 
 The whole update, the merge and then the move, has been rehearsed on copies of three
 churches' repositories (22, 247 and 374 sermons), with the website built from each
-afterwards. In all three the only file the merge asked about was `church.toml`. No
-church's own repository has been moved and published yet; this page will say so when
-one has.
+afterwards. In all three the only file the merge asked about was `church.toml`.
+
+One of the three, the church with 22 sermons, has since been moved for real, by the
+steps on this page. The check found no errors, the push rebuilt its website on GitHub,
+and every page that was there before is there now at the same address. On a sermon's
+page the only change was the player's wrapper. The other two have been rehearsed only.
