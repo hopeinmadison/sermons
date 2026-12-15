@@ -76,6 +76,8 @@ def test_migrate_moves_a_churchs_tools_into_custom(church, capsys):
     church.write("tools/my-slide/tool.toml", 'name = "my-slide"\n' + SLIDE)
     church.write("tools/my-slide/tool.py", SLIDE_CODE)
     church.write("tools/mover/move.py", "print('moved')\n")  # code with no tool.toml yet
+    church.write("tools/sermon-index/.venv/pyvenv.cfg", "home = somewhere\n")  # left behind by the earlier layout
+    church.write("config/sermon-index.toml", 'title = "Grace Chapel Sermons"\nurl = "https://sermons.example.org"\n')
     church.write("config/my-slide.toml", 'host = "https://pictures.example.org"\n')
     church.write("resources/my-slide/logo.txt", "A logo.\n")
     church.write("flows/week.toml", 'title = "Week"\nexpects = ["title", "transcript"]\n\n[steps.slide]\ntool = "my-slide"\n\n[steps.subtitles]\ntool = "make-subtitles"\n')
@@ -91,6 +93,7 @@ def test_migrate_moves_a_churchs_tools_into_custom(church, capsys):
     assert (home / "custom/tools/my-slide/tool.py").exists() and (home / "custom/tools/mover/move.py").exists()
     assert not (home / "tools/my-slide").exists() and not (home / "tools/mover").exists()
     assert (home / "config/custom-my-slide.toml").exists() and not (home / "config/my-slide.toml").exists()
+    assert (home / "config/sermon-index.toml").exists() and not (home / "custom/tools/sermon-index").exists()  # the website is not the church's tool
     assert (home / "resources/custom-my-slide/logo.txt").exists()
     flow = (home / "flows/week.toml").read_text(encoding="utf-8")
     assert 'tool = "custom-my-slide"' in flow and 'tool = "make-subtitles"' in flow
