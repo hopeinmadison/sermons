@@ -101,6 +101,11 @@ it makes, and set the website apart from the tools as a product
 ([How it fits together](how-it-works.md)). A church on 0.2 that has made nothing of its
 own has almost nothing to do; one that has written tools has them moved for it.
 
+Expect `church.toml` and `config/sermon-index.toml` to collide in the merge, because the
+comments in the kit's copies changed. They are yours: **keep yours**
+(`git checkout --ours church.toml config/sermon-index.toml`, then `git add` them and
+`git commit`).
+
 ```sh
 git merge upstream/main
 uv sync

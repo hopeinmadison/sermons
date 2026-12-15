@@ -391,13 +391,13 @@ def _only_cache(folder: Path) -> bool:
 def own_tools() -> list[Path]:
     """Folders in tools/ that did not come with the kit: a church's own, from before
     custom/ existed."""
-    from .check import KIT_TOOLS
+    from .check import KIT_TOOLS, WAS_A_TOOL
 
     base = ROOT / "tools"
     if not base.is_dir():
         return []
     return [p for p in sorted(base.iterdir())
-            if p.is_dir() and p.name not in KIT_TOOLS and p.name != "__pycache__" and not _only_cache(p)]
+            if p.is_dir() and p.name not in KIT_TOOLS and p.name not in WAS_A_TOOL and p.name != "__pycache__" and not _only_cache(p)]
 
 
 def move_custom(dry_run: bool) -> bool:

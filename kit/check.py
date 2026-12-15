@@ -258,6 +258,12 @@ def check_private(folder: Path, report: Report) -> None:
                     )
 
 
+# What was once a folder in tools/ and is the kit's still, somewhere else. A machine that
+# worked in the earlier layout can have files git ignores left behind there (a .venv, a
+# cache); they are not a tool of the church's own.
+WAS_A_TOOL = ("sermon-index",)
+
+
 def check_tools(report: Report) -> None:
     for tool in tools.every().values():
         for problem in tool.problems:
@@ -267,7 +273,7 @@ def check_tools(report: Report) -> None:
             report.error(f"{product.where}/product.toml", problem)
     known = {**tools.every(), **products.every()}
     if (ROOT / "tools").is_dir():
-        for folder in sorted(p for p in (ROOT / "tools").iterdir() if p.is_dir() and p.name not in KIT_TOOLS and p.name != "__pycache__"):
+        for folder in sorted(p for p in (ROOT / "tools").iterdir() if p.is_dir() and p.name not in KIT_TOOLS and p.name not in WAS_A_TOOL and p.name != "__pycache__"):
             if all("__pycache__" in f.parts for f in folder.rglob("*") if f.is_file()):
                 continue  # what is left of a folder that has moved
             report.error(f"tools/{folder.name}", "did not come with the kit. What a church makes for itself lives in custom/tools/, "
