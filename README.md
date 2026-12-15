@@ -169,7 +169,7 @@ The kit is free, and it is built so that what surrounds it costs as little as po
 This is young software, and each tool says whether it has been tested
 ([the tools](docs/tools.md)). In short, as of December 2026:
 
-- **The website** has been built from three churches' real data, more than 400 sermons.
+- **The website** has been built from three churches' real data, more than 600 sermons.
 - **Importing** from a podcast feed and from a YouTube playlist, **fetching** a
   recording, **transcribing** (on a graphics card and on a processor), **reading a
   transcript**, **writing posts**, **levelling**, **slides**, **videos** and

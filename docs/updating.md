@@ -155,7 +155,8 @@ playlist holds more than you have on the website.
 
 ### Where this stands
 
-The move has been run on copies of three churches' real data (22, 20 and 374 sermons),
-and each website built and compared with the one before. The merge that comes before it
-has been rehearsed on copies of those repositories. No church's own repository has been
-moved and published yet; this page will say so when one has.
+The whole update, the merge and then the move, has been rehearsed on copies of three
+churches' repositories (22, 247 and 374 sermons), with the website built from each
+afterwards. In all three the only file the merge asked about was `church.toml`. No
+church's own repository has been moved and published yet; this page will say so when
+one has.
