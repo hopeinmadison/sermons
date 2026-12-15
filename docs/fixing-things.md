@@ -141,7 +141,7 @@ When the same names or words keep being misheard, give the transcriber a list of
 `config/transcribe.toml`, and transcribe again:
 
 ```toml
-hint = "John Smith, Habakkuk, propitiation, Providence Fellowship"
+hint = "John Smith, Habakkuk, propitiation"
 ```
 
 The church's name, and the sermon's title, speaker and passage when they are known, are
