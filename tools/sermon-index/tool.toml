@@ -5,7 +5,6 @@ title = "Sermon Indexer: the website"
 about = "Builds the church's sermon website from its sermon data: a page for every sermon with its player, summary, topics and full transcript, search across every word preached, a Scripture index of every passage preached from or mentioned, and pages by topic and speaker. Recordings are never stored; they play from where the church posted them."
 best = "Every church. GitHub builds and serves it for free each time the sermon data changes."
 cost = "Free on GitHub Pages."
-tested = "Yes: on churches' real data, in tests/ and by eye, and on live sites."
 
 [settings.title]
 about = "The website's name, shown in the browser tab and in link previews."

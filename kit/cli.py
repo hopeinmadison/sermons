@@ -155,7 +155,7 @@ def cmd_tool(args) -> int:
     task = tool.contract
     print(f"{tool.title} ({tool.name})\n{tool.about}\n")
     print(f"Fulfils: {task.title if task else tool.task}    Kind: {tool.kind}")
-    for label, value in (("Works best", tool.best), ("Cost", tool.cost), ("Tested", tool.tested or "not yet")):
+    for label, value in (("Works best", tool.best), ("Cost", tool.cost)):
         print(f"{label}: {value}")
     for problem in tool.problems:
         print(f"PROBLEM: {problem}")

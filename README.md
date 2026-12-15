@@ -117,7 +117,7 @@ The same guides are published at
 | [How it fits together](docs/how-it-works.md) | Pieces, tasks, tools and flows, who does which work, and the commands. |
 | [Flows](docs/flows.md) | The flow file, every key in it, and how a sermon moves through one. |
 | [Pieces and tasks](docs/tasks.md) | Every piece of sermon data and every task's contract. |
-| [The tools](docs/tools.md) | Every tool: what it does, what it costs, its settings, its set-up, and whether it has been tested. |
+| [The tools](docs/tools.md) | Every tool: what it does, where it works best, what it costs, its settings and its set-up. |
 | [Settings](docs/settings.md) | `church.toml`, each tool's settings in `config/`, files in `resources/`, and keys. |
 | [The data format](docs/data-format.md) | The sermon files, for anyone writing a tool or an agent that reads or adds to them. |
 | [The website](docs/website.md) | Its pages, and making it look like your church. |
@@ -164,21 +164,6 @@ The kit is free, and it is built so that what surrounds it costs as little as po
 - **Hosting is free.** The website is plain files on GitHub Pages. There is no server
   and no database.
 
-## Where it stands
-
-This is young software. Where something has not yet been tested live, at a real church
-with its own accounts, its guide or its tool says so
-([the tools](docs/tools.md)). As of December 2026 that is:
-
-- **Posting** to YouTube, a podcast and Facebook, and **hiding a stream**. Each needs a
-  church's own accounts, so each is first proven in that church's set-up.
-- **Cutting a sermon out of a whole service**, **an archive of old recordings** and
-  **designed slides**.
-- **A whole flow run by an agent with nobody there**, and **a schedule on GitHub**.
-
-If something here is wrong, please
-[open an issue](https://github.com/solafide-dev/sermon-kit/issues).
-
 ## Scripture text
 
 The website shows passages from the [Berean Standard Bible](https://berean.bible), which
@@ -192,7 +177,8 @@ stored, shown or processed.
 `uv sync`, then `uv run pytest` runs the tests and `uv run kit check` checks the starter
 itself. The contracts are in `contracts/`, the code that reads them in `kit/`, and each
 tool in its own folder in `tools/`. [Your own tool](docs/contributing.md) says how a tool
-is made.
+is made. If something does not work as a guide says, please
+[open an issue](https://github.com/solafide-dev/sermon-kit/issues).
 
 ## Licence
 

@@ -162,7 +162,7 @@ transcript has moved with it.
 
 To trim a cut recording further, set bounds again, measured on the cut recording, and do
 the cutting step again. That cannot bring back what was cut away. Getting that back needs
-the original recording put through the flow again, and we have not tried it.
+the original recording put through the flow again.
 
 ## Topics
 

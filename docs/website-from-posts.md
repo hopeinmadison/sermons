@@ -155,12 +155,6 @@ A wrong speaker or passage is put right with
 person's word is never overwritten by a later import. Correcting the description where
 you posted it is worth doing as well, so the two agree.
 
-## Where it stands
-
-**This flow has not yet been run live from start to finish on this version of the
-kit,** nor on a schedule with nobody there. Do the first run yourself, and look at the
-page it makes before leaving it to run alone.
-
 ## Make it yours
 
 - **Pictures for sermons that have none:** add a `slide-plain` step after `read`, as in

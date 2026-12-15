@@ -181,7 +181,3 @@ decisions, snags and the way round them, what the work depends on outside the
 repository, and a log of each run. How the work is done is not written there; it is the
 flow. `agent/README.md` has the formats, and the reason is simple: the church must be
 able to change agents, and anyone helping must be able to see what was done.
-
-## Where it stands
-
-An agent with its own computer has not yet run a whole week on this version by itself.

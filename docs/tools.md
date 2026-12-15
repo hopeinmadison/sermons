@@ -2,36 +2,36 @@
 
 # The tools
 
-A tool does one [task](tasks.md). Every tool has a name of its own, and a flow's step names the exact tool that does it. Each tool says what it does, where it works best, what it costs, whether it has been tested, the settings it has, and the set-up it needs before it can run. `uv run kit tools` lists them with whether each is set up here, and `uv run kit tool NAME` shows one with the settings in force.
+A tool does one [task](tasks.md). Every tool has a name of its own, and a flow's step names the exact tool that does it. Each tool says what it does, where it works best, what it costs, the settings it has, and the set-up it needs before it can run. `uv run kit tools` lists them with whether each is set up here, and `uv run kit tool NAME` shows one with the settings in force.
 
 A tool's settings have defaults. A church changes one by writing it in `config/<tool>.toml`, and a flow's step can change it again for that step alone with `with = { ... }`. Files a tool needs from the church (a logo, a font, a design) go in `resources/<tool>/`. [Settings](settings.md) explains all three.
 
 A church can add tools of its own in `tools/`, beside these: [your own tool](contributing.md).
 
-| Tool | Does | Who does it | Tested |
-| --- | --- | --- | --- |
-| [cut-recording](#cut-recording) | Cut the recording to the sermon | code | yes |
-| [fetch-recording](#fetch-recording) | Fetch the recording | code | yes |
-| [grab-frame](#grab-frame) | Grab a frame from the video | code | yes |
-| [hide-stream](#hide-stream) | Hide the live stream | the agent | no |
-| [import-archive](#import-archive) | Import a folder of old recordings | code | yes |
-| [import-podcast](#import-podcast) | Import from a podcast feed | code | yes |
-| [import-youtube](#import-youtube) | Import from a YouTube playlist | code | yes |
-| [level-audio](#level-audio) | Level the audio | code | yes |
-| [make-subtitles](#make-subtitles) | Make subtitles from the transcript | code | yes |
-| [make-video](#make-video) | Make a video from the audio and the picture | code | yes |
-| [post-facebook](#post-facebook) | Post to Facebook | the agent | no |
-| [post-podcast](#post-podcast) | Post to the podcast | the agent | no |
-| [post-youtube](#post-youtube) | Post to YouTube | the agent | no |
-| [push-to-github](#push-to-github) | Push to GitHub | code | yes |
-| [read-picture](#read-picture) | Read the sermon's details from its picture | the agent | yes |
-| [read-transcript](#read-transcript) | Read the transcript | the agent | yes |
-| [sermon-index](#sermon-index) | Sermon Indexer: the website | code | yes |
-| [slide-designed](#slide-designed) | Make a designed slide | the agent | no |
-| [slide-plain](#slide-plain) | Make a plain slide | code | yes |
-| [take-in](#take-in) | Take in a recording | a person | yes |
-| [transcribe](#transcribe) | Transcribe with Whisper | code | yes |
-| [write-posts](#write-posts) | Write the posts | the agent | yes |
+| Tool | Does | Who does it |
+| --- | --- | --- |
+| [cut-recording](#cut-recording) | Cut the recording to the sermon | code |
+| [fetch-recording](#fetch-recording) | Fetch the recording | code |
+| [grab-frame](#grab-frame) | Grab a frame from the video | code |
+| [hide-stream](#hide-stream) | Hide the live stream | the agent |
+| [import-archive](#import-archive) | Import a folder of old recordings | code |
+| [import-podcast](#import-podcast) | Import from a podcast feed | code |
+| [import-youtube](#import-youtube) | Import from a YouTube playlist | code |
+| [level-audio](#level-audio) | Level the audio | code |
+| [make-subtitles](#make-subtitles) | Make subtitles from the transcript | code |
+| [make-video](#make-video) | Make a video from the audio and the picture | code |
+| [post-facebook](#post-facebook) | Post to Facebook | the agent |
+| [post-podcast](#post-podcast) | Post to the podcast | the agent |
+| [post-youtube](#post-youtube) | Post to YouTube | the agent |
+| [push-to-github](#push-to-github) | Push to GitHub | code |
+| [read-picture](#read-picture) | Read the sermon's details from its picture | the agent |
+| [read-transcript](#read-transcript) | Read the transcript | the agent |
+| [sermon-index](#sermon-index) | Sermon Indexer: the website | code |
+| [slide-designed](#slide-designed) | Make a designed slide | the agent |
+| [slide-plain](#slide-plain) | Make a plain slide | code |
+| [take-in](#take-in) | Take in a recording | a person |
+| [transcribe](#transcribe) | Transcribe with Whisper | code |
+| [write-posts](#write-posts) | Write the posts | the agent |
 
 ## Tools that are code
 
@@ -44,7 +44,6 @@ They run with no agent and no person: `uv run kit go` runs them.
 - **Task:** [Cut the recording](tasks.md#cut-the-recording).
 - **Works best for:** A church that records or streams whole services and wants the sermon by itself.
 - **Cost:** Free. A video is encoded again, which takes a few minutes to half an hour for an hour of video, depending on the machine.
-- **Tested:** Yes: in tests/, on a short video and a short audio file made for the test. Not yet on a real service.
 
 Settings (the church's go in `config/cut-recording.toml`):
 
@@ -65,7 +64,6 @@ Set-up:
 - **Task:** [Fetch the recording](tasks.md#fetch-the-recording).
 - **Works best for:** A church whose sermons are already posted somewhere. Podcast audio downloads anywhere. YouTube needs a home or office connection: it refuses downloads from GitHub and other hosted servers.
 - **Cost:** Free. Downloads one file: tens of megabytes for audio, up to a few gigabytes for a long video.
-- **Tested:** Yes: a real podcast episode and two real YouTube recordings, on a home connection.
 
 Settings (the church's go in `config/fetch-recording.toml`):
 
@@ -82,7 +80,6 @@ Settings (the church's go in `config/fetch-recording.toml`):
 - **Task:** [Grab a frame](tasks.md#grab-a-frame).
 - **Works best for:** A church whose video shows a title slide at a known moment.
 - **Cost:** Free. Takes a second.
-- **Tested:** Yes: in tests/, on a short video made for the test. Not yet on a real service.
 
 Settings (the church's go in `config/grab-frame.toml`):
 
@@ -101,7 +98,6 @@ Set-up:
 - **Task:** [Import an archive](tasks.md#import-an-archive).
 - **Works best for:** Years of recordings on a disk, named in a regular way. Run it on the machine that holds them.
 - **Cost:** Free. The recordings are linked into the working folder, not copied, where the disk allows it.
-- **Tested:** Yes: in tests/, on a folder of files made for the test. Not yet on a church's real archive.
 
 Given when a sermon is begun (`uv run kit start FLOW --name value`):
 
@@ -128,7 +124,6 @@ Set-up:
 - **Task:** [Import what is already posted](tasks.md#import-what-is-already-posted).
 - **Works best for:** A church that already posts each sermon to a podcast. Runs anywhere, GitHub included.
 - **Cost:** Free. One request to the feed each run.
-- **Tested:** Yes: against a saved feed in tests/, and against a church's live feed.
 
 Given when a sermon is begun (`uv run kit start FLOW --name value`):
 
@@ -151,7 +146,6 @@ Settings (the church's go in `config/import-podcast.toml`):
 - **Task:** [Import what is already posted](tasks.md#import-what-is-already-posted).
 - **Works best for:** A church that already posts each sermon, or streams each service, to YouTube. Needs a home or office connection: YouTube refuses requests for a video's details from GitHub and other hosted servers.
 - **Cost:** Free. One request for the playlist, then one for each new video, two seconds apart.
-- **Tested:** Yes: the reading of video details in tests/, and against a church's live playlist.
 
 Given when a sermon is begun (`uv run kit start FLOW --name value`):
 
@@ -178,7 +172,6 @@ Set-up:
 - **Task:** [Level the audio](tasks.md#level-the-audio).
 - **Works best for:** Any recording that was not already mastered. Do it before making a video or posting.
 - **Cost:** Free. A few minutes for an hour of sound.
-- **Tested:** Yes: on a real sermon's audio, and in tests/ on a short video.
 
 Settings (the church's go in `config/level-audio.toml`):
 
@@ -200,7 +193,6 @@ Set-up:
 - **Task:** [Make subtitles](tasks.md#make-subtitles).
 - **Works best for:** Any sermon with a transcript that is going to a place that shows captions, such as YouTube or Facebook.
 - **Cost:** Free. Instant.
-- **Tested:** Yes: in tests/, and on a real transcript.
 
 Settings (the church's go in `config/make-subtitles.toml`):
 
@@ -217,7 +209,6 @@ Settings (the church's go in `config/make-subtitles.toml`):
 - **Task:** [Make a video](tasks.md#make-a-video).
 - **Works best for:** A church that records audio only and wants its sermons on YouTube or Facebook as well.
 - **Cost:** Free. About four minutes for an hour of audio on a laptop.
-- **Tested:** Yes: with a real sermon's audio and a slide, and in tests/.
 
 Settings (the church's go in `config/make-video.toml`):
 
@@ -238,7 +229,6 @@ Set-up:
 - **Task:** [Publish the data](tasks.md#publish-the-data).
 - **Works best for:** Any machine where `git push` already works for the church's repository: a person's computer, or an agent that was given a way to push.
 - **Cost:** Free.
-- **Tested:** Yes: in tests/, against a repository on this machine. Not yet against GitHub itself.
 
 Settings (the church's go in `config/push-to-github.toml`):
 
@@ -259,7 +249,6 @@ Set-up:
 - **Task:** [Build the website](tasks.md#build-the-website).
 - **Works best for:** Every church. GitHub builds and serves it for free each time the sermon data changes.
 - **Cost:** Free on GitHub Pages.
-- **Tested:** Yes: on churches' real data, in tests/ and by eye, and on live sites.
 
 Given when the website is built (`uv run kit build`):
 
@@ -285,7 +274,6 @@ Settings (the church's go in `config/sermon-index.toml`):
 - **Task:** [Make a slide](tasks.md#make-a-slide).
 - **Works best for:** A church that wants a clean, consistent picture for every sermon with nothing to set up. For slides with their own artwork each week, use slide-designed.
 - **Cost:** Free. Instant.
-- **Tested:** Yes: in tests/, and with a real sermon's details.
 
 Settings (the church's go in `config/slide-plain.toml`):
 
@@ -310,7 +298,6 @@ Settings (the church's go in `config/slide-plain.toml`):
 - **Task:** [Transcribe](tasks.md#transcribe).
 - **Works best for:** Any machine with a few gigabytes of memory. With a graphics card an hour of preaching takes about a minute; on a processor alone, from a quarter of the recording's length on a recent laptop to all of it on a small hosted machine.
 - **Cost:** Free. The first run downloads the model (about 1.6 GB for the default).
-- **Tested:** Yes: on real sermons, on a graphics card and on a processor.
 
 Settings (the church's go in `config/transcribe.toml`):
 
@@ -337,7 +324,6 @@ The kit writes the job (what to do, with what, and what to hand back), the agent
 - **Task:** [Retire a posting](tasks.md#retire-a-posting).
 - **Works best for:** A church that streams its service live and then posts the sermon cut out of it.
 - **Cost:** The agent's own effort.
-- **Tested:** No. It needs the church's own account, so it can only be tried in a church's set-up.
 
 Settings (the church's go in `config/hide-stream.toml`):
 
@@ -358,7 +344,6 @@ Set-up:
 - **Task:** [Post to a place](tasks.md#post-to-a-place).
 - **Works best for:** A church whose agent has been given a way to post to Facebook: a connector, or a small tool of the church's own in tools/.
 - **Cost:** The agent's own effort. Facebook is free to post to.
-- **Tested:** No. It needs the church's own account, so it can only be tried in a church's set-up.
 
 Settings (the church's go in `config/post-facebook.toml`):
 
@@ -378,7 +363,6 @@ Set-up:
 - **Task:** [Post to a place](tasks.md#post-to-a-place).
 - **Works best for:** A church whose agent has been given a way to post to the podcast: a connector, or a small tool of the church's own in tools/.
 - **Cost:** The agent's own effort. Whatever the church already pays its podcast host.
-- **Tested:** No. It needs the church's own account, so it can only be tried in a church's set-up.
 
 Settings (the church's go in `config/post-podcast.toml`):
 
@@ -398,7 +382,6 @@ Set-up:
 - **Task:** [Post to a place](tasks.md#post-to-a-place).
 - **Works best for:** A church whose agent has been given a way to post to YouTube: a connector, or a small tool of the church's own in tools/.
 - **Cost:** The agent's own effort. YouTube is free to post to.
-- **Tested:** No. It needs the church's own account, so it can only be tried in a church's set-up.
 
 Settings (the church's go in `config/post-youtube.toml`):
 
@@ -420,7 +403,6 @@ Set-up:
 - **Task:** [Read details from a picture](tasks.md#read-details-from-a-picture).
 - **Works best for:** A church whose slide or thumbnail shows the sermon's details, when nobody types them in. Needs an agent or a service that can look at pictures.
 - **Cost:** The agent's own effort for one picture, or nothing on Gemini's free tier.
-- **Tested:** Yes: by an agent answering the job and with Gemini, each on one slide.
 
 Settings (the church's go in `config/read-picture.toml`):
 
@@ -436,7 +418,6 @@ Settings (the church's go in `config/read-picture.toml`):
 - **Task:** [Read the transcript](tasks.md#read-the-transcript).
 - **Works best for:** Every sermon with a transcript. The agent running the kit can do it itself, or the kit can ask Gemini, which is free at this size.
 - **Cost:** The agent's own effort (about 15,000 words of reading for an hour's sermon), or nothing on Gemini's free tier.
-- **Tested:** Yes: by an agent answering the job and with Gemini, on a real sermon. The version before this one read several hundred real sermons with Gemini.
 
 Settings (the church's go in `config/read-transcript.toml`):
 
@@ -457,7 +438,6 @@ Settings (the church's go in `config/read-transcript.toml`):
 - **Task:** [Make a slide](tasks.md#make-a-slide).
 - **Works best for:** A church that wants each sermon's picture to have its own artwork in a consistent style, and whose agent can make pictures.
 - **Cost:** Whatever the agent's picture-making costs for one picture a sermon.
-- **Tested:** No. It needs an agent that can make pictures, and none was at hand when this was written.
 
 Settings (the church's go in `config/slide-designed.toml`):
 
@@ -479,7 +459,6 @@ Set-up:
 - **Task:** [Write the posts](tasks.md#write-the-posts).
 - **Works best for:** A church that posts sermons to places that each want a title and a description.
 - **Cost:** The agent's own effort for a short piece of writing, or nothing on Gemini's free tier.
-- **Tested:** Yes: by an agent answering the job and with Gemini, on a real sermon.
 
 Settings (the church's go in `config/write-posts.toml`):
 
@@ -503,7 +482,6 @@ Something only a person can hand over.
 - **Task:** [Take in a recording](tasks.md#take-in-a-recording).
 - **Works best for:** A church whose sermon starts as a file: a camera's video, a sound desk's recording, a file dropped in a shared folder.
 - **Cost:** Free.
-- **Tested:** Yes: in tests/, and with a real recording.
 
 Given when a sermon is begun (`uv run kit start FLOW --name value`):
 

@@ -5,7 +5,6 @@ title = "Take in a recording"
 about = "Someone hands over a recording, and the kit begins the sermon's record with it. Only the file is needed. The date, title, speaker and passage can be given at the same time, or found later by other steps."
 best = "A church whose sermon starts as a file: a camera's video, a sound desk's recording, a file dropped in a shared folder."
 cost = "Free."
-tested = "Yes: in tests/, and with a real recording."
 
 [settings.date_when_missing]
 about = "What the sermon's date is when none is given and the file's name holds none: \"ask\" leaves it empty for someone to give, \"last-sunday\" takes the Sunday on or before the day the file is handed over, \"today\" takes that day."

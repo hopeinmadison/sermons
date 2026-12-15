@@ -5,7 +5,6 @@ title = "Import from a YouTube playlist"
 about = "Reads a YouTube playlist and begins a record for each video: its title, date, the passage named in its title or description, its thumbnail, and where it plays. Private, deleted, upcoming and live videos are left for a later run."
 best = "A church that already posts each sermon, or streams each service, to YouTube. Needs a home or office connection: YouTube refuses requests for a video's details from GitHub and other hosted servers."
 cost = "Free. One request for the playlist, then one for each new video, two seconds apart."
-tested = "Yes: the reading of video details in tests/, and against a church's live playlist."
 
 [settings.playlist]
 about = "The playlist's address, or its id."

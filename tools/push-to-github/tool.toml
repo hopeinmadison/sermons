@@ -5,7 +5,6 @@ title = "Push to GitHub"
 about = "Commits what has changed in the church's folder (the sermon data, flows, settings, branding, the agent's notes and the church's own tools) and pushes it to the church's repository with git. GitHub then rebuilds the website."
 best = "Any machine where `git push` already works for the church's repository: a person's computer, or an agent that was given a way to push."
 cost = "Free."
-tested = "Yes: in tests/, against a repository on this machine. Not yet against GitHub itself."
 
 [settings.paths]
 about = "The folders and files that are sent."

@@ -117,12 +117,9 @@ uv run kit go --limit 5                # the five newest that are not finished
 ```
 
 Decide with the church how far back to go before starting. A place may limit how many
-videos one account can post in a day, and we have not measured YouTube's.
+videos one account can post in a day.
 
-## Where it stands
-
-**This flow has not yet been tested live.** Posting to YouTube needs a church's own
-channel, and has not been run through this tool.
+## The first one
 
 Do the first one with the person watching, and with `visibility = "unlisted"` in
 `config/post-youtube.toml` until they have seen it.

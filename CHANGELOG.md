@@ -11,6 +11,10 @@ church that was already using it.
 
 ### Since it was first released
 
+- **15 December 2026: a tool no longer says whether it has been tested.** The `tested`
+  line is gone from every `tool.toml`, from `uv run kit tool` and from `docs/tools.md`.
+  A tool of your own that still has the line works as before: the line is ignored, and
+  can be deleted.
 - **14 December 2026: the website is built and published in two jobs.** A church's
   move to this version showed why. Published in the same job that built it, a site could be
   refused in the instant after it was uploaded ("No artifacts named github-pages were

@@ -16,7 +16,7 @@ def test_every_tool_is_sound_and_fulfils_a_task():
     for tool in every.values():
         assert tool.problems == [], tool.name
         assert tool.contract is not None, tool.name
-        assert tool.best and tool.cost and tool.tested, f"{tool.name} should say where it works best, what it costs and whether it was tested"
+        assert tool.best and tool.cost, f"{tool.name} should say where it works best and what it costs"
         assert tools.settings_problems(tool, tools.config(tool.name), f"config/{tool.name}.toml") == []
 
 

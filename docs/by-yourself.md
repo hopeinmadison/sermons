@@ -167,9 +167,3 @@ uv run kit set latest places '{"youtube": {"id": "the-video-id", "url": "https:/
 
 The words written for each post are in `uv run kit show latest`, and the slide, the
 video and the subtitles are in `data/pictures/` and `work/<sermon>/`.
-
-## Not yet tested
-
-This version has not been run on macOS. On Linux, only checking and building the
-website have been run, on GitHub's machines. If something on this page fails for you,
-please [open an issue](https://github.com/solafide-dev/sermon-kit/issues).

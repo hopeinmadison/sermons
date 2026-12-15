@@ -140,16 +140,11 @@ An agent working alone does all of this itself, and comes to a person only at th
 - Says yes at the pause, in whatever way the church chose: in the chat, or by replying
   to an email ([Posting to places](publishing.md), "Approval by email").
 
-## Where it stands
+## The first week
 
-**This flow has not yet been tested live.** Not yet done through it: a real post to
-YouTube, a podcast or Facebook, and a push to GitHub by the `publish` step. What an
-agent met posting a sermon to all three places by hand is in
-[Posting to places](publishing.md).
-
-So treat the first real week as a test: do it with the person watching, post to each
-place as unlisted or private first where the place allows it, and write what you find in
-`agent/hurdles.md`.
+Do the first real week with the person watching. Post to each place as unlisted or
+private first where the place allows it, and write what you find in `agent/hurdles.md`.
+What to expect at each place is in [Posting to places](publishing.md).
 
 ## Make it yours
 

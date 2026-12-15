@@ -5,7 +5,6 @@ title = "Make a designed slide"
 about = "The agent makes the sermon's picture itself, following the design language the church has agreed with it: the style, the colours, where the words go, what kind of artwork suits a passage. Examples of slides the church likes are kept in resources/slide-designed/ for it to look at."
 best = "A church that wants each sermon's picture to have its own artwork in a consistent style, and whose agent can make pictures."
 cost = "Whatever the agent's picture-making costs for one picture a sermon."
-tested = "No. It needs an agent that can make pictures, and none was at hand when this was written."
 
 [settings.design]
 about = "The church's design language for slides, written out in full with the church: style, colours, fonts, where the title, passage, speaker and date go, what artwork is wanted and what is never wanted."

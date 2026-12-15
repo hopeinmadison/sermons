@@ -5,7 +5,6 @@ title = "Make a video from the audio and the picture"
 about = "Makes a video that shows the sermon's picture for the length of its audio, for places that only take video. The audio recording is kept as it is. A recording that is already a video becomes the sermon's video as it stands."
 best = "A church that records audio only and wants its sermons on YouTube or Facebook as well."
 cost = "Free. About four minutes for an hour of audio on a laptop."
-tested = "Yes: with a real sermon's audio and a slide, and in tests/."
 
 [settings.width]
 about = "The video's width in pixels."

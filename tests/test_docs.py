@@ -133,3 +133,17 @@ def test_settings_shown_in_toml_blocks_are_settings_of_the_tool_named_above_them
                 continue
             wrong += [f"{name_of(page)}: {w}" for w in tools.settings_problems(tools.get(first.group(1)), given, f"config/{first.group(1)}.toml")]
     assert wrong == []
+
+
+def test_the_guides_do_not_keep_a_record_of_what_has_been_tested():
+    """A reader should be able to take what a guide says as working. What is still to be
+    proven is the maintainers' list, not a note in a guide or a line in a tool."""
+    for page in PAGES:
+        if page.name == "CHANGELOG.md":
+            continue
+        text = page.read_text(encoding="utf-8")
+        for words in ("Where it stands", "Where this stands", "Not yet tested", "not yet been tested", "has not yet been run"):
+            assert words.lower() not in text.lower(), f"{page.name}: {words!r}"
+    for tool in tools.every().values():
+        raw = tomllib.loads((tool.folder / "tool.toml").read_text(encoding="utf-8"))
+        assert "tested" not in raw, f"tools/{tool.name}/tool.toml still has a 'tested' line"

@@ -5,7 +5,6 @@ title = "Make a plain slide"
 about = "Draws the sermon's picture from its details: the title large, with the passage, the speaker and the date, on the church's colour or on a background picture of the church's. The same layout every week, with no one's judgement in it."
 best = "A church that wants a clean, consistent picture for every sermon with nothing to set up. For slides with their own artwork each week, use slide-designed."
 cost = "Free. Instant."
-tested = "Yes: in tests/, and with a real sermon's details."
 
 [settings.background]
 about = "The background colour, such as \"#0a0a0b\". Leave empty to use the band colour from [branding.colors] in church.toml."
