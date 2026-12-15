@@ -164,6 +164,12 @@ note = "Due to licensing from Crossway, the ESV can't be shown here."
 finds an error, nothing is published and the site stays as it was until the file is
 fixed. The **Actions** tab on GitHub shows each run.
 
+A run has two jobs. `build` checks the data and builds the site; `publish` puts the
+built site up. When `build` fails, its log names the file to fix. When `build` passes
+and `publish` fails, nothing is wrong with the church's files: GitHub did not take the
+site that time. Open the run and choose **Re-run failed jobs**, which publishes what
+was already built. Either way the site stays as it was until a run succeeds.
+
 A flow's last step is usually `push-to-github`, so finishing a sermon publishes it.
 Anything else that is pushed (a change to `church.toml`, a new logo) publishes too.
 

@@ -9,6 +9,16 @@ The kit has been rebuilt around the whole of what a church does with a sermon, n
 the website. `docs/how-it-works.md` is the overview; this entry says what changed for a
 church that was already using it.
 
+### Since it was first released
+
+- **14 December 2026: the website is built and published in two jobs.** One of the
+  first churches to move showed why. Published in the same job that built it, a site could be
+  refused in the instant after it was uploaded ("No artifacts named github-pages were
+  found"), and running the failed job again built and uploaded a second copy, which
+  GitHub refused as well ("Multiple artifacts named github-pages"). Publishing is now a
+  job of its own, and **Re-run failed jobs** runs it alone. A church that already has
+  0.2.0 gets this by updating (`docs/updating.md`); there is nothing else to do.
+
 ### What changed
 
 **The shape of it.** Four ideas now hold everything together:

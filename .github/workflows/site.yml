@@ -27,9 +27,6 @@ jobs:
     if: github.repository != 'solafide-dev/sermon-kit'
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -54,5 +51,18 @@ jobs:
         with:
           path: dist
 
+  # Publishing is a job of its own for two reasons. GitHub does not always list the
+  # built site in the instant after it is uploaded, and a job that starts afterwards
+  # gives it time. And when publishing fails, "Re-run failed jobs" runs this job alone,
+  # with the site that was already built; run again in the same job as the build, it
+  # would upload a second copy and GitHub would refuse to choose between them.
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
         id: deploy
