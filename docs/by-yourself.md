@@ -168,16 +168,8 @@ uv run kit set latest places '{"youtube": {"id": "the-video-id", "url": "https:/
 The words written for each post are in `uv run kit show latest`, and the slide, the
 video and the subtitles are in `data/pictures/` and `work/<sermon>/`.
 
-## What has and has not been tested
+## Not yet tested
 
-- **Tested:** every command on this page, on Windows. Building the website from three
-  churches' real data. A custom address, with the earlier version of the kit.
-- **Tested:** the website workflow on GitHub. It has checked, built and published two
-  churches' websites (22 and 247 sermons), each on a `github.io` address. If it fails
-  for you, the run's log says where
-  ([The website](website.md#how-it-gets-published) has what to do when the `publish`
-  job fails), and please
-  [open an issue](https://github.com/solafide-dev/sermon-kit/issues).
-- **Not yet tested:** this version on macOS. On Linux, only checking and building the
-  website have been run (on GitHub's machines); the earlier version ran in full on two
-  agents' Linux machines.
+This version has not been run on macOS. On Linux, only checking and building the
+website have been run, on GitHub's machines. If something on this page fails for you,
+please [open an issue](https://github.com/solafide-dev/sermon-kit/issues).

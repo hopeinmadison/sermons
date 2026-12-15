@@ -142,14 +142,10 @@ An agent working alone does all of this itself, and comes to a person only at th
 
 ## Where it stands
 
-- **Run from start to finish** on 2026-12-14 with a real 17-minute recording: taken in,
-  levelled, transcribed, read, a slide and a video made, posts written, the pause
-  passed, and the website built. The three posting steps were answered by hand with
-  made-up links, and the push went to a repository on the same machine.
-- **Not yet done through this flow:** a real post to YouTube, a podcast or Facebook, and
-  a push to GitHub by the `publish` step. An agent posted one sermon to all three places
-  by hand on 2026-12-13, before these tools existed, and what it met is in
-  [Posting to places](publishing.md).
+**This flow has not yet been tested live.** Not yet done through it: a real post to
+YouTube, a podcast or Facebook, and a push to GitHub by the `publish` step. What an
+agent met posting a sermon to all three places by hand is in
+[Posting to places](publishing.md).
 
 So treat the first real week as a test: do it with the person watching, post to each
 place as unlisted or private first where the place allows it, and write what you find in

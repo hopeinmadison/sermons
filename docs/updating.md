@@ -65,7 +65,8 @@ your flows' pages again, in case a tool they use has changed. `uv run kit build`
 the website into `dist/`; open `dist/index.html` and look at it. If the check says the
 data is in an earlier format, see "Moving from the earlier layout" below.
 
-Then `git push`.
+Then `git push`. The push rebuilds the website. If the run's `publish` job fails,
+choose **Re-run failed jobs** ([The website](website.md#how-it-gets-published)).
 
 GitHub also offers **Sync fork** on your repository's page, which does the fetch and the
 merge when nothing collides. It cannot run the checks, and we have not tried it on a
@@ -152,20 +153,3 @@ The first time you run a flow afterwards, read
 [A website from what you already post](website-from-posts.md): the import has a `since`
 setting that keeps it to sermons from a given day on, which matters if your feed or
 playlist holds more than you have on the website.
-
-### Where this stands
-
-The whole update, the merge and then the move, has been rehearsed on copies of three
-churches' repositories (22, 247 and 374 sermons), with the website built from each
-afterwards. In all three the only file the merge asked about was `church.toml`.
-
-Two of the three, the churches with 22 and 247 sermons, have since been moved for
-real, by the steps on this page. For each, the check found no errors, the push rebuilt
-its website on GitHub, and every page that was there before is there now at the same
-address. On a sermon's page the only change was the player's wrapper. The third has
-been rehearsed only.
-
-At the second of them GitHub refused to publish the site that had just been built,
-which is how the website's workflow came to build and publish in two jobs
-([The website](website.md#how-it-gets-published)). If the `publish` job fails after
-your push, choose **Re-run failed jobs**.

@@ -5,7 +5,7 @@ title = "Import from a podcast feed"
 about = "Reads the church's podcast feed and begins a record for each episode: its title, date, speaker and passage (read from the episode's description), its picture, and where it plays."
 best = "A church that already posts each sermon to a podcast. Runs anywhere, GitHub included."
 cost = "Free. One request to the feed each run."
-tested = "Yes: against a saved feed in tests/, and against one church's live feed."
+tested = "Yes: against a saved feed in tests/, and against a church's live feed."
 
 [settings.feed]
 about = "The podcast feed's address."

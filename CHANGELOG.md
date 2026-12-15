@@ -11,8 +11,8 @@ church that was already using it.
 
 ### Since it was first released
 
-- **14 December 2026: the website is built and published in two jobs.** One of the
-  first churches to move showed why. Published in the same job that built it, a site could be
+- **14 December 2026: the website is built and published in two jobs.** A church's
+  move to this version showed why. Published in the same job that built it, a site could be
   refused in the instant after it was uploaded ("No artifacts named github-pages were
   found"), and running the failed job again built and uploaded a second copy, which
   GitHub refused as well ("Multiple artifacts named github-pages"). Publishing is now a

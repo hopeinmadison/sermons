@@ -157,13 +157,9 @@ you posted it is worth doing as well, so the two agree.
 
 ## Where it stands
 
-- **The website** has been built from three churches' real sermons: a podcast of about
-  370, and two YouTube playlists of about 20 each.
-- **On this version of the kit:** importing was run against one church's live feed and
-  another's live playlist; fetching against a real podcast episode and real YouTube
-  videos; transcribing and reading against real sermons, with an agent and with Gemini.
-- **Not yet run:** this flow end to end on GitHub with nobody there. The pieces have
-  each been run; the schedule has not.
+**This flow has not yet been run live from start to finish on this version of the
+kit,** nor on a schedule with nobody there. Do the first run yourself, and look at the
+page it makes before leaving it to run alone.
 
 ## Make it yours
 

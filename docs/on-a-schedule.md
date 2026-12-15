@@ -47,7 +47,7 @@ Have it, each time it wakes:
 
 What we have found:
 
-- Nothing outside can call an agent of this kind. One church's upload form emailed the
+- Nothing outside can call an agent of this kind. A church's upload form emailed the
   agent's mailbox when a recording was sent, and the agent also checked on a schedule in
   case the email was missed.
 - A run started by a schedule, with nobody there, behaves differently from one started in
@@ -83,11 +83,8 @@ church's switched on. It suits one case well: **a podcast feed, with Gemini doin
 reading.** It cannot fetch from YouTube, which refuses GitHub's machines, and it cannot
 post.
 
-**This example has not been run.** The earlier version of the kit ran on GitHub's
-schedule for one church's live site. The workflow below is written for this version from
-that one, and each command in it has been run on our own machines, but the file itself
-has not yet run on GitHub. Run it by hand the first time (the **Run workflow** button)
-and read its log.
+**This example has not yet been tested live.** The file has not run on GitHub. Run it
+by hand the first time (the **Run workflow** button) and read its log.
 
 The kit does not come with this file, on purpose: a schedule that ran in every church's
 copy and did nothing in most of them would be noise. A church that wants it adds it.

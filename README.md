@@ -166,23 +166,17 @@ The kit is free, and it is built so that what surrounds it costs as little as po
 
 ## Where it stands
 
-This is young software, and each tool says whether it has been tested
-([the tools](docs/tools.md)). In short, as of December 2026:
+This is young software. Where something has not yet been tested live, at a real church
+with its own accounts, its guide or its tool says so
+([the tools](docs/tools.md)). As of December 2026 that is:
 
-- **The website** has been built from three churches' real data, more than 600 sermons,
-  and two churches' live sites are checked, built and published by this version on
-  GitHub.
-- **Importing** from a podcast feed and from a YouTube playlist, **fetching** a
-  recording, **transcribing** (on a graphics card and on a processor), **reading a
-  transcript**, **writing posts**, **levelling**, **slides**, **videos** and
-  **subtitles** have each been run on real sermons.
-- **The whole week** has been run from a real recording to a built website, with the
-  three posting steps answered by hand with made-up links. The posting tools need a
+- **Posting** to YouTube, a podcast and Facebook, and **hiding a stream**. Each needs a
   church's own accounts, so each is first proven in that church's set-up.
-- **Not yet run on the real thing:** cutting a sermon out of a real service, a real
-  archive of old recordings, designed slides, hiding a stream, and a schedule on GitHub.
+- **Cutting a sermon out of a whole service**, **an archive of old recordings** and
+  **designed slides**.
+- **A whole flow run by an agent with nobody there**, and **a schedule on GitHub**.
 
-Each guide says where its own part stands. If something here is wrong, please
+If something here is wrong, please
 [open an issue](https://github.com/solafide-dev/sermon-kit/issues).
 
 ## Scripture text

@@ -128,7 +128,7 @@ Set-up:
 - **Task:** [Import what is already posted](tasks.md#import-what-is-already-posted).
 - **Works best for:** A church that already posts each sermon to a podcast. Runs anywhere, GitHub included.
 - **Cost:** Free. One request to the feed each run.
-- **Tested:** Yes: against a saved feed in tests/, and against one church's live feed.
+- **Tested:** Yes: against a saved feed in tests/, and against a church's live feed.
 
 Given when a sermon is begun (`uv run kit start FLOW --name value`):
 
@@ -151,7 +151,7 @@ Settings (the church's go in `config/import-podcast.toml`):
 - **Task:** [Import what is already posted](tasks.md#import-what-is-already-posted).
 - **Works best for:** A church that already posts each sermon, or streams each service, to YouTube. Needs a home or office connection: YouTube refuses requests for a video's details from GitHub and other hosted servers.
 - **Cost:** Free. One request for the playlist, then one for each new video, two seconds apart.
-- **Tested:** Yes: the reading of video details in tests/, and against one church's live playlist.
+- **Tested:** Yes: the reading of video details in tests/, and against a church's live playlist.
 
 Given when a sermon is begun (`uv run kit start FLOW --name value`):
 
@@ -259,7 +259,7 @@ Set-up:
 - **Task:** [Build the website](tasks.md#build-the-website).
 - **Works best for:** Every church. GitHub builds and serves it for free each time the sermon data changes.
 - **Cost:** Free on GitHub Pages.
-- **Tested:** Yes: three churches' real data, in tests/ and by eye.
+- **Tested:** Yes: on churches' real data, in tests/ and by eye, and on live sites.
 
 Given when the website is built (`uv run kit build`):
 

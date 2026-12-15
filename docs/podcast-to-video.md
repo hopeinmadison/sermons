@@ -121,13 +121,8 @@ videos one account can post in a day, and we have not measured YouTube's.
 
 ## Where it stands
 
-**This flow has not yet been run from start to finish.** What has been done:
-
-- Importing from a church's live feed, and downloading a real episode.
-- Transcribing, reading, a plain slide, a video made from real sermon audio and a slide,
-  and subtitles, each on real sermons.
-- Posting to YouTube needs a church's own channel, and has not been run through this
-  tool.
+**This flow has not yet been tested live.** Posting to YouTube needs a church's own
+channel, and has not been run through this tool.
 
 Do the first one with the person watching, and with `visibility = "unlisted"` in
 `config/post-youtube.toml` until they have seen it.

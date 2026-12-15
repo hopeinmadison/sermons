@@ -113,11 +113,8 @@ anything is posted.
 
 ## Where it stands
 
-**This flow has not yet been run on a real archive.** What has been done:
-
-- Reading file names and taking in a folder, on files made for the kit's tests.
-- Levelling, transcribing, reading, a plain slide and a video, each on real sermons.
-- Posting needs a church's own account, and has not been run through these tools.
+**This flow has not yet been tested live.** It has not been run on a real archive, and
+posting needs a church's own account and has not been run through these tools.
 
 Start with a handful, with the person watching, and with
 `visibility = "unlisted"` in `config/post-youtube.toml` until they have seen the first

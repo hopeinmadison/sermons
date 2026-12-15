@@ -184,9 +184,4 @@ able to change agents, and anyone helping must be able to see what was done.
 
 ## Where it stands
 
-- Reading a transcript, writing posts and reading a slide have each been done both ways
-  on a real sermon: by an agent answering the job, and by Gemini.
-- The earlier version of the kit had about 410 sermons summarized by a coding agent on a
-  home computer, and 55 whole services by an agent with its own machine.
-- An agent with its own computer has not yet run a whole week on this version by
-  itself.
+An agent with its own computer has not yet run a whole week on this version by itself.

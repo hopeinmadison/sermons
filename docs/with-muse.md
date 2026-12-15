@@ -4,11 +4,9 @@ For the agent. If you are Meta's Muse, read this page after stage 1 of
 [Start here](start.md) and before you promise the person anything. It is what we have
 found running Sermon Kit with Muse. It adds to Start here; it does not replace it.
 
-**Where this stands.** One sermon was taken from a YouTube playlist to the website on a
-free account (2026-12-12), and one church was set up for weekly posting, with every step
-rehearsed and nothing yet posted for real (2026-12-13). Both were with the earlier
-layout of the kit, before flows. Muse has not yet run this version, so the commands
-below are this version's and the findings are from before it. Products change too.
+**Where this stands.** Muse has not yet run this version of the kit. The commands
+below are this version's; the findings are from the earlier layout, before flows, on a
+free account. Products change too.
 Where what you find differs from this page, trust what you find, and write it in
 `agent/hurdles.md`.
 
