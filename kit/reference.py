@@ -102,7 +102,7 @@ def _tool_section(tool: tools.Tool) -> list[str]:
     if tool.takes:
         begins = tool.contract is not None and tool.contract.scope == "start"
         how = ("Given when a sermon is begun (`uv run kit start FLOW --name value`):" if begins
-               else "Given when it is run (`uv run kit build --name value`):" if tool.name == "sermon-index"
+               else "Given when the website is built (`uv run kit build`):" if tool.name == "sermon-index"
                else "Given when it is run:")
         out += ["", how, ""]
         for key, spec in tool.takes.items():

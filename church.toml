@@ -10,7 +10,7 @@ schema = 2
 [church]
 # Required. The church's name, as shown on the site.
 name = "Grace Community Church"
-# Town shown in the footer and given to Whisper as a hint. Leave empty to leave it out.
+# Town shown in the footer and given to the transcriber as a hint. Leave empty to leave it out.
 location = "Springfield, Ohio"
 # The church's own website, linked from the footer.
 url = "https://example.org"

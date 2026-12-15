@@ -3,7 +3,104 @@
 What changed in each version of Sermon Kit, newest first, and what a church has to do
 when updating. See `docs/updating.md` for how to update.
 
-## Unreleased
+## 0.2.0: tasks, tools and flows (December 2026)
+
+The kit has been rebuilt around the whole of what a church does with a sermon, not only
+the website. `docs/how-it-works.md` is the overview; this entry says what changed for a
+church that was already using it.
+
+### What changed
+
+**The shape of it.** Four ideas now hold everything together:
+
+- A sermon's **record** holds every piece known about it, and what filled each piece.
+- A **task** is one job done on a sermon, with a contract: what it needs and what it
+  hands back.
+- A **tool** does a task: a program, a job for the agent, or a person handing something
+  over. There are 22, each in its own folder in `tools/` (`docs/tools.md`).
+- A **flow** is a church's job written down: the tools in order, with pauses for people.
+  Six examples come with the kit (`flows/examples/`), and `uv run kit plan` drafts one.
+
+**One set of commands,** run from the top of the repository:
+
+| Before, from `tools/sermon-index` | Now |
+| --- | --- |
+| `uv run python -m sermons.sync` | The flow's first step. `uv run kit go --start` looks for new sermons and does every step a program can. |
+| `uv run python -m sermons.transcribe` | The step that uses the tool `transcribe`. |
+| `uv run python -m sermons.summarize` | The step that uses the tool `read-transcript`. |
+| `--only <id>` | `uv run kit do SERMON STEP --again` |
+| `uv run python -m sermons.check` | `uv run kit check` |
+| `uv run python -m sermons.build` | `uv run kit build` |
+| Editing `data/overrides.json` | `uv run kit set SERMON PIECE VALUE` (`docs/fixing-things.md`) |
+
+**Settings.** `church.toml` keeps `[church]` and `[branding]`. Every other section has
+moved to the tool it belongs to, as `config/<tool>.toml`, and each tool carries its own
+defaults. Files a tool needs go in `resources/<tool>/` (`docs/settings.md`).
+
+**The data** is in format 2 (`docs/data-format.md`). A sermon's summary, topics and
+sections are in its record, so `data/summaries/` is gone. Where it is posted is under
+`places`. Each piece notes whether a person, a program or an agent gave it, and a
+person's word is never replaced by a tool. `data/overrides.json` is gone. Sermon ids, and
+so every address on the website, are unchanged.
+
+**New work the kit can do:** take in a recording, level it, cut the sermon out of a
+whole service, grab a frame, draw a slide, make a video, make subtitles, write the words
+for each post, post to YouTube, a podcast and Facebook (as jobs for the agent), hide a
+live stream, import a folder of old recordings, and push the result.
+
+**An agent is the language model.** Where a step needs judgement, the kit writes the job
+to a file, the agent answers in a file, and the kit checks the answer against the
+task's contract. Google's Gemini can answer in the agent's place
+(`answered_by = "gemini"`). `docs/ai-agents.md` has the whole of it.
+
+**`agent/`.** `agent/flow.md` is retired: the flow in `flows/` is the job, and the kit
+writes its page. `agent/tools/` is retired: a church's own tool goes in `tools/`
+(`docs/contributing.md`). `decisions.md`, `hurdles.md`, `setup.md` and `log/` stay.
+
+**The website** keeps its pages and its addresses. It now reads where a sermon plays
+from `places`, so a sermon posted as both audio and video shows one first with a button
+for the other (`player` and `switch`), and a place marked hidden is no longer played
+from. Its settings moved from `[site]`, `[source]` and `[bible]` in `church.toml` to
+`config/sermon-index.toml`. `[features]` is gone; its settings belong to the tools.
+
+**GitHub** now only checks the data and publishes the website when something is pushed.
+The schedule that gathered sermons no longer ships, and the workflow no longer needs a
+`GEMINI_API_KEY` secret or permission to write to the repository.
+`docs/on-a-schedule.md` has the ways to start the work, one of them GitHub on a clock.
+
+**The licence** is MIT.
+
+**The guides** are rewritten from scratch. `README.md` is the front door: who the kit is
+for, then every guide. Guides that are gone, and where to look now:
+
+| Gone | Now |
+| --- | --- |
+| `docs/getting-started.md` | `docs/start.md` (with an agent) and `docs/by-yourself.md` (by hand) |
+| `docs/setups.md` | The "Ways to use it" guides, from `docs/automate-the-week.md` to `docs/your-own-flow.md` |
+| `docs/sources.md` | `docs/website-from-posts.md` and `docs/settings.md` |
+| `docs/weekly.md` | `docs/automate-the-week.md` and `docs/on-a-schedule.md` |
+| `docs/backfill.md` | `docs/old-recordings.md` and `docs/fill-the-gaps.md` |
+| `tools/sermon-index/AGENTS.md`, `tools/sermon-index/church.example.toml` | `AGENTS.md`, `docs/contributing.md`, and `uv run kit tool NAME` |
+
+### What a church does
+
+1. **Update, then move your data and settings** with `uv run kit migrate`.
+   `docs/updating.md`, "Moving from the earlier layout", has every step. Keep your own
+   `church.toml` when the merge asks; the move reads your settings from it.
+2. **Decide what starts the work.** If GitHub used to gather your sermons on a schedule,
+   it has stopped. `docs/on-a-schedule.md` has the choices.
+3. **Before the first `uv run kit go --start`,** read about `since` in
+   `docs/website-from-posts.md`, so the import does not reach further back than you want.
+4. **If an agent runs your work,** have it read `AGENTS.md` and `agent/README.md` again,
+   write the steps in `agent/flow.md` into a flow with you, and move any tool from
+   `agent/tools/` into `tools/`.
+5. **Run commands from the top of the repository** from now on.
+
+## 0.1: the earlier layout
+
+These entries are the history of the layout before 0.2.0, newest first. Much of what
+they describe (`agent/flow.md`, `data/overrides.json`, `tools/sermon-index/` as the place
+to run commands, the guides they name) has since been replaced; see above.
 
 ### A page for each agent, and three rules from the first agent-led set-up
 

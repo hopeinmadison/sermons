@@ -261,7 +261,7 @@ Set-up:
 - **Cost:** Free on GitHub Pages.
 - **Tested:** Yes: three churches' real data, in tests/ and by eye.
 
-Given when it is run (`uv run kit build --name value`):
+Given when the website is built (`uv run kit build`):
 
 - `--base`: The path the site is served from, such as /sermons/. Leave out for the top of a domain.
 

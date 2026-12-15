@@ -472,10 +472,8 @@ def cmd_reference(args) -> int:
     return reference.main(check=args.check)
 
 
-def main(argv: list[str] | None = None) -> None:
-    for stream in (sys.stdout, sys.stderr):  # sermon titles are not always plain ASCII
-        if hasattr(stream, "reconfigure"):
-            stream.reconfigure(encoding="utf-8", errors="replace")
+def commands() -> argparse.ArgumentParser:
+    """Every command and what it takes."""
     parser = argparse.ArgumentParser(prog="kit", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True, metavar="COMMAND")
 
@@ -561,8 +559,14 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("reference", help="(for the kit's maintainers) write docs/tasks.md and docs/tools.md")
     p.add_argument("--check", action="store_true")
     p.set_defaults(run=cmd_reference)
+    return parser
 
-    args = parser.parse_args(argv)
+
+def main(argv: list[str] | None = None) -> None:
+    for stream in (sys.stdout, sys.stderr):  # sermon titles are not always plain ASCII
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+    args = commands().parse_args(argv)
     try:
         code = args.run(args)
     except ConfigError:
