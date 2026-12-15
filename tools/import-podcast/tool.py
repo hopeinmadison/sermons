@@ -8,7 +8,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from kit.details import https, parse_description
+from kit.details import https, parse_description, since_day
 from kit.media import AGENT
 
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
@@ -71,10 +71,16 @@ def start(job) -> list[dict]:
     place = settings["place"]
     xml = Path(args["feed_file"]).read_bytes() if args.get("feed_file") else fetch_feed(settings["feed"])
     found = parse_feed(xml, job.church["church"]["timezone"], place, settings["speaker"])
+    known = {(r.get("places") or {}).get(place, {}).get("id") for r in job.records}
+    if since := since_day(settings["since"], "config/import-podcast.toml"):
+        # What is already recorded is still refreshed; nothing older is begun.
+        early = [f for f in found if f["match"]["id"] not in known and f["pieces"]["date"] < since]
+        found = [f for f in found if f not in early]
+        if early:
+            job.log(f"{len(early)} left out: posted before {since}")
     limit = args.get("limit")
     if limit is not None:
         # Keep what is already recorded, and only the newest `limit` of the rest.
-        known = {(r.get("places") or {}).get(place, {}).get("id") for r in job.records}
         new = sorted((f for f in found if f["match"]["id"] not in known), key=lambda f: f["pieces"]["published"], reverse=True)
         keep = {f["match"]["id"] for f in new[: int(limit)]}
         found = [f for f in found if f["match"]["id"] in known or f["match"]["id"] in keep]

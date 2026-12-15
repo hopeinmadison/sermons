@@ -72,6 +72,34 @@ def test_an_import_refreshes_its_own_pieces_and_leaves_a_persons(church, capsys,
     assert record["speaker"] == "Jonathan Smith"  # a person's word stands
 
 
+def test_a_podcast_import_leaves_out_what_was_posted_before_since(church, capsys, monkeypatch):
+    older = FEED.replace(b"</channel>", b"""<item><guid>old-1</guid><title>An Older Sermon</title>
+    <pubDate>Mon, 02 Nov 2026 03:00:00 GMT</pubDate>
+    <enclosure url="https://example.org/old.mp3" length="1"/></item></channel>""")
+    church.write("config/import-podcast.toml", 'feed = "https://example.org/feed.xml"\nsince = "2026-11-10"\n')
+    church.flow("website", 'title = "Website"\n[steps.import]\ntool = "import-podcast"\n')
+    monkeypatch.setattr(church.tool("import-podcast"), "fetch_feed", lambda url: older)
+    code, said = church.kit("go", "--flow", "website", "--start", capsys=capsys)
+    assert "1 new, 0 updated" in said and "1 left out: posted before 2026-11-10" in said
+    assert [r["id"] for r in church.records.every()] == ["2026-11-15-the-good-shepherd"]
+    # A sermon that already has a record is still refreshed, however old it is.
+    church.write("config/import-podcast.toml", 'feed = "https://example.org/feed.xml"\nsince = "2026-12-01"\n')
+    church.tools.config.cache_clear()  # the settings file changed under a running church
+    changed = older.replace(b"28:29", b"30:00")
+    monkeypatch.setattr(church.tool("import-podcast"), "fetch_feed", lambda url: changed)
+    code, said = church.kit("go", "--flow", "website", "--start", capsys=capsys)
+    assert "0 new, 1 updated" in said and len(church.records.every()) == 1
+
+
+def test_a_since_that_is_not_a_day_is_refused(church, capsys, monkeypatch):
+    church.write("config/import-podcast.toml", 'feed = "https://example.org/feed.xml"\nsince = "last month"\n')
+    church.flow("website", 'title = "Website"\n[steps.import]\ntool = "import-podcast"\n')
+    monkeypatch.setattr(church.tool("import-podcast"), "fetch_feed", lambda url: FEED)
+    code, said = church.kit("start", "website", capsys=capsys)
+    assert code != 0 and "'since' is 'last month'. Write a day like 2026-12-01" in said
+    assert church.records.every() == []
+
+
 # --- YouTube ---------------------------------------------------------------------------
 
 
@@ -234,6 +262,23 @@ def test_a_playlist_import_with_a_limit(church, capsys, monkeypatch):
     code, said = church.kit("start", "website", "--limit", "2", capsys=capsys)
     assert asked == ["new00000000", "new00000001"] and "2 left for later (limit)" in said
     assert len(church.records.every()) == 2
+
+
+def test_a_playlist_import_asks_once_about_a_video_from_before_since(church, capsys, monkeypatch):
+    entries = [{"id": "old00000001", "title": "x"}, {"id": "new00000001", "title": "x"}]
+    early = int(datetime(2026, 6, 7, 16, 0, tzinfo=timezone.utc).timestamp())
+    details = {"old00000001": info("old00000001", title="An Older Sermon", release_timestamp=early),
+               "new00000001": info("new00000001")}
+    asked = playlist(church, monkeypatch, entries, details)
+    church.write("config/import-youtube.toml", 'playlist = "PLZ2Jz8reqsJx9ZHCdwHuTA4zqzcMwAR13"\npause = 0\nsince = "2026-11-01"\n')
+    code, said = church.kit("start", "website", capsys=capsys)
+    assert asked == ["old00000001", "new00000001"]
+    assert "1 new, 1 skipped (1 posted before 2026-11-01)" in said
+    assert len(church.records.every()) == 1
+    asked.clear()
+    code, said = church.kit("start", "website", capsys=capsys)
+    assert asked == []  # the old one is remembered, the new one has its record
+    assert "1 known, 0 new, 1 skipped (1 posted before 2026-11-01)" in said
 
 
 # --- A folder of old recordings, and a file handed over -------------------------------------

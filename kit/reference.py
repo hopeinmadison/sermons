@@ -100,7 +100,11 @@ def _tool_section(tool: tools.Tool) -> list[str]:
         if value:
             out.append(f"- **{label}:** {value}")
     if tool.takes:
-        out += ["", "Given when a sermon is begun (`uv run kit start FLOW --name value`):", ""]
+        begins = tool.contract is not None and tool.contract.scope == "start"
+        how = ("Given when a sermon is begun (`uv run kit start FLOW --name value`):" if begins
+               else "Given when it is run (`uv run kit build --name value`):" if tool.name == "sermon-index"
+               else "Given when it is run:")
+        out += ["", how, ""]
         for key, spec in tool.takes.items():
             out.append(f"- `--{key}`{' (required)' if spec.get('required') else ''}: {spec['about']}")
     if tool.settings:

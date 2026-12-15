@@ -261,14 +261,22 @@ def state(flow: Flow, record: dict) -> dict[str, dict]:
     A step is skipped when the sermon already has what it is for, unless an earlier step
     of the flow gives the same piece (then this one is there to better it). A step that
     only fetches or makes a working file is skipped when nothing after it still needs
-    doing: there is no call to download a recording for a sermon that has its transcript."""
+    doing: there is no call to download a recording for a sermon that has its transcript.
+
+    A sermon that has finished its flow stays finished (see `close`). A step added to the
+    flow afterwards is not its to do, so changing a church's job never reaches back into
+    the sermons already through it. Only a step someone asks to be done again is open."""
     done = ledger(record)
+    over = closed(record)
     out: dict[str, dict] = {}
     for step in order(flow):
         again = "again" in done.get(step.id, {})  # asked to be done again, and not yet done
+        if over and not again and step.id not in done:
+            out[step.id] = {"state": "skipped", "why": "the sermon had finished this flow without it"}
+            continue
         if step.id in done and not again:
             entry = done[step.id]
-            if step.is_pause:
+            if step.is_pause and not over:
                 later = [a for a in ancestors(flow, step.id) if done.get(a, {}).get("at", "") > entry.get("at", "")]
                 if later:
                     out[step.id] = {"state": "ready", "why": f"'{later[0]}' was done again after this was passed, so it needs passing again"}
@@ -328,6 +336,22 @@ def state(flow: Flow, record: dict) -> dict[str, dict]:
 
 def finished(flow: Flow, record: dict) -> bool:
     return all(s["state"] in ("done", "skipped") for s in state(flow, record).values())
+
+
+def closed(record: dict) -> bool:
+    """True when the sermon has been noted as having finished its flow."""
+    return bool((record.get("flow") or {}).get("finished"))
+
+
+def close(flow: Flow, record: dict) -> bool:
+    """Note on a sermon that it has finished its flow, the first time it has. Returns
+    True when the note was added; the caller saves the record. `uv run kit join` takes the
+    note away again, which is how an old sermon is put through a flow's newer steps."""
+    held = record.get("flow") or {}
+    if held.get("name") != flow.name or held.get("finished") or not finished(flow, record):
+        return False
+    held["finished"] = records.now()
+    return True
 
 
 # Drawing a flow ----------------------------------------------------------------------

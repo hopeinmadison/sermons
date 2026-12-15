@@ -5,7 +5,7 @@ starts = "After each service, run `uv run kit go --start`. It finds the new stre
 [steps.import]
 tool = "import-youtube"
 with = { place = "stream" }
-note = "Set this tool's playlist to the church's live streams. The stream is recorded as the place called \"stream\", so the sermon's own video can be the place called \"youtube\"."
+note = "Set this tool's playlist to the church's live streams, and set `since` in config/import-youtube.toml to the day to begin from, or every past stream is brought in. The stream is recorded as the place called \"stream\", so the sermon's own video can be the place called \"youtube\"."
 
 [steps.fetch]
 tool = "fetch-recording"

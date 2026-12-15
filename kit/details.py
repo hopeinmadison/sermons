@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import re
+from datetime import date
 
 from .bible import find_refs
 
@@ -40,6 +41,17 @@ def parse_description(description: str) -> dict:
         "passage": "; ".join(r.label for r in refs),
         "description": " ".join(lines),
     }
+
+
+def since_day(value: str, where: str) -> str:
+    """A tool's 'since' setting as a day written year first, or "" when it is not set."""
+    value = (value or "").strip()
+    if not value:
+        return ""
+    try:
+        return date.fromisoformat(value).isoformat()
+    except ValueError:
+        raise SystemExit(f"{where}: 'since' is {value!r}. Write a day like 2026-12-01, or leave it empty.") from None
 
 
 def https(url: str) -> str:

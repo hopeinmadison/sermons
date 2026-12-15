@@ -142,6 +142,7 @@ Settings (the church's go in `config/import-podcast.toml`):
 | `feed` | The podcast feed's address. | none: the church gives it |
 | `place` | The name this place has in a sermon's record. | `"podcast"` |
 | `speaker` | Who preached, for an episode whose description names no one. For a church with one regular preacher. Leave empty for none. | `""` |
+| `since` | Leave out anything posted before this day, written like "2026-12-01". For a church that wants this done only for what it posts from now on. Leave empty to bring in everything that is there. | `""` |
 
 ### <a id="import-youtube"></a>Import from a YouTube playlist
 
@@ -164,6 +165,7 @@ Settings (the church's go in `config/import-youtube.toml`):
 | `place` | The name this place has in a sermon's record. | `"youtube"` |
 | `speaker` | Who preached, for a video whose description names no one. For a church with one regular preacher. Leave empty for none. | `""` |
 | `pause` | Seconds to wait between requests for videos, so YouTube does not refuse them. | `2.0` |
+| `since` | Leave out anything posted before this day, written like "2026-12-01". For a church that wants this done only for what it posts from now on. Leave empty to bring in everything that is there. | `""` |
 
 Set-up:
 
@@ -259,7 +261,7 @@ Set-up:
 - **Cost:** Free on GitHub Pages.
 - **Tested:** Yes: three churches' real data, in tests/ and by eye.
 
-Given when a sermon is begun (`uv run kit start FLOW --name value`):
+Given when it is run (`uv run kit build --name value`):
 
 - `--base`: The path the site is served from, such as /sermons/. Leave out for the top of a domain.
 

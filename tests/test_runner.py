@@ -225,3 +225,66 @@ def test_hidden_sermons_are_left_out_of_what_is_next(church, capsys):
     assert code == 0
     code, said = church.kit("next", capsys=capsys)
     assert "2026-03-08-one" not in said
+
+
+def finish(church, capsys, name="a.mp3", title="The Good Shepherd"):
+    """One sermon taken all the way through the test flow. Returns its id."""
+    church.kit("start", "test", "--name", name, "--title", title, capsys=capsys)
+    sermon = church.records.every()[-1]["id"]
+    record = church.records.read(sermon)
+    church.records.put(record, "wording", {"youtube": {"title": "T", "words": "W"}}, by="person")
+    church.records.save(record)
+    church.kit("go", capsys=capsys)
+    return sermon
+
+
+def test_a_sermon_that_has_finished_its_flow_stays_finished_when_the_flow_grows(church, capsys):
+    flow = set_up(church)
+    sermon = finish(church, capsys)
+    assert church.records.read(sermon)["flow"]["finished"]  # noted when its last step was done
+
+    # The church adds a step. It is not this sermon's to do: the sermon was already through.
+    church.own_tool("fake-extra", POSTS.replace("Fake posts", "Fake extra"), prompt="Write more.")
+    flow = church.flow("test", FLOW + '\n[steps.extra]\ntool = "fake-extra"\nafter = ["push"]\n')
+    where = church.flows.state(flow, church.records.read(sermon))
+    assert where["extra"]["state"] == "skipped" and "had finished this flow" in where["extra"]["why"]
+    code, said = church.kit("next", capsys=capsys)
+    assert "Nothing is waiting" in said
+
+    # A sermon begun after the change does get the new step.
+    newer = finish(church, capsys, "b.mp3", "The Vine")
+    assert state(church, flow, newer)["extra"] == "ready"
+
+    # Joining the flow again is how the older sermon is put through the newer step.
+    church.kit("join", "test", sermon, capsys=capsys)
+    record = church.records.read(sermon)
+    assert "finished" not in record["flow"]
+    assert state(church, flow, sermon)["extra"] in ("ready", "waiting")
+
+
+def test_a_step_done_again_on_a_finished_sermon_opens_only_that_step(church, capsys):
+    flow = set_up(church)
+    sermon = finish(church, capsys)
+    code, said = church.kit("do", sermon, "posts", "--again", capsys=capsys)
+    assert "Waiting." in said
+    assert state(church, flow, sermon) == {"begin": "done", "slide": "done", "posts": "ready", "push": "done"}
+    folder = church.home / "work" / sermon / "posts"
+    (folder / "answer.json").write_text(json.dumps({"wording": {"facebook": {"title": "T2", "words": "W2"}}}), encoding="utf-8")
+    code, said = church.kit("do", sermon, "posts", capsys=capsys)
+    assert code == 0
+    record = church.records.read(sermon)
+    assert record["places"]["facebook"]["words"] == "W2" and record["flow"]["finished"]
+    assert church.flows.finished(flow, record)
+
+
+def test_a_push_that_fails_does_not_leave_the_sermon_marked_finished(church, capsys):
+    set_up(church)
+    church.own_tool("fake-push", PUSH, PUSH_CODE.replace("    return {}", "    job.unmark()\n    raise SystemExit('the network is down')"))
+    church.kit("start", "test", "--name", "a.mp3", "--title", "One", capsys=capsys)
+    record = church.records.read("2026-03-08-one")
+    church.records.put(record, "wording", {"youtube": {"title": "T", "words": "W"}}, by="person")
+    church.records.save(record)
+    code, said = church.kit("go", capsys=capsys)
+    assert code == 1 and "the network is down" in said
+    record = church.records.read("2026-03-08-one")
+    assert "finished" not in record["flow"] and "push" not in record["flow"]["steps"]

@@ -164,6 +164,7 @@ def test_a_church_is_moved(old, capsys):
     assert not any(key in first for key in ("guid", "audio_url", "link", "image", "youtube_id", "published_to", "source_file"))
     assert set(first["flow"]["steps"]) == {"import", "fetch", "transcribe", "read", "publish"}
     assert church.flows.finished(flow, first)
+    assert first["flow"]["finished"]  # so a step added to the flow later does not reach back to it
 
     second = church.records.read(SECOND)
     assert second["title"] == "Good Shepherd (corrected)"  # a person's word beats the reader's title

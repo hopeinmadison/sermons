@@ -24,6 +24,10 @@ default = ""
 about = "Seconds to wait between requests for videos, so YouTube does not refuse them."
 default = 2.0
 
+[settings.since]
+about = "Leave out anything posted before this day, written like \"2026-12-01\". For a church that wants this done only for what it posts from now on. Leave empty to bring in everything that is there."
+default = ""
+
 [takes.limit]
 about = "Look up at most this many new videos, in playlist order."
 

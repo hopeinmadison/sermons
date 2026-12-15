@@ -12,6 +12,7 @@ home or office connection.
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 import time
@@ -21,7 +22,7 @@ from urllib.parse import parse_qs, urlparse
 from zoneinfo import ZoneInfo
 
 from kit.bible import find_refs
-from kit.details import parse_description
+from kit.details import parse_description, since_day
 
 _PLAYLIST_ID = re.compile(r"^[A-Za-z0-9_-]{10,}$")
 _GONE_TITLES = {"[Private video]", "[Deleted video]", "[Unavailable video]"}
@@ -153,12 +154,22 @@ def start(job) -> list[dict]:
     if not playlist:
         raise SystemExit(f"config/import-youtube.toml: 'playlist' is {settings['playlist']!r}, which is not a playlist address or id.")
     known = {(r.get("places") or {}).get(place, {}).get("id") for r in job.records}
+    since = since_day(settings["since"], "config/import-youtube.toml")
+    # A video's day is only known once it has been asked about. The ones found to be
+    # from before 'since' are noted on this machine, so each is asked about only once.
+    note = job.folder / "before-since.json"
+    early: set[str] = set()
+    if since and note.exists():
+        kept = json.loads(note.read_text(encoding="utf-8"))
+        early = set(kept["ids"]) if kept.get("since") == since else set()
     entries = listing(playlist)
     out, todo, skipped = [], [], Counter()
     for entry in entries:
         if entry["id"] in known:
             continue
-        if reason := skip_reason(entry):
+        if entry["id"] in early:
+            skipped[f"posted before {since}"] += 1
+        elif reason := skip_reason(entry):
             skipped[reason] += 1
         else:
             todo.append(entry["id"])
@@ -182,7 +193,14 @@ def start(job) -> list[dict]:
         if reason := skip_reason(info):
             skipped[reason] += 1
             continue
-        out.append(found(info, job.church["church"]["timezone"], settings["speaker"], place))
+        item = found(info, job.church["church"]["timezone"], settings["speaker"], place)
+        if since and item["pieces"]["date"] < since:
+            early.add(video_id)
+            skipped[f"posted before {since}"] += 1
+            continue
+        out.append(item)
+    if since:
+        note.write_text(json.dumps({"since": since, "ids": sorted(early)}), encoding="utf-8")
     why = ", ".join(f"{count} {reason}" for reason, count in skipped.most_common())
     job.log(
         f"{len(entries)} in the playlist: {len(known & {e['id'] for e in entries})} known, {len(out)} new, "

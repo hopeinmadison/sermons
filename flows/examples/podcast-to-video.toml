@@ -4,6 +4,7 @@ starts = "Whenever a new episode is out, run `uv run kit go --start`. It finds t
 
 [steps.import]
 tool = "import-podcast"
+note = "This brings in every episode in the feed. To make videos only for episodes posted from a certain day on, set `since` in config/import-podcast.toml before the first run."
 
 [steps.fetch]
 tool = "fetch-recording"

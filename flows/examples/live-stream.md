@@ -56,7 +56,7 @@ Blue steps are done by code. Yellow steps are done by the agent. Green steps wai
 - **Gives when it is there to be found:** speaker, passage, description, length, published, picture.
 - **Set for this step:** `place` = `stream`.
 
-Set this tool's playlist to the church's live streams. The stream is recorded as the place called "stream", so the sermon's own video can be the place called "youtube".
+Set this tool's playlist to the church's live streams, and set `since` in config/import-youtube.toml to the day to begin from, or every past stream is brought in. The stream is recorded as the place called "stream", so the sermon's own video can be the place called "youtube".
 
 ### 2. Fetch the recording
 

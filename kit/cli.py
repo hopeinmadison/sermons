@@ -280,7 +280,12 @@ def cmd_go(args) -> int:
             if args.start and (step := runner.start_step(flow)) and flows.doer(step) == "code":
                 result = runner.start(flow, step, {})
                 print(f"{step.tool}: {result['added']} new, {result['updated']} updated")
-            todo = [r for r in runner.on_flow(flow) if not flows.finished(flow, r)]
+            todo = []
+            for record in runner.on_flow(flow):
+                if not flows.finished(flow, record):
+                    todo.append(record)
+                elif flows.close(flow, record):  # finished by a step that was skipped: note it
+                    records.save(record)
             by_flow[name] = sorted(todo, key=records.sort_key, reverse=True)[: args.limit]
     ran = failed = 0
     waiting: list = []

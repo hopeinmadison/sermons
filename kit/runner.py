@@ -56,18 +56,22 @@ class Job:
         already say the step is done. Call `unmark` if the tool then fails."""
         if not (self.in_flow and self.step):
             return
-        self._before = [(r, copy.deepcopy((r.get("flow") or {}).get("steps", {}).get(self.step))) for r in self.batch]
+        self._before = []
         for record in self.batch:
+            was = copy.deepcopy((record.get("flow") or {}).get("steps", {}).get(self.step))
             record.setdefault("flow", {}).setdefault("steps", {})[self.step] = {"at": self.at, "tool": self.tool.name, "by": "tool"}
+            self._before.append((record, was, close(record)))
             records.save(record)
 
     def unmark(self) -> None:
-        for record, entry in getattr(self, "_before", []):
+        for record, entry, closed_here in getattr(self, "_before", []):
             steps = record.setdefault("flow", {}).setdefault("steps", {})
             if entry is None:
                 steps.pop(self.step, None)
             else:
                 steps[self.step] = entry
+            if closed_here:
+                record["flow"].pop("finished", None)
             records.save(record)
         self._before = []
 
@@ -91,6 +95,12 @@ class Job:
 
     def log(self, message: str) -> None:
         print(f"  {message}", flush=True)
+
+
+def close(record: dict) -> bool:
+    """Note on a sermon that it has finished its flow, if it now has. See flows.close."""
+    flow = flows.every().get((record.get("flow") or {}).get("name") or "")
+    return flow is not None and flows.close(flow, record)
 
 
 def make_job(step: flows.Step, record: dict | None, args: dict | None = None) -> Job:
@@ -165,6 +175,7 @@ def accept(job: Job, output: dict, by: str, model: str = "", in_flow: bool = Tru
         # A task that works on many sermons at once is done for every one it was run for.
         for each in (job.batch if task.scope == "collection" else [record]):
             each.setdefault("flow", {}).setdefault("steps", {})[job.step] = {"at": at, "tool": job.tool.name, "by": by}
+            close(each)
             if each is not record:
                 records.save(each)
     settle_id(record)
@@ -367,6 +378,7 @@ def pass_pause(flow: flows.Flow, step: flows.Step, record: dict, by: str, note: 
     if note:
         entry["note"] = note
     record.setdefault("flow", {}).setdefault("steps", {})[step.id] = entry
+    flows.close(flow, record)
     records.save(record)
     return "passed"
 

@@ -47,6 +47,8 @@ Blue steps are done by code. Yellow steps are done by the agent. Green steps wai
 - **Gives:** title, date, places.
 - **Gives when it is there to be found:** speaker, passage, description, length, published, picture.
 
+This brings in every episode in the feed. To make videos only for episodes posted from a certain day on, set `since` in config/import-podcast.toml before the first run.
+
 ### 2. Fetch the recording
 
 - **Tool:** `fetch-recording`. Downloads a sermon's recording from a place it is already posted (a podcast's audio file, or a YouTube video) into the working folder, so other steps can work on it.

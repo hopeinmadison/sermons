@@ -345,6 +345,8 @@ def convert(old: dict, stored: dict, corrected: set[str], transcript: dict | Non
         steps["read"] = {"at": at, "tool": "read-transcript", "by": "agent", "note": NOTE}
         steps["publish"] = {"at": at, "tool": "push-to-github", "by": "tool", "note": NOTE}
     new["flow"] = {"name": ctx["flow"], "steps": steps}
+    if {"fetch", "transcribe", "read", "publish"} <= steps.keys():
+        new["flow"]["finished"] = at
     new["filled"] = filled
     new.update({key: value for key, value in old.items() if key not in OLD_RECORD_KEYS})
     return records.ordered(new)
