@@ -1,0 +1,341 @@
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --text: #15171a;
+  --muted: #626975;
+  --line: #e2e5ea;
+  --accent: #1a7fc8;
+  --accent-soft: #e4f1fb;
+  --mark: #ffe58a;
+  --reading: #e9f0f7;
+  --band: #0a0a0b;
+  --band-text: #ffffff;
+  --band-muted: #a3a8b0;
+  --band-line: #26282c;
+  --shadow: 0 1px 2px rgb(16 24 40 / 0.05), 0 1px 3px rgb(16 24 40 / 0.06);
+  --display: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --on-accent: #ffffff;
+  --radius: 12px;
+  --pill-radius: 999px;
+  --logo-height: 2rem;
+  --wordmark-case: uppercase;
+  --wordmark-spacing: 0.14em;
+  --heading-case: uppercase;
+  --heading-spacing: 0.08em;
+  --width: 56rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111214;
+    --surface: #1a1c1f;
+    --text: #eceef1;
+    --muted: #9ba2ad;
+    --line: #2b2e33;
+    --accent: #56b4f2;
+    --accent-soft: #152c3d;
+    --mark: #6b5600;
+    --reading: #1d2a36;
+    --band: #000000;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 7rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 var(--sans); }
+.wrap { max-width: var(--width); margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1, h2 { font-family: var(--display); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); }
+h2 { font-size: 1.05rem; text-transform: var(--heading-case); letter-spacing: var(--heading-spacing); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.count, .fine { color: var(--muted); font-size: 0.9rem; font-weight: 400; }
+
+/* Header band */
+.band { background: var(--band); color: var(--band-text); border-bottom: 1px solid var(--band-line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.brand { display: flex; align-items: center; gap: 0.7rem; color: var(--band-text); }
+.brand:hover { text-decoration: none; }
+.mark { height: var(--logo-height); width: auto; max-width: 8rem; object-fit: contain; }
+.wordmark { font-family: var(--display); font-weight: 300; font-size: 0.95rem; letter-spacing: var(--wordmark-spacing); text-transform: var(--wordmark-case); }
+.wordmark b { font-weight: 700; }
+.band nav { display: flex; gap: 1.4rem; font-size: 0.95rem; }
+.band nav a { color: var(--band-muted); }
+.band nav a:hover { color: var(--band-text); text-decoration: none; }
+.hero { padding-top: 3rem; padding-bottom: 3rem; }
+.hero.slim { padding-top: 2rem; padding-bottom: 2rem; }
+.lede { color: var(--band-muted); font-size: 1.1rem; margin: 0.5rem 0 0; }
+.crumbs { color: var(--band-muted); font-size: 0.9rem; margin: 0 0 0.5rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.band .crumbs a { color: var(--band-muted); }
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; margin: 0.9rem 0 0; font-size: 1.1rem; color: var(--band-muted); }
+.passages { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; }
+.band .pill { background: color-mix(in srgb, var(--band-text) 12%, transparent); color: var(--band-text); }
+.band .pill:hover { background: color-mix(in srgb, var(--band-text) 22%, transparent); text-decoration: none; }
+
+/* Search */
+#search-form { margin-top: 1.5rem; }
+.search-box { position: relative; }
+.search-box svg { position: absolute; left: 1.1rem; top: 50%; width: 1.3rem; height: 1.3rem; transform: translateY(-50%); fill: none; stroke: #8a909a; stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+#q {
+  width: 100%;
+  font: inherit;
+  font-size: 1.2rem;
+  padding: 1rem 1rem 1rem 3.1rem;
+  border: 1px solid var(--band-line);
+  border-radius: var(--radius);
+  background: #fff;
+  color: #15171a;
+}
+#q::placeholder { color: #8a909a; }
+#q:focus { outline: 3px solid var(--accent); outline-offset: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+select {
+  font: inherit;
+  font-size: 0.92rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid color-mix(in srgb, var(--band-text) 20%, var(--band));
+  border-radius: calc(var(--radius) * 0.67);
+  background: color-mix(in srgb, var(--band-text) 8%, var(--band));
+  color: var(--band-text);
+  max-width: 100%;
+}
+.notice { background: var(--accent-soft); border-radius: calc(var(--radius) * 0.85); padding: 0.7rem 1rem; font-size: 0.95rem; margin: 1.5rem 0 0; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 2.5rem 0 0.75rem; }
+.section-label { color: var(--muted); font-size: 0.95rem; margin: 2rem 0 0.75rem; }
+
+/* Search results */
+.results { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; }
+.result { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; box-shadow: var(--shadow); }
+.result .title { font-family: var(--display); font-weight: 600; font-size: 1.15rem; color: var(--text); }
+.result .title:hover { color: var(--accent); text-decoration: none; }
+.result .meta { display: block; color: var(--muted); font-size: 0.92rem; margin-top: 0.15rem; }
+.result .excerpt { margin: 0.6rem 0 0; }
+mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 2px; }
+mark.current { outline: 2px solid var(--accent); }
+.button, .match-nav button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) * 0.67);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.button { margin-top: 1rem; }
+.button:hover, .match-nav button:hover { border-color: var(--accent); }
+
+/* On a wide page, keep the transcript to a readable line length. */
+.transcript { max-width: 56rem; }
+
+/* Sermon cards: a grid with each sermon's picture ([branding.style] sermon_list = "cards") */
+.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+.card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.card:hover { border-color: var(--accent); }
+.card-image { display: block; position: relative; aspect-ratio: 16 / 9; background: var(--accent-soft); overflow: hidden; }
+.card-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.card-body { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.8rem 1rem 1rem; flex: 1; }
+.card-title { font-weight: 600; font-size: 1.05rem; line-height: 1.3; color: var(--text); }
+.card-title:hover { color: var(--accent); text-decoration: none; }
+.card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; margin-top: auto; padding-top: 0.3rem; color: var(--muted); font-size: 0.88rem; }
+
+/* Sermon rows */
+.rows { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.row { display: grid; grid-template-columns: 5.5rem 1fr auto; align-items: center; gap: 0.25rem 1rem; padding: 0.8rem 1.25rem; border-top: 1px solid var(--line); }
+.row:first-child { border-top: 0; }
+.row-date { color: var(--muted); font-size: 0.85rem; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.row-date b { display: block; color: var(--text); font-size: 0.95rem; font-weight: 600; }
+.row-main { min-width: 0; }
+.row-title { display: block; font-weight: 600; font-size: 1.08rem; color: var(--text); }
+.row-title:hover { color: var(--accent); text-decoration: none; }
+.row-speaker { color: var(--muted); font-size: 0.92rem; }
+.pill { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 0.88rem; font-weight: 600; padding: 0.15rem 0.65rem; border-radius: var(--pill-radius); white-space: nowrap; }
+.pill:empty, .pill:has(> :empty) { display: none; }
+.cta { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.5rem; padding: 1.1rem 1.25rem; border-radius: var(--radius); background: var(--band); color: var(--band-muted); border: 1px solid var(--band-line); font-size: 0.95rem; }
+.cta b { display: block; color: var(--band-text); font-family: var(--display); font-size: 1.05rem; }
+.cta:hover { text-decoration: none; border-color: var(--accent); }
+
+/* Jump links, folds */
+.jump { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 1.5rem 0 0; }
+.jump a { min-width: 2.2rem; text-align: center; padding: 0.2rem 0.55rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 0.67); background: var(--surface); color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.jump a.on { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+.jump a:hover { text-decoration: none; border-color: var(--accent); color: var(--accent); }
+.fold { margin-top: 0.75rem; }
+.fold > summary { cursor: pointer; padding: 0.8rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); font-size: 1.05rem; }
+.fold[open] > summary { margin-bottom: 0.5rem; }
+.fold.sub > summary { background: none; border: 0; box-shadow: none; padding: 0.4rem 0.25rem; color: var(--muted); font-size: 0.95rem; }
+.fold .count { margin-left: 0.4rem; }
+
+/* Scripture grid */
+.legend { color: var(--muted); font-size: 0.92rem; margin: 1.5rem 0 0; }
+.books { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.5rem; }
+.books a { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.65rem 0.9rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 0.85); background: var(--surface); color: var(--text); font-weight: 600; box-shadow: var(--shadow); }
+.books a:hover { border-color: var(--accent); text-decoration: none; }
+.books a.empty { color: var(--muted); font-weight: 400; background: none; box-shadow: none; }
+.nums { display: flex; gap: 0.3rem; }
+.num { background: var(--accent); color: var(--on-accent); font-size: 0.8rem; font-weight: 600; padding: 0.05rem 0.5rem; border-radius: var(--pill-radius); font-variant-numeric: tabular-nums; }
+.num.alt { background: none; color: var(--muted); border: 1px solid var(--line); }
+@media (prefers-color-scheme: dark) { .num { color: #06121b; } }
+
+/* Sermon page */
+.player { position: sticky; top: 0.5rem; z-index: 5; margin-top: 1.25rem; padding: 0.75rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 6px 20px rgb(0 0 0 / 0.12); }
+.player audio { width: 100%; display: block; height: 2.6rem; }
+/* A video is too tall to stay pinned over the transcript, so it scrolls with the page. */
+.player.video { position: static; }
+.player[hidden] { display: none; }
+.embed { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: calc(var(--radius) * 0.67); overflow: hidden; }
+.embed > * { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* Shown briefly when the viewer has to press play themselves. */
+.embed.nudge { outline: 3px solid var(--accent); outline-offset: 3px; }
+.embed a { display: grid; place-items: center; height: 100%; color: #fff; }
+.player-links { display: flex; gap: 1.25rem; font-size: 0.88rem; margin-top: 0.4rem; }
+.summary { font-size: 1.1rem; color: var(--muted); margin: 1.5rem 0 0; }
+.mentions { margin-top: 1.5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0; }
+.mentions .chips { padding: 0 0.25rem; }
+.chip { font: inherit; font-size: 0.88rem; padding: 0.15rem 0.65rem; border: 1px solid var(--line); border-radius: var(--pill-radius); background: var(--surface); color: var(--text); cursor: pointer; }
+.chip:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.chip small { color: var(--muted); }
+.transcript p { position: relative; margin: 0; padding: 0.6rem 0.75rem 0.6rem 4.25rem; font-size: 1.15rem; line-height: 1.7; border-radius: calc(var(--radius) * 0.67); transition: background-color 0.5s; }
+.transcript .ts { position: absolute; left: 0.5rem; top: 0.95rem; font: 600 0.8rem var(--sans); font-variant-numeric: tabular-nums; color: var(--muted); background: none; border: 0; padding: 0; cursor: pointer; }
+.transcript .ts:hover { color: var(--accent); }
+.transcript p.transcript-note { color: var(--muted); font-style: italic; }
+.transcript p.playing { background: var(--surface); box-shadow: inset 3px 0 0 var(--accent); }
+.transcript p.playing .ts { color: var(--accent); }
+.transcript p.flash { background: var(--accent-soft); }
+.transcript a.ref { color: inherit; border-bottom: 1px dotted var(--accent); }
+.transcript a.ref:hover { color: var(--accent); text-decoration: none; }
+/* Scripture text, readings, popover */
+.scripture { margin-top: 1rem; }
+.scripture-body { padding: 0.25rem 1.25rem 0.5rem; }
+.scripture-body h3 { font: 600 0.85rem var(--display); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 1rem 0 0; }
+.verses { font-size: 1.1rem; line-height: 1.7; margin: 0.5rem 0; }
+.verses sup { font-size: 0.65em; font-weight: 600; color: var(--accent); margin-right: 0.2em; }
+.reading { background: var(--reading); padding: 0.31em 0.15em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.rtag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; margin-left: 0.35em; padding: 0.1em 0.5em; border-radius: var(--pill-radius); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; vertical-align: 0.15em; }
+.rtag:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.verse-pop { position: absolute; z-index: 20; width: min(30rem, calc(100vw - 24px)); background: var(--surface); border: 1px solid var(--line); border-radius: calc(var(--radius) + 2px); box-shadow: 0 12px 40px rgb(0 0 0 / 0.3); }
+.verse-pop[hidden] { display: none; }
+.verse-pop header { display: flex; align-items: center; gap: 0.6rem; padding: 0.8rem 1rem 0; font-family: var(--display); }
+.verse-pop header span { font: 600 0.7rem var(--sans); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 0.35rem; }
+.verse-pop header button { margin-left: auto; font: inherit; font-size: 1.3rem; line-height: 1; background: none; border: 0; color: var(--muted); cursor: pointer; }
+.verse-pop .verses { padding: 0 1rem; max-height: 38vh; overflow-y: auto; font-size: 1.05rem; }
+.verse-pop footer { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; padding: 0.7rem 1rem 0.8rem; border-top: 1px solid var(--line); font-size: 0.9rem; }
+.verse-pop footer p { flex-basis: 100%; margin: 0; font-size: 0.8rem; }
+@media (max-width: 40rem) {
+  .verse-pop { position: fixed; left: 0; right: 0; bottom: 0; width: 100%; border-radius: calc(var(--radius) + 2px) calc(var(--radius) + 2px) 0 0; }
+}
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 3rem; }
+.pager a { padding: 0.9rem 1.1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); font-weight: 600; }
+.pager a:hover { border-color: var(--accent); text-decoration: none; }
+.pager small { display: block; color: var(--muted); font-weight: 400; }
+.pager .next { text-align: right; }
+.match-nav { position: fixed; right: 1rem; bottom: 1rem; display: flex; align-items: center; gap: 0.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.4rem 0.4rem 0.4rem 0.9rem; font-size: 0.9rem; box-shadow: 0 6px 20px rgb(0 0 0 / 0.2); }
+.match-nav[hidden] { display: none; }
+.match-nav button { padding: 0.2rem 0.65rem; }
+
+.site-footer { margin-top: 4rem; padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+.site-footer p { margin: 0 0 0.3rem; }
+
+@media (max-width: 36rem) {
+  .band nav { gap: 1rem; width: 100%; }
+  .hero { padding-top: 2rem; padding-bottom: 2rem; }
+  .row { grid-template-columns: 1fr; padding: 0.8rem 1rem; }
+  .row-date b { display: inline; }
+  .row .pill { justify-self: start; }
+  .transcript p { padding: 0.5rem 0.25rem; }
+  .transcript .ts { position: static; display: block; margin-bottom: 0.1rem; }
+  .pager { grid-template-columns: 1fr; }
+  .pager .next { text-align: left; }
+}
+.group-head { margin: 2rem 0 0.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.topics { margin: 0 0 1.25rem; }
+.part-label { margin: 1rem 0 0.4rem; }
+.row-note { display: block; color: var(--muted); font-size: 0.9rem; }
+.parts { margin: 0 0 1.5rem; }
+.parts ul { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.4rem; }
+.parts li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.75rem; }
+.parts li span { color: var(--muted); font-size: 0.92rem; }
+.chip.part b { font-weight: 600; }
+.transcript .section-mark { margin: 1.6rem 0 0.2rem; padding: 0.35rem 0 0 3.6rem; border-top: 2px solid var(--accent); font: 600 0.85rem var(--sans); }
+.transcript .section-mark span { color: var(--muted); font-weight: 400; margin-left: 0.4rem; }
+.scripture-body .section-label { margin: 1rem 0 0.4rem; }
+.scripture-body .section-label:first-child { margin-top: 0.5rem; }
+.scripture-body .summary { margin: 0.5rem 0 0; }
+.scripture-body .topics, .scripture-body .parts { margin-bottom: 0.5rem; }
+/* A collapsible section is one card: the heading and its contents share the same box. */
+.fold:not(.sub) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.fold:not(.sub) > summary { background: none; border: 0; border-radius: 0; box-shadow: none; }
+.fold:not(.sub)[open] > summary { margin-bottom: 0; border-bottom: 1px solid var(--line); }
+.fold:not(.sub) > .rows { background: none; border: 0; border-radius: 0; box-shadow: none; }
+.fold:not(.sub) > .part-label { margin: 0; padding: 0.9rem 1.25rem 0.4rem; border-top: 1px solid var(--line); }
+.fold:not(.sub) > .scripture-body { padding: 0.9rem 1.25rem 1rem; }
+.topic-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.topic-table th, .topic-table td { padding: 0.6rem 1.25rem; text-align: left; border-top: 1px solid var(--line); }
+.topic-table thead th { border-top: 0; font: 600 0.8rem var(--sans); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.topic-table th:nth-child(n+2), .topic-table td:nth-child(n+2) { width: 6.5rem; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.topic-table td a { font-weight: 600; font-size: 1.05rem; display: block; }
+.topic-key { margin-top: 1.25rem; }
+.section-head + .rows { margin-bottom: 2rem; }
+.search-only { display: none; }
+.topic-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.topic-card { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1rem 1.15rem 0.9rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); color: var(--text); transition: border-color 0.15s, transform 0.15s; }
+.topic-card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+.topic-card b { font: 700 1.02rem var(--display); letter-spacing: 0.01em; }
+.topic-card:hover b { color: var(--accent); }
+.topic-card .about { color: var(--muted); font-size: 0.93rem; line-height: 1.4; flex: 1; }
+.topic-card .tally { margin-top: 0.35rem; padding-top: 0.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.topic-jump { margin-bottom: 0; }
+.tally-line { margin: 0.6rem 0 0; }
+#topic-hits { margin-bottom: 1.75rem; }
+.result-topics { display: block; color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-top: 0.15rem; }
+@media (max-width: 900px) { .topic-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .topic-grid { grid-template-columns: 1fr; } }
+#ref-hits { margin-bottom: 2rem; }
+#ref-hits .section-label { margin: 1rem 0 0.4rem; }
+#ref-hits .row { grid-template-columns: 0 1fr auto; }
+#ref-hits .row-speaker { display: block; }
+
+/* The rest of a whole service, folded away around the sermon. */
+.transcript .outside { margin: 0.5rem 0 1rem; }
+.transcript .outside p { color: var(--muted); }
+
+/* Save as PDF / print: a sermon page prints as a plain document. This :root block must
+   stay after the two colour blocks at the top, so it wins over a church's colours. */
+.linkish { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+.linkish:hover { text-decoration: underline; }
+.player-links { flex-wrap: wrap; row-gap: 0.2rem; }
+.print-only { display: none; }
+@media print {
+  :root {
+    --bg: #fff; --surface: #fff; --text: #000; --muted: #444; --line: #bbb;
+    --accent: #000; --accent-soft: #fff; --reading: #fff; --mark: #fff;
+    --band: #fff; --band-text: #000; --band-muted: #444; --band-line: #bbb; --shadow: none;
+  }
+  @page { margin: 0.75in; }
+  html { color-scheme: light; }
+  body { font-size: 11.5pt; background: #fff; }
+  .wrap { max-width: none; padding: 0; }
+  a { color: inherit; text-decoration: none; }
+  .band nav, .player, .pager, .verse-pop, .match-nav, .fold.scripture, .rtag, .notice,
+  .transcript .ts, .section-head .count, .fold.about > summary, .fold.about .section-label,
+  .fold.about .chips, .fold.about .parts, .transcript .section-mark, .transcript .outside,
+  .bible-credit { display: none !important; }
+  .print-only { display: block; }
+  .band { border-bottom: 1px solid #000; }
+  .bar { padding: 0 0 0.5rem; }
+  .hero.slim { padding: 1.2rem 0 1rem; }
+  h1 { font-size: 22pt; }
+  .band .pill { background: none; color: #000; padding: 0; font-size: inherit; font-weight: 400; }
+  .fold.about { border: 0; border-radius: 0; margin: 1rem 0 0; overflow: visible; }
+  .fold.about > .scripture-body { padding: 0; }
+  .fold.about .summary { margin: 0; font-size: inherit; font-style: italic; color: #000; }
+  .section-head { margin: 1.5rem 0 0.5rem; }
+  .transcript p { padding: 0; margin: 0 0 0.7em; font-size: inherit; line-height: 1.5; background: none !important; box-shadow: none !important; orphans: 3; widows: 3; }
+  .transcript a.ref { border: 0; }
+  .reading { background: none; padding: 0; }
+  .print-source { color: #444; font-size: 9pt; margin-top: 1.5em; }
+  .site-footer { margin-top: 1.5rem; padding: 0.8rem 0 0; font-size: 9pt; }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "post-to-a-place",
+  "title": "Post to a place",
+  "about": "Put the recording up in one place with its wording, and bring back the link.",
+  "scope": "sermon",
+  "needs": [
+    "recording",
+    "wording"
+  ],
+  "uses": [
+    "video",
+    "picture",
+    "subtitles",
+    "title",
+    "date"
+  ],
+  "gives": [
+    "places"
+  ],
+  "may_give": [],
+  "changes": []
+}

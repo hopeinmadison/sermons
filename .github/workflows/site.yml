@@ -1,29 +1,19 @@
-name: Gather sermons and publish the site
+name: Check the data and publish the website
 
-# Rebuilds and publishes the site. What else it does depends on `[weekly] run_by` in
-# church.toml:
+# Runs when something is pushed to main, or by hand from the Actions tab. It checks the
+# church's settings and sermon data and, if nothing is wrong, builds the website and
+# publishes it to GitHub Pages.
 #
-#   "actions"  On the schedule, or when run by hand from the Actions tab, it first looks
-#              for new sermons, transcribes them and summarizes them, and commits the
-#              results. On a push it only looks for new sermons and rebuilds.
-#   "agent"    An agent (or a person) does that work and pushes. This workflow only checks
-#              the data and rebuilds, on a push or when run by hand. The schedule does nothing.
-#
-# YouTube sources: YouTube refuses video requests from GitHub's servers, so new videos
-# cannot be transcribed here. Run sync and transcribe on a home computer and push; this
-# workflow then publishes them. See docs/weekly.md and docs/ai-agents.md.
+# That is all it does, and it runs on no clock. Finding, transcribing and reading new
+# sermons is the work of a flow (see flows/), run by an agent, by a person, or on a
+# schedule the church sets up for itself: docs/on-a-schedule.md shows how.
 on:
   push:
     branches: [main]
-  schedule:
-    # Times are in UTC. These suit a church in US Central time whose sermon is uploaded
-    # on Sunday around midday. Change them to suit yours.
-    - cron: "0 20,23 * * 0" # Sunday afternoon
-    - cron: "0 13 * * *" # daily catch-up
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -32,95 +22,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  plan:
-    # The starter repo itself has no church to build.
+  build:
+    # The starter repository itself has no church to build.
     if: github.repository != 'solafide-dev/sermon-kit'
     runs-on: ubuntu-latest
-    outputs:
-      run_by: ${{ steps.read.outputs.run_by }}
-    steps:
-      - uses: actions/checkout@v4
-      - name: Read who does the weekly work
-        id: read
-        run: |
-          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
-          import tomllib
-          with open("church.toml", "rb") as f:
-              print("run_by=" + tomllib.load(f).get("weekly", {}).get("run_by", "actions"))
-          EOF
-
-  build:
-    needs: plan
-    # An agent-run site has nothing to do on the schedule.
-    if: needs.plan.outputs.run_by == 'actions' || github.event_name != 'schedule'
-    runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
-    defaults:
-      run:
-        working-directory: tools/sermon-index
     steps:
       - uses: actions/checkout@v4
 
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
-          cache-dependency-glob: tools/sermon-index/uv.lock
 
+      # Only what checking and building need. Transcribing and YouTube are extras.
       - run: uv sync --locked
 
-      - name: Look for new sermons
-        if: needs.plan.outputs.run_by == 'actions'
-        run: uv run python -m sermons.sync
-
-      - name: Cache Whisper model
-        if: needs.plan.outputs.run_by == 'actions' && github.event_name != 'push'
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/huggingface
-          key: whisper-large-v3-turbo
-
-      # CPU-only here, so only a few new sermons per run. A large backlog is
-      # skipped and should be transcribed on a machine with a GPU instead.
-      # A sermon whose audio can't be fetched is left for the next run; the site still deploys.
-      - name: Transcribe new sermons
-        if: needs.plan.outputs.run_by == 'actions' && github.event_name != 'push'
-        continue-on-error: true
-        run: uv run python -m sermons.transcribe --max-pending 5 --limit 3
-
-      # Free-tier Gemini; a failure here must not block the deploy. Only on the schedule
-      # (or a manual run), never on a push, so pushing transcripts can't trigger it.
-      - name: Summarize new sermons
-        if: needs.plan.outputs.run_by == 'actions' && github.event_name != 'push'
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: uv run python -m sermons.summarize --max-pending 5 --limit 3
-
-      - name: Commit new data
-        if: needs.plan.outputs.run_by == 'actions'
-        working-directory: .
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if ! git diff --cached --quiet; then
-            git commit -m "Sync sermons and transcripts"
-            git pull --rebase
-            git push
-          fi
-
-      # Stops here, leaving the published site as it was, if a data file is broken.
+      # Stops here, leaving the published site as it was, if a file is broken.
       - name: Check the data
-        run: uv run python -m sermons.check
+        run: uv run kit check
 
       - uses: actions/configure-pages@v5
         id: pages
 
-      - name: Build site
-        run: uv run python -m sermons.build --base "${{ steps.pages.outputs.base_path }}/"
+      - name: Build the website
+        run: uv run kit build --base "${{ steps.pages.outputs.base_path }}/"
 
       - uses: actions/upload-pages-artifact@v3
         with:

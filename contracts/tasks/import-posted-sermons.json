@@ -1,0 +1,22 @@
+{
+  "name": "import-posted-sermons",
+  "title": "Import what is already posted",
+  "about": "Read a place the church already posts to and start a record for each sermon found there.",
+  "scope": "start",
+  "needs": [],
+  "uses": [],
+  "gives": [
+    "title",
+    "date",
+    "places"
+  ],
+  "may_give": [
+    "speaker",
+    "passage",
+    "description",
+    "duration",
+    "published",
+    "picture"
+  ],
+  "changes": []
+}

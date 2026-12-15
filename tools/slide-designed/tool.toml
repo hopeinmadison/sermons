@@ -1,0 +1,31 @@
+name = "slide-designed"
+task = "make-a-slide"
+kind = "agent"
+title = "Make a designed slide"
+about = "The agent makes the sermon's picture itself, following the design language the church has agreed with it: the style, the colours, where the words go, what kind of artwork suits a passage. Examples of slides the church likes are kept in resources/slide-designed/ for it to look at."
+best = "A church that wants each sermon's picture to have its own artwork in a consistent style, and whose agent can make pictures."
+cost = "Whatever the agent's picture-making costs for one picture a sermon."
+tested = "No. It needs an agent that can make pictures, and none was at hand when this was written."
+
+[settings.design]
+about = "The church's design language for slides, written out in full with the church: style, colours, fonts, where the title, passage, speaker and date go, what artwork is wanted and what is never wanted."
+default = ""
+required = true
+
+[settings.width]
+about = "The slide's width in pixels."
+default = 1920
+
+[settings.height]
+about = "The slide's height in pixels."
+default = 1080
+
+[[setup]]
+what = "The church and the agent have talked through how slides should look, and the result is written in 'design'"
+check = "setting:design"
+how = "Ask the church for slides it likes, put them in resources/slide-designed/, agree the design language together, make one or two slides to show, and write what was agreed in config/slide-designed.toml."
+
+[[setup]]
+what = "The agent can make pictures, and a slide it made has been shown to the church"
+check = "confirm:shown_to_church"
+how = "Make a slide for a recent sermon and show it. If the agent cannot make pictures, use slide-plain."

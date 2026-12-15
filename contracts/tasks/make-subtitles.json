@@ -1,0 +1,15 @@
+{
+  "name": "make-subtitles",
+  "title": "Make subtitles",
+  "about": "Write a subtitle file from the transcript.",
+  "scope": "sermon",
+  "needs": [
+    "transcript"
+  ],
+  "uses": [],
+  "gives": [
+    "subtitles"
+  ],
+  "may_give": [],
+  "changes": []
+}

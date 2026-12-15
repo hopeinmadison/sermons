@@ -1,0 +1,23 @@
+{
+  "name": "picture",
+  "title": "Picture",
+  "about": "The sermon's picture: a slide or a thumbnail.",
+  "kept": "file",
+  "on_record": "`picture` holds `file` (a compressed copy in data/pictures/) or `url` (a public address).",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "pattern": "^https://"
+      }
+    },
+    "minProperties": 1,
+    "maxProperties": 1
+  }
+}

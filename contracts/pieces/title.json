@@ -1,0 +1,13 @@
+{
+  "name": "title",
+  "title": "Title",
+  "about": "The sermon's title, as the church words it.",
+  "kept": "record",
+  "on_record": "A string under `title`.",
+  "schema": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S",
+    "maxLength": 200
+  }
+}

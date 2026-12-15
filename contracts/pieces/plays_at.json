@@ -1,0 +1,10 @@
+{
+  "name": "plays_at",
+  "title": "Somewhere to play it",
+  "about": "True when at least one place can be played from: an audio address, or a YouTube id.",
+  "kept": "derived",
+  "on_record": "Not stored. Worked out from `places`.",
+  "schema": {
+    "type": "boolean"
+  }
+}

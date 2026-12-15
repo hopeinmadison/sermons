@@ -1,0 +1,12 @@
+{
+  "name": "passage",
+  "title": "Passage",
+  "about": "The Scripture passage the sermon is preached from.",
+  "kept": "record",
+  "on_record": "A string under `passage`, such as \"Ephesians 6:10-20\". Several passages are joined with \"; \".",
+  "schema": {
+    "type": "string",
+    "minLength": 1,
+    "format": "scripture"
+  }
+}

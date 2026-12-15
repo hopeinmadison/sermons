@@ -1,0 +1,24 @@
+title = "Website from what is already posted"
+about = "The church already posts each sermon to a podcast (or to YouTube). Every sermon there gets a transcript, a summary and topics, and a page on the website. Nothing about how the church posts has to change."
+starts = "Whenever a new sermon has been posted, run `uv run kit go --start`. It finds new sermons and does every step that code can do. `uv run kit next` then says what is left, and for whom."
+
+[steps.import]
+tool = "import-podcast"
+note = "For a church that posts to YouTube, name the tool `import-youtube` here instead."
+
+[steps.fetch]
+tool = "fetch-recording"
+after = ["import"]
+
+[steps.transcribe]
+tool = "transcribe"
+after = ["fetch"]
+
+[steps.read]
+tool = "read-transcript"
+after = ["transcribe"]
+
+[steps.publish]
+tool = "push-to-github"
+after = ["read"]
+note = "Leave this step out if someone commits and pushes the church's folder by hand."

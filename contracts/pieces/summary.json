@@ -1,0 +1,12 @@
+{
+  "name": "summary",
+  "title": "Summary",
+  "about": "A short general write-up of what the sermon teaches, from the transcript only.",
+  "kept": "record",
+  "on_record": "A string under `summary`.",
+  "schema": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+  }
+}

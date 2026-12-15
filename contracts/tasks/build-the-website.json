@@ -1,0 +1,22 @@
+{
+  "name": "build-the-website",
+  "title": "Build the website",
+  "about": "Build the searchable website from every sermon that has a title, a date and somewhere to play.",
+  "scope": "collection",
+  "needs": [
+    "title",
+    "date",
+    "plays_at"
+  ],
+  "uses": [
+    "transcript",
+    "summary",
+    "topics",
+    "sections",
+    "picture",
+    "bounds"
+  ],
+  "gives": [],
+  "may_give": [],
+  "changes": []
+}

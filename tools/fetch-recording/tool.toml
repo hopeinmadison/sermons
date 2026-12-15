@@ -1,0 +1,21 @@
+name = "fetch-recording"
+task = "fetch-the-recording"
+kind = "program"
+title = "Fetch the recording"
+about = "Downloads a sermon's recording from a place it is already posted (a podcast's audio file, or a YouTube video) into the working folder, so other steps can work on it."
+best = "A church whose sermons are already posted somewhere. Podcast audio downloads anywhere. YouTube needs a home or office connection: it refuses downloads from GitHub and other hosted servers."
+cost = "Free. Downloads one file: tens of megabytes for audio, up to a few gigabytes for a long video."
+tested = "Yes: a real podcast episode and two real YouTube recordings, on a home connection."
+
+[settings.want]
+about = "What to fetch from a place that has both: \"audio\" (smaller, enough for a transcript) or \"video\" (needed to cut a sermon's video out of a stream)."
+default = "audio"
+choices = ["audio", "video"]
+
+[settings.place]
+about = "The place to fetch from, by the name it has in the record. Leave empty for the first place that plays."
+default = ""
+
+[settings.height]
+about = "For video, the tallest picture to fetch, in lines."
+default = 1080

@@ -1,0 +1,40 @@
+title = "Years of old recordings, put online"
+about = "A folder of old recordings on a disk. Each one becomes a sermon with a transcript, a summary and topics, is levelled, gets a slide and a video, and is posted, so the website can play it."
+starts = "Run `uv run kit start archive --folder PATH --limit 10` to take in the ten oldest recordings (leave out --limit for all of them). Then `uv run kit go` does every step code can do. Work through a large archive a batch at a time."
+
+[steps.import]
+tool = "import-archive"
+
+[steps.level]
+tool = "level-audio"
+after = ["import"]
+
+[steps.transcribe]
+tool = "transcribe"
+after = ["import"]
+
+[steps.read]
+tool = "read-transcript"
+after = ["transcribe"]
+
+[steps.slide]
+tool = "slide-plain"
+after = ["read"]
+
+[steps.video]
+tool = "make-video"
+after = ["level", "slide"]
+
+[steps.posts]
+tool = "write-posts"
+after = ["read"]
+with = { places = ["youtube"] }
+
+[steps.post]
+tool = "post-youtube"
+after = ["video", "posts"]
+note = "A sermon needs somewhere to play before the website can show it. To post old recordings to a podcast instead, name `post-podcast` here and write for the place \"podcast\" in the step before."
+
+[steps.publish]
+tool = "push-to-github"
+after = ["post"]

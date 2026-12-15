@@ -1,0 +1,37 @@
+name = "import-youtube"
+task = "import-posted-sermons"
+kind = "program"
+title = "Import from a YouTube playlist"
+about = "Reads a YouTube playlist and begins a record for each video: its title, date, the passage named in its title or description, its thumbnail, and where it plays. Private, deleted, upcoming and live videos are left for a later run."
+best = "A church that already posts each sermon, or streams each service, to YouTube. Needs a home or office connection: YouTube refuses requests for a video's details from GitHub and other hosted servers."
+cost = "Free. One request for the playlist, then one for each new video, two seconds apart."
+tested = "Yes: the reading of video details in tests/, and against one church's live playlist."
+
+[settings.playlist]
+about = "The playlist's address, or its id."
+default = ""
+required = true
+
+[settings.place]
+about = "The name this place has in a sermon's record."
+default = "youtube"
+
+[settings.speaker]
+about = "Who preached, for a video whose description names no one. For a church with one regular preacher. Leave empty for none."
+default = ""
+
+[settings.pause]
+about = "Seconds to wait between requests for videos, so YouTube does not refuse them."
+default = 2.0
+
+[settings.since]
+about = "Leave out anything posted before this day, written like \"2026-12-01\". For a church that wants this done only for what it posts from now on. Leave empty to bring in everything that is there."
+default = ""
+
+[takes.limit]
+about = "Look up at most this many new videos, in playlist order."
+
+[[setup]]
+what = "The program that reads YouTube (yt-dlp) is installed"
+check = "python:yt_dlp"
+how = "Run `uv sync --extra youtube` in the church's folder."

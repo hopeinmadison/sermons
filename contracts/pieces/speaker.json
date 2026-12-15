@@ -1,0 +1,13 @@
+{
+  "name": "speaker",
+  "title": "Speaker",
+  "about": "Who preached.",
+  "kept": "record",
+  "on_record": "A string under `speaker`.",
+  "schema": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S",
+    "maxLength": 120
+  }
+}

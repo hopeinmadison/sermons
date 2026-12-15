@@ -1,0 +1,28 @@
+{
+  "name": "read-the-transcript",
+  "title": "Read the transcript",
+  "about": "Read the transcript once and give back any of: a summary, topics, sections, the passage, a tidied title, and where the sermon is in the recording. A step may ask for only some of them.",
+  "scope": "sermon",
+  "needs": [
+    "transcript"
+  ],
+  "uses": [
+    "title",
+    "speaker",
+    "passage",
+    "duration",
+    "picture"
+  ],
+  "gives": [
+    "summary"
+  ],
+  "may_give": [
+    "topics",
+    "sections",
+    "passage",
+    "topical",
+    "title",
+    "bounds"
+  ],
+  "changes": []
+}

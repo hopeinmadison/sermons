@@ -1,0 +1,23 @@
+name = "post-facebook"
+task = "post-to-a-place"
+kind = "agent"
+place = "facebook"
+title = "Post to Facebook"
+about = "The agent puts the video up on Facebook with the title and words written for it, in the way this church posts there, and brings back the link. The kit does not hold the account: the agent uses the connection or the tool the church gave it."
+best = "A church whose agent has been given a way to post to Facebook: a connector, or a small tool of the church's own in tools/."
+cost = "The agent's own effort. Facebook is free to post to."
+tested = "No. It needs the church's own account, so it can only be tried in a church's set-up."
+
+[settings.place]
+about = "The name this place has in a sermon's record."
+default = "facebook"
+
+[settings.how]
+about = "How this church posts to Facebook, written out step by step when it was set up: which connection or tool is used, which account or page, and anything that must be chosen on the way."
+default = ""
+required = true
+
+[[setup]]
+what = "The agent has posted to Facebook once as a trial, and the church has seen it"
+check = "confirm:trial_post"
+how = "Post one sermon as a trial (unlisted or private where the place allows), show the church, and write down in 'how' exactly what was done."

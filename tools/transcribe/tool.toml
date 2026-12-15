@@ -1,0 +1,34 @@
+name = "transcribe"
+task = "transcribe"
+kind = "program"
+title = "Transcribe with Whisper"
+about = "Turns the recording into a transcript of timed sentences, with the Whisper speech-to-text model running on this machine. Uses a graphics card when there is one, and the processor otherwise."
+best = "Any machine with a few gigabytes of memory. With a graphics card an hour of preaching takes about a minute; on a processor alone, from a quarter of the recording's length on a recent laptop to all of it on a small hosted machine."
+cost = "Free. The first run downloads the model (about 1.6 GB for the default)."
+tested = "Yes: on real sermons, on a graphics card and on a processor."
+
+[settings.model]
+about = "The Whisper model."
+default = "large-v3-turbo"
+
+[settings.hint]
+about = "Extra words the model should expect, such as preachers' names and words the church uses. The church's name and place, and the sermon's title, speaker and passage when they are known, are always included."
+default = ""
+
+[settings.language]
+about = "The language spoken, as a two-letter code."
+default = "en"
+
+[settings.device]
+about = "Where the model runs: \"auto\" uses a graphics card when there is one."
+default = "auto"
+choices = ["auto", "cuda", "cpu"]
+
+[settings.batch_size]
+about = "How many stretches of sound are worked on at once. 0 lets the tool choose: 8 on a graphics card, 4 on a processor."
+default = 0
+
+[[setup]]
+what = "The Whisper program (faster-whisper) is installed"
+check = "python:faster_whisper"
+how = "Run `uv sync --extra transcribe` in the church's folder. Add `--extra gpu` on a machine with an NVIDIA graphics card."

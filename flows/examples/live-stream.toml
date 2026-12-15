@@ -1,0 +1,64 @@
+title = "A clean sermon video out of the live stream"
+about = "The church streams its whole service to YouTube. The sermon is found in the stream, cut out, levelled, and posted as a video of its own with a slide and subtitles. The stream is then hidden, and the website plays the sermon."
+starts = "After each service, run `uv run kit go --start`. It finds the new stream and does every step that code can do, on a home or office connection. `uv run kit next` then says what is left, and for whom."
+
+[steps.import]
+tool = "import-youtube"
+with = { place = "stream" }
+note = "Set this tool's playlist to the church's live streams, and set `since` in config/import-youtube.toml to the day to begin from, or every past stream is brought in. The stream is recorded as the place called \"stream\", so the sermon's own video can be the place called \"youtube\"."
+
+[steps.fetch]
+tool = "fetch-recording"
+after = ["import"]
+with = { want = "video", place = "stream" }
+
+[steps.transcribe]
+tool = "transcribe"
+after = ["fetch"]
+
+[steps.read]
+tool = "read-transcript"
+after = ["transcribe"]
+with = { whole_service = true }
+
+[steps.check-the-cut]
+pause = "Someone looks at where the sermon was found to start and stop (`uv run kit show SERMON` gives the bounds in seconds) and corrects them if they are off, with `uv run kit set SERMON bounds '{\"start\": 1680, \"end\": 4370}'`."
+after = ["read"]
+
+[steps.cut]
+tool = "cut-recording"
+after = ["check-the-cut"]
+
+[steps.level]
+tool = "level-audio"
+after = ["cut"]
+
+[steps.slide]
+tool = "slide-plain"
+after = ["read"]
+
+[steps.subtitles]
+tool = "make-subtitles"
+after = ["cut"]
+
+[steps.posts]
+tool = "write-posts"
+after = ["read"]
+with = { places = ["youtube"] }
+
+[steps.video]
+tool = "make-video"
+after = ["level", "slide"]
+note = "The recording is a video already, so this only marks it as the sermon's video. It is here so the same flow works on a week when only audio was captured."
+
+[steps.post]
+tool = "post-youtube"
+after = ["video", "subtitles", "posts"]
+
+[steps.hide]
+tool = "hide-stream"
+after = ["post"]
+
+[steps.publish]
+tool = "push-to-github"
+after = ["hide"]

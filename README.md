@@ -1,112 +1,204 @@
 # Sermon Kit
 
-A free kit for a church's sermons, made to be worked by an AI agent and to cost little or
-nothing to run.
+A free kit for everything a church does with a sermon once it has been preached: take in
+the recording, level the sound, transcribe it, summarize it, make a slide and a video,
+post it where the church posts, and build a searchable website of every sermon the
+church has.
 
-Your sermons live as plain files in a repository your church owns. The kit gives an agent
-(or GitHub, or a person) the tools to gather them, transcribe them, summarize them and
-publish them as a searchable website, and the instructions to do it well.
+It is designed for an AI agent to run. It runs just as well from a person's keyboard or
+a schedule, and it works for one part of the week or all of it. Everything about a sermon
+is kept as plain files in a repository the church owns.
 
-## What it can do
+## Who is this for?
 
-- **Build a searchable sermon website.** Every sermon gets a page with its full transcript,
-  a short summary, its topics and the Scripture it refers to. Click any sentence and the
-  recording plays from there. People can search every word ever preached, or browse by
-  book of the Bible, topic and speaker.
-- **Gather new sermons.** From your podcast feed or YouTube playlist, each new sermon is
-  found, transcribed and summarized.
-- **Give an AI agent a job it can do properly.** `AGENTS.md` tells an agent what the
-  repository is, what it may change, the rules it must keep and when to stop and ask a
-  person. Each job has a guide. A check catches a broken file before it is published.
-- **Keep your sermons in a format any tool can use.** One small file per sermon, written
-  down in [the data format](docs/data-format.md), so other tools and agents can add to it.
+### "I want to automate every part of my weekly sermon publishing."
 
-Planned, not built yet: an agent that takes one recording dropped in a folder and
-publishes it to YouTube, Spotify and Facebook with a description written from the sermon.
+Someone hands over Sunday's recording, and that is all they do. It is levelled,
+transcribed and summarized; a slide, a video, subtitles and the words for each post are
+made; someone from the church says yes; and it goes up everywhere the church posts and
+onto the sermon website.
 
-## Use it how you want
+Read [Automate the whole week](docs/automate-the-week.md).
 
-The kit does not care who runs it. These are the setups we have run ourselves, and what
-we found. [Ways to run it](docs/setups.md) has the detail.
+### "I already post my sermons, and want the website and the other tools."
 
-| Setup | Good for | Where it stands |
-| --- | --- | --- |
-| A coding agent on your own computer | A back catalogue of sermons; YouTube playlists; no API key at all | Tested on about 410 sermons. What we recommend for a first run. |
-| GitHub alone, no agent | A podcast feed, week to week, with nobody involved | Tested on a live site. |
-| An agent with its own computer | Week to week, with someone watching for mistakes | Being tested. |
+Keep posting the way you do now. Each sermon on your podcast or your YouTube playlist
+gets a transcript, a summary and topics, and a page on a website where people can search
+every word your church has preached.
 
-They mix: a common arrangement is a coding agent for the back catalogue, then GitHub
-week to week.
+Read [A website from what you already post](docs/website-from-posts.md).
 
-## What it costs, and how that is kept down
+### "We live stream, and I want a clean sermon video out of the stream."
 
-The kit itself is free, and it is built so that the things around it cost as little as
-possible:
+The sermon is found inside the stream of the whole service, cut out, levelled, and posted
+as a video of its own with a slide and subtitles. The stream can then be hidden.
 
-- **The tools do the mechanical work; a model is used only for judgement.** Gathering,
-  transcribing, checking and building the site are ordinary programs that cost nothing to
-  run. A language model reads each sermon once, to write its summary and topics.
-- **Work is never done twice.** Every step does only what is missing, and stops and
-  resumes cleanly.
-- **Hosting is free.** The website is plain files on GitHub Pages. No server, no database.
-- **Recordings are never copied.** They play from your podcast host or from YouTube.
-- **Transcription runs on a computer you already have,** or on GitHub's.
-- **Summaries use what you already have:** Google's free Gemini tier, or the agent you
-  already use, with no API key.
+Read [A sermon video out of the live stream](docs/from-a-live-stream.md).
 
-## What is in your copy
+### "I have a podcast, and want to start posting video too."
 
-Your church forks this repository. Your copy holds:
+Each episode gets a slide, becomes a video with subtitles, and is posted to YouTube as
+well. The podcast carries on as it is.
 
-| Path | What it is |
-| --- | --- |
-| `church.toml` | Every setting for your church. The one file you edit. |
-| `data/` | Your sermons: details, transcripts and summaries, one small file each. |
-| `branding/` | Your logo, icons and any styling of your own. |
-| `AGENTS.md` | Instructions for an AI agent working in your repository. |
-| `docs/` | These guides. |
-| `tools/` | The tools. You should not need to change anything in here. |
-| `CHANGELOG.md` | What changed in each version, and what to do when updating. |
+Read [A podcast that posts video too](docs/podcast-to-video.md).
 
-## The tools
+### "I have years of old recordings I want online."
 
-| Tool | What it does |
-| --- | --- |
-| Sermon Indexer (`tools/sermon-index/`) | Gathers sermons from a feed or playlist, transcribes and summarizes them, checks the data, and builds the website. |
+A folder of recordings on a disk becomes sermons with transcripts, summaries, slides and
+videos, posted and searchable, a batch at a time.
 
-More tools will sit beside it in `tools/`, all working on the same `data/`.
+Read [Years of old recordings, put online](docs/old-recordings.md).
 
-## Guides
+### "My sermons are already here, but some are missing transcripts, summaries or pictures."
 
-Start with **[Getting started](docs/getting-started.md)**. The same guides are published
-at [solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/).
+Each sermon gets only what it lacks. Nothing that is already there is done again.
+
+Read [Fill the gaps](docs/fill-the-gaps.md).
+
+### And so much more.
+
+Those six are starting points, not a menu. Each is a short file that lists steps, and
+every step names a tool. Take a step out, put one in, add a pause for a person, or tell
+the kit what you want to end with and have it draft the steps for you.
+
+Read [Your own flow](docs/your-own-flow.md).
+
+**[Just take me to the documentation.](#the-documentation)**
+
+## How it works, in a minute
+
+- **The sermon's data is the heart of it.** Each sermon has one small file that holds
+  everything known about it: its title, date, speaker and passage, its summary and
+  topics, where it is posted, and a note of what filled in each of those.
+- **A task is one job done on a sermon,** such as "transcribe" or "make a slide". Each
+  task has a contract: what it needs before it can run, and what it hands back.
+- **A tool does a task.** Some tools are programs. Some are jobs for the agent, written
+  out so that any agent does them the same way. Some are a person handing something
+  over. Two tools can do the same task in different ways, and a church picks one.
+- **A flow puts tools in order.** It is one file a person can read and a program can
+  follow, and the kit draws a picture of it. A flow is the church's actual job, not a
+  description of one.
+
+Nothing in the kit runs by itself. An agent, a person or a schedule runs
+`uv run kit go`, which does every step a program can do, and `uv run kit next`, which
+says what is waiting and for whom. [How it fits together](docs/how-it-works.md) has the
+whole picture.
+
+## The documentation
+
+The same guides are published at
+[solafide.dev/sermon-kit](https://solafide.dev/sermon-kit/).
+
+### Ways to use it
 
 | Guide | What it covers |
 | --- | --- |
-| [How it fits together](docs/how-it-works.md) | The kit's parts, who does which work, and what a sermon goes through. |
-| [Ways to run it](docs/setups.md) | The setups we have tested, what each costs, and how to choose. |
-| [Getting started](docs/getting-started.md) | The steps from nothing to a live site. |
-| [Where your sermons come from](docs/sources.md) | Podcast feed or YouTube playlist, and what each needs from you. |
-| [Your existing sermons](docs/backfill.md) | Transcribing and summarizing your back catalogue on your own computer. |
-| [Working with an AI agent](docs/ai-agents.md) | What an agent needs, what to ask it, and what it does each week. |
-| [Week to week without an agent](docs/weekly.md) | GitHub's schedule, or one short job by hand. |
+| [Automate the whole week](docs/automate-the-week.md) | One recording handed over; everything else done, approved and posted. |
+| [A website from what you already post](docs/website-from-posts.md) | A searchable sermon website from a podcast feed or a YouTube playlist, with nothing about your posting changed. |
+| [A sermon video out of the live stream](docs/from-a-live-stream.md) | Finding the sermon in a stream of the whole service, cutting it out and posting it by itself. |
+| [A podcast that posts video too](docs/podcast-to-video.md) | A slide and a video for each podcast episode, posted to YouTube. |
+| [Years of old recordings, put online](docs/old-recordings.md) | A folder of old recordings turned into posted, searchable sermons. |
+| [Fill the gaps](docs/fill-the-gaps.md) | Giving sermons that are already in the data the transcript, summary or picture they lack. |
+| [Your own flow](docs/your-own-flow.md) | Changing a flow, drafting one from what you want to end with, and adding pauses for people. |
+
+### Setting up
+
+| Guide | What it covers |
+| --- | --- |
+| [Start here](docs/start.md) | One message to give an AI agent, and the whole set-up procedure the agent follows with you. No technical knowledge needed. |
+| [Notes for Meta's Muse](docs/with-muse.md) | For the agent: what we have found running the kit with Muse. |
+| [Notes for xAI's GrokBot](docs/with-grokbot.md) | For the agent: what we have found running the kit with GrokBot. |
+| [Set up by yourself](docs/by-yourself.md) | The same set-up done by hand, for someone at home with a terminal. |
+
+### How it works
+
+| Guide | What it covers |
+| --- | --- |
+| [How it fits together](docs/how-it-works.md) | Pieces, tasks, tools and flows, who does which work, and the commands. |
+| [Flows](docs/flows.md) | The flow file, every key in it, and how a sermon moves through one. |
+| [Pieces and tasks](docs/tasks.md) | Every piece of sermon data and every task's contract. |
+| [The tools](docs/tools.md) | Every tool: what it does, what it costs, its settings, its set-up, and whether it has been tested. |
+| [Settings](docs/settings.md) | `church.toml`, each tool's settings in `config/`, files in `resources/`, and keys. |
+| [The data format](docs/data-format.md) | The sermon files, for anyone writing a tool or an agent that reads or adds to them. |
 | [The website](docs/website.md) | Its pages, and making it look like your church. |
-| [Fixing things](docs/fixing-things.md) | Correcting a speaker, passage, summary or transcript; hiding a sermon; topics. |
-| [Updating](docs/updating.md) | Picking up improvements later. |
-| [The data format](docs/data-format.md) | The sermon files, for anyone writing a tool or agent that adds to them. |
+| [Posting to places](docs/publishing.md) | How an agent posts to YouTube, a podcast and Facebook, approval by email, and what we found at each site. |
+| [Working with an AI agent](docs/ai-agents.md) | Which work needs an agent, how an agent does one of the kit's jobs, and what to ask of it. |
+| [Running it on a schedule](docs/on-a-schedule.md) | Starting the work with GitHub, a scheduler on your own computer, or an agent's own schedule. |
+| [Fixing things](docs/fixing-things.md) | Correcting a title, speaker, passage, summary or transcript; hiding a sermon; doing a step again; topics. |
+| [Updating](docs/updating.md) | Picking up a newer version of the kit, and moving a church from the earlier layout. |
+| [Your own tool](docs/contributing.md) | Writing a tool for something the kit does not do, or does differently from how your church needs it. |
+
+## What is in your copy
+
+A church forks this repository. Its copy holds:
+
+| Path | What it is |
+| --- | --- |
+| `church.toml` | Who the church is, and how its pages and pictures look. |
+| `config/` | The church's settings for each tool, one small file a tool. |
+| `flows/` | The church's flows, and the examples that come with the kit. |
+| `data/` | The sermons: one record each, with transcripts and pictures beside them. |
+| `resources/` | Files a tool's settings point at, such as a slide background or a font. |
+| `branding/` | The church's logo, icons and any styling of its own for the website. |
+| `agent/` | What the church's AI agent has learned and decided, so another agent can take over. |
+| `tools/` | The tools. The church's own tools sit beside the kit's. |
+| `contracts/`, `kit/` | The contracts and the code that reads them. A church does not change these. |
+| `docs/` | These guides. |
+| `AGENTS.md` | Standing instructions for an AI agent working in the repository. |
+| `CHANGELOG.md` | What changed in each version, and what to do when updating. |
+
+Recordings are never kept in the repository. They stay in `work/` on the machine doing
+the work, and play from wherever the church posted them.
+
+## What it costs
+
+The kit is free, and it is built so that what surrounds it costs as little as possible.
+
+- **Programs do the mechanical work.** Levelling, cutting, transcribing, drawing a slide,
+  making a video, checking the data and building the website are ordinary programs that
+  run on a computer the church already has.
+- **A language model is used only where judgement is needed:** reading a sermon to
+  summarize it, writing the words for a post. The agent running the kit does that
+  itself, or the kit asks Google's Gemini on its free tier.
+- **Work is never done twice.** A step whose result is already there is skipped.
+- **Hosting is free.** The website is plain files on GitHub Pages. There is no server
+  and no database.
+
+## Where it stands
+
+This is young software, and each tool says whether it has been tested
+([the tools](docs/tools.md)). In short, as of December 2026:
+
+- **The website** has been built from three churches' real data, more than 600 sermons,
+  and one church's live site is checked, built and published by this version on GitHub.
+- **Importing** from a podcast feed and from a YouTube playlist, **fetching** a
+  recording, **transcribing** (on a graphics card and on a processor), **reading a
+  transcript**, **writing posts**, **levelling**, **slides**, **videos** and
+  **subtitles** have each been run on real sermons.
+- **The whole week** has been run from a real recording to a built website, with the
+  three posting steps answered by hand with made-up links. The posting tools need a
+  church's own accounts, so each is first proven in that church's set-up.
+- **Not yet run on the real thing:** cutting a sermon out of a real service, a real
+  archive of old recordings, designed slides, hiding a stream, and a schedule on GitHub.
+
+Each guide says where its own part stands. If something here is wrong, please
+[open an issue](https://github.com/solafide-dev/sermon-kit/issues).
 
 ## Scripture text
 
 The website shows passages from the [Berean Standard Bible](https://berean.bible), which
-is in the public domain. The King James Version is included too, and any Bible you have
-the right to use can be added in the same format. A link out to another translation's own
-website is a setting. Copyrighted translations such as the ESV are not stored, shown or
-processed.
+is in the public domain. The King James Version is included too, and any Bible a church
+has the right to publish can be added in the same format. A link out to another
+translation's own website is a setting. Copyrighted translations such as the ESV are not
+stored, shown or processed.
 
-## For developers and agents
+## For developers
 
-`AGENTS.md` is for an agent working in a church's repository. Each tool has its own
-`AGENTS.md` describing its code and rules. Tests for the Sermon Indexer: `uv run pytest`
-in `tools/sermon-index`.
+`uv sync`, then `uv run pytest` runs the tests and `uv run kit check` checks the starter
+itself. The contracts are in `contracts/`, the code that reads them in `kit/`, and each
+tool in its own folder in `tools/`. [Your own tool](docs/contributing.md) says how a tool
+is made.
 
-Made by [solafide.dev](https://solafide.dev).
+## Licence
+
+MIT. See [LICENSE](LICENSE). Made by [solafide.dev](https://solafide.dev).

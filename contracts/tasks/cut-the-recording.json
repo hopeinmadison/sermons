@@ -1,0 +1,24 @@
+{
+  "name": "cut-the-recording",
+  "title": "Cut the recording",
+  "about": "Trim the recording to the sermon, and move every time that was measured on the longer recording: the transcript, the sections, and the offset of each place that still holds the longer one.",
+  "scope": "sermon",
+  "needs": [
+    "recording",
+    "bounds"
+  ],
+  "uses": [
+    "transcript",
+    "sections",
+    "places"
+  ],
+  "gives": [],
+  "may_give": [],
+  "changes": [
+    "recording",
+    "transcript",
+    "bounds",
+    "sections",
+    "places"
+  ]
+}

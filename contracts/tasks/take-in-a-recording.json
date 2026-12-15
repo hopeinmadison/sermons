@@ -1,0 +1,18 @@
+{
+  "name": "take-in-a-recording",
+  "title": "Take in a recording",
+  "about": "A person hands over a recording, with whatever details they have. This starts the sermon's record.",
+  "scope": "start",
+  "needs": [],
+  "uses": [],
+  "gives": [
+    "recording"
+  ],
+  "may_give": [
+    "date",
+    "title",
+    "speaker",
+    "passage"
+  ],
+  "changes": []
+}

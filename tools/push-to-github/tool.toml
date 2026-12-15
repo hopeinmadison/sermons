@@ -1,0 +1,26 @@
+name = "push-to-github"
+task = "publish-the-data"
+kind = "program"
+title = "Push to GitHub"
+about = "Commits what has changed in the church's folder (the sermon data, flows, settings, branding, the agent's notes and the church's own tools) and pushes it to the church's repository with git. GitHub then rebuilds the website."
+best = "Any machine where `git push` already works for the church's repository: a person's computer, or an agent that was given a way to push."
+cost = "Free."
+tested = "Yes: in tests/, against a repository on this machine. Not yet against GitHub itself."
+
+[settings.paths]
+about = "The folders and files that are sent."
+default = ["data", "flows", "config", "resources", "agent", "branding", "tools", "church.toml"]
+
+[settings.message]
+about = "The note saved with the change. {title} stands for the sermon's title, or \"12 sermons\" when several go at once."
+default = "Sermon data: {title}"
+
+[[setup]]
+what = "git is installed"
+check = "program:git"
+how = "Install git from git-scm.com."
+
+[[setup]]
+what = "This machine can push to the church's repository"
+check = "confirm:can_push"
+how = "Run `git push` in the church's folder once. If it asks to sign in, follow docs/publishing.md."

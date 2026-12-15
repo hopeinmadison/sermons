@@ -1,0 +1,45 @@
+title = "A podcast that posts video too"
+about = "The church already has an audio podcast. Each episode gets a slide, becomes a video with subtitles, and is posted to YouTube as well. The podcast carries on as it is."
+starts = "Whenever a new episode is out, run `uv run kit go --start`. It finds the episode and does every step that code can do. `uv run kit next` then says what is left, and for whom."
+
+[steps.import]
+tool = "import-podcast"
+note = "This brings in every episode in the feed. To make videos only for episodes posted from a certain day on, set `since` in config/import-podcast.toml before the first run."
+
+[steps.fetch]
+tool = "fetch-recording"
+after = ["import"]
+
+[steps.transcribe]
+tool = "transcribe"
+after = ["fetch"]
+
+[steps.read]
+tool = "read-transcript"
+after = ["transcribe"]
+
+[steps.slide]
+tool = "slide-plain"
+after = ["read"]
+note = "The slide comes after the reading so that it shows the tidied title and the exact passage."
+
+[steps.video]
+tool = "make-video"
+after = ["fetch", "slide"]
+
+[steps.subtitles]
+tool = "make-subtitles"
+after = ["transcribe"]
+
+[steps.posts]
+tool = "write-posts"
+after = ["read"]
+with = { places = ["youtube"] }
+
+[steps.post]
+tool = "post-youtube"
+after = ["video", "subtitles", "posts"]
+
+[steps.publish]
+tool = "push-to-github"
+after = ["post"]

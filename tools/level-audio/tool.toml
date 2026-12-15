@@ -1,0 +1,29 @@
+name = "level-audio"
+task = "level-the-audio"
+kind = "program"
+title = "Level the audio"
+about = "Brings the recording's loudness to a steady, standard level, so quiet and loud sermons play alike. Measures first, then corrects in a second pass. A video keeps its picture untouched."
+best = "Any recording that was not already mastered. Do it before making a video or posting."
+cost = "Free. A few minutes for an hour of sound."
+tested = "Yes: on a real sermon's audio, and in tests/ on a short video."
+
+[settings.target]
+about = "The loudness to bring it to, in LUFS. -16 is the usual level for speech and podcasts; YouTube plays at about -14."
+default = -16.0
+
+[settings.peak]
+about = "The loudest peak allowed, in dBTP."
+default = -1.5
+
+[settings.range]
+about = "How much the loudness may vary within the recording, in LU."
+default = 11.0
+
+[settings.bitrate]
+about = "The quality the sound is saved at."
+default = "160k"
+
+[[setup]]
+what = "ffmpeg is installed"
+check = "program:ffmpeg"
+how = "Install ffmpeg from ffmpeg.org, or with the machine's package manager (`winget install ffmpeg`, `brew install ffmpeg`, `apt install ffmpeg`)."

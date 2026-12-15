@@ -1,0 +1,15 @@
+{
+  "name": "fetch-the-recording",
+  "title": "Fetch the recording",
+  "about": "Download the sermon from where it plays, so the runner holds the file.",
+  "scope": "sermon",
+  "needs": [
+    "plays_at"
+  ],
+  "uses": [],
+  "gives": [
+    "recording"
+  ],
+  "may_give": [],
+  "changes": []
+}

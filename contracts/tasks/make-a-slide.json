@@ -1,0 +1,19 @@
+{
+  "name": "make-a-slide",
+  "title": "Make a slide",
+  "about": "Make the sermon's picture from its details.",
+  "scope": "sermon",
+  "needs": [
+    "title"
+  ],
+  "uses": [
+    "passage",
+    "speaker",
+    "date"
+  ],
+  "gives": [
+    "picture"
+  ],
+  "may_give": [],
+  "changes": []
+}

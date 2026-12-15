@@ -1,0 +1,17 @@
+{
+  "name": "level-the-audio",
+  "title": "Level the audio",
+  "about": "Bring the recording to a set loudness and report what was measured.",
+  "scope": "sermon",
+  "needs": [
+    "recording"
+  ],
+  "uses": [],
+  "gives": [
+    "loudness"
+  ],
+  "may_give": [],
+  "changes": [
+    "recording"
+  ]
+}

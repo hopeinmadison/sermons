@@ -1,0 +1,48 @@
+{
+  "name": "places",
+  "title": "Places",
+  "about": "Where the sermon is posted: one entry for each place.",
+  "kept": "record",
+  "on_record": "`places` maps a place's name (youtube, podcast, facebook, or any other) to its entry.",
+  "schema": {
+    "type": "object",
+    "minProperties": 1,
+    "additionalProperties": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "audio": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "offset": {
+          "type": "number"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string"
+        },
+        "words": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

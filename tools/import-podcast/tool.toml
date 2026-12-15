@@ -1,0 +1,31 @@
+name = "import-podcast"
+task = "import-posted-sermons"
+kind = "program"
+title = "Import from a podcast feed"
+about = "Reads the church's podcast feed and begins a record for each episode: its title, date, speaker and passage (read from the episode's description), its picture, and where it plays."
+best = "A church that already posts each sermon to a podcast. Runs anywhere, GitHub included."
+cost = "Free. One request to the feed each run."
+tested = "Yes: against a saved feed in tests/, and against one church's live feed."
+
+[settings.feed]
+about = "The podcast feed's address."
+default = ""
+required = true
+
+[settings.place]
+about = "The name this place has in a sermon's record."
+default = "podcast"
+
+[settings.speaker]
+about = "Who preached, for an episode whose description names no one. For a church with one regular preacher. Leave empty for none."
+default = ""
+
+[settings.since]
+about = "Leave out anything posted before this day, written like \"2026-12-01\". For a church that wants this done only for what it posts from now on. Leave empty to bring in everything that is there."
+default = ""
+
+[takes.limit]
+about = "Add at most this many new sermons, the newest first. A way to start with part of a large back catalogue."
+
+[takes.feed_file]
+about = "Read the feed from a file on this machine instead of the address."

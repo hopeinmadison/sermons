@@ -1,0 +1,15 @@
+{
+  "name": "retire-a-posting",
+  "title": "Retire a posting",
+  "about": "Hide or take down an earlier posting, such as a live stream replaced by a clean copy.",
+  "scope": "sermon",
+  "needs": [
+    "places"
+  ],
+  "uses": [],
+  "gives": [],
+  "may_give": [],
+  "changes": [
+    "places"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "topical",
+  "title": "Topical",
+  "about": "True when the sermon draws on several passages and is not preached from one.",
+  "kept": "record",
+  "on_record": "true or false under `topical`.",
+  "schema": {
+    "type": "boolean"
+  }
+}

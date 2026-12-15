@@ -1,0 +1,55 @@
+[project]
+name = "sermon-kit"
+version = "0.2.0"
+description = "A kit for a church's sermon data: tasks, tools and flows for taking in, transcribing, reading, posting and indexing sermons"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+# What checking the data and building the website need. Heavier programs are extras, so
+# GitHub and a machine that only builds the site install nothing they do not use.
+dependencies = [
+    "jinja2>=3.1",
+    "jsonschema>=4.20",
+    "pagefind[extended]>=1.3",
+    "pillow>=10",
+    "tzdata",
+]
+
+[project.optional-dependencies]
+# Speech to text on this machine: `uv sync --extra transcribe`.
+transcribe = [
+    "av<16",
+    "faster-whisper>=1.1",
+]
+# Reading a YouTube playlist and fetching its videos: `uv sync --extra youtube`.
+youtube = [
+    "yt-dlp[default,deno]>=2026.12.6",
+]
+# CUDA runtime libraries for transcribing on a graphics card.
+gpu = [
+    "nvidia-cublas-cu12",
+    "nvidia-cudnn-cu12>=9,<10",
+]
+
+[project.scripts]
+kit = "kit.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["kit"]
+
+[tool.uv]
+# Make the lockfile pick CUDA wheels that exist for Windows as well as Linux.
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

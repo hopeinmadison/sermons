@@ -1,0 +1,34 @@
+{
+  "name": "recording",
+  "title": "Recording",
+  "about": "The audio or video file of the sermon that the runner holds.",
+  "kept": "work",
+  "on_record": "`recording` holds `file` (its name in work/<id>/), `original` (the name it arrived with), `kind` and `duration`. The file is never put in the repository.",
+  "schema": {
+    "type": "object",
+    "required": [
+      "file",
+      "kind"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "file": {
+        "type": "string",
+        "minLength": 1
+      },
+      "original": {
+        "type": "string"
+      },
+      "kind": {
+        "enum": [
+          "audio",
+          "video"
+        ]
+      },
+      "duration": {
+        "type": "number",
+        "minimum": 0
+      }
+    }
+  }
+}

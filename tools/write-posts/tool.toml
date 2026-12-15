@@ -1,0 +1,26 @@
+name = "write-posts"
+task = "write-the-posts"
+kind = "agent"
+service = true
+title = "Write the posts"
+about = "Writes the title and the words to post with the sermon in each place the church posts to, from the sermon's summary and details. The words are kept with the sermon, under each place."
+best = "A church that posts sermons to places that each want a title and a description."
+cost = "The agent's own effort for a short piece of writing, or nothing on Gemini's free tier."
+tested = "Yes: by an agent answering the job and with Gemini, on a real sermon."
+
+[settings.places]
+about = "The places to write for, by the names they have in a sermon's record, such as [\"youtube\", \"facebook\"]."
+default = []
+required = true
+
+[settings.voice]
+about = "How the church's posts should sound, in a sentence or two. Written with the church."
+default = "Plain and warm. Say what the sermon is about and invite people to listen. No hype, no emoji, no hashtags."
+
+[settings.title]
+about = "How a post's title is made up, using {title}, {speaker}, {passage} and {date}."
+default = "{title} | {passage}"
+
+[settings.from_transcript]
+about = "Give the writer the whole transcript as well as the summary. Better words, for about fifty times the reading."
+default = false

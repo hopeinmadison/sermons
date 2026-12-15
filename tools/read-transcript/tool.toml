@@ -1,0 +1,32 @@
+name = "read-transcript"
+task = "read-the-transcript"
+kind = "agent"
+answer = "text"
+service = true
+title = "Read the transcript"
+about = "Reads the sermon's transcript and writes a short summary, tags it with topics from the church's list, marks the stretches that teach on a topic, names the passage it is preached from, and tidies the title. For a recording of a whole service it also finds where the sermon starts and stops. Everything comes from the transcript; nothing is guessed."
+best = "Every sermon with a transcript. The agent running the kit can do it itself, or the kit can ask Gemini, which is free at this size."
+cost = "The agent's own effort (about 15,000 words of reading for an hour's sermon), or nothing on Gemini's free tier."
+tested = "Yes: by an agent answering the job and with Gemini, on a real sermon. The version before this one read several hundred real sermons with Gemini."
+
+[settings.preacher]
+about = "How summaries refer to the preacher. It completes the sentence \"Refer to the preacher ...\"."
+default = "by first name only, and never use a title such as Pastor, Elder, Brother or Dr."
+
+[settings.title_from]
+about = "Where the sermon's title comes from: \"details\" keeps the title it has, tidied. \"picture\" reads the title shown in the sermon's picture, for a church whose recordings are all named alike (\"Sunday Service - June 14\"); when the picture shows none, the title it has is kept."
+default = "details"
+choices = ["details", "picture"]
+
+[settings.title_when_missing]
+about = "What to do when a sermon arrives with no title: \"leave\" gives none, and the sermon waits for a person to give one. \"write\" has the reader write one from the sermon (the preacher's own name for it when they say one). Use \"write\" only in a flow where someone from the church sees the title before it goes out."
+default = "leave"
+choices = ["leave", "write"]
+
+[settings.whole_service]
+about = "The recording is a whole service, so find where the sermon itself starts and stops."
+default = false
+
+[settings.new_topics]
+about = "When no topic on the church's list fits, a new one may be added to data/topics.json."
+default = true
