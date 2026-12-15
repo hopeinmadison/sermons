@@ -1,16 +1,31 @@
 {
  "id": "2023-12-03-worship-service-advent-wk-2-space-dec-3-2023",
- "guid": "RVo3adgigW0",
  "title": "Worship Service - Advent Wk 2 \"Space\" - Dec 3, 2023",
  "date": "2023-12-03",
- "published": "2023-12-03T18:46:26+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4298,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=RVo3adgigW0",
- "image": "https://i.ytimg.com/vi/RVo3adgigW0/hqdefault.jpg",
- "youtube_id": "RVo3adgigW0"
+ "published": "2023-12-03T18:46:26+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/RVo3adgigW0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "RVo3adgigW0",
+   "url": "https://www.youtube.com/watch?v=RVo3adgigW0",
+   "at": "2023-12-03T18:46:26+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

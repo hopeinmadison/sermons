@@ -1,16 +1,31 @@
 {
  "id": "2024-05-12-worship-service-how-to-fight-fair-pt-3-may-12-2024",
- "guid": "NJFs29H_Vdg",
  "title": "Worship Service - How To Fight Fair, Pt. 3 - May 12, 2024",
  "date": "2024-05-12",
- "published": "2024-05-12T23:19:30+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4952,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=NJFs29H_Vdg",
- "image": "https://i.ytimg.com/vi/NJFs29H_Vdg/hqdefault.jpg",
- "youtube_id": "NJFs29H_Vdg"
+ "published": "2024-05-12T23:19:30+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/NJFs29H_Vdg/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "NJFs29H_Vdg",
+   "url": "https://www.youtube.com/watch?v=NJFs29H_Vdg",
+   "at": "2024-05-12T23:19:30+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

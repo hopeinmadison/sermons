@@ -1,16 +1,60 @@
 {
  "id": "2026-02-22-worship-service-matthew-12-46-50-feb-22-2026",
- "guid": "exwRsM2kBM8",
- "title": "Worship Service - Matthew 12:46-50 - Feb. 22, 2026",
+ "title": "Matthew 12:46-50",
  "date": "2026-02-22",
- "published": "2026-02-22T17:50:57+00:00",
- "speaker": "",
  "passage": "Matthew 12:46-50",
- "summary": "",
+ "summary": "In this sermon on Matthew 12:46-50, Mason shows how Jesus redefines his true family as his disciples, those who do the will of his Father in heaven. He teaches that following Jesus takes priority over family ties without dismissing them, that believers are adopted as God's children, and that God's children are marked by faith in Christ and a life of obedience. Mason calls listeners to live as obedient children and to care for one another as family in the church.",
+ "topics": [
+  "Following Jesus"
+ ],
+ "sections": [
+  {"topic": "Family and Parenting", "start": 2812, "end": 3067, "note": "Discipleship takes priority over family bonds, though family duties are not dismissed"},
+  {"topic": "The Local Church", "start": 3581, "end": 3825, "note": "God has made believers family to one another, so they should care for each other and take membership seriously"}
+ ],
  "duration": 4718,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=exwRsM2kBM8",
- "image": "https://i.ytimg.com/vi/exwRsM2kBM8/hqdefault.jpg",
- "youtube_id": "exwRsM2kBM8"
+ "published": "2026-02-22T17:50:57+00:00",
+ "bounds": {
+  "start": 2523,
+  "end": 4580
+ },
+ "transcript": {
+  "file": "transcripts/2026-02-22-worship-service-matthew-12-46-50-feb-22-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4718.38
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/exwRsM2kBM8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "exwRsM2kBM8",
+   "url": "https://www.youtube.com/watch?v=exwRsM2kBM8",
+   "at": "2026-02-22T17:50:57+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 12:46-50 - Feb. 22, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

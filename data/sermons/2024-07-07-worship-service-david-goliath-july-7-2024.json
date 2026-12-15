@@ -1,16 +1,31 @@
 {
  "id": "2024-07-07-worship-service-david-goliath-july-7-2024",
- "guid": "lwoAL4Qohzk",
  "title": "Worship Service - David & Goliath - July 7, 2024",
  "date": "2024-07-07",
- "published": "2024-07-07T18:05:09+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4466,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=lwoAL4Qohzk",
- "image": "https://i.ytimg.com/vi/lwoAL4Qohzk/hqdefault.jpg",
- "youtube_id": "lwoAL4Qohzk"
+ "published": "2024-07-07T18:05:09+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/lwoAL4Qohzk/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "lwoAL4Qohzk",
+   "url": "https://www.youtube.com/watch?v=lwoAL4Qohzk",
+   "at": "2024-07-07T18:05:09+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

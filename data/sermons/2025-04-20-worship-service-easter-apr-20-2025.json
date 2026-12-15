@@ -1,16 +1,60 @@
 {
  "id": "2025-04-20-worship-service-easter-apr-20-2025",
- "guid": "o7GSIPTnsGE",
- "title": "Worship Service - Easter - Apr 20, 2025",
+ "title": "Easter",
  "date": "2025-04-20",
- "published": "2025-04-20T18:16:26+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "passage": "John 11",
+ "summary": "In this Easter sermon on John 11, Andy looks at the death and raising of Lazarus and draws five truths about death: death is for the glory of God, death is not the end, death is inevitable, death is horrible, and death is defeated. He points to Jesus weeping with the grieving family and to his declaration, I am the resurrection and the life. Andy asks listeners whether they believe in Jesus, and calls them to face their mortality, trust Christ, and live now as people of hope.",
+ "topics": [
+  "Resurrection",
+  "Easter"
+ ],
+ "sections": [
+  {"topic": "Suffering and Trials", "start": 2792, "end": 3019, "note": "Jesus weeps with those who grieve"}
+ ],
  "duration": 4557,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=o7GSIPTnsGE",
- "image": "https://i.ytimg.com/vi/o7GSIPTnsGE/hqdefault.jpg",
- "youtube_id": "o7GSIPTnsGE"
+ "published": "2025-04-20T18:16:26+00:00",
+ "bounds": {
+  "start": 1625,
+  "end": 4370
+ },
+ "transcript": {
+  "file": "transcripts/2025-04-20-worship-service-easter-apr-20-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4556.82
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/o7GSIPTnsGE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "o7GSIPTnsGE",
+   "url": "https://www.youtube.com/watch?v=o7GSIPTnsGE",
+   "at": "2025-04-20T18:16:26+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Easter - Apr 20, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

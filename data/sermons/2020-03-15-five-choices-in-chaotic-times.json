@@ -1,16 +1,31 @@
 {
  "id": "2020-03-15-five-choices-in-chaotic-times",
- "guid": "_sLEzF_Rp7Q",
  "title": "Five Choices in Chaotic Times",
  "date": "2020-03-15",
- "published": "2020-03-15T21:21:06+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4848,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=_sLEzF_Rp7Q",
- "image": "https://i.ytimg.com/vi/_sLEzF_Rp7Q/hqdefault.jpg",
- "youtube_id": "_sLEzF_Rp7Q"
+ "published": "2020-03-15T21:21:06+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/_sLEzF_Rp7Q/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "_sLEzF_Rp7Q",
+   "url": "https://www.youtube.com/watch?v=_sLEzF_Rp7Q",
+   "at": "2020-03-15T21:21:06+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,60 @@
 {
  "id": "2025-09-28-worship-service-matthew-9-1-8-sept-28-2025",
- "guid": "wGywqWfyD10",
- "title": "Worship Service - Matthew 9:1-8 - Sept 28, 2025",
+ "title": "The King's Ultimate Authority",
  "date": "2025-09-28",
- "published": "2025-09-28T16:43:20+00:00",
- "speaker": "",
  "passage": "Matthew 9:1-8",
- "summary": "",
+ "summary": "In this sermon on Matthew 9:1-8, Andy shows that forgiving the paralytic's sins is the peak of Jesus' authority, because sin is first and foremost against God and only God can forgive it. Jesus heals the man as proof that the Son of Man has authority to forgive sins. Andy explains that forgiveness comes not from doing better but from God declaring us forgiven through Christ's death. He calls listeners to see sin before God as their primary problem, trust Christ for forgiveness, and respond with wonder and worship.",
+ "topics": [
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Sin and Temptation", "start": 2435, "end": 3057, "note": "Sin is anything against God's character, will or commands, and is primarily against God"},
+  {"topic": "Grace", "start": 3665, "end": 3945, "note": "Forgiveness comes from God declaring us forgiven through Christ's death"}
+ ],
  "duration": 5105,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=wGywqWfyD10",
- "image": "https://i.ytimg.com/vi/wGywqWfyD10/hqdefault.jpg",
- "youtube_id": "wGywqWfyD10"
+ "published": "2025-09-28T16:43:20+00:00",
+ "bounds": {
+  "start": 1555,
+  "end": 4934
+ },
+ "transcript": {
+  "file": "transcripts/2025-09-28-worship-service-matthew-9-1-8-sept-28-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5104.7
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/wGywqWfyD10/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "wGywqWfyD10",
+   "url": "https://www.youtube.com/watch?v=wGywqWfyD10",
+   "at": "2025-09-28T16:43:20+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 9:1-8 - Sept 28, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

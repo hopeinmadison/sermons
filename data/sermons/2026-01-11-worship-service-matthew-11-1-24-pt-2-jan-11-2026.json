@@ -1,16 +1,56 @@
 {
  "id": "2026-01-11-worship-service-matthew-11-1-24-pt-2-jan-11-2026",
- "guid": "AvRv1e-XQ90",
- "title": "Worship Service - Matthew 11:1-24 pt. 2 - Jan. 11, 2026",
+ "title": "Disappointment with Jesus",
  "date": "2026-01-11",
- "published": "2026-01-11T17:37:31+00:00",
- "speaker": "",
  "passage": "Matthew 11:1-24",
- "summary": "",
+ "summary": "In this sermon on Matthew 11:16-24, Andy looks at Jesus' caution to a generation that dismissed both John and Jesus, like bored children in the marketplace, and at his woes on the cities that saw his mighty works but did not repent. He warns that exposure to Jesus is not belief and observation is not repentance, and that hearing the truth without responding can harden the heart. Andy calls listeners to repent, trust in Christ, and find their life in him rather than merely being around him.",
+ "topics": [
+  "Repentance",
+  "Judgment and Hell"
+ ],
  "duration": 4783,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=AvRv1e-XQ90",
- "image": "https://i.ytimg.com/vi/AvRv1e-XQ90/hqdefault.jpg",
- "youtube_id": "AvRv1e-XQ90"
+ "published": "2026-01-11T17:37:31+00:00",
+ "bounds": {
+  "start": 1595,
+  "end": 4436
+ },
+ "transcript": {
+  "file": "transcripts/2026-01-11-worship-service-matthew-11-1-24-pt-2-jan-11-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4782.85
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/AvRv1e-XQ90/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "AvRv1e-XQ90",
+   "url": "https://www.youtube.com/watch?v=AvRv1e-XQ90",
+   "at": "2026-01-11T17:37:31+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 11:1-24 pt. 2 - Jan. 11, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

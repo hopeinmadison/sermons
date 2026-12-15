@@ -1,16 +1,33 @@
 {
  "id": "2023-05-21-worship-service-a-family-of-grace-ephesians-6-1-4-may-21-202",
- "guid": "QFXQR4Pl9fU",
  "title": "Worship Service - A Family Of Grace - Ephesians 6:1-4 - May 21, 2023",
  "date": "2023-05-21",
- "published": "2023-05-21T18:01:19+00:00",
- "speaker": "",
  "passage": "Ephesians 6:1-4",
- "summary": "",
  "duration": 4644,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=QFXQR4Pl9fU",
- "image": "https://i.ytimg.com/vi/QFXQR4Pl9fU/hqdefault.jpg",
- "youtube_id": "QFXQR4Pl9fU"
+ "published": "2023-05-21T18:01:19+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/QFXQR4Pl9fU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "QFXQR4Pl9fU",
+   "url": "https://www.youtube.com/watch?v=QFXQR4Pl9fU",
+   "at": "2023-05-21T18:01:19+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

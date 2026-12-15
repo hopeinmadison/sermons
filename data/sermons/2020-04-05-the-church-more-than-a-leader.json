@@ -1,16 +1,31 @@
 {
  "id": "2020-04-05-the-church-more-than-a-leader",
- "guid": "c5aPFHWEixM",
  "title": "The Church: More Than a Leader",
  "date": "2020-04-05",
- "published": "2020-04-05T15:00:10+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 2582,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=c5aPFHWEixM",
- "image": "https://i.ytimg.com/vi/c5aPFHWEixM/hqdefault.jpg",
- "youtube_id": "c5aPFHWEixM"
+ "published": "2020-04-05T15:00:10+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/c5aPFHWEixM/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "c5aPFHWEixM",
+   "url": "https://www.youtube.com/watch?v=c5aPFHWEixM",
+   "at": "2020-04-05T15:00:10+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

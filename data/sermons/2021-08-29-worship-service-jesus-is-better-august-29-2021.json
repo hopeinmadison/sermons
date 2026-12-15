@@ -1,16 +1,31 @@
 {
  "id": "2021-08-29-worship-service-jesus-is-better-august-29-2021",
- "guid": "JR0NUU_B69c",
  "title": "Worship Service - Jesus Is Better - August 29, 2021",
  "date": "2021-08-29",
- "published": "2021-08-29T18:20:39+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 5094,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=JR0NUU_B69c",
- "image": "https://i.ytimg.com/vi/JR0NUU_B69c/hqdefault.jpg",
- "youtube_id": "JR0NUU_B69c"
+ "published": "2021-08-29T18:20:39+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/JR0NUU_B69c/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "JR0NUU_B69c",
+   "url": "https://www.youtube.com/watch?v=JR0NUU_B69c",
+   "at": "2021-08-29T18:20:39+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

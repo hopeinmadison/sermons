@@ -1,16 +1,60 @@
 {
  "id": "2026-03-15-worship-service-matthew-13-24-26-mar-15-2026",
- "guid": "OWt7pB9Aj4U",
- "title": "Worship Service - Matthew 13:24-26 - Mar. 15, 2026",
+ "title": "Matthew 13:24-26",
  "date": "2026-03-15",
- "published": "2026-03-15T16:24:34+00:00",
- "speaker": "",
  "passage": "Matthew 13:24-26",
- "summary": "",
+ "summary": "In this sermon on the parable of the weeds in Matthew 13, Mason explains why evil remains even though God's kingdom has come. The devil sows the weeds, and God in merciful patience waits until the harvest, when final judgment brings two destinies: eternal punishment for the sons of the evil one and glory for the righteous, who will shine like the sun. Mason calls listeners to take heart and rest in this hope, remembering that Jesus has told us how the end will be.",
+ "topics": [
+  "Judgment and Hell"
+ ],
+ "sections": [
+  {"topic": "God's Love and Mercy", "start": 2433, "end": 2530, "note": "God delays judgment in merciful patience so that people may repent"},
+  {"topic": "Heaven", "start": 3313, "end": 3644, "note": "The righteous will shine like the sun, glorified and conformed to Christ"}
+ ],
  "duration": 4425,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=OWt7pB9Aj4U",
- "image": "https://i.ytimg.com/vi/OWt7pB9Aj4U/hqdefault.jpg",
- "youtube_id": "OWt7pB9Aj4U"
+ "published": "2026-03-15T16:24:34+00:00",
+ "bounds": {
+  "start": 1565,
+  "end": 3846
+ },
+ "transcript": {
+  "file": "transcripts/2026-03-15-worship-service-matthew-13-24-26-mar-15-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4425.24
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/OWt7pB9Aj4U/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "OWt7pB9Aj4U",
+   "url": "https://www.youtube.com/watch?v=OWt7pB9Aj4U",
+   "at": "2026-03-15T16:24:34+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 13:24-26 - Mar. 15, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

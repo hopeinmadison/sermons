@@ -1,16 +1,33 @@
 {
  "id": "2023-02-26-worship-service-the-mystery-of-grace-eph-3-1-6-february-26-2",
- "guid": "zExVI-r1plE",
  "title": "Worship Service - The Mystery Of Grace - Eph. 3:1-6 - February 26, 2023",
  "date": "2023-02-26",
- "published": "2023-02-26T22:56:23+00:00",
- "speaker": "",
  "passage": "Ephesians 3:1-6",
- "summary": "",
  "duration": 5513,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=zExVI-r1plE",
- "image": "https://i.ytimg.com/vi/zExVI-r1plE/hqdefault.jpg",
- "youtube_id": "zExVI-r1plE"
+ "published": "2023-02-26T22:56:23+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/zExVI-r1plE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "zExVI-r1plE",
+   "url": "https://www.youtube.com/watch?v=zExVI-r1plE",
+   "at": "2023-02-26T22:56:23+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

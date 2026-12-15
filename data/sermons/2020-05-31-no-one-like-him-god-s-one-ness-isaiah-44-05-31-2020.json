@@ -1,16 +1,33 @@
 {
  "id": "2020-05-31-no-one-like-him-god-s-one-ness-isaiah-44-05-31-2020",
- "guid": "1NQwHciwJzk",
  "title": "No One Like Him - God's One-ness - Isaiah 44  (05-31-2020)",
  "date": "2020-05-31",
- "published": "2020-05-31T21:45:31+00:00",
- "speaker": "",
  "passage": "Isaiah 44",
- "summary": "",
  "duration": 3809,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=1NQwHciwJzk",
- "image": "https://i.ytimg.com/vi/1NQwHciwJzk/hqdefault.jpg",
- "youtube_id": "1NQwHciwJzk"
+ "published": "2020-05-31T21:45:31+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/1NQwHciwJzk/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "1NQwHciwJzk",
+   "url": "https://www.youtube.com/watch?v=1NQwHciwJzk",
+   "at": "2020-05-31T21:45:31+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

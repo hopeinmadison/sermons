@@ -1,16 +1,33 @@
 {
  "id": "2023-10-01-worship-service-isaiah-11-oct-1-2023",
- "guid": "WMe7j2f8J5E",
  "title": "Worship Service - Isaiah 11 - Oct 1. 2023",
  "date": "2023-10-01",
- "published": "2023-10-01T18:12:59+00:00",
- "speaker": "",
  "passage": "Isaiah 11",
- "summary": "",
  "duration": 5093,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=WMe7j2f8J5E",
- "image": "https://i.ytimg.com/vi/WMe7j2f8J5E/hqdefault.jpg",
- "youtube_id": "WMe7j2f8J5E"
+ "published": "2023-10-01T18:12:59+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/WMe7j2f8J5E/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "WMe7j2f8J5E",
+   "url": "https://www.youtube.com/watch?v=WMe7j2f8J5E",
+   "at": "2023-10-01T18:12:59+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

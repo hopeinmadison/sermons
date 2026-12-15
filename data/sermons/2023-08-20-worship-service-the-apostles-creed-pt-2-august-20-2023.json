@@ -1,16 +1,31 @@
 {
  "id": "2023-08-20-worship-service-the-apostles-creed-pt-2-august-20-2023",
- "guid": "oojm9TTaIVQ",
  "title": "Worship Service - The Apostles' Creed, Pt. 2 - August 20, 2023",
  "date": "2023-08-20",
- "published": "2023-08-20T18:08:31+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 5347,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=oojm9TTaIVQ",
- "image": "https://i.ytimg.com/vi/oojm9TTaIVQ/hqdefault.jpg",
- "youtube_id": "oojm9TTaIVQ"
+ "published": "2023-08-20T18:08:31+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/oojm9TTaIVQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "oojm9TTaIVQ",
+   "url": "https://www.youtube.com/watch?v=oojm9TTaIVQ",
+   "at": "2023-08-20T18:08:31+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

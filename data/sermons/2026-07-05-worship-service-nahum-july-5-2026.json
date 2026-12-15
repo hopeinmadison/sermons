@@ -1,16 +1,61 @@
 {
  "id": "2026-07-05-worship-service-nahum-july-5-2026",
- "guid": "umCojlvL9kA",
- "title": "Worship Service - Nahum - July 5, 2026",
+ "title": "Nahum",
  "date": "2026-07-05",
- "published": "2026-07-05T16:31:48+00:00",
- "speaker": "",
  "passage": "Nahum",
- "summary": "",
+ "summary": "In this sermon on Nahum, we see the prophet foretell the fall of proud, cruel Nineveh a century after it repented under Jonah. The book shows God as sovereign, majestic and a refuge for his people, while his judgment on Nineveh is decreed, described and deserved. Nineveh's walls were nothing against him. The sermon calls listeners to take warning from God's righteous judgment, to remember the mercy received through Christ, and to rest in him as our hope and refuge.",
+ "topics": [
+  "God's Sovereignty",
+  "Judgment and Hell"
+ ],
+ "sections": [
+  {"topic": "God's Greatness", "start": 2751, "end": 3142, "note": "God overthrows Nineveh's mighty walls and defenses with a flood"},
+  {"topic": "Heaven", "start": 3726, "end": 3854, "note": "Saved from judgment for eternal life in God's presence"}
+ ],
  "duration": 4687,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=umCojlvL9kA",
- "image": "https://i.ytimg.com/vi/umCojlvL9kA/hqdefault.jpg",
- "youtube_id": "umCojlvL9kA"
+ "published": "2026-07-05T16:31:48+00:00",
+ "bounds": {
+  "start": 1470,
+  "end": 3947
+ },
+ "transcript": {
+  "file": "transcripts/2026-07-05-worship-service-nahum-july-5-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4686.61
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/umCojlvL9kA/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "umCojlvL9kA",
+   "url": "https://www.youtube.com/watch?v=umCojlvL9kA",
+   "at": "2026-07-05T16:31:48+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Nahum - July 5, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

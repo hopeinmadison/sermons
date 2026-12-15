@@ -1,16 +1,59 @@
 {
  "id": "2025-02-23-worship-service-matthew-5-21-26",
- "guid": "MnLmY5buJRg",
- "title": "Worship Service - Matthew 5:21-26",
+ "title": "A New Law: Anger",
  "date": "2025-02-23",
- "published": "2025-02-23T19:50:11+00:00",
- "speaker": "",
  "passage": "Matthew 5:21-26",
- "summary": "",
+ "summary": "In this sermon on Matthew 5:21-26, Andy shows how Jesus takes the command against murder into the heart, where anger and insults are liable to judgment. He describes anger as pride or selfishness breaking out when our own rule feels violated, whether it explodes outwardly or simmers into bitterness. Jesus also calls his followers to pursue reconciliation, which matters more than religious activity. Andy calls listeners to take anger seriously, receive God's grace for angry people, confess and seek reconciliation, and put on gentleness in place of anger.",
+ "topics": [
+  "Forgiveness and Conflict"
+ ],
+ "sections": [
+  {"topic": "Grace", "start": 4092, "end": 4238, "note": "God's grace is for angry people"}
+ ],
  "duration": 5719,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=MnLmY5buJRg",
- "image": "https://i.ytimg.com/vi/MnLmY5buJRg/hqdefault.jpg",
- "youtube_id": "MnLmY5buJRg"
+ "published": "2025-02-23T19:50:11+00:00",
+ "bounds": {
+  "start": 1879,
+  "end": 5367
+ },
+ "transcript": {
+  "file": "transcripts/2025-02-23-worship-service-matthew-5-21-26.json",
+  "model": "large-v3-turbo",
+  "duration": 5719.3
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/MnLmY5buJRg/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "MnLmY5buJRg",
+   "url": "https://www.youtube.com/watch?v=MnLmY5buJRg",
+   "at": "2025-02-23T19:50:11+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 5:21-26"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

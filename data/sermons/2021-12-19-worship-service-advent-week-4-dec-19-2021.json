@@ -1,16 +1,31 @@
 {
  "id": "2021-12-19-worship-service-advent-week-4-dec-19-2021",
- "guid": "uZ4q5_gUEIQ",
  "title": "Worship Service - Advent Week 4 - Dec 19, 2021",
  "date": "2021-12-19",
- "published": "2021-12-19T20:25:20+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4657,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=uZ4q5_gUEIQ",
- "image": "https://i.ytimg.com/vi/uZ4q5_gUEIQ/hqdefault.jpg",
- "youtube_id": "uZ4q5_gUEIQ"
+ "published": "2021-12-19T20:25:20+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/uZ4q5_gUEIQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "uZ4q5_gUEIQ",
+   "url": "https://www.youtube.com/watch?v=uZ4q5_gUEIQ",
+   "at": "2021-12-19T20:25:20+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

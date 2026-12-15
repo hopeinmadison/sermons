@@ -1,16 +1,60 @@
 {
  "id": "2026-03-29-worship-service-matthew-13-51-52-mar-29-2026",
- "guid": "TjVIUKHrRYQ",
- "title": "Worship Service - Matthew 13:51-52 - Mar. 29, 2026",
+ "title": "Recognizing the King",
  "date": "2026-03-29",
- "published": "2026-03-29T16:44:15+00:00",
- "speaker": "",
  "passage": "Matthew 13:51-52",
- "summary": "",
+ "summary": "In this Palm Sunday sermon on Matthew 13, Andy looks at the scribe trained for the kingdom of heaven, who brings out treasures new and old, and at Jesus' rejection in his hometown. He teaches that Scripture's stories fit together as one story pointing to Christ, and that his hometown was astonished by Jesus but took offense rather than worshipping him. Andy calls listeners not to miss the King, but to see Jesus throughout Scripture and worship him with their lives, not merely be amazed.",
+ "topics": [
+  "Who Jesus Is",
+  "The Bible"
+ ],
+ "sections": [
+  {"topic": "Worship", "start": 3744, "end": 4039, "note": "On Palm Sunday, the call is to worship the King with our lives, not just be amazed"}
+ ],
  "duration": 4843,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=TjVIUKHrRYQ",
- "image": "https://i.ytimg.com/vi/TjVIUKHrRYQ/hqdefault.jpg",
- "youtube_id": "TjVIUKHrRYQ"
+ "published": "2026-03-29T16:44:15+00:00",
+ "bounds": {
+  "start": 1814,
+  "end": 4612
+ },
+ "transcript": {
+  "file": "transcripts/2026-03-29-worship-service-matthew-13-51-52-mar-29-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4843.05
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/TjVIUKHrRYQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "TjVIUKHrRYQ",
+   "url": "https://www.youtube.com/watch?v=TjVIUKHrRYQ",
+   "at": "2026-03-29T16:44:15+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 13:51-52 - Mar. 29, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

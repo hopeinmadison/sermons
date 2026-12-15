@@ -1,16 +1,33 @@
 {
  "id": "2023-02-06-worship-service-from-death-to-life-eph-2-1-10-february-5-202",
- "guid": "UvHAhqXzenU",
  "title": "Worship Service - From Death To Life - Eph. 2:1-10 - February 5, 2023",
  "date": "2023-02-06",
- "published": "2023-02-06T07:05:33+00:00",
- "speaker": "",
  "passage": "Ephesians 2:1-10",
- "summary": "",
  "duration": 4979,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=UvHAhqXzenU",
- "image": "https://i.ytimg.com/vi/UvHAhqXzenU/hqdefault.jpg",
- "youtube_id": "UvHAhqXzenU"
+ "published": "2023-02-06T07:05:33+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/UvHAhqXzenU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "UvHAhqXzenU",
+   "url": "https://www.youtube.com/watch?v=UvHAhqXzenU",
+   "at": "2023-02-06T07:05:33+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

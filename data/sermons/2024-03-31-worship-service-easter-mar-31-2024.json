@@ -1,16 +1,31 @@
 {
  "id": "2024-03-31-worship-service-easter-mar-31-2024",
- "guid": "GaXW-2wyhuk",
  "title": "Worship Service - Easter - Mar 31, 2024",
  "date": "2024-03-31",
- "published": "2024-03-31T18:28:25+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4603,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=GaXW-2wyhuk",
- "image": "https://i.ytimg.com/vi/GaXW-2wyhuk/hqdefault.jpg",
- "youtube_id": "GaXW-2wyhuk"
+ "published": "2024-03-31T18:28:25+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/GaXW-2wyhuk/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "GaXW-2wyhuk",
+   "url": "https://www.youtube.com/watch?v=GaXW-2wyhuk",
+   "at": "2024-03-31T18:28:25+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

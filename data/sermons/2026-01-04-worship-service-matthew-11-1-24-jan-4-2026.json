@@ -1,16 +1,60 @@
 {
  "id": "2026-01-04-worship-service-matthew-11-1-24-jan-4-2026",
- "guid": "8sDNOSXe20Y",
- "title": "Worship Service - Matthew 11:1-24 - Jan. 4, 2026",
+ "title": "Disappointment with Jesus",
  "date": "2026-01-04",
- "published": "2026-01-04T17:38:40+00:00",
- "speaker": "",
  "passage": "Matthew 11:1-24",
- "summary": "",
+ "summary": "In this sermon on Matthew 11:1-15, the preacher considers John the Baptist asking from prison whether Jesus is the one who is to come, an honest doubt brought to Jesus rather than away from him. Jesus answers by pointing John back to God's Word and the works that fulfill it, and blesses the one not offended by him. He honors John as the promised Elijah, yet says the least in the kingdom is greater. Listeners are called to bring their doubts to Jesus and see the privilege of knowing him.",
+ "topics": [
+  "Faith"
+ ],
+ "sections": [
+  {"topic": "The Bible", "start": 2539, "end": 2852, "note": "Jesus points John back to God's Word and the testimony of his works"},
+  {"topic": "Who Jesus Is", "start": 3040, "end": 4252, "note": "Jesus identifies John as the promised Elijah and explains greatness in the kingdom"}
+ ],
  "duration": 4975,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=8sDNOSXe20Y",
- "image": "https://i.ytimg.com/vi/8sDNOSXe20Y/hqdefault.jpg",
- "youtube_id": "8sDNOSXe20Y"
+ "published": "2026-01-04T17:38:40+00:00",
+ "bounds": {
+  "start": 1778,
+  "end": 4849
+ },
+ "transcript": {
+  "file": "transcripts/2026-01-04-worship-service-matthew-11-1-24-jan-4-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4974.68
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/8sDNOSXe20Y/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "8sDNOSXe20Y",
+   "url": "https://www.youtube.com/watch?v=8sDNOSXe20Y",
+   "at": "2026-01-04T17:38:40+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 11:1-24 - Jan. 4, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

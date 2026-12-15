@@ -1,16 +1,33 @@
 {
  "id": "2024-06-30-worship-service-ruth-june-30-2024",
- "guid": "JOQRGoroIxg",
  "title": "Worship Service - Ruth - June 30, 2024",
  "date": "2024-06-30",
- "published": "2024-06-30T18:20:32+00:00",
- "speaker": "",
  "passage": "Ruth",
- "summary": "",
  "duration": 4655,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=JOQRGoroIxg",
- "image": "https://i.ytimg.com/vi/JOQRGoroIxg/hqdefault.jpg",
- "youtube_id": "JOQRGoroIxg"
+ "published": "2024-06-30T18:20:32+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/JOQRGoroIxg/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "JOQRGoroIxg",
+   "url": "https://www.youtube.com/watch?v=JOQRGoroIxg",
+   "at": "2024-06-30T18:20:32+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

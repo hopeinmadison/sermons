@@ -1,16 +1,59 @@
 {
  "id": "2025-03-23-worship-service-matthew-5-38-48-mar-23-2025",
- "guid": "BqfwKC1dxzw",
- "title": "Worship Service - Matthew 5:38-48 - Mar 23, 2025",
+ "title": "A New Law: Enemies",
  "date": "2025-03-23",
- "published": "2025-03-23T19:15:53+00:00",
- "speaker": "",
  "passage": "Matthew 5:38-48",
- "summary": "",
+ "summary": "In this sermon on Matthew 5:38-48, Andy shows how Jesus confronts our self-righteousness about rights and enemies. Instead of retaliation, Jesus calls his followers to give up their rights, suffer humiliation, and show grace, which is undeserved. He teaches that loving only those who love us is natural, but loving enemies is supernatural, reflecting the Father who shows grace to all and Christ who loved us while we were his enemies. Andy calls listeners to drop their self-righteousness, receive the gospel, pray for their enemies, and actively love them.",
+ "topics": [
+  "Love for Others"
+ ],
+ "sections": [
+  {"topic": "Grace", "start": 3394, "end": 3537, "note": "Jesus examples as descriptions of undeserved grace"}
+ ],
  "duration": 5858,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=BqfwKC1dxzw",
- "image": "https://i.ytimg.com/vi/BqfwKC1dxzw/hqdefault.jpg",
- "youtube_id": "BqfwKC1dxzw"
+ "published": "2025-03-23T19:15:53+00:00",
+ "bounds": {
+  "start": 2223,
+  "end": 5664
+ },
+ "transcript": {
+  "file": "transcripts/2025-03-23-worship-service-matthew-5-38-48-mar-23-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5857.92
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/BqfwKC1dxzw/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "BqfwKC1dxzw",
+   "url": "https://www.youtube.com/watch?v=BqfwKC1dxzw",
+   "at": "2025-03-23T19:15:53+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 5:38-48 - Mar 23, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

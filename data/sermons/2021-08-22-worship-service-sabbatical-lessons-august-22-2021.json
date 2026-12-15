@@ -1,16 +1,31 @@
 {
  "id": "2021-08-22-worship-service-sabbatical-lessons-august-22-2021",
- "guid": "SIDKXreGr9A",
  "title": "Worship Service - Sabbatical Lessons - August 22, 2021",
  "date": "2021-08-22",
- "published": "2021-08-22T18:48:57+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 5206,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=SIDKXreGr9A",
- "image": "https://i.ytimg.com/vi/SIDKXreGr9A/hqdefault.jpg",
- "youtube_id": "SIDKXreGr9A"
+ "published": "2021-08-22T18:48:57+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/SIDKXreGr9A/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "SIDKXreGr9A",
+   "url": "https://www.youtube.com/watch?v=SIDKXreGr9A",
+   "at": "2021-08-22T18:48:57+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

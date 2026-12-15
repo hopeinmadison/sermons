@@ -1,16 +1,61 @@
 {
  "id": "2026-06-28-worship-service-micah-june-28-2026",
- "guid": "kSmIo694OVU",
- "title": "Worship Service - Micah - June 28, 2026",
+ "title": "Micah",
  "date": "2026-06-28",
- "published": "2026-06-28T16:23:51+00:00",
- "speaker": "",
  "passage": "Micah",
- "summary": "",
+ "summary": "In this sermon on Micah, Jacob looks at God's view of corrupt leaders, corrupt people and the shepherd king who is the solution to both. Micah condemns leaders who hate justice, and the people who follow them show a heart in rebellion that religious observance cannot fix. The promised shepherd king from Bethlehem is Jesus, who transforms hearts and will one day bring lasting peace. Listeners are called to turn their gaze from corrupt leaders to him and wait for his return.",
+ "topics": [
+  "Leadership",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Sin and Temptation", "start": 2525, "end": 2673, "note": "A heart in rebellion and empty religiosity cannot be fixed by reform"},
+  {"topic": "Christ's Return", "start": 2989, "end": 3260, "note": "Already, not yet: Micah 4 and the day of peace"}
+ ],
  "duration": 4248,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=kSmIo694OVU",
- "image": "https://i.ytimg.com/vi/kSmIo694OVU/hqdefault.jpg",
- "youtube_id": "kSmIo694OVU"
+ "published": "2026-06-28T16:23:51+00:00",
+ "bounds": {
+  "start": 1273,
+  "end": 3371
+ },
+ "transcript": {
+  "file": "transcripts/2026-06-28-worship-service-micah-june-28-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4248.32
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/kSmIo694OVU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "kSmIo694OVU",
+   "url": "https://www.youtube.com/watch?v=kSmIo694OVU",
+   "at": "2026-06-28T16:23:51+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Micah - June 28, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

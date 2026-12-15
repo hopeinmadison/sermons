@@ -1,16 +1,60 @@
 {
  "id": "2025-10-05-worship-service-matthew-9-9-13-oct-5-2025",
- "guid": "CkT5ejcxMX8",
- "title": "Worship Service - Matthew 9:9-13 - Oct. 5, 2025",
+ "title": "The King's Companions: Sinner & Tax Collectors",
  "date": "2025-10-05",
- "published": "2025-10-05T16:32:39+00:00",
- "speaker": "",
  "passage": "Matthew 9:9-13",
- "summary": "",
+ "summary": "In this sermon on Matthew 9:9-13, Andy looks at Jesus calling Matthew the tax collector, who left everything to follow him, and the meal Jesus shared with tax collectors and sinners. When the Pharisees objected, Jesus said he came as a physician for the sick, and quoted Hosea: I desire mercy, not sacrifice. Andy shows that Jesus divides people not between good and bad but between the humble and the arrogant. He calls listeners to humility, influence rather than isolation, and to be people of mission and mercy.",
+ "topics": [
+  "God's Love and Mercy"
+ ],
+ "sections": [
+  {"topic": "Following Jesus", "start": 1837, "end": 2325, "note": "Matthew leaves his profitable position to follow Jesus"},
+  {"topic": "Humility", "start": 3318, "end": 3538, "note": "Jesus divides people between the humble and the arrogant"}
+ ],
  "duration": 4835,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=CkT5ejcxMX8",
- "image": "https://i.ytimg.com/vi/CkT5ejcxMX8/hqdefault.jpg",
- "youtube_id": "CkT5ejcxMX8"
+ "published": "2025-10-05T16:32:39+00:00",
+ "bounds": {
+  "start": 1519,
+  "end": 4404
+ },
+ "transcript": {
+  "file": "transcripts/2025-10-05-worship-service-matthew-9-9-13-oct-5-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4835.35
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/CkT5ejcxMX8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "CkT5ejcxMX8",
+   "url": "https://www.youtube.com/watch?v=CkT5ejcxMX8",
+   "at": "2025-10-05T16:32:39+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 9:9-13 - Oct. 5, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

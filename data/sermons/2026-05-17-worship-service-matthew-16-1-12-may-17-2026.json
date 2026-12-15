@@ -1,16 +1,62 @@
 {
  "id": "2026-05-17-worship-service-matthew-16-1-12-may-17-2026",
- "guid": "MbNfPZTQVKM",
- "title": "Worship Service - Matthew 16:1-12 - May 17, 2026",
+ "title": "Opposed & Distracted from the King",
  "date": "2026-05-17",
- "published": "2026-05-17T16:42:50+00:00",
- "speaker": "",
  "passage": "Matthew 16:1-12",
- "summary": "",
+ "summary": "In this sermon on Matthew 16:1-12, Andy shows the Pharisees and Sadducees demanding a sign from the King while the disciples, distracted by forgotten bread, miss who is with them. Jesus points to the sign of Jonah, his resurrection, and warns against the leaven of cynical, prideful religion that sits in judgment over him. The sermon calls listeners to worship Jesus as King in humble dependence rather than evaluate him, and never to outgrow their need of him.",
+ "topics": [
+  "Who Jesus Is",
+  "Humility"
+ ],
+ "sections": [
+  {"topic": "Faith", "start": 2881, "end": 3144, "note": "Religion and information alone do not produce faith; the heart must change"},
+  {"topic": "God's Promises", "start": 3426, "end": 3604, "note": "Disciples forget God's past provision; recall how he has provided"},
+  {"topic": "False Teaching", "start": 3604, "end": 3930, "note": "The leaven of the Pharisees: infectious, prideful religious cynicism"}
+ ],
  "duration": 5028,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=MbNfPZTQVKM",
- "image": "https://i.ytimg.com/vi/MbNfPZTQVKM/hqdefault.jpg",
- "youtube_id": "MbNfPZTQVKM"
+ "published": "2026-05-17T16:42:50+00:00",
+ "bounds": {
+  "start": 1794,
+  "end": 4694
+ },
+ "transcript": {
+  "file": "transcripts/2026-05-17-worship-service-matthew-16-1-12-may-17-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5028.44
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/MbNfPZTQVKM/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "MbNfPZTQVKM",
+   "url": "https://www.youtube.com/watch?v=MbNfPZTQVKM",
+   "at": "2026-05-17T16:42:50+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Matthew 16:1-12 - May 17, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

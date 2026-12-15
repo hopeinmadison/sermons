@@ -1,16 +1,59 @@
 {
  "id": "2025-11-30-worship-service-advent-hope-nov-30-2025",
- "guid": "bapYJHKBshc",
- "title": "Worship Service - Advent (Hope) - Nov. 30, 2025",
+ "title": "Finding Hope",
  "date": "2025-11-30",
- "published": "2025-11-30T17:38:32+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "passage": "Luke 2:25-32",
+ "summary": "In this Advent sermon on Luke 2:25-32, Andy looks at Simeon, who waited for the consolation of Israel and held the child Jesus in the temple. He teaches that hope looks forward with comfort, since true hope depends on knowing the bigger story of God's promises, and that hope comes through the Spirit, who points us to Christ. Simeon's hope centered on the Savior. Andy calls listeners to ask what their hope rests on and to set it on Christ, who has come and is coming again.",
+ "topics": [
+  "Hope"
+ ],
+ "sections": [
+  {"topic": "The Holy Spirit", "start": 2623, "end": 3030, "note": "The Spirit was upon Simeon and points believers to Christ, assuring them of hope"}
+ ],
  "duration": 4423,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=bapYJHKBshc",
- "image": "https://i.ytimg.com/vi/bapYJHKBshc/hqdefault.jpg",
- "youtube_id": "bapYJHKBshc"
+ "published": "2025-11-30T17:38:32+00:00",
+ "bounds": {
+  "start": 1787,
+  "end": 4213
+ },
+ "transcript": {
+  "file": "transcripts/2025-11-30-worship-service-advent-hope-nov-30-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4422.91
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/bapYJHKBshc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "bapYJHKBshc",
+   "url": "https://www.youtube.com/watch?v=bapYJHKBshc",
+   "at": "2025-11-30T17:38:32+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Advent (Hope) - Nov. 30, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

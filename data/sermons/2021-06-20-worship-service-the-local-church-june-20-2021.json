@@ -1,16 +1,31 @@
 {
  "id": "2021-06-20-worship-service-the-local-church-june-20-2021",
- "guid": "LTjt5aKh_lY",
  "title": "Worship Service - The Local Church - June 20, 2021",
  "date": "2021-06-20",
- "published": "2021-06-20T17:25:35+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 3890,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=LTjt5aKh_lY",
- "image": "https://i.ytimg.com/vi/LTjt5aKh_lY/hqdefault.jpg",
- "youtube_id": "LTjt5aKh_lY"
+ "published": "2021-06-20T17:25:35+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/LTjt5aKh_lY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "LTjt5aKh_lY",
+   "url": "https://www.youtube.com/watch?v=LTjt5aKh_lY",
+   "at": "2021-06-20T17:25:35+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

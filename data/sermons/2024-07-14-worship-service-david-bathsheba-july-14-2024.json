@@ -1,16 +1,31 @@
 {
  "id": "2024-07-14-worship-service-david-bathsheba-july-14-2024",
- "guid": "o7367P9l4ok",
  "title": "Worship Service - David & Bathsheba - July 14, 2024",
  "date": "2024-07-14",
- "published": "2024-07-14T18:17:28+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 5308,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=o7367P9l4ok",
- "image": "https://i.ytimg.com/vi/o7367P9l4ok/hqdefault.jpg",
- "youtube_id": "o7367P9l4ok"
+ "published": "2024-07-14T18:17:28+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/o7367P9l4ok/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "o7367P9l4ok",
+   "url": "https://www.youtube.com/watch?v=o7367P9l4ok",
+   "at": "2024-07-14T18:17:28+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

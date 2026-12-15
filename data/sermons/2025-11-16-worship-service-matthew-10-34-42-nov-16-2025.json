@@ -1,16 +1,60 @@
 {
  "id": "2025-11-16-worship-service-matthew-10-34-42-nov-16-2025",
- "guid": "yijZqNuGv7Q",
- "title": "Worship Service - Matthew 10:34-42 - Nov. 16, 2025",
+ "title": "The King Divides and Unites",
  "date": "2025-11-16",
- "published": "2025-11-16T17:42:58+00:00",
- "speaker": "",
  "passage": "Matthew 10:34-42",
- "summary": "",
+ "summary": "In this sermon on Matthew 10:34-42, Andy explains Jesus' surprising words that he came not to bring peace but a sword. Jesus divides, even within families, because love for him must outweigh love for family, and following him means taking up the cross and dying to self. Yet the king also unites, bringing believers into the family of God, where even a cup of cold water is rewarded. Andy calls listeners to examine their love for God, put aside idols, and care for brothers and sisters in Christ.",
+ "topics": [
+  "Following Jesus"
+ ],
+ "sections": [
+  {"topic": "Family and Parenting", "start": 2300, "end": 2660, "note": "Love for Christ must outweigh love for parents and children"},
+  {"topic": "The Local Church", "start": 3190, "end": 3688, "note": "Jesus unites believers into the family of God"}
+ ],
  "duration": 4771,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=yijZqNuGv7Q",
- "image": "https://i.ytimg.com/vi/yijZqNuGv7Q/hqdefault.jpg",
- "youtube_id": "yijZqNuGv7Q"
+ "published": "2025-11-16T17:42:58+00:00",
+ "bounds": {
+  "start": 1931,
+  "end": 4239
+ },
+ "transcript": {
+  "file": "transcripts/2025-11-16-worship-service-matthew-10-34-42-nov-16-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4770.52
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/yijZqNuGv7Q/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "yijZqNuGv7Q",
+   "url": "https://www.youtube.com/watch?v=yijZqNuGv7Q",
+   "at": "2025-11-16T17:42:58+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 10:34-42 - Nov. 16, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

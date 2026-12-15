@@ -1,16 +1,33 @@
 {
  "id": "2023-05-14-worship-service-sacrificial-love-of-grace-ephesians-5-25-31",
- "guid": "giQGJ5CmqGg",
  "title": "Worship Service - Sacrificial Love of Grace - Ephesians 5:25-31 - May 14, 2023",
  "date": "2023-05-14",
- "published": "2023-05-14T19:16:07+00:00",
- "speaker": "",
  "passage": "Ephesians 5:25-31",
- "summary": "",
  "duration": 5108,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=giQGJ5CmqGg",
- "image": "https://i.ytimg.com/vi/giQGJ5CmqGg/hqdefault.jpg",
- "youtube_id": "giQGJ5CmqGg"
+ "published": "2023-05-14T19:16:07+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/giQGJ5CmqGg/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "giQGJ5CmqGg",
+   "url": "https://www.youtube.com/watch?v=giQGJ5CmqGg",
+   "at": "2023-05-14T19:16:07+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,60 @@
 {
  "id": "2025-12-21-worship-service-advent-love-dec-21-2025",
- "guid": "pc12cTSRhFU",
- "title": "Worship Service - Advent (Love) - Dec. 21, 2025",
+ "title": "Love Came Down",
  "date": "2025-12-21",
- "published": "2025-12-21T17:51:44+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "passage": "1 John 4:7-12",
+ "summary": "In this sermon on 1 John 4:7-12, Andy explores the love of Advent. He shows that love is a characteristic of God and his people, and a command to love God and others, which exposes our love problem. The solution is God's love made manifest: he sent his Son to be the propitiation for our sins, and now abides in his people to empower their love. Andy calls listeners to look to Christ's love this Christmas and to love others even when it is not returned.",
+ "topics": [
+  "God's Love and Mercy",
+  "Love for Others"
+ ],
+ "sections": [
+  {"topic": "The Cross", "start": 3029, "end": 3211, "note": "Jesus came not only as an example but as the propitiation for our sins"}
+ ],
  "duration": 4221,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=pc12cTSRhFU",
- "image": "https://i.ytimg.com/vi/pc12cTSRhFU/hqdefault.jpg",
- "youtube_id": "pc12cTSRhFU"
+ "published": "2025-12-21T17:51:44+00:00",
+ "bounds": {
+  "start": 1744,
+  "end": 4005
+ },
+ "transcript": {
+  "file": "transcripts/2025-12-21-worship-service-advent-love-dec-21-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4220.65
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/pc12cTSRhFU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "pc12cTSRhFU",
+   "url": "https://www.youtube.com/watch?v=pc12cTSRhFU",
+   "at": "2025-12-21T17:51:44+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Advent (Love) - Dec. 21, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

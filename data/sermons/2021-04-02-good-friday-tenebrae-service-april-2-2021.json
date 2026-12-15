@@ -1,16 +1,31 @@
 {
  "id": "2021-04-02-good-friday-tenebrae-service-april-2-2021",
- "guid": "Co6lKgWVz_Y",
  "title": "Good Friday Tenebrae Service - April 2, 2021",
  "date": "2021-04-02",
- "published": "2021-04-03T01:33:20+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4152,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=Co6lKgWVz_Y",
- "image": "https://i.ytimg.com/vi/Co6lKgWVz_Y/hqdefault.jpg",
- "youtube_id": "Co6lKgWVz_Y"
+ "published": "2021-04-03T01:33:20+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/Co6lKgWVz_Y/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "Co6lKgWVz_Y",
+   "url": "https://www.youtube.com/watch?v=Co6lKgWVz_Y",
+   "at": "2021-04-03T01:33:20+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

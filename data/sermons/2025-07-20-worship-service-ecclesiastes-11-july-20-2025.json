@@ -1,16 +1,59 @@
 {
  "id": "2025-07-20-worship-service-ecclesiastes-11-july-20-2025",
- "guid": "dmP6d5Sy8XU",
- "title": "Worship Service - Ecclesiastes 11 - July 20, 2025",
+ "title": "Ecclesiastes 11",
  "date": "2025-07-20",
- "published": "2025-07-20T16:15:30+00:00",
- "speaker": "",
  "passage": "Ecclesiastes 11",
- "summary": "",
+ "summary": "In this sermon on Ecclesiastes 11, Mason shows that we are limited creatures who do not know the future or fully understand God's work. Because the future is uncertain, Solomon calls us to boldly take risks for promising opportunities, to manage risk by spreading out our efforts, to avoid being paralyzed by uncertainty, and to make the most of every opportunity. Above all, Mason calls listeners to trust God's providence, since he knows the end from the beginning and redeems even the darkest disasters, as he did through the cross.",
+ "topics": [
+  "God's Sovereignty"
+ ],
+ "sections": [
+  {"topic": "Work and Diligence", "start": 2945, "end": 3111, "note": "Sow in the morning and evening: diligently make the most of every opportunity"}
+ ],
  "duration": 3748,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=dmP6d5Sy8XU",
- "image": "https://i.ytimg.com/vi/dmP6d5Sy8XU/hqdefault.jpg",
- "youtube_id": "dmP6d5Sy8XU"
+ "published": "2025-07-20T16:15:30+00:00",
+ "bounds": {
+  "start": 1581,
+  "end": 3607
+ },
+ "transcript": {
+  "file": "transcripts/2025-07-20-worship-service-ecclesiastes-11-july-20-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 3747.82
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/dmP6d5Sy8XU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "dmP6d5Sy8XU",
+   "url": "https://www.youtube.com/watch?v=dmP6d5Sy8XU",
+   "at": "2025-07-20T16:15:30+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Ecclesiastes 11 - July 20, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

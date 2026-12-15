@@ -1,16 +1,33 @@
 {
  "id": "2023-06-11-worship-service-grace-for-the-battle-pt-2-ephesians-6-10-20",
- "guid": "4xyWA6msD_I",
  "title": "Worship Service - Grace for the Battle, pt. 2 - Ephesians 6:10-20 - June 11, 2023",
  "date": "2023-06-11",
- "published": "2023-06-11T17:49:27+00:00",
- "speaker": "",
  "passage": "Ephesians 6:10-20",
- "summary": "",
  "duration": 5040,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=4xyWA6msD_I",
- "image": "https://i.ytimg.com/vi/4xyWA6msD_I/hqdefault.jpg",
- "youtube_id": "4xyWA6msD_I"
+ "published": "2023-06-11T17:49:27+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/4xyWA6msD_I/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "4xyWA6msD_I",
+   "url": "https://www.youtube.com/watch?v=4xyWA6msD_I",
+   "at": "2023-06-11T17:49:27+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

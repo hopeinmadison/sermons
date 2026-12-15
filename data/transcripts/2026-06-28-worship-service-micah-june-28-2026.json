@@ -2,1475 +2,299 @@
  "model": "large-v3-turbo",
  "duration": 4248.32,
  "segments": [
-  [
-   0.0,
-   3.74,
-   "Always wonderful. My name is Brenner. I get to be one of the worship leaders this morning."
-  ],
-  [
-   4.4,
-   10.28,
-   "I got Troy on keys. I got Emily singing with me on host."
-  ],
-  [
-   10.56,
-   12.98,
-   "I'm over there on bass. And Christy playing drums this morning."
-  ],
-  [
-   13.2,
-   22.36,
-   "So we're just here. We're going to sing, get worship in, and use this time to kind of open the hearts and get ready for the message that's going to be given today."
-  ],
-  [
-   22.6,
-   26.6,
-   "So if you guys would like to stand, we can go ahead and get singing."
-  ],
-  [
-   29.69,
-   32.93,
-   "Good Lord, I pray this morning that you just be with us this morning."
-  ],
-  [
-   33.21,
-   36.97,
-   "Please allow us to all take away something new this morning."
-  ],
-  [
-   37.27,
-   39.59,
-   "Just pray for the fellowship and this congregation."
-  ],
-  [
-   40.53,
-   45.59,
-   "Just be in this place this morning and allow us to just always take something new away from here."
-  ],
-  [
-   45.79,
-   629.98,
-   "So in Jesus' name, amen. For we saw his star when it rose, and have come to worship him."
-  ],
-  [
-   630.59,
-   636.33,
-   "When Herod the king heard this, he was troubled, and all of Jerusalem with him."
-  ],
-  [
-   636.59,
-   644.79,
-   "And assembling all the chief priests and scribes of the people, he inquired of them where the Christ was to be born."
-  ],
-  [
-   645.17,
-   669.36,
-   "They told him in Bethlehem of Judea. So for it is written by the prophet, And you, O Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for from you shall come a ruler who will shepherd my people."
-  ],
-  [
-   669.99,
-   677.13,
-   "Then Herod summoned the wise men secretly, and ascertained from them what time the star had appeared."
-  ],
-  [
-   677.49,
-   683.59,
-   "And he sent them to Bethlehem, saying, Go and search diligently for the child."
-  ],
-  [
-   684.06,
-   693.27,
-   "And when you have found him, bring me word that I may come and worship him."
-  ],
-  [
-   694.18,
-   697.7,
-   "After listening to the king, they went on their way."
-  ],
-  [
-   698.04,
-   707.5,
-   "And behold, the star that they had seen when it rose went before them until it came to rest over the place where the child was."
-  ],
-  [
-   707.8,
-   712.94,
-   "And when they saw the child, they rejoiced exceedingly with great joy."
-  ],
-  [
-   713.57,
-   720.33,
-   "Going into the house, they saw the child with Mary his mother, and they fell down and worshiped him."
-  ],
-  [
-   720.59,
-   727.55,
-   "Then opening their treasures, they offered him gifts, gold and frankincense and myrrh."
-  ],
-  [
-   728.28,
-   735.56,
-   "And being warned in a dream not to return to Herod, they departed to their own country by another way."
-  ],
-  [
-   1273.95,
-   1465.47,
-   "Good morning. If you're new here or we just haven't got a chance to meet, My name is Jacob Page, and I'm the pastoral resident here at Hope Church."
-  ],
-  [
-   1466.15,
-   1470.87,
-   "And I'm so glad that if this is your first time, that you're here joining us today."
-  ],
-  [
-   1471.07,
-   1473.17,
-   "It could have been anyone else. We just come here."
-  ],
-  [
-   1474.16,
-   1480.63,
-   "So, and we are continuing our summer series entitled 12 Learning."
-  ],
-  [
-   1481.13,
-   1488.79,
-   "Right up there. So, before we get into the text today, I want to share a little bit of a personal story."
-  ],
-  [
-   1492.28,
-   1496.82,
-   "I got a text from the pastor's wife at a church I had been going to for the last five years."
-  ],
-  [
-   1497.51,
-   1500.65,
-   "The text was sent out to the whole congregation in Town of Mormon."
-  ],
-  [
-   1500.95,
-   1506.63,
-   "There was going to be church this Sunday, but there would be a special meeting at their house that Sunday night."
-  ],
-  [
-   1507.39,
-   1513.26,
-   "I remember entering their house, confused like everybody else."
-  ],
-  [
-   1514.57,
-   1518.73,
-   "See, our pastor had shared some very heartbreaking news with us."
-  ],
-  [
-   1519.39,
-   1523.73,
-   "He had confessed to cheating on his wife with prostitutes for several years."
-  ],
-  [
-   1524.5,
-   1529.56,
-   "Everyone in the room, including myself, was in shock and disbelief."
-  ],
-  [
-   1530.54,
-   1535.41,
-   "No one saw this coming. I had a close relationship with this pastor."
-  ],
-  [
-   1535.87,
-   1538.37,
-   "He was a mentor, and he was a father figure."
-  ],
-  [
-   1540.0,
-   1545.98,
-   "I was close friends with one of his sons, and I had dinner with him and his family several times throughout the years."
-  ],
-  [
-   1547.32,
-   1556.54,
-   "He did the eulogy for my parents' funeral, and I looked up to him for spiritual guidance only to learn that as he was shepherding me."
-  ],
-  [
-   1556.86,
-   1564.04,
-   "He was also living a double life. The saddest part of this story is that it's not unique."
-  ],
-  [
-   1564.9,
-   1573.18,
-   "It's common today to hear of pastors, politicians, corporate leaders committing massive moral failures."
-  ],
-  [
-   1574.42,
-   1579.54,
-   "Maybe my story reminds you of a past experience with a leader who had a similar failure."
-  ],
-  [
-   1580.18,
-   1588.72,
-   "Perhaps it was a boss. We've been promising you a promotion just to get more work out of you, only to never deliver on the promise."
-  ],
-  [
-   1589.09,
-   1598.0,
-   "Or one too many political scandals, false promises from your local politician that has corroded your confidence in just leaders."
-  ],
-  [
-   1598.95,
-   1601.45,
-   "Or maybe you have a story of the same as the Bible."
-  ],
-  [
-   1602.41,
-   1605.77,
-   "See, these stories create a visceral gut reaction."
-  ],
-  [
-   1606.51,
-   1610.77,
-   "We want leaders who will lead with integrity and justice."
-  ],
-  [
-   1612.05,
-   1622.66,
-   "And it seems, and since the rise of In the internet and social media, it seems as though we have bombarded with these kinds of stories all the time."
-  ],
-  [
-   1623.72,
-   1631.04,
-   "And all of this leads us to ask, where is God at work in the midst of unjust leaders?"
-  ],
-  [
-   1632.52,
-   1636.2,
-   "See, there is a prophet named Micah who addresses this great question."
-  ],
-  [
-   1636.42,
-   1645.42,
-   "As we continue our summer series on the Minor Prophets entitled 12 Burning Men, we'll be looking at Micah, the sixth Minor Prophet."
-  ],
-  [
-   1645.8,
-   1650.54,
-   "And there's a little bit of a cheat sheet for you guys."
-  ],
-  [
-   1651.2,
-   1656.22,
-   "But just as a reminder, the minor prophets are called minor because they're linked."
-  ],
-  [
-   1656.72,
-   1659.64,
-   "But there is nothing minor about their message."
-  ],
-  [
-   1661.62,
-   1666.88,
-   "The book of Micah starts on page 736 in your pew Bibles."
-  ],
-  [
-   1667.44,
-   1671.8,
-   "But before we get into the message of the book, I want to set the context."
-  ],
-  [
-   1672.42,
-   1675.48,
-   "Starting at the beginning of chapter 1, verse 1."
-  ],
-  [
-   1676.52,
-   1694.96,
-   "If you're there, it reads, There's two things I want to note."
-  ],
-  [
-   1695.36,
-   1702.23,
-   "First is that Micah introduces himself by his place of origin rather than by his parents."
-  ],
-  [
-   1702.93,
-   1707.51,
-   "He is Micah of Moresheth, and Moresheth was a small village."
-  ],
-  [
-   1707.85,
-   1714.07,
-   "Southwest Jerusalem. And second, that he prophesied are the reigns of these three kings."
-  ],
-  [
-   1714.99,
-   1726.81,
-   "That one makes him a contemporary of Hosea and Isaiah, but it also would give us a rough time span about 20 to 30 years."
-  ],
-  [
-   1728.5,
-   1735.8,
-   "And Jonathan and Hezekiah were considered, for the most part, good kings, while Ahaz is reigned in Judah, much like Israel."
-  ],
-  [
-   1736.97,
-   1740.79,
-   "Kings in the North resembled the pagan nations surrounding them."
-  ],
-  [
-   1741.81,
-   1750.3,
-   "So as we get into the message this morning, we will take a look at God's view of these leaders from three different angles."
-  ],
-  [
-   1751.0,
-   1760.12,
-   "One, God's response to corrupt leaders, God's response to corrupt people, and God's solution to both."
-  ],
-  [
-   1762.6,
-   1768.78,
-   "The first point that Micah makes in his book is that God's response to corrupt leaders."
-  ],
-  [
-   1770.01,
-   1781.54,
-   "Starting at the beginning of chapter 3, which is on the next page of your pew Bibles, starting in verse 1, we read, Hear, you heads of Jacob, and rulers of the house of Israel."
-  ],
-  [
-   1782.37,
-   1794.0,
-   "Is it not for you to know justice, you who hate the good and love the evil, who tear the skin from off my people, and their flesh from off their bones?"
-  ],
-  [
-   1794.91,
-   1798.57,
-   "Who eat the flesh of my people and flay their skin?"
-  ],
-  [
-   1807.26,
-   1813.64,
-   "Micah calls these leaders lovers of evil because they neglect justice."
-  ],
-  [
-   1814.46,
-   1820.82,
-   "He even likens the mistreatment of the people to cannibalism."
-  ],
-  [
-   1821.52,
-   1827.22,
-   "See, the leaders of the people of Israel were referred to as shepherds and prophets."
-  ],
-  [
-   1827.9,
-   1836.41,
-   "But instead of calling them shepherds, he's calling them wild beasts, instead of resembling the righteous and just leaders that they were supposed to be."
-  ],
-  [
-   1837.76,
-   1841.46,
-   "But it wasn't just the kings who had been corrupt during this time."
-  ],
-  [
-   1841.86,
-   1844.28,
-   "It was also the priests and the prophets as well."
-  ],
-  [
-   1845.36,
-   1849.12,
-   "Going on to the next page in chapter 3, starting in verse 9."
-  ],
-  [
-   1850.65,
-   1860.31,
-   "Hear this, you heads of the house of Jacob, and rulers of the house of Israel, who detest justice, and make crooked all that is straight."
-  ],
-  [
-   1876.15,
-   1888.19,
-   "There are three significant offices in the Old Testament, priest, prophet, and king, and each one played a vital role in the life and governance of God's people."
-  ],
-  [
-   1889.75,
-   1903.94,
-   "The priests were responsible for it. The prophets were responsible for proclaiming God's justice and God in covenant requirements."
-  ],
-  [
-   1904.16,
-   1909.08,
-   "And the kings were responsible for upholding judgment and civil law."
-  ],
-  [
-   1909.96,
-   1918.12,
-   "The heads, mentioned in verse 1, were the chiefs and judges of the clans of the tribes of Israel who operated under the king's authority."
-  ],
-  [
-   1919.2,
-   1922.32,
-   "And they had abandoned their original purpose."
-  ],
-  [
-   1927.67,
-   1934.59,
-   "See, God had been clear from the nation's inception how leaders were to conduct themselves."
-  ],
-  [
-   1935.17,
-   1937.99,
-   "There will be three verses coming from Deuteronomy."
-  ],
-  [
-   1938.11,
-   1959.5,
-   "You don't have to turn there. But in Deuteronomy 10, verse 17, it states, Judges were instructed in Deuteronomy chapter 16 verse 19 not to pervert justice."
-  ],
-  [
-   1960.02,
-   1969.56,
-   "You shall not show partiality, and you shall not accept a bribe, for a bride blinds the eyes of the wise and subverts the cause of the righteous."
-  ],
-  [
-   1970.18,
-   1978.74,
-   "And in the curse section in Deuteronomy chapter 27, one of the events to God is bribery."
-  ],
-  [
-   1979.15,
-   1987.26,
-   "In Deuteronomy chapter 27, Verse 25 states, Cursed be anyone who takes a bride to shed innocent blood."
-  ],
-  [
-   1989.09,
-   2000.94,
-   "Bribery doesn't reflect God's character of justice and righteousness, and the leaders of God's people, who should reflect God's character back to them, are basically lying about God."
-  ],
-  [
-   2001.49,
-   2010.88,
-   "They have blasphemed the name of the Lord, and the leaders in their greed have broken the third commandment, you shall not take the Lord's name in vain."
-  ],
-  [
-   2012.82,
-   2023.23,
-   "They say in the latter half, going back to Micah 3, verse 11, they say that it is not the Lord in the midst of us."
-  ],
-  [
-   2023.49,
-   2029.36,
-   "No disaster shall come upon us. What is the consequences for their sin?"
-  ],
-  [
-   2031.03,
-   2034.81,
-   "What is God's response to their blasphemy?"
-  ],
-  [
-   2036.98,
-   2052.6,
-   "Two, silence and destruction. Backing up to verse 6 in chapter 3, it states, Therefore, it shall be night to you, without vision, and darkness to you, without divination."
-  ],
-  [
-   2053.3,
-   2058.52,
-   "The sun shall go down on the prophets, and the day shall be black over them."
-  ],
-  [
-   2059.12,
-   2064.26,
-   "The seers shall be disgraced, and the binders put to shame."
-  ],
-  [
-   2064.83,
-   2069.75,
-   "They shall all cover their lips, for there is no answer from God.\""
-  ],
-  [
-   2071.83,
-   2075.59,
-   "The Lord is basically shutting himself off from the leaders."
-  ],
-  [
-   2075.81,
-   2078.53,
-   "He says, you will no longer speak on my behalf."
-  ],
-  [
-   2080.07,
-   2084.58,
-   "Secondly, He will remove them from their place."
-  ],
-  [
-   2086.0,
-   2101.46,
-   "At the end of chapter 3, verse 12, Therefore, because of you, Zion shall be plowed as a field, and Jerusalem shall become a heap of leaves, and the mountain of the house of wooden heights."
-  ],
-  [
-   2103.5,
-   2112.82,
-   "The leaders had built Zion, Jerusalem, on not justice and fairness, but on injustice and greed."
-  ],
-  [
-   2116.4,
-   2125.44,
-   "The process of plowing, if you're familiar with the farming analogy, is the loosing and turning over and breaking up of the top soil."
-  ],
-  [
-   2125.78,
-   2129.9,
-   "It means that everything on the top is destroyed to make way for something better."
-  ],
-  [
-   2130.5,
-   2137.47,
-   "What Micah is basically saying is, the Lord is removing you and taking you out of town."
-  ],
-  [
-   2138.94,
-   2143.35,
-   "Some of you might be thinking to yourself, Jacob, what's the big deal?"
-  ],
-  [
-   2144.55,
-   2148.96,
-   "They're crooks. No big deal, right? I mean, we've got crooks today."
-  ],
-  [
-   2149.42,
-   2151.56,
-   "Half of our elected officials are crooks."
-  ],
-  [
-   2154.89,
-   2159.07,
-   "Possibly. So same story, different time and location, right?"
-  ],
-  [
-   2159.81,
-   2180.45,
-   "Well, there's two big issues. One, which I've already covered already, is that when corrupt leaders lead in the name of the Lord, and people who claim to be pastors, when they Leading immorality is a mark against the name of God."
-  ],
-  [
-   2181.34,
-   2187.58,
-   "It is basically taking the Lord's name in vain as they are not properly reflecting God's character back to the people."
-  ],
-  [
-   2188.59,
-   2195.98,
-   "The second thing that applies to all leaders is that when corrupt leaders are in charge, people get hurt."
-  ],
-  [
-   2197.36,
-   2199.94,
-   "I'm not just talking about people you don't know."
-  ],
-  [
-   2200.4,
-   2210.43,
-   "I'm talking about people you do know. When the law is not enforced, when people are cheated out of their own paychecks, their homes, Criminals get off for you."
-  ],
-  [
-   2210.71,
-   2213.75,
-   "The marginalized stay marginalized. People get hurt."
-  ],
-  [
-   2215.05,
-   2219.55,
-   "And I'm talking about your neighbors. I'm not just talking about the ones you don't like."
-  ],
-  [
-   2219.71,
-   2220.85,
-   "I'm talking about the ones you do like."
-  ],
-  [
-   2220.93,
-   2223.97,
-   "I'm talking about the ones that you invite over to your house for dinner."
-  ],
-  [
-   2224.85,
-   2228.37,
-   "I'm talking about your friends, even those friends that are family."
-  ],
-  [
-   2229.48,
-   2231.04,
-   "And I'm even talking about your own family."
-  ],
-  [
-   2232.0,
-   2234.94,
-   "Your grandson, who's about to start his freshman year in college."
-  ],
-  [
-   2235.16,
-   2237.24,
-   "Your daughter, who's about to start driving soon."
-  ],
-  [
-   2237.4,
-   2240.02,
-   "Your spouse in 10 years. I'm talking about those people."
-  ],
-  [
-   2242.06,
-   2244.6,
-   "But the problem isn't also just corrupt leaders."
-  ],
-  [
-   2245.18,
-   2255.23,
-   "The problem is, the problem does. Which leads to the second point in Michael's book, God's response to the corrupt people."
-  ],
-  [
-   2256.66,
-   2260.66,
-   "See, leadership, whether good or bad, is like a spring on a mountain top."
-  ],
-  [
-   2261.24,
-   2270.38,
-   "And as the spring of water flows down the valley and provides nourishment for a lot to exist, so also is bad leadership."
-  ],
-  [
-   2270.76,
-   2276.32,
-   "But if someone were to pollute it, Then the valley below would start to die."
-  ],
-  [
-   2276.88,
-   2283.24,
-   "The people of Israel and Judah had begun to emulate their corrupt leaders."
-  ],
-  [
-   2284.66,
-   2293.36,
-   "The Lord calls them out for their wicked desires back in chapter 2, verse 1."
-  ],
-  [
-   2295.0,
-   2317.63,
-   "It states, It is an idiom for plotting and scheming wicked deeds."
-  ],
-  [
-   2317.85,
-   2324.29,
-   "It's saying that your wicked intentions, the things you're doing, come from your heart."
-  ],
-  [
-   2324.69,
-   2335.62,
-   "And what are these wicked deeds? And I don't have time to go through it today, but in chapter 2 verse, it's detailing the unlawful seizure of one's property."
-  ],
-  [
-   2336.01,
-   2343.89,
-   "Even going down to verse 9, it's even speaking of the mistreatment of women, most likely widows and orphans."
-  ],
-  [
-   2345.24,
-   2350.97,
-   "The evidence is a criminal, and any court of law would find these people guilty."
-  ],
-  [
-   2352.81,
-   2359.99,
-   "And there is quite literally a court scene that the Lord has in chapter 6 verse 1."
-  ],
-  [
-   2361.61,
-   2370.85,
-   "It states, And let the hills hear your voice."
-  ],
-  [
-   2371.81,
-   2374.95,
-   "Hear, you mountains, the indictment of the Lord."
-  ],
-  [
-   2375.74,
-   2381.74,
-   "In you enduring foundations of the earth, the Lord has an indictment against his people."
-  ],
-  [
-   2382.47,
-   2391.24,
-   "He will contend with Israel. Basically, the Lord is guiding a jury, a witness, and it is all of creation."
-  ],
-  [
-   2392.05,
-   2397.31,
-   "And all of creation is here to witness how Israel has failed to keep the law."
-  ],
-  [
-   2399.4,
-   2403.68,
-   "What the Lord's indictment is, that they have disregarded the law."
-  ],
-  [
-   2407.47,
-   2421.65,
-   "He goes on for the next three verses talking about reminding them of the Exodus, reminding them how he made Balaam prophesy blessing rather than curses, how they break the covenant at Shetham and then renew the covenant at Gilgal."
-  ],
-  [
-   2421.87,
-   2430.29,
-   "Basically the Lord is saying from every step of the way from out of Egypt to the promised land, I delivered you even when you bailed against me."
-  ],
-  [
-   2431.47,
-   2435.99,
-   "And what's the people's reply? We get that in verse 6 and 7."
-  ],
-  [
-   2464.52,
-   2467.86,
-   "Basically, the people are saying, you did everything you told us to do."
-  ],
-  [
-   2469.86,
-   2476.87,
-   "What's the big deal? See, we tend to think during this time that they had just completely stopped all in the law."
-  ],
-  [
-   2477.37,
-   2481.83,
-   "That they had stopped before we had sacrificed to stop keeping the festival, and they didn't."
-  ],
-  [
-   2482.33,
-   2484.31,
-   "They stopped the proper worship of Yahweh."
-  ],
-  [
-   2484.43,
-   2487.89,
-   "They had started to include other gods among Yahweh."
-  ],
-  [
-   2488.47,
-   2504.1,
-   "And this idolatry that led them The Lord's reply to this is the most famous verse in this whole book."
-  ],
-  [
-   2504.75,
-   2512.42,
-   "What does the Lord require of you? To do justice, to love kindness, to walk humbly with your God."
-  ],
-  [
-   2513.33,
-   2518.41,
-   "It's not about a checklist, but it is a matter of the heart."
-  ],
-  [
-   2518.87,
-   2524.58,
-   "The greater issue in this whole book It is not corrupting leaders acting unjustly."
-  ],
-  [
-   2525.45,
-   2528.17,
-   "It is not their influencing the people."
-  ],
-  [
-   2528.43,
-   2536.43,
-   "The issue at the heart of this book, like the whole storyline of Scripture, is a heart in rebellion towards God."
-  ],
-  [
-   2537.17,
-   2544.13,
-   "It is a, my way is greater than your way, and I will have my way even if it comes at the expense of another."
-  ],
-  [
-   2544.83,
-   2549.05,
-   "I will cover my guilt with religiosity so no one will see it."
-  ],
-  [
-   2550.41,
-   2554.95,
-   "See, unfortunately, we see the same kind of religiosity today."
-  ],
-  [
-   2555.73,
-   2564.45,
-   "Of course, we're not making sacrifices and keeping festivals, but it's easy to turn going into church to another way of earning God's favor."
-  ],
-  [
-   2566.1,
-   2575.92,
-   "Volunteering in children's church to prop up your image of yourself as a good, moral Christian while secretly living a double life."
-  ],
-  [
-   2576.85,
-   2596.72,
-   "Giving to charity And turning around and doing whatever you can to cheat others, doing whatever religious deeds we can to get on God's good side while knowing to do the basics, to do justice, to love kindness, to love harmony, to God."
-  ],
-  [
-   2597.96,
-   2610.4,
-   "And I can give you a detailed action plan about how to do these three things, but the thing is, it's not about actions, but about the state of war."
-  ],
-  [
-   2613.58,
-   2622.54,
-   "Going back to the metaphor of the spring on the mountaintop, that bad leadership is like polluted water that causes everything to die."
-  ],
-  [
-   2623.26,
-   2629.4,
-   "Our first appearance, Adam and Eve, polluted that spring a long time ago."
-  ],
-  [
-   2630.19,
-   2633.57,
-   "And there's nothing that you and I can do anything about it."
-  ],
-  [
-   2635.32,
-   2641.98,
-   "We don't need better earthly leaders to get their act right, nor do we need people to stop acting like they're correct leaders."
-  ],
-  [
-   2643.53,
-   2648.82,
-   "The leaders are corrupt, and the people who follow them are the same."
-  ],
-  [
-   2649.75,
-   2656.41,
-   "Any surface level effort to reform through religious observance will ultimately always fall short."
-  ],
-  [
-   2657.7,
-   2661.84,
-   "So what do we do? Wait for impending judgment?"
-  ],
-  [
-   2662.36,
-   2667.7,
-   "God's impending judgment upon us? The heart of the issue is that we need a new heart."
-  ],
-  [
-   2668.22,
-   2671.52,
-   "We need a shepherd king who can transform hearts."
-  ],
-  [
-   2673.54,
-   2677.56,
-   "Which leads me to the third point in the book."
-  ],
-  [
-   2678.56,
-   2683.92,
-   "It is a shepherd king to come to redeem a people and transform their hearts."
-  ],
-  [
-   2686.48,
-   2689.54,
-   "It is a promise of a figure to come, a shepherd king."
-  ],
-  [
-   2690.01,
-   2716.97,
-   "In Micah 2, verse 12, it states, There's two observations I want to make from this verse."
-  ],
-  [
-   2717.6,
-   2727.02,
-   "The first is that it's a first-person pronoun, and the context is indicating this is Yahweh speaking, that God will show up and He will take charge."
-  ],
-  [
-   2727.96,
-   2742.6,
-   "And the second, that the verbs assemble, gather, set, basically Yahweh is saying the same thing in three different ways, that He is coming to collect His people, and going on into the next following verse, in verse 13."
-  ],
-  [
-   2743.25,
-   2746.39,
-   "He who opens the breach goes up before them."
-  ],
-  [
-   2746.63,
-   2750.55,
-   "They break through past the gate, going out by it."
-  ],
-  [
-   2750.75,
-   2755.75,
-   "The king will pass on before them. The Lord is at their head."
-  ],
-  [
-   2757.01,
-   2762.15,
-   "Yahweh will deliver his people from wicked rulers just like he has done in the past."
-  ],
-  [
-   2762.41,
-   2766.35,
-   "We already see that already happening in what Jesus has done for us."
-  ],
-  [
-   2767.88,
-   2773.24,
-   "But we would expect Yahweh to come in, guns-believing, out of Jerusalem."
-  ],
-  [
-   2774.28,
-   2777.58,
-   "Like the Avengers, or any kind of action hero."
-  ],
-  [
-   2777.8,
-   2797.1,
-   "No, no, notice the contrast here. See, Gospel writer Matthew picks up on this contrast as well, noting the prophecy, noting Jesus' prophetic birth seven hundred years before he was born."
-  ],
-  [
-   2797.4,
-   2824.78,
-   "He says, We usually skip over the significance of Jesus being born in Bethlehem."
-  ],
-  [
-   2824.96,
-   2831.8,
-   "We read this story during Christmas time and our attention is on sweet baby Jesus in his golden fleece diaper."
-  ],
-  [
-   2832.18,
-   2839.98,
-   "But we skip over the next line, who are too little to be among the clans of Judah."
-  ],
-  [
-   2841.07,
-   2847.63,
-   "See, Bethlehem is a tiny, insignificant village, especially compared to Jerusalem."
-  ],
-  [
-   2848.12,
-   2859.18,
-   "But this tiny, insignificant village will produce a ruler who will come to overthrow these corrupt leaders, striking at heart of their pride."
-  ],
-  [
-   2860.52,
-   2871.02,
-   "But there is also encouragement. See, it speaks to those who have been oppressed by these wicked leaders that they are not seen and recognized, that they are a shepherd king."
-  ],
-  [
-   2873.66,
-   2881.45,
-   "The shepherd king isn't just able to empathize with him, he is also able to transform him."
-  ],
-  [
-   2883.06,
-   2921.8,
-   "Going to verse 12, it states, These verses are showing that one day Yahweh will cleanse His people from these pagan periods."
-  ],
-  [
-   2922.44,
-   2928.24,
-   "But we've already experienced that now when Christ has done in our hearts by the work of the Holy Spirit."
-  ],
-  [
-   2928.9,
-   2933.8,
-   "Christ has begun to circumcise our hearts and take away that heart of stone."
-  ],
-  [
-   2934.11,
-   2941.54,
-   "And give us a heart of flesh. And all of this is done because He took on our punishment and gave us His righteousness."
-  ],
-  [
-   2943.23,
-   2947.57,
-   "We may not think that bribery is not a big deal, but it is a very big deal."
-  ],
-  [
-   2948.57,
-   2953.93,
-   "We aren't just getting off scot-free. We deserve the punishment and judgment for our sins."
-  ],
-  [
-   2954.07,
-   2963.97,
-   "But it is Christ who takes on our punishment and gives us His righteousness, gives us a heart to do justice, to our kindness, to walk humbly."
-  ],
-  [
-   2966.37,
-   2968.41,
-   "But see, there's a tension that we feel."
-  ],
-  [
-   2969.19,
-   2981.51,
-   "Even though Christ has begun the work of cutting off the idols in our lives, what do we do about the fact that we still have crooks running the show?"
-  ],
-  [
-   2982.23,
-   2987.77,
-   "If the shepherd king has truly come, then why do we still have crooks around?"
-  ],
-  [
-   2989.82,
-   2995.44,
-   "This is referred to what theologians call it already, not yet."
-  ],
-  [
-   2995.96,
-   3010.26,
-   "That Christ has already come and begun that work of transforming a people that will do justice, love, kindness, and walk humble, but that day is not fully consummated."
-  ],
-  [
-   3010.48,
-   3018.52,
-   "And that is at Christ's second coming. And Micah prophesies that day, when that day will be fully consummated."
-  ],
-  [
-   3020.62,
-   3036.41,
-   "In chapter 4, starting in verse 1, Let the mountain of the house of the Lord shall be established as the heights of the mountain, and it shall be lifted up above the hills."
-  ],
-  [
-   3036.77,
-   3051.06,
-   "The people shall flow to it, and many nations shall come and say, Come, let us go up to the mountain of the Lord, the house of the God of Jacob, that he may teach us his ways, that we may walk in his paths."
-  ],
-  [
-   3051.76,
-   3056.44,
-   "For out of Zion shall go forth the law, and the word of the Lord from Jerusalem."
-  ],
-  [
-   3057.42,
-   3063.5,
-   "He shall judge between many people, and he shall decide the speeds for strong nations far away."
-  ],
-  [
-   3063.88,
-   3068.6,
-   "They shall beat their swords in the plowshares, and their spears in the pruning hooks."
-  ],
-  [
-   3069.14,
-   3075.34,
-   "The nations shall not lift up a sword against the nation, and neither shall they learn war anymore."
-  ],
-  [
-   3077.19,
-   3083.83,
-   "But they will sit every man under his body and under his victory, and no one shall make them afraid."
-  ],
-  [
-   3084.15,
-   3086.39,
-   "The mouth of the Lord of hosts has spoken."
-  ],
-  [
-   3089.55,
-   3093.09,
-   "There's three observations I want to make from this passage."
-  ],
-  [
-   3093.85,
-   3103.31,
-   "The first, and this seems kind of obvious and I think it's redundant, but that chapter 4 verse 1 comes after chapter 3 verse 12."
-  ],
-  [
-   3104.81,
-   3107.25,
-   "I paid a lot of money intimidating to learn that."
-  ],
-  [
-   3108.65,
-   3116.93,
-   "No, but in all seriousness, this is God's response in verse 12 to those wicked leaders."
-  ],
-  [
-   3117.17,
-   3120.69,
-   "Going back to the image of plowing a field."
-  ],
-  [
-   3121.02,
-   3126.69,
-   "You only plow a field to plant some. And this is what the Lord is planting."
-  ],
-  [
-   3127.37,
-   3132.65,
-   "That He's planting a mighty mountain greater than all the wicked leaders."
-  ],
-  [
-   3134.95,
-   3138.47,
-   "And then two, that this will happen in the latter days."
-  ],
-  [
-   3138.67,
-   3141.23,
-   "Or this is also a reference to the day of the Lord."
-  ],
-  [
-   3141.59,
-   3146.47,
-   "That this is the fully consummated day of the Lord that is yet to come."
-  ],
-  [
-   3147.46,
-   3159.77,
-   "And then three, that this time will be The time when right judgment will be given and that peace will exist, not just in Israel and Judah, but among the nations."
-  ],
-  [
-   3161.15,
-   3167.77,
-   "Verse 3 even talks about a day when they will beat their swords and the plowshares and their spears and their pruning hooks."
-  ],
-  [
-   3168.47,
-   3176.71,
-   "It's basically the equivalent of saying, we don't need guns anymore, we might as well take the barrels and convert them into pipes for plumbing."
-  ],
-  [
-   3177.25,
-   3180.47,
-   "I would not recommend that as someone who worked for maintenance."
-  ],
-  [
-   3181.8,
-   3183.78,
-   "But this is a day of everlasting peace."
-  ],
-  [
-   3183.88,
-   3187.0,
-   "This is a day when you don't have to lock your doors at night."
-  ],
-  [
-   3187.4,
-   3191.1,
-   "A day where anxiety and stress are a distant memory."
-  ],
-  [
-   3191.76,
-   3197.0,
-   "And this is good news for us, but that day has not fully yet come."
-  ],
-  [
-   3198.4,
-   3222.75,
-   "So, what do we do today? Micah prophesied in the day when the people of Judah were quick to rip each other off, And even King Ahaz sacrificed his own son."
-  ],
-  [
-   3223.53,
-   3227.15,
-   "This is Micah's response in chapter 7 verse 7."
-  ],
-  [
-   3227.91,
-   3234.51,
-   "As for me, I will look to the Lord and I will wait for the God of my salvation."
-  ],
-  [
-   3235.09,
-   3246.58,
-   "My God will hear me. See, as I've been reflecting on the book of Micah the last couple weeks from hearing this message and even on my own past experiences."
-  ],
-  [
-   3247.43,
-   3258.91,
-   "I kind of come to the harsh reality of living on this side of eternity, is that corrupt leaders will come and go, and other corrupt leaders will come again."
-  ],
-  [
-   3260.34,
-   3265.92,
-   "See, the leadership problem we see in Micah's day and all day, ultimately, is a heart problem."
-  ],
-  [
-   3267.39,
-   3270.45,
-   "A problem that can only be solved by a shepherd king."
-  ],
-  [
-   3271.42,
-   3274.18,
-   "We have an advantage that Micah did not have."
-  ],
-  [
-   3274.7,
-   3278.96,
-   "We are on the other side of the cross, but we are still waiting for Christ's return."
-  ],
-  [
-   3279.85,
-   3286.67,
-   "It's easy to focus our attention on corrupt leaders in a world."
-  ],
-  [
-   3287.17,
-   3300.05,
-   "But the answer isn't about getting the bad guys out, about making bright reforms, but it's about turning our gaze to a shepherd king and waiting for his peer."
-  ],
-  [
-   3300.77,
-   3309.84,
-   "And this is the message of Micah. The solution to wicked leadership is a shepherd king who can change people's hearts."
-  ],
-  [
-   3310.91,
-   3331.77,
-   "Will you join me in prayer? Dear Lord, thank you for sending your Son to live a life we cannot live, and to guide you."
-  ],
-  [
-   3333.98,
-   3345.8,
-   "That you have begun the work of transforming the people into your likeness, and that one day you will come again."
-  ],
-  [
-   3348.04,
-   3352.23,
-   "Lord, may you sustain us in this fallen world."
-  ],
-  [
-   3352.75,
-   3362.32,
-   "And when wicked leaders rise, may we not turn our gaze to them, but may we turn our gaze to you."
-  ],
-  [
-   3371.17,
-   3397.48,
-   "As we continue to worship, we come to the time of communion, and I think it's fitting, as you think about the book of Micah, it's reminding us to look back, but it's also reminding us to look forward just as communion does, right?"
-  ],
-  [
-   3398.48,
-   3412.74,
-   "As Paul is talking about communion, he says, That as often as we eat this bread and we drink this cup, we proclaim the Lord's death, which is looking back until he comes, which is looking ahead."
-  ],
-  [
-   3413.88,
-   3418.76,
-   "And so as Jacob said, we sit in this already not yet tension of life, right?"
-  ],
-  [
-   3418.78,
-   3428.14,
-   "We see the corruption around us. We feel the injustice personally, nationally, but we also know the solution."
-  ],
-  [
-   3429.26,
-   3431.92,
-   "And the solution is a more religiosity, right?"
-  ],
-  [
-   3432.74,
-   3447.07,
-   "Micah has told us that. It's not about being more religious, but it's about coming and bending our knee to the shepherd king who has already lived a perfect life, died a sacrificial death, and has been risen again."
-  ],
-  [
-   3447.31,
-   3462.24,
-   "And we come following him. And so the tables are there prepared to take him in and to be reminded and be pointed to him, to come to him in confession and receive his forgiveness."
-  ],
-  [
-   3464.06,
-   3471.0,
-   "We take the bread and the cup as a way of receiving that and having that grace given to us."
-  ],
-  [
-   3472.53,
-   3476.59,
-   "And it reminds us then that we are then following a different King."
-  ],
-  [
-   3477.21,
-   3480.99,
-   "And we can follow Him because we have a new and a transformed heart."
-  ],
-  [
-   3482.6,
-   3488.68,
-   "Our community tables are open to anyone who names the name of Christ that says, He is the one that I trust and I rest in."
-  ],
-  [
-   3488.76,
-   3499.16,
-   "He is the one that is my King. You don't have to be a member of our church, but we... Call you to be one that has made that true confession, that real confession of who he is."
-  ],
-  [
-   3499.92,
-   3502.54,
-   "So let me pray and then dismiss you to the tables."
-  ],
-  [
-   3503.14,
-   3525.27,
-   "Lord, we thank you that while we sit in this moment and we don't always understand the things that happen around us, as our day sometimes looks like Micah's day, Lord, may we turn to you in trust, knowing that you are the shepherd king that has come and will come again."
-  ],
-  [
-   3526.75,
-   3545.02,
-   "Lord, may we come to the tables, not in some religious observance, but come with our knees bowed, come declaring you as the only solution, the one who can transform not just the actions of evil people, but transforms us from the inside out."
-  ],
-  [
-   3547.1,
-   3551.38,
-   "Lord, bring us to the tables in repentance and in faith."
-  ],
-  [
-   3552.8,
-   3557.16,
-   "Lord, that you would be the one that we look to, that you would be the one that we trust in."
-  ],
-  [
-   3557.77,
-   3567.43,
-   "Lord, that we would be people of justice and mercy and humble because we know the one who has come and done all of those things."
-  ],
-  [
-   3569.61,
-   3575.21,
-   "Lord, we rest and we trust in you. Let us receive this grace in Jesus' name."
-  ],
-  [
-   3576.86,
-   4071.68,
-   "When you're ready, go and take it. For just a minute, if I haven't met you, my name is Andy Wolf."
-  ],
-  [
-   4071.82,
-   4076.96,
-   "I'm the lead pastor here at Hope, and we just want to thank you for taking the time to come and to worship with us this morning."
-  ],
-  [
-   4077.4,
-   4080.38,
-   "A couple things before you go that we want to make you aware of."
-  ],
-  [
-   4080.62,
-   4092.48,
-   "First, if you are here with us for the first time, there is information back on that table that will tell you a little bit more about who we are, but there's obviously a lot of folks right around you that would love to answer any questions, and you can find one of us."
-  ],
-  [
-   4093.26,
-   4100.76,
-   "If you have some sort of need, whether that be spiritual, whether that be physical, we would love to come alongside you."
-  ],
-  [
-   4100.84,
-   4107.38,
-   "Find one of us that have been up here, and we'll take some time to listen, to pray together, to see what we might do to meet some of those needs."
-  ],
-  [
-   4108.07,
-   4110.63,
-   "We have several things coming up this summer to be aware of."
-  ],
-  [
-   4110.73,
-   4114.23,
-   "First, the youth is meeting tonight at 4.30, but they're not meeting here."
-  ],
-  [
-   4114.35,
-   4119.37,
-   "They are meeting at the Giles for a poll party, so 4.30 to 6.30."
-  ],
-  [
-   4119.51,
-   4127.07,
-   "If you don't know where that is, you can see Mason or the Giles that are sitting across the aisle right there, and they will give you directions to where they're going to be tonight."
-  ],
-  [
-   4127.72,
-   4137.36,
-   "We also have another one of our summer meetups, and that's just an opportunity for us to get together somewhere out in the community, hang out together, and maybe bring a friend with you."
-  ],
-  [
-   4137.58,
-   4141.54,
-   "And our next one is coming up this Wednesday down at the Providence Cruise Inn."
-  ],
-  [
-   4141.6,
-   4144.52,
-   "It starts at 5 o'clock and goes to, I think, about 8 o'clock."
-  ],
-  [
-   4144.89,
-   4149.69,
-   "I know if you come around 430, you can actually find a good parking space."
-  ],
-  [
-   4149.69,
-   4158.21,
-   "If you're willing to walk a little while, you might have to go a little bit further out, but I'll be there with one of my trucks and maybe a couple others."
-  ],
-  [
-   4158.43,
-   4164.34,
-   "Find us, hang out, come grab some food and look around and just get to... Hang out with some folks together."
-  ],
-  [
-   4165.06,
-   4173.8,
-   "And then finally, this week, we had an addition to our church, Hazel, Brooke, and they was born, and everybody's doing well."
-  ],
-  [
-   4174.2,
-   4184.68,
-   "I see you guys back there. Everybody's doing well, but there is a shower coming up in a few weeks on the 18th for ladies from 2 to 4."
-  ],
-  [
-   4185.06,
-   4192.46,
-   "There's a RSVP in the email, so make sure that you check on that, and you can RSVP and get some more in the details."
-  ],
-  [
-   4193.28,
-   4195.64,
-   "All right, let me pray for us and we sit down."
-  ],
-  [
-   4195.76,
-   4203.34,
-   "God, I thank you for the opportunity to come together this morning to hear from your word, to understand what your prophet has said to us."
-  ],
-  [
-   4204.24,
-   4211.32,
-   "Lord, we recognize that we live in difficult days and yet, Lord, we also recognize that you are sufficient."
-  ],
-  [
-   4211.82,
-   4217.94,
-   "And so, Lord, I pray that you would help us to turn our gaze, to bow our knee to the Shepherd King."
-  ],
-  [
-   4218.44,
-   4230.06,
-   "And that as we do, Lord, you would change and transform our hearts, that we would be people that love mercy, that seek justice, and that walk humbly with our God."
-  ],
-  [
-   4230.6,
-   4237.26,
-   "Lord, convict us where we are not and turn us to the King where we need to be changed and transformed."
-  ],
-  [
-   4237.8,
-   4245.9,
-   "Lord, send us out to be your ministers in the places that you take us, and then bring us back together next week to worship and to honor you together."
-  ],
-  [
-   4246.1,
-   4248.12,
-   "In Jesus' name, amen. You're dismissed."
-  ]
+  [0.0, 3.74, "Always wonderful. My name is Brenner. I get to be one of the worship leaders this morning."],
+  [4.4, 10.28, "I got Troy on keys. I got Emily singing with me on host."],
+  [10.56, 12.98, "I'm over there on bass. And Christy playing drums this morning."],
+  [13.2, 22.36, "So we're just here. We're going to sing, get worship in, and use this time to kind of open the hearts and get ready for the message that's going to be given today."],
+  [22.6, 26.6, "So if you guys would like to stand, we can go ahead and get singing."],
+  [29.69, 32.93, "Good Lord, I pray this morning that you just be with us this morning."],
+  [33.21, 36.97, "Please allow us to all take away something new this morning."],
+  [37.27, 39.59, "Just pray for the fellowship and this congregation."],
+  [40.53, 45.59, "Just be in this place this morning and allow us to just always take something new away from here."],
+  [45.79, 629.98, "So in Jesus' name, amen. For we saw his star when it rose, and have come to worship him."],
+  [630.59, 636.33, "When Herod the king heard this, he was troubled, and all of Jerusalem with him."],
+  [636.59, 644.79, "And assembling all the chief priests and scribes of the people, he inquired of them where the Christ was to be born."],
+  [645.17, 669.36, "They told him in Bethlehem of Judea. So for it is written by the prophet, And you, O Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for from you shall come a ruler who will shepherd my people."],
+  [669.99, 677.13, "Then Herod summoned the wise men secretly, and ascertained from them what time the star had appeared."],
+  [677.49, 683.59, "And he sent them to Bethlehem, saying, Go and search diligently for the child."],
+  [684.06, 693.27, "And when you have found him, bring me word that I may come and worship him."],
+  [694.18, 697.7, "After listening to the king, they went on their way."],
+  [698.04, 707.5, "And behold, the star that they had seen when it rose went before them until it came to rest over the place where the child was."],
+  [707.8, 712.94, "And when they saw the child, they rejoiced exceedingly with great joy."],
+  [713.57, 720.33, "Going into the house, they saw the child with Mary his mother, and they fell down and worshiped him."],
+  [720.59, 727.55, "Then opening their treasures, they offered him gifts, gold and frankincense and myrrh."],
+  [728.28, 735.56, "And being warned in a dream not to return to Herod, they departed to their own country by another way."],
+  [1273.95, 1465.47, "Good morning. If you're new here or we just haven't got a chance to meet, My name is Jacob Page, and I'm the pastoral resident here at Hope Church."],
+  [1466.15, 1470.87, "And I'm so glad that if this is your first time, that you're here joining us today."],
+  [1471.07, 1473.17, "It could have been anyone else. We just come here."],
+  [1474.16, 1480.63, "So, and we are continuing our summer series entitled 12 Learning."],
+  [1481.13, 1488.79, "Right up there. So, before we get into the text today, I want to share a little bit of a personal story."],
+  [1492.28, 1496.82, "I got a text from the pastor's wife at a church I had been going to for the last five years."],
+  [1497.51, 1500.65, "The text was sent out to the whole congregation in Town of Mormon."],
+  [1500.95, 1506.63, "There was going to be church this Sunday, but there would be a special meeting at their house that Sunday night."],
+  [1507.39, 1513.26, "I remember entering their house, confused like everybody else."],
+  [1514.57, 1518.73, "See, our pastor had shared some very heartbreaking news with us."],
+  [1519.39, 1523.73, "He had confessed to cheating on his wife with prostitutes for several years."],
+  [1524.5, 1529.56, "Everyone in the room, including myself, was in shock and disbelief."],
+  [1530.54, 1535.41, "No one saw this coming. I had a close relationship with this pastor."],
+  [1535.87, 1538.37, "He was a mentor, and he was a father figure."],
+  [1540.0, 1545.98, "I was close friends with one of his sons, and I had dinner with him and his family several times throughout the years."],
+  [1547.32, 1556.54, "He did the eulogy for my parents' funeral, and I looked up to him for spiritual guidance only to learn that as he was shepherding me."],
+  [1556.86, 1564.04, "He was also living a double life. The saddest part of this story is that it's not unique."],
+  [1564.9, 1573.18, "It's common today to hear of pastors, politicians, corporate leaders committing massive moral failures."],
+  [1574.42, 1579.54, "Maybe my story reminds you of a past experience with a leader who had a similar failure."],
+  [1580.18, 1588.72, "Perhaps it was a boss. We've been promising you a promotion just to get more work out of you, only to never deliver on the promise."],
+  [1589.09, 1598.0, "Or one too many political scandals, false promises from your local politician that has corroded your confidence in just leaders."],
+  [1598.95, 1601.45, "Or maybe you have a story of the same as the Bible."],
+  [1602.41, 1605.77, "See, these stories create a visceral gut reaction."],
+  [1606.51, 1610.77, "We want leaders who will lead with integrity and justice."],
+  [1612.05, 1622.66, "And it seems, and since the rise of In the internet and social media, it seems as though we have bombarded with these kinds of stories all the time."],
+  [1623.72, 1631.04, "And all of this leads us to ask, where is God at work in the midst of unjust leaders?"],
+  [1632.52, 1636.2, "See, there is a prophet named Micah who addresses this great question."],
+  [1636.42, 1645.42, "As we continue our summer series on the Minor Prophets entitled 12 Burning Men, we'll be looking at Micah, the sixth Minor Prophet."],
+  [1645.8, 1650.54, "And there's a little bit of a cheat sheet for you guys."],
+  [1651.2, 1656.22, "But just as a reminder, the minor prophets are called minor because they're linked."],
+  [1656.72, 1659.64, "But there is nothing minor about their message."],
+  [1661.62, 1666.88, "The book of Micah starts on page 736 in your pew Bibles."],
+  [1667.44, 1671.8, "But before we get into the message of the book, I want to set the context."],
+  [1672.42, 1675.48, "Starting at the beginning of chapter 1, verse 1."],
+  [1676.52, 1694.96, "If you're there, it reads, There's two things I want to note."],
+  [1695.36, 1702.23, "First is that Micah introduces himself by his place of origin rather than by his parents."],
+  [1702.93, 1707.51, "He is Micah of Moresheth, and Moresheth was a small village."],
+  [1707.85, 1714.07, "Southwest Jerusalem. And second, that he prophesied are the reigns of these three kings."],
+  [1714.99, 1726.81, "That one makes him a contemporary of Hosea and Isaiah, but it also would give us a rough time span about 20 to 30 years."],
+  [1728.5, 1735.8, "And Jonathan and Hezekiah were considered, for the most part, good kings, while Ahaz is reigned in Judah, much like Israel."],
+  [1736.97, 1740.79, "Kings in the North resembled the pagan nations surrounding them."],
+  [1741.81, 1750.3, "So as we get into the message this morning, we will take a look at God's view of these leaders from three different angles."],
+  [1751.0, 1760.12, "One, God's response to corrupt leaders, God's response to corrupt people, and God's solution to both."],
+  [1762.6, 1768.78, "The first point that Micah makes in his book is that God's response to corrupt leaders."],
+  [1770.01, 1781.54, "Starting at the beginning of chapter 3, which is on the next page of your pew Bibles, starting in verse 1, we read, Hear, you heads of Jacob, and rulers of the house of Israel."],
+  [1782.37, 1794.0, "Is it not for you to know justice, you who hate the good and love the evil, who tear the skin from off my people, and their flesh from off their bones?"],
+  [1794.91, 1798.57, "Who eat the flesh of my people and flay their skin?"],
+  [1807.26, 1813.64, "Micah calls these leaders lovers of evil because they neglect justice."],
+  [1814.46, 1820.82, "He even likens the mistreatment of the people to cannibalism."],
+  [1821.52, 1827.22, "See, the leaders of the people of Israel were referred to as shepherds and prophets."],
+  [1827.9, 1836.41, "But instead of calling them shepherds, he's calling them wild beasts, instead of resembling the righteous and just leaders that they were supposed to be."],
+  [1837.76, 1841.46, "But it wasn't just the kings who had been corrupt during this time."],
+  [1841.86, 1844.28, "It was also the priests and the prophets as well."],
+  [1845.36, 1849.12, "Going on to the next page in chapter 3, starting in verse 9."],
+  [1850.65, 1860.31, "Hear this, you heads of the house of Jacob, and rulers of the house of Israel, who detest justice, and make crooked all that is straight."],
+  [1876.15, 1888.19, "There are three significant offices in the Old Testament, priest, prophet, and king, and each one played a vital role in the life and governance of God's people."],
+  [1889.75, 1903.94, "The priests were responsible for it. The prophets were responsible for proclaiming God's justice and God in covenant requirements."],
+  [1904.16, 1909.08, "And the kings were responsible for upholding judgment and civil law."],
+  [1909.96, 1918.12, "The heads, mentioned in verse 1, were the chiefs and judges of the clans of the tribes of Israel who operated under the king's authority."],
+  [1919.2, 1922.32, "And they had abandoned their original purpose."],
+  [1927.67, 1934.59, "See, God had been clear from the nation's inception how leaders were to conduct themselves."],
+  [1935.17, 1937.99, "There will be three verses coming from Deuteronomy."],
+  [1938.11, 1959.5, "You don't have to turn there. But in Deuteronomy 10, verse 17, it states, Judges were instructed in Deuteronomy chapter 16 verse 19 not to pervert justice."],
+  [1960.02, 1969.56, "You shall not show partiality, and you shall not accept a bribe, for a bride blinds the eyes of the wise and subverts the cause of the righteous."],
+  [1970.18, 1978.74, "And in the curse section in Deuteronomy chapter 27, one of the events to God is bribery."],
+  [1979.15, 1987.26, "In Deuteronomy chapter 27, Verse 25 states, Cursed be anyone who takes a bride to shed innocent blood."],
+  [1989.09, 2000.94, "Bribery doesn't reflect God's character of justice and righteousness, and the leaders of God's people, who should reflect God's character back to them, are basically lying about God."],
+  [2001.49, 2010.88, "They have blasphemed the name of the Lord, and the leaders in their greed have broken the third commandment, you shall not take the Lord's name in vain."],
+  [2012.82, 2023.23, "They say in the latter half, going back to Micah 3, verse 11, they say that it is not the Lord in the midst of us."],
+  [2023.49, 2029.36, "No disaster shall come upon us. What is the consequences for their sin?"],
+  [2031.03, 2034.81, "What is God's response to their blasphemy?"],
+  [2036.98, 2052.6, "Two, silence and destruction. Backing up to verse 6 in chapter 3, it states, Therefore, it shall be night to you, without vision, and darkness to you, without divination."],
+  [2053.3, 2058.52, "The sun shall go down on the prophets, and the day shall be black over them."],
+  [2059.12, 2064.26, "The seers shall be disgraced, and the binders put to shame."],
+  [2064.83, 2069.75, "They shall all cover their lips, for there is no answer from God.\""],
+  [2071.83, 2075.59, "The Lord is basically shutting himself off from the leaders."],
+  [2075.81, 2078.53, "He says, you will no longer speak on my behalf."],
+  [2080.07, 2084.58, "Secondly, He will remove them from their place."],
+  [2086.0, 2101.46, "At the end of chapter 3, verse 12, Therefore, because of you, Zion shall be plowed as a field, and Jerusalem shall become a heap of leaves, and the mountain of the house of wooden heights."],
+  [2103.5, 2112.82, "The leaders had built Zion, Jerusalem, on not justice and fairness, but on injustice and greed."],
+  [2116.4, 2125.44, "The process of plowing, if you're familiar with the farming analogy, is the loosing and turning over and breaking up of the top soil."],
+  [2125.78, 2129.9, "It means that everything on the top is destroyed to make way for something better."],
+  [2130.5, 2137.47, "What Micah is basically saying is, the Lord is removing you and taking you out of town."],
+  [2138.94, 2143.35, "Some of you might be thinking to yourself, Jacob, what's the big deal?"],
+  [2144.55, 2148.96, "They're crooks. No big deal, right? I mean, we've got crooks today."],
+  [2149.42, 2151.56, "Half of our elected officials are crooks."],
+  [2154.89, 2159.07, "Possibly. So same story, different time and location, right?"],
+  [2159.81, 2180.45, "Well, there's two big issues. One, which I've already covered already, is that when corrupt leaders lead in the name of the Lord, and people who claim to be pastors, when they Leading immorality is a mark against the name of God."],
+  [2181.34, 2187.58, "It is basically taking the Lord's name in vain as they are not properly reflecting God's character back to the people."],
+  [2188.59, 2195.98, "The second thing that applies to all leaders is that when corrupt leaders are in charge, people get hurt."],
+  [2197.36, 2199.94, "I'm not just talking about people you don't know."],
+  [2200.4, 2210.43, "I'm talking about people you do know. When the law is not enforced, when people are cheated out of their own paychecks, their homes, Criminals get off for you."],
+  [2210.71, 2213.75, "The marginalized stay marginalized. People get hurt."],
+  [2215.05, 2219.55, "And I'm talking about your neighbors. I'm not just talking about the ones you don't like."],
+  [2219.71, 2220.85, "I'm talking about the ones you do like."],
+  [2220.93, 2223.97, "I'm talking about the ones that you invite over to your house for dinner."],
+  [2224.85, 2228.37, "I'm talking about your friends, even those friends that are family."],
+  [2229.48, 2231.04, "And I'm even talking about your own family."],
+  [2232.0, 2234.94, "Your grandson, who's about to start his freshman year in college."],
+  [2235.16, 2237.24, "Your daughter, who's about to start driving soon."],
+  [2237.4, 2240.02, "Your spouse in 10 years. I'm talking about those people."],
+  [2242.06, 2244.6, "But the problem isn't also just corrupt leaders."],
+  [2245.18, 2255.23, "The problem is, the problem does. Which leads to the second point in Michael's book, God's response to the corrupt people."],
+  [2256.66, 2260.66, "See, leadership, whether good or bad, is like a spring on a mountain top."],
+  [2261.24, 2270.38, "And as the spring of water flows down the valley and provides nourishment for a lot to exist, so also is bad leadership."],
+  [2270.76, 2276.32, "But if someone were to pollute it, Then the valley below would start to die."],
+  [2276.88, 2283.24, "The people of Israel and Judah had begun to emulate their corrupt leaders."],
+  [2284.66, 2293.36, "The Lord calls them out for their wicked desires back in chapter 2, verse 1."],
+  [2295.0, 2317.63, "It states, It is an idiom for plotting and scheming wicked deeds."],
+  [2317.85, 2324.29, "It's saying that your wicked intentions, the things you're doing, come from your heart."],
+  [2324.69, 2335.62, "And what are these wicked deeds? And I don't have time to go through it today, but in chapter 2 verse, it's detailing the unlawful seizure of one's property."],
+  [2336.01, 2343.89, "Even going down to verse 9, it's even speaking of the mistreatment of women, most likely widows and orphans."],
+  [2345.24, 2350.97, "The evidence is a criminal, and any court of law would find these people guilty."],
+  [2352.81, 2359.99, "And there is quite literally a court scene that the Lord has in chapter 6 verse 1."],
+  [2361.61, 2370.85, "It states, And let the hills hear your voice."],
+  [2371.81, 2374.95, "Hear, you mountains, the indictment of the Lord."],
+  [2375.74, 2381.74, "In you enduring foundations of the earth, the Lord has an indictment against his people."],
+  [2382.47, 2391.24, "He will contend with Israel. Basically, the Lord is guiding a jury, a witness, and it is all of creation."],
+  [2392.05, 2397.31, "And all of creation is here to witness how Israel has failed to keep the law."],
+  [2399.4, 2403.68, "What the Lord's indictment is, that they have disregarded the law."],
+  [2407.47, 2421.65, "He goes on for the next three verses talking about reminding them of the Exodus, reminding them how he made Balaam prophesy blessing rather than curses, how they break the covenant at Shetham and then renew the covenant at Gilgal."],
+  [2421.87, 2430.29, "Basically the Lord is saying from every step of the way from out of Egypt to the promised land, I delivered you even when you bailed against me."],
+  [2431.47, 2435.99, "And what's the people's reply? We get that in verse 6 and 7."],
+  [2464.52, 2467.86, "Basically, the people are saying, you did everything you told us to do."],
+  [2469.86, 2476.87, "What's the big deal? See, we tend to think during this time that they had just completely stopped all in the law."],
+  [2477.37, 2481.83, "That they had stopped before we had sacrificed to stop keeping the festival, and they didn't."],
+  [2482.33, 2484.31, "They stopped the proper worship of Yahweh."],
+  [2484.43, 2487.89, "They had started to include other gods among Yahweh."],
+  [2488.47, 2504.1, "And this idolatry that led them The Lord's reply to this is the most famous verse in this whole book."],
+  [2504.75, 2512.42, "What does the Lord require of you? To do justice, to love kindness, to walk humbly with your God."],
+  [2513.33, 2518.41, "It's not about a checklist, but it is a matter of the heart."],
+  [2518.87, 2524.58, "The greater issue in this whole book It is not corrupting leaders acting unjustly."],
+  [2525.45, 2528.17, "It is not their influencing the people."],
+  [2528.43, 2536.43, "The issue at the heart of this book, like the whole storyline of Scripture, is a heart in rebellion towards God."],
+  [2537.17, 2544.13, "It is a, my way is greater than your way, and I will have my way even if it comes at the expense of another."],
+  [2544.83, 2549.05, "I will cover my guilt with religiosity so no one will see it."],
+  [2550.41, 2554.95, "See, unfortunately, we see the same kind of religiosity today."],
+  [2555.73, 2564.45, "Of course, we're not making sacrifices and keeping festivals, but it's easy to turn going into church to another way of earning God's favor."],
+  [2566.1, 2575.92, "Volunteering in children's church to prop up your image of yourself as a good, moral Christian while secretly living a double life."],
+  [2576.85, 2596.72, "Giving to charity And turning around and doing whatever you can to cheat others, doing whatever religious deeds we can to get on God's good side while knowing to do the basics, to do justice, to love kindness, to love harmony, to God."],
+  [2597.96, 2610.4, "And I can give you a detailed action plan about how to do these three things, but the thing is, it's not about actions, but about the state of war."],
+  [2613.58, 2622.54, "Going back to the metaphor of the spring on the mountaintop, that bad leadership is like polluted water that causes everything to die."],
+  [2623.26, 2629.4, "Our first appearance, Adam and Eve, polluted that spring a long time ago."],
+  [2630.19, 2633.57, "And there's nothing that you and I can do anything about it."],
+  [2635.32, 2641.98, "We don't need better earthly leaders to get their act right, nor do we need people to stop acting like they're correct leaders."],
+  [2643.53, 2648.82, "The leaders are corrupt, and the people who follow them are the same."],
+  [2649.75, 2656.41, "Any surface level effort to reform through religious observance will ultimately always fall short."],
+  [2657.7, 2661.84, "So what do we do? Wait for impending judgment?"],
+  [2662.36, 2667.7, "God's impending judgment upon us? The heart of the issue is that we need a new heart."],
+  [2668.22, 2671.52, "We need a shepherd king who can transform hearts."],
+  [2673.54, 2677.56, "Which leads me to the third point in the book."],
+  [2678.56, 2683.92, "It is a shepherd king to come to redeem a people and transform their hearts."],
+  [2686.48, 2689.54, "It is a promise of a figure to come, a shepherd king."],
+  [2690.01, 2716.97, "In Micah 2, verse 12, it states, There's two observations I want to make from this verse."],
+  [2717.6, 2727.02, "The first is that it's a first-person pronoun, and the context is indicating this is Yahweh speaking, that God will show up and He will take charge."],
+  [2727.96, 2742.6, "And the second, that the verbs assemble, gather, set, basically Yahweh is saying the same thing in three different ways, that He is coming to collect His people, and going on into the next following verse, in verse 13."],
+  [2743.25, 2746.39, "He who opens the breach goes up before them."],
+  [2746.63, 2750.55, "They break through past the gate, going out by it."],
+  [2750.75, 2755.75, "The king will pass on before them. The Lord is at their head."],
+  [2757.01, 2762.15, "Yahweh will deliver his people from wicked rulers just like he has done in the past."],
+  [2762.41, 2766.35, "We already see that already happening in what Jesus has done for us."],
+  [2767.88, 2773.24, "But we would expect Yahweh to come in, guns-believing, out of Jerusalem."],
+  [2774.28, 2777.58, "Like the Avengers, or any kind of action hero."],
+  [2777.8, 2797.1, "No, no, notice the contrast here. See, Gospel writer Matthew picks up on this contrast as well, noting the prophecy, noting Jesus' prophetic birth seven hundred years before he was born."],
+  [2797.4, 2824.78, "He says, We usually skip over the significance of Jesus being born in Bethlehem."],
+  [2824.96, 2831.8, "We read this story during Christmas time and our attention is on sweet baby Jesus in his golden fleece diaper."],
+  [2832.18, 2839.98, "But we skip over the next line, who are too little to be among the clans of Judah."],
+  [2841.07, 2847.63, "See, Bethlehem is a tiny, insignificant village, especially compared to Jerusalem."],
+  [2848.12, 2859.18, "But this tiny, insignificant village will produce a ruler who will come to overthrow these corrupt leaders, striking at heart of their pride."],
+  [2860.52, 2871.02, "But there is also encouragement. See, it speaks to those who have been oppressed by these wicked leaders that they are not seen and recognized, that they are a shepherd king."],
+  [2873.66, 2881.45, "The shepherd king isn't just able to empathize with him, he is also able to transform him."],
+  [2883.06, 2921.8, "Going to verse 12, it states, These verses are showing that one day Yahweh will cleanse His people from these pagan periods."],
+  [2922.44, 2928.24, "But we've already experienced that now when Christ has done in our hearts by the work of the Holy Spirit."],
+  [2928.9, 2933.8, "Christ has begun to circumcise our hearts and take away that heart of stone."],
+  [2934.11, 2941.54, "And give us a heart of flesh. And all of this is done because He took on our punishment and gave us His righteousness."],
+  [2943.23, 2947.57, "We may not think that bribery is not a big deal, but it is a very big deal."],
+  [2948.57, 2953.93, "We aren't just getting off scot-free. We deserve the punishment and judgment for our sins."],
+  [2954.07, 2963.97, "But it is Christ who takes on our punishment and gives us His righteousness, gives us a heart to do justice, to our kindness, to walk humbly."],
+  [2966.37, 2968.41, "But see, there's a tension that we feel."],
+  [2969.19, 2981.51, "Even though Christ has begun the work of cutting off the idols in our lives, what do we do about the fact that we still have crooks running the show?"],
+  [2982.23, 2987.77, "If the shepherd king has truly come, then why do we still have crooks around?"],
+  [2989.82, 2995.44, "This is referred to what theologians call it already, not yet."],
+  [2995.96, 3010.26, "That Christ has already come and begun that work of transforming a people that will do justice, love, kindness, and walk humble, but that day is not fully consummated."],
+  [3010.48, 3018.52, "And that is at Christ's second coming. And Micah prophesies that day, when that day will be fully consummated."],
+  [3020.62, 3036.41, "In chapter 4, starting in verse 1, Let the mountain of the house of the Lord shall be established as the heights of the mountain, and it shall be lifted up above the hills."],
+  [3036.77, 3051.06, "The people shall flow to it, and many nations shall come and say, Come, let us go up to the mountain of the Lord, the house of the God of Jacob, that he may teach us his ways, that we may walk in his paths."],
+  [3051.76, 3056.44, "For out of Zion shall go forth the law, and the word of the Lord from Jerusalem."],
+  [3057.42, 3063.5, "He shall judge between many people, and he shall decide the speeds for strong nations far away."],
+  [3063.88, 3068.6, "They shall beat their swords in the plowshares, and their spears in the pruning hooks."],
+  [3069.14, 3075.34, "The nations shall not lift up a sword against the nation, and neither shall they learn war anymore."],
+  [3077.19, 3083.83, "But they will sit every man under his body and under his victory, and no one shall make them afraid."],
+  [3084.15, 3086.39, "The mouth of the Lord of hosts has spoken."],
+  [3089.55, 3093.09, "There's three observations I want to make from this passage."],
+  [3093.85, 3103.31, "The first, and this seems kind of obvious and I think it's redundant, but that chapter 4 verse 1 comes after chapter 3 verse 12."],
+  [3104.81, 3107.25, "I paid a lot of money intimidating to learn that."],
+  [3108.65, 3116.93, "No, but in all seriousness, this is God's response in verse 12 to those wicked leaders."],
+  [3117.17, 3120.69, "Going back to the image of plowing a field."],
+  [3121.02, 3126.69, "You only plow a field to plant some. And this is what the Lord is planting."],
+  [3127.37, 3132.65, "That He's planting a mighty mountain greater than all the wicked leaders."],
+  [3134.95, 3138.47, "And then two, that this will happen in the latter days."],
+  [3138.67, 3141.23, "Or this is also a reference to the day of the Lord."],
+  [3141.59, 3146.47, "That this is the fully consummated day of the Lord that is yet to come."],
+  [3147.46, 3159.77, "And then three, that this time will be The time when right judgment will be given and that peace will exist, not just in Israel and Judah, but among the nations."],
+  [3161.15, 3167.77, "Verse 3 even talks about a day when they will beat their swords and the plowshares and their spears and their pruning hooks."],
+  [3168.47, 3176.71, "It's basically the equivalent of saying, we don't need guns anymore, we might as well take the barrels and convert them into pipes for plumbing."],
+  [3177.25, 3180.47, "I would not recommend that as someone who worked for maintenance."],
+  [3181.8, 3183.78, "But this is a day of everlasting peace."],
+  [3183.88, 3187.0, "This is a day when you don't have to lock your doors at night."],
+  [3187.4, 3191.1, "A day where anxiety and stress are a distant memory."],
+  [3191.76, 3197.0, "And this is good news for us, but that day has not fully yet come."],
+  [3198.4, 3222.75, "So, what do we do today? Micah prophesied in the day when the people of Judah were quick to rip each other off, And even King Ahaz sacrificed his own son."],
+  [3223.53, 3227.15, "This is Micah's response in chapter 7 verse 7."],
+  [3227.91, 3234.51, "As for me, I will look to the Lord and I will wait for the God of my salvation."],
+  [3235.09, 3246.58, "My God will hear me. See, as I've been reflecting on the book of Micah the last couple weeks from hearing this message and even on my own past experiences."],
+  [3247.43, 3258.91, "I kind of come to the harsh reality of living on this side of eternity, is that corrupt leaders will come and go, and other corrupt leaders will come again."],
+  [3260.34, 3265.92, "See, the leadership problem we see in Micah's day and all day, ultimately, is a heart problem."],
+  [3267.39, 3270.45, "A problem that can only be solved by a shepherd king."],
+  [3271.42, 3274.18, "We have an advantage that Micah did not have."],
+  [3274.7, 3278.96, "We are on the other side of the cross, but we are still waiting for Christ's return."],
+  [3279.85, 3286.67, "It's easy to focus our attention on corrupt leaders in a world."],
+  [3287.17, 3300.05, "But the answer isn't about getting the bad guys out, about making bright reforms, but it's about turning our gaze to a shepherd king and waiting for his peer."],
+  [3300.77, 3309.84, "And this is the message of Micah. The solution to wicked leadership is a shepherd king who can change people's hearts."],
+  [3310.91, 3331.77, "Will you join me in prayer? Dear Lord, thank you for sending your Son to live a life we cannot live, and to guide you."],
+  [3333.98, 3345.8, "That you have begun the work of transforming the people into your likeness, and that one day you will come again."],
+  [3348.04, 3352.23, "Lord, may you sustain us in this fallen world."],
+  [3352.75, 3362.32, "And when wicked leaders rise, may we not turn our gaze to them, but may we turn our gaze to you."],
+  [3371.17, 3397.48, "As we continue to worship, we come to the time of communion, and I think it's fitting, as you think about the book of Micah, it's reminding us to look back, but it's also reminding us to look forward just as communion does, right?"],
+  [3398.48, 3412.74, "As Paul is talking about communion, he says, That as often as we eat this bread and we drink this cup, we proclaim the Lord's death, which is looking back until he comes, which is looking ahead."],
+  [3413.88, 3418.76, "And so as Jacob said, we sit in this already not yet tension of life, right?"],
+  [3418.78, 3428.14, "We see the corruption around us. We feel the injustice personally, nationally, but we also know the solution."],
+  [3429.26, 3431.92, "And the solution is a more religiosity, right?"],
+  [3432.74, 3447.07, "Micah has told us that. It's not about being more religious, but it's about coming and bending our knee to the shepherd king who has already lived a perfect life, died a sacrificial death, and has been risen again."],
+  [3447.31, 3462.24, "And we come following him. And so the tables are there prepared to take him in and to be reminded and be pointed to him, to come to him in confession and receive his forgiveness."],
+  [3464.06, 3471.0, "We take the bread and the cup as a way of receiving that and having that grace given to us."],
+  [3472.53, 3476.59, "And it reminds us then that we are then following a different King."],
+  [3477.21, 3480.99, "And we can follow Him because we have a new and a transformed heart."],
+  [3482.6, 3488.68, "Our community tables are open to anyone who names the name of Christ that says, He is the one that I trust and I rest in."],
+  [3488.76, 3499.16, "He is the one that is my King. You don't have to be a member of our church, but we... Call you to be one that has made that true confession, that real confession of who he is."],
+  [3499.92, 3502.54, "So let me pray and then dismiss you to the tables."],
+  [3503.14, 3525.27, "Lord, we thank you that while we sit in this moment and we don't always understand the things that happen around us, as our day sometimes looks like Micah's day, Lord, may we turn to you in trust, knowing that you are the shepherd king that has come and will come again."],
+  [3526.75, 3545.02, "Lord, may we come to the tables, not in some religious observance, but come with our knees bowed, come declaring you as the only solution, the one who can transform not just the actions of evil people, but transforms us from the inside out."],
+  [3547.1, 3551.38, "Lord, bring us to the tables in repentance and in faith."],
+  [3552.8, 3557.16, "Lord, that you would be the one that we look to, that you would be the one that we trust in."],
+  [3557.77, 3567.43, "Lord, that we would be people of justice and mercy and humble because we know the one who has come and done all of those things."],
+  [3569.61, 3575.21, "Lord, we rest and we trust in you. Let us receive this grace in Jesus' name."],
+  [3576.86, 4071.68, "When you're ready, go and take it. For just a minute, if I haven't met you, my name is Andy Wolf."],
+  [4071.82, 4076.96, "I'm the lead pastor here at Hope, and we just want to thank you for taking the time to come and to worship with us this morning."],
+  [4077.4, 4080.38, "A couple things before you go that we want to make you aware of."],
+  [4080.62, 4092.48, "First, if you are here with us for the first time, there is information back on that table that will tell you a little bit more about who we are, but there's obviously a lot of folks right around you that would love to answer any questions, and you can find one of us."],
+  [4093.26, 4100.76, "If you have some sort of need, whether that be spiritual, whether that be physical, we would love to come alongside you."],
+  [4100.84, 4107.38, "Find one of us that have been up here, and we'll take some time to listen, to pray together, to see what we might do to meet some of those needs."],
+  [4108.07, 4110.63, "We have several things coming up this summer to be aware of."],
+  [4110.73, 4114.23, "First, the youth is meeting tonight at 4.30, but they're not meeting here."],
+  [4114.35, 4119.37, "They are meeting at the Giles for a poll party, so 4.30 to 6.30."],
+  [4119.51, 4127.07, "If you don't know where that is, you can see Mason or the Giles that are sitting across the aisle right there, and they will give you directions to where they're going to be tonight."],
+  [4127.72, 4137.36, "We also have another one of our summer meetups, and that's just an opportunity for us to get together somewhere out in the community, hang out together, and maybe bring a friend with you."],
+  [4137.58, 4141.54, "And our next one is coming up this Wednesday down at the Providence Cruise Inn."],
+  [4141.6, 4144.52, "It starts at 5 o'clock and goes to, I think, about 8 o'clock."],
+  [4144.89, 4149.69, "I know if you come around 430, you can actually find a good parking space."],
+  [4149.69, 4158.21, "If you're willing to walk a little while, you might have to go a little bit further out, but I'll be there with one of my trucks and maybe a couple others."],
+  [4158.43, 4164.34, "Find us, hang out, come grab some food and look around and just get to... Hang out with some folks together."],
+  [4165.06, 4173.8, "And then finally, this week, we had an addition to our church, Hazel, Brooke, and they was born, and everybody's doing well."],
+  [4174.2, 4184.68, "I see you guys back there. Everybody's doing well, but there is a shower coming up in a few weeks on the 18th for ladies from 2 to 4."],
+  [4185.06, 4192.46, "There's a RSVP in the email, so make sure that you check on that, and you can RSVP and get some more in the details."],
+  [4193.28, 4195.64, "All right, let me pray for us and we sit down."],
+  [4195.76, 4203.34, "God, I thank you for the opportunity to come together this morning to hear from your word, to understand what your prophet has said to us."],
+  [4204.24, 4211.32, "Lord, we recognize that we live in difficult days and yet, Lord, we also recognize that you are sufficient."],
+  [4211.82, 4217.94, "And so, Lord, I pray that you would help us to turn our gaze, to bow our knee to the Shepherd King."],
+  [4218.44, 4230.06, "And that as we do, Lord, you would change and transform our hearts, that we would be people that love mercy, that seek justice, and that walk humbly with our God."],
+  [4230.6, 4237.26, "Lord, convict us where we are not and turn us to the King where we need to be changed and transformed."],
+  [4237.8, 4245.9, "Lord, send us out to be your ministers in the places that you take us, and then bring us back together next week to worship and to honor you together."],
+  [4246.1, 4248.12, "In Jesus' name, amen. You're dismissed."]
  ]
 }

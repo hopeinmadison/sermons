@@ -1,16 +1,33 @@
 {
  "id": "2022-10-30-worship-service-2-john-october-30-2022",
- "guid": "iYlTxE0cmzo",
  "title": "Worship Service - 2 John - October 30, 2022",
  "date": "2022-10-30",
- "published": "2022-10-30T18:14:58+00:00",
- "speaker": "",
  "passage": "2 John",
- "summary": "",
  "duration": 5400,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=iYlTxE0cmzo",
- "image": "https://i.ytimg.com/vi/iYlTxE0cmzo/hqdefault.jpg",
- "youtube_id": "iYlTxE0cmzo"
+ "published": "2022-10-30T18:14:58+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/iYlTxE0cmzo/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "iYlTxE0cmzo",
+   "url": "https://www.youtube.com/watch?v=iYlTxE0cmzo",
+   "at": "2022-10-30T18:14:58+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

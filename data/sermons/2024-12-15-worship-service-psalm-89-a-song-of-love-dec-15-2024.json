@@ -1,16 +1,62 @@
 {
  "id": "2024-12-15-worship-service-psalm-89-a-song-of-love-dec-15-2024",
- "guid": "lXaU2uWfAF0",
- "title": "Worship Service - Psalm 89, A Song of Love - Dec 15, 2024",
+ "title": "A Song of Love",
  "date": "2024-12-15",
- "published": "2024-12-15T19:00:20+00:00",
- "speaker": "",
  "passage": "Psalm 89",
- "summary": "",
+ "summary": "In this Advent sermon on Psalm 89, we see God's steadfast love as active, faithful and covenantal, shown in his promises to David and fulfilled in Jesus, David's son and Emmanuel. Yet the psalm also laments when God seems to have renounced those promises. Listeners are called not to stop crying out to God in suffering, to remember his past faithfulness, and to long for Christ's return.",
+ "topics": [
+  "God's Love and Mercy",
+  "God's Promises",
+  "Christmas"
+ ],
+ "sections": [
+  {"topic": "God's Sovereignty", "start": 2271, "end": 2577, "note": "God's supremacy over heaven, creation and his people"},
+  {"topic": "Suffering and Trials", "start": 2945, "end": 3259, "note": "Lamenting when God seems to have abandoned promises"}
+ ],
  "duration": 4165,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=lXaU2uWfAF0",
- "image": "https://i.ytimg.com/vi/lXaU2uWfAF0/hqdefault.jpg",
- "youtube_id": "lXaU2uWfAF0"
+ "published": "2024-12-15T19:00:20+00:00",
+ "bounds": {
+  "start": 1421,
+  "end": 3727
+ },
+ "transcript": {
+  "file": "transcripts/2024-12-15-worship-service-psalm-89-a-song-of-love-dec-15-2024.json",
+  "model": "large-v3-turbo",
+  "duration": 4165.1
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/lXaU2uWfAF0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "lXaU2uWfAF0",
+   "url": "https://www.youtube.com/watch?v=lXaU2uWfAF0",
+   "at": "2024-12-15T19:00:20+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "muse-spark", "was": "Worship Service - Psalm 89, A Song of Love - Dec 15, 2024"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "muse-spark"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "muse-spark"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "muse-spark"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "muse-spark"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

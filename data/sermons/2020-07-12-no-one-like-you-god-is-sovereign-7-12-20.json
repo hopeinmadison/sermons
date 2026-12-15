@@ -1,16 +1,31 @@
 {
  "id": "2020-07-12-no-one-like-you-god-is-sovereign-7-12-20",
- "guid": "zSqqnWk-FGk",
  "title": "No One Like You - God is Sovereign - 7-12-20",
  "date": "2020-07-12",
- "published": "2020-07-12T15:06:15+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 3111,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=zSqqnWk-FGk",
- "image": "https://i.ytimg.com/vi/zSqqnWk-FGk/hqdefault.jpg",
- "youtube_id": "zSqqnWk-FGk"
+ "published": "2020-07-12T15:06:15+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/zSqqnWk-FGk/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "zSqqnWk-FGk",
+   "url": "https://www.youtube.com/watch?v=zSqqnWk-FGk",
+   "at": "2020-07-12T15:06:15+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

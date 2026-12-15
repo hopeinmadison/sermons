@@ -1,16 +1,62 @@
 {
  "id": "2026-07-12-worship-service-habakkuk-july-12-2026",
- "guid": "3W47ATzYSKI",
- "title": "Worship Service - Habakkuk - July 12, 2026",
+ "title": "Habakkuk",
  "date": "2026-07-12",
- "published": "2026-07-12T16:50:46+00:00",
- "speaker": "",
  "passage": "Habakkuk",
- "summary": "",
+ "summary": "In this sermon on Habakkuk, Sean walks through the prophet's dialogue with God, from his complaint about injustice in Judah to God's surprising answer that he will use the Babylonians. God's reply, that the righteous shall live by faith, leads Habakkuk from confusion to a song of trust and praise. Listeners are encouraged to bring their questions and concerns honestly to God, to ask him to help their unbelief, and to live by faith while waiting for his full justice.",
+ "topics": [
+  "God's Sovereignty",
+  "Faith"
+ ],
+ "sections": [
+  {"topic": "Judgment and Hell", "start": 3289, "end": 3501, "note": "God pronounces five woes on proud, violent Babylon"},
+  {"topic": "Worship", "start": 3555, "end": 3826, "note": "Habakkuk answers with a song of trust and rejoicing"},
+  {"topic": "Christ's Return", "start": 3959, "end": 4079, "note": "Living in the already but not yet, awaiting full justice"}
+ ],
  "duration": 5123,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=3W47ATzYSKI",
- "image": "https://i.ytimg.com/vi/3W47ATzYSKI/hqdefault.jpg",
- "youtube_id": "3W47ATzYSKI"
+ "published": "2026-07-12T16:50:46+00:00",
+ "bounds": {
+  "start": 860,
+  "end": 4115
+ },
+ "transcript": {
+  "file": "transcripts/2026-07-12-worship-service-habakkuk-july-12-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5122.84
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/3W47ATzYSKI/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "3W47ATzYSKI",
+   "url": "https://www.youtube.com/watch?v=3W47ATzYSKI",
+   "at": "2026-07-12T16:50:46+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Habakkuk - July 12, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

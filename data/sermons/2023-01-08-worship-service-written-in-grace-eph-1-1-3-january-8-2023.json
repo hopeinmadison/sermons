@@ -1,16 +1,33 @@
 {
  "id": "2023-01-08-worship-service-written-in-grace-eph-1-1-3-january-8-2023",
- "guid": "2DZwJhXaAHE",
  "title": "Worship Service - Written In Grace - Eph. 1:1-3 - January 8, 2023",
  "date": "2023-01-08",
- "published": "2023-01-08T18:05:45+00:00",
- "speaker": "",
  "passage": "Ephesians 1:1-3",
- "summary": "",
  "duration": 4321,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=2DZwJhXaAHE",
- "image": "https://i.ytimg.com/vi/2DZwJhXaAHE/hqdefault.jpg",
- "youtube_id": "2DZwJhXaAHE"
+ "published": "2023-01-08T18:05:45+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/2DZwJhXaAHE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "2DZwJhXaAHE",
+   "url": "https://www.youtube.com/watch?v=2DZwJhXaAHE",
+   "at": "2023-01-08T18:05:45+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

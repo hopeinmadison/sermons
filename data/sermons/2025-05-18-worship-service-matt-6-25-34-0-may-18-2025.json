@@ -1,16 +1,55 @@
 {
  "id": "2025-05-18-worship-service-matt-6-25-34-0-may-18-2025",
- "guid": "QATdy76FPus",
- "title": "Worship Service - Matt. 6:25-34 0 May 18, 2025",
+ "title": "Kingdom Calm",
  "date": "2025-05-18",
- "published": "2025-05-18T18:23:59+00:00",
- "speaker": "",
  "passage": "Matthew 6:25-34",
- "summary": "",
+ "summary": "In this sermon on Matthew 6:25-34, Andy looks at Jesus' teaching on anxiety and suggests that its root is unbelief about who God is. He gives four reasons not to worry: God cares for us, as he cares for the birds; God rules over our lives; God provides for us, clothing the lilies; and God knows what we need. When anxiety makes us spin, Andy calls listeners to look at God's creation, trust God for today rather than tomorrow, seek first his kingdom, and consider his great provision in Christ.",
+ "topics": [
+  "Anxiety and Peace"
+ ],
  "duration": 5090,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=QATdy76FPus",
- "image": "https://i.ytimg.com/vi/QATdy76FPus/hqdefault.jpg",
- "youtube_id": "QATdy76FPus"
+ "published": "2025-05-18T18:23:59+00:00",
+ "bounds": {
+  "start": 1913,
+  "end": 4887
+ },
+ "transcript": {
+  "file": "transcripts/2025-05-18-worship-service-matt-6-25-34-0-may-18-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5090.13
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/QATdy76FPus/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "QATdy76FPus",
+   "url": "https://www.youtube.com/watch?v=QATdy76FPus",
+   "at": "2025-05-18T18:23:59+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matt. 6:25-34 0 May 18, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,55 @@
 {
  "id": "2025-07-27-worship-service-ecclesiastes-12-july-28-2025",
- "guid": "v0pWp_fRUOE",
- "title": "Worship Service - Ecclesiastes 12 - July 28, 2025",
+ "title": "Ecclesiastes 12",
  "date": "2025-07-27",
- "published": "2025-07-27T16:57:49+00:00",
- "speaker": "",
  "passage": "Ecclesiastes 12",
- "summary": "",
+ "summary": "In this sermon on Ecclesiastes 12, Andy draws Solomon's final conclusions about finding meaning in life. Solomon calls us to remember our Creator today, since life is short and patterns set in youth tend to last, and to seek God's wisdom over mere knowledge. The end of the matter is to fear God and keep his commandments, and Andy describes this fear as \"right-sizing\" God, transformed by the love of Christ seen in redemption. He calls listeners to remember their Creator, seek his wisdom, and rest in their Redeemer.",
+ "topics": [
+  "Fear of the Lord"
+ ],
  "duration": 5166,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=v0pWp_fRUOE",
- "image": "https://i.ytimg.com/vi/v0pWp_fRUOE/hqdefault.jpg",
- "youtube_id": "v0pWp_fRUOE"
+ "published": "2025-07-27T16:57:49+00:00",
+ "bounds": {
+  "start": 1785,
+  "end": 4888
+ },
+ "transcript": {
+  "file": "transcripts/2025-07-27-worship-service-ecclesiastes-12-july-28-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5166.34
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/v0pWp_fRUOE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "v0pWp_fRUOE",
+   "url": "https://www.youtube.com/watch?v=v0pWp_fRUOE",
+   "at": "2025-07-27T16:57:49+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Ecclesiastes 12 - July 28, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

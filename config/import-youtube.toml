@@ -1,0 +1,4 @@
+# This church's settings for the tool `import-youtube`. Anything left out takes the tool's default.
+# `uv run kit tool import-youtube` shows every setting, what it means and what is in force.
+
+playlist = "https://www.youtube.com/playlist?list=PLni19cx_WfWhGKJMSfTyvW2BAp3KoRIpG"

@@ -2,1975 +2,399 @@
  "model": "large-v3-turbo",
  "duration": 4182.68,
  "segments": [
-  [
-   0.0,
-   7.96,
-   "Trying to see, we'll get started. My name's Vicki and I'm going to introduce folks up here as my wife Sheridan."
-  ],
-  [
-   8.46,
-   11.22,
-   "I've got Kat singing with Christy and Tom."
-  ],
-  [
-   12.72,
-   18.72,
-   "So we're going to be doing the sound. So why are you here?"
-  ],
-  [
-   19.62,
-   24.32,
-   "It's a good song today. It's in the book of Ecclesiastes."
-  ],
-  [
-   26.17,
-   42.67,
-   "It's a great journey. I'm enjoying it. Try to put it in my words, it's about our hearts and what we long for, and how we turn into many different things."
-  ],
-  [
-   43.13,
-   48.37,
-   "We're really the best thing. That's the Old Testament."
-  ],
-  [
-   48.83,
-   49.99,
-   "That's the Old Testament. That's the Old Testament."
-  ],
-  [
-   52.03,
-   58.19,
-   "That's the Old Testament. Bring us forgiveness and love and joy."
-  ],
-  [
-   58.67,
-   69.45,
-   "We're going to sing together right now and enter into God's prayer."
-  ],
-  [
-   82.99,
-   87.23,
-   "That because of what Jesus Christ has done for us, we can come into the presence."
-  ],
-  [
-   87.69,
-   95.17,
-   "We can come because knowing that we've received life and mercy and grace in Him."
-  ],
-  [
-   95.93,
-   105.69,
-   "And so, Lord, we ask that you would be in our, as we sing a song, and listen to you, and consider what you have for us."
-  ],
-  [
-   105.69,
-   110.39,
-   "And as we fellowship together, that you'd be honored to glorify."
-  ],
-  [
-   110.62,
-   115.82,
-   "In Jesus name we pray, amen. So I want you to stand if you're able and would like to."
-  ],
-  [
-   116.54,
-   119.68,
-   "And let's sing together the Lord's Prayer."
-  ],
-  [
-   430.88,
-   498.68,
-   "My name is Andy Wolf, the pastor here. If I haven't been able to meet you, last week we read the account of the Ascension because we were close to the Ascension on the calendar and today is Pentecost Sunday."
-  ],
-  [
-   498.94,
-   503.22,
-   "And so I want to read to you a portion of what happened on that day of Pentecost."
-  ],
-  [
-   503.75,
-   508.97,
-   "It says in Acts chapter 2, when the day of Pentecost arrived, they were all together in one place."
-  ],
-  [
-   509.09,
-   515.35,
-   "And suddenly there came from heaven a sound like a mighty rushing wind, and filled the entire house where they were sitting."
-  ],
-  [
-   515.71,
-   520.87,
-   "And dividing tongues as a fire appeared to them and rested on each of them."
-  ],
-  [
-   521.03,
-   526.15,
-   "And they were filled with the Holy Spirit, and they began to speak in other tongues as the Spirit gave them utterance."
-  ],
-  [
-   526.71,
-   531.55,
-   "Now there dwelling in Jerusalem, Jews devout men of every nation under heaven."
-  ],
-  [
-   531.92,
-   539.12,
-   "And at this sound the multitude came together, and they were bewildered, because each one was hearing them speak in their own language."
-  ],
-  [
-   539.24,
-   544.06,
-   "And they were amazed and astonished, saying, Are not all these who speak in Galilean?"
-  ],
-  [
-   544.26,
-   547.76,
-   "And how is it that we hear each in his own language?"
-  ],
-  [
-   547.98,
-   556.56,
-   "And then down in verse 14, But Peter, standing at the eleven, lifted up his voice and addressed them, men of Judea and all who dwell in Jerusalem."
-  ],
-  [
-   557.01,
-   564.99,
-   "Let this be known, and give ear as to our words, for these people are not drunk, as you suppose, since it is only the third hour of the day."
-  ],
-  [
-   565.29,
-   571.95,
-   "And then again, down at verse 22. Men of Israel, hear these words."
-  ],
-  [
-   572.33,
-   579.51,
-   "Jesus of Nazareth, a man attested to you by God with mighty works and wonders and signs that God did through him in your midst."
-  ],
-  [
-   579.71,
-   585.45,
-   "As you yourselves know, this Jesus, delivered up according to the divine plan and foreknowledge of God."
-  ],
-  [
-   594.5,
-   612.02,
-   "And so we come together on a day like today celebrating the truth that Jesus came and he died and one of the things that he promised in John 17 is that he would send his spirit and that spirit would come to convict the world of sin and to indwell those that trusted faith."
-  ],
-  [
-   612.22,
-   615.02,
-   "And so we celebrate a day like the day of Pentecost."
-  ],
-  [
-   615.33,
-   619.13,
-   "On a Sunday like this. Let's stand and continue to sing together."
-  ],
-  [
-   1208.06,
-   1215.22,
-   "To focus on a missionary each month. And so this month, if you read Friday's newsletter, you saw that it's Mervat Nuehe."
-  ],
-  [
-   1215.52,
-   1221.56,
-   "You know, Mervat, we haven't focused on much lately because Mervat was on sabbatical last year."
-  ],
-  [
-   1222.22,
-   1225.6,
-   "And so I did get the opportunity to talk to Mervat the other day."
-  ],
-  [
-   1225.7,
-   1236.42,
-   "It was a great conversation. By the way, if Mervat ever comes here, and just so fancy visits, then you guys should... Seek me out to go to lunch with Ravai."
-  ],
-  [
-   1236.5,
-   1239.74,
-   "It's always a great time to have lunch with Ravai after she's here."
-  ],
-  [
-   1240.2,
-   1255.31,
-   "But anyway, and the conversations, missionaries wise, I'm not sure, but we have like one of the longest, we've been with Ravai and her family for about as long as we have any other missionary that I'm aware of."
-  ],
-  [
-   1255.59,
-   1260.57,
-   "And it started with her and her husband overseas and ministering."
-  ],
-  [
-   1261.81,
-   1267.79,
-   "Middle Eastern nations, and then it came over here and overseas, and she was translating Bible studies."
-  ],
-  [
-   1268.13,
-   1280.31,
-   "Well, through allallahi ups and downs, Rabat now has gotten to a point where her sons, kind of my son's age, maybe a little older, all went to college there in the town that they live in."
-  ],
-  [
-   1280.49,
-   1289.51,
-   "And through that, she ended up becoming the focal point of like the foreign students who were coming to two colleges in that town."
-  ],
-  [
-   1289.97,
-   1295.67,
-   "And so what happens now is they meet the foreign students at the airport and drive them to their dorms."
-  ],
-  [
-   1295.83,
-   1299.55,
-   "They makeallahi that they have furniture for the places that they're going to be living."
-  ],
-  [
-   1299.79,
-   1306.05,
-   "And so they have trucks and they take the furniture just to start kind of ministering to them."
-  ],
-  [
-   1306.29,
-   1311.08,
-   "So twice a month, Merva actually does food in her home."
-  ],
-  [
-   1311.4,
-   1320.0,
-   "And it's like grown from like 65, the last time I talked to her, about 100 students right now, coming in twice a month to Merva's home."
-  ],
-  [
-   1320.36,
-   1325.3,
-   "For just community with other foreign students."
-  ],
-  [
-   1325.82,
-   1332.84,
-   "So what this does is it creates an awesome opportunity for Rabat to demonstrate theallahi of Christ to others."
-  ],
-  [
-   1333.4,
-   1335.62,
-   "And through that, it opens up conversation."
-  ],
-  [
-   1336.36,
-   1338.28,
-   "So anyways, we were talking this past week."
-  ],
-  [
-   1338.4,
-   1348.9,
-   "She told me about, there was a Hindu lady that she was talking with who said, who was getting interested and said, you know, I think I'll add your God to my pantheon of gods."
-  ],
-  [
-   1349.56,
-   1352.24,
-   "And Ravotte's response was, you can't do that."
-  ],
-  [
-   1353.04,
-   1361.26,
-   "Anyway, she went to church with Ravotteallahi, and later they were going out to lunch, and she's like, why is your God so mean?"
-  ],
-  [
-   1362.01,
-   1363.81,
-   "She's like, what are you talking about mean?"
-  ],
-  [
-   1363.97,
-   1369.61,
-   "She's like, your God is a Jealous God. And she's like, that's exactly right."
-  ],
-  [
-   1369.89,
-   1375.25,
-   "And so when she asked that mean question, she's like, oh, how do I answer this question?"
-  ],
-  [
-   1375.79,
-   1379.43,
-   "And within a couple of seconds, The Holy Spirit gave her the right words, I think, to say."
-  ],
-  [
-   1379.65,
-   1384.63,
-   "And so talking to the student, she said, take, for instance, you write a paper."
-  ],
-  [
-   1384.77,
-   1388.25,
-   "You spend weeks and weeks researching for the paper."
-  ],
-  [
-   1388.37,
-   1395.21,
-   "You write this paper, and you've created this really nice paper that you're going to turn into your professor for a grade."
-  ],
-  [
-   1395.73,
-   1399.25,
-   "Are you going to allow someone else to put their name on that paper with you?"
-  ],
-  [
-   1400.39,
-   1413.13,
-   "And so it was a really cool way for her to write where a student would understand and belong, to be able to say, You know, you can understand the jealousy of God, saying, you know, I am the only God."
-  ],
-  [
-   1413.43,
-   1423.87,
-   "When she talks to Muslim students a lot of times, you know, they believe in Jesus, but then she has to be able to help them understand that Jesus is God."
-  ],
-  [
-   1423.87,
-   1434.81,
-   "So what happens here throughout her ministry is she gets the opportunity to explore with the students over, as they become more familiar with her, what her God is."
-  ],
-  [
-   1434.83,
-   1441.8,
-   "And she just lives out life. And with them, so that she loves them, and then they want to know what her hope is."
-  ],
-  [
-   1442.78,
-   1446.68,
-   "So anyway, the students will start arriving in August."
-  ],
-  [
-   1447.14,
-   1449.48,
-   "So one of her prayer requests, of course, is for that."
-  ],
-  [
-   1450.0,
-   1455.68,
-   "But then also, monetarily, right, to be able to make sure that the students have furniture and things like that."
-  ],
-  [
-   1455.76,
-   1459.44,
-   "If you guys would like to come alongside her, that would be a good thing as well."
-  ],
-  [
-   1459.76,
-   1465.21,
-   "So one other thing is she develops these lifelong relationships with these students."
-  ],
-  [
-   1465.68,
-   1470.09,
-   "So a lot of times if a student converts, they're disowned by their family."
-  ],
-  [
-   1470.63,
-   1479.25,
-   "And so just recently she got back from Ohio where she was with a former student who was having their third child."
-  ],
-  [
-   1479.79,
-   1486.27,
-   "So she was there visiting. And then if that's the case, right, she's becoming like a family figure with them."
-  ],
-  [
-   1486.55,
-   1494.99,
-   "So anyway, it creates a lifelong relationship, which is honestly one of the coolest missionary activities that I'm aware of that we have, right, is that."
-  ],
-  [
-   1495.15,
-   1500.35,
-   "So anyway, let me pray for Mervat for a second and then I'll dismiss everyone, not everyone, the kids upstairs."
-  ],
-  [
-   1501.39,
-   1510.95,
-   "Jim, sorry. Heavenly Father, thank you so much for our opportunity to be able to have been beside Mervat for so many years."
-  ],
-  [
-   1511.27,
-   1521.65,
-   "Thank you for the transition of her ministry and that she's always looking for ways to live out her life in a way that communicates and loves."
-  ],
-  [
-   1523.03,
-   1529.37,
-   "You and gives others hope. And I'm just thankful for the place that you've had her in the last several years."
-  ],
-  [
-   1529.55,
-   1532.19,
-   "I pray for her health. She continues to have health issues."
-  ],
-  [
-   1532.37,
-   1541.91,
-   "But I also pray for the students that are going to be there alongside or working with other students and the ministry that they have together."
-  ],
-  [
-   1542.11,
-   1546.55,
-   "I pray for the students who are going to be picking up this fall as they enter school."
-  ],
-  [
-   1546.73,
-   1550.79,
-   "And I just pray that you would bless that ministry."
-  ],
-  [
-   1551.13,
-   1560.45,
-   "Thank you again in Christ's name. All right, so now, why don't you guys get up for a sec, meet each other, just say hello, and then the young guy."
-  ],
-  [
-   1734.09,
-   1738.29,
-   "So, my name's Jim. I am not one of our two pastors."
-  ],
-  [
-   1738.53,
-   1742.75,
-   "You saw our senior pastor, Andy, just a few minutes ago, but we are in our summer series."
-  ],
-  [
-   1742.95,
-   1747.71,
-   "And in the summer series, Andy invites and challenges some others to come and do this."
-  ],
-  [
-   1747.93,
-   1755.39,
-   "And it's a time of a lot of preparation, and I enjoy the preparation for the most part."
-  ],
-  [
-   1756.2,
-   1763.34,
-   "The preparation begins with prayer. There's a lot of study, a lot more prayer, some study, a lot more prayer, and then a lot more prayer."
-  ],
-  [
-   1763.64,
-   1770.2,
-   "And then for me personally, because I'm wired the way I am, and it's genetic, I think, you know, there's also a lot of coffee."
-  ],
-  [
-   1771.56,
-   1774.86,
-   "And I think I've checked my zipper 20, 30 times."
-  ],
-  [
-   1775.4,
-   1785.11,
-   "And my wife, my wife who loves me and knows me so well, gave me parting, comforting words right before I came up today, and she said, did you check your zipper?"
-  ],
-  [
-   1787.08,
-   1795.67,
-   "So, you know, Susan Maynard. In light of that wisdom, maybe we should pray one more time."
-  ],
-  [
-   1797.07,
-   1799.93,
-   "Father God, thank you that we can gather together today."
-  ],
-  [
-   1800.47,
-   1803.31,
-   "Thank you that we can do these things because of what you have done."
-  ],
-  [
-   1803.69,
-   1806.09,
-   "Thank you for your love, your grace, and your mercy, Father."
-  ],
-  [
-   1806.33,
-   1807.63,
-   "I ask that you be with us this morning."
-  ],
-  [
-   1807.73,
-   1811.92,
-   "In Jesus' name, amen. So, we are in the Summer Series."
-  ],
-  [
-   1812.34,
-   1817.89,
-   "Andy introduced it two weeks ago. And I didn't have any way to work Bigfoot into this."
-  ],
-  [
-   1818.05,
-   1820.63,
-   "So I got nothing on Bigfoot except the first slide."
-  ],
-  [
-   1821.11,
-   1826.89,
-   "That's him. And so, you know, the title of this is Searching for Meaning."
-  ],
-  [
-   1827.51,
-   1837.33,
-   "And we are in Ecclesiastes. And if you want to look that up in your Bibles, I know Andy always tells you what page number it is in the Black Bible and before you're there in the chair."
-  ],
-  [
-   1837.55,
-   1842.87,
-   "I always forget that. But if you know where the three works of Solomon are, it's the one in the middle."
-  ],
-  [
-   1844.76,
-   1854.0,
-   "So Solomon is a really, really interesting study for us here in this relatively affluent and peaceful nation."
-  ],
-  [
-   1854.3,
-   1872.72,
-   "I know they can say, well, you know, relative is a big word there, but, you know, Solomon, as you know, was, God visited Solomon in a dream, and he asked him what he desired, and Solomon answered wisdom."
-  ],
-  [
-   1873.2,
-   1880.48,
-   "And because of that, God granted Solomon wisdom and also wealth, prosperity, and relative peace."
-  ],
-  [
-   1880.64,
-   1905.72,
-   "And so it's from that time frame and in that environment that Solomon, the wisest person not named Jesus to walk this earth, had the time to not only pontificate on these things in this search for meaning, but to actually experience and then Give this to us, his reflections."
-  ],
-  [
-   1906.24,
-   1910.12,
-   "So it's from that base that we go through this series."
-  ],
-  [
-   1910.64,
-   1914.08,
-   "You may know Saul in the brain from 970 to 931."
-  ],
-  [
-   1914.42,
-   1916.6,
-   "If you don't, it's not like I have that memorized."
-  ],
-  [
-   1916.6,
-   1931.14,
-   "I've got it written down. So I wanted to, when this first came out, I've learned from past years that it's wise to check the sermon titles just to make sure that you don't end up with hedonism, which I noticed."
-  ],
-  [
-   1931.5,
-   1934.76,
-   "That Andy had already assigned to Mason, which is a good thing."
-  ],
-  [
-   1935.2,
-   1942.28,
-   "I mean, when you're later in your pastoral residency, you need to preach on Hinduism, and then we can take it easier."
-  ],
-  [
-   1942.62,
-   1947.72,
-   "So I am nearing retirement, I hope, if that's whatever Joan says."
-  ],
-  [
-   1948.28,
-   1957.22,
-   "And I have this moment that I'm in to say, one, what do Susan Maynard and I look like in retirement?"
-  ],
-  [
-   1957.6,
-   1964.16,
-   "And two, is it? Is it realistic from Everett Jones' perspective?"
-  ],
-  [
-   1965.9,
-   1977.42,
-   "But also I have a reflection where you kind of look back over all those years and you say, okay, well, this is very different from Solomon, but it's not entirely."
-  ],
-  [
-   1978.14,
-   1983.08,
-   "What have I learned? Well, I learned I wanted to study this more and talk about it today."
-  ],
-  [
-   1984.29,
-   1986.43,
-   "My background has always been a lot of work."
-  ],
-  [
-   1986.65,
-   1988.51,
-   "I started working construction in my teens."
-  ],
-  [
-   1988.51,
-   1992.19,
-   "You could work commercial construction before you were 18 back then."
-  ],
-  [
-   1992.47,
-   1995.13,
-   "And I've just always done a lot of hard work."
-  ],
-  [
-   1995.65,
-   2001.35,
-   "My dad grew up very, very poor. And so, you know, very, very poor."
-  ],
-  [
-   2001.43,
-   2003.31,
-   "What do you do? Well, you work very, very hard."
-  ],
-  [
-   2003.71,
-   2012.46,
-   "And so he passed those things on. You know, we were that house that had the massive garden, and we worked all the time in it, and there was too much food."
-  ],
-  [
-   2012.56,
-   2015.08,
-   "You can't throw it away. Now we need to work and give it a hand."
-  ],
-  [
-   2015.38,
-   2017.68,
-   "That was just the environment that I grew up in."
-  ],
-  [
-   2019.42,
-   2026.07,
-   "And so now I look at this age, and I say to myself, can I stop doing that?"
-  ],
-  [
-   2026.27,
-   2030.07,
-   "You know? Now, I don't want to look at Dale Anton here, because that's a bit of a challenge."
-  ],
-  [
-   2030.55,
-   2035.25,
-   "You know, I could retire and enter the full-time mission field."
-  ],
-  [
-   2035.39,
-   2041.31,
-   "There is that. But when I look at retirement and I say, what is that going to be?"
-  ],
-  [
-   2041.51,
-   2044.05,
-   "And I'll steal another quote from Dale Endon once."
-  ],
-  [
-   2044.09,
-   2047.17,
-   "Am I going to sit on the front porch, drink coffee, and watch the neighbors go to work?"
-  ],
-  [
-   2047.79,
-   2052.35,
-   "Well, I do love sitting on the porch drinking coffee and watching the birds in the feeder."
-  ],
-  [
-   2052.61,
-   2058.21,
-   "And if you're young here today and you think, I want to climb the Rockies and, you know, kayak the Everglades."
-  ],
-  [
-   2058.62,
-   2063.44,
-   "There comes a point where adventure looks like sitting on the porch drinking coffee and watching the birds in the theater."
-  ],
-  [
-   2064.26,
-   2068.5,
-   "And it's pretty good, I'll tell you. You know, it's just a matter of perspective as well."
-  ],
-  [
-   2068.96,
-   2076.98,
-   "So I've got a feeling that if that day came and I didn't have any other thoughts in my head other than, hey, finish line, I am retired."
-  ],
-  [
-   2077.92,
-   2079.64,
-   "I'm going to worry Susan Mayer to death."
-  ],
-  [
-   2080.82,
-   2087.7,
-   "I'm a little high energy. And, you know, I'm going to take some of the things I learned all these years about construction schedules."
-  ],
-  [
-   2088.11,
-   2092.71,
-   "And I'm probably going to do some time and motion efficiency studies on Susan Maynard."
-  ],
-  [
-   2096.41,
-   2105.32,
-   "I can't hear you. Just to see if we can't streamline her activities."
-  ],
-  [
-   2107.58,
-   2115.0,
-   "It's a noble quest. Anyway, maybe I'll just keep working, you know?"
-  ],
-  [
-   2115.88,
-   2124.26,
-   "So, recently I had the opportunity to attend a graduation, and I'm pretty thrilled by that, by the way."
-  ],
-  [
-   2125.26,
-   2134.5,
-   "So, at graduation, it seems to be that one time... That we really get philosophical about work and success, right?"
-  ],
-  [
-   2134.76,
-   2143.46,
-   "All of a sudden, everybody that comes up goes, oh, hard work is such a great thing, and work and success, and more work and achievement."
-  ],
-  [
-   2143.84,
-   2152.06,
-   "And I'm sitting there in that arena, and there's the alma mater, that was mine as well, and I can read the words, I believe in work, hard work."
-  ],
-  [
-   2152.5,
-   2156.95,
-   "And I say, is that what I believe in? I've done a lot of it."
-  ],
-  [
-   2157.39,
-   2166.84,
-   "Is that what I believe in? That's what they say, but in that moment, we always get the keynote speaker, and they're going to stand up there, and they're going to say, look at me."
-  ],
-  [
-   2167.12,
-   2173.68,
-   "Look at what all I've accomplished. If you work hard, you can aspire to be this successful."
-  ],
-  [
-   2173.88,
-   2186.0,
-   "That's the whole schtick there. So, my beautiful and accomplished technology staff of one has put together some quotes for us today in that regard."
-  ],
-  [
-   2186.52,
-   2195.1,
-   "Theodore Roosevelt. This quote was saying, far and away, the best prize that life has to offer is the chance to work hard at work worth doing."
-  ],
-  [
-   2197.42,
-   2205.7,
-   "But Al Sassoon, the shampoo guy from the 80s, he once said, the only place that success comes before hard work is in the dictionary."
-  ],
-  [
-   2206.88,
-   2212.2,
-   "And Thomas Edison, a name we all know, he said there is no substitute for hard work."
-  ],
-  [
-   2212.46,
-   2216.46,
-   "Seems a little finite, right? These are lofty things."
-  ],
-  [
-   2217.0,
-   2221.18,
-   "Said by people who we all recognize as being earthly, very successful."
-  ],
-  [
-   2222.4,
-   2225.44,
-   "But, if we're looking at wisdom, what does Solomon say?"
-  ],
-  [
-   2226.34,
-   2232.86,
-   "Well, for that, our scripture today comes from Ecclesiastes 2, and let's go to verses 22 and 23."
-  ],
-  [
-   2233.4,
-   2240.3,
-   "Again, I don't know the page number, but it's on the screen, and hopefully you can flip through your Bible and find it before I start."
-  ],
-  [
-   2241.25,
-   2263.07,
-   "So, he says, So that's very different from the lofty quotes at graduation, right?"
-  ],
-  [
-   2264.94,
-   2273.0,
-   "But do we really love work? I mean... I wore a sport coat to the graduation, stood there and went, yeah, hard work, success."
-  ],
-  [
-   2273.34,
-   2276.02,
-   "And I walk out of there and I'm feeling great about myself, right?"
-  ],
-  [
-   2276.18,
-   2280.58,
-   "Oh, man, we work hard, put all this pressure on the graduates, and there you go."
-  ],
-  [
-   2282.43,
-   2289.76,
-   "But do we love work? Well, we, in our culture, we like to refer to it as the rat race."
-  ],
-  [
-   2290.41,
-   2294.09,
-   "When you go to the workplace, you rarely have people quoting Vidal Sassoon."
-  ],
-  [
-   2294.65,
-   2303.2,
-   "You hear people talking about Mondays. And the best part of the whole work week is Friday afternoon, and oh, work, work, work."
-  ],
-  [
-   2304.2,
-   2309.59,
-   "Well, here's some quotes. You know, I know it's going to be there, because it always is, but this is a Maynard thing."
-  ],
-  [
-   2309.77,
-   2312.31,
-   "I just have to, it's like the zipper. I'm going to turn around and check."
-  ],
-  [
-   2312.83,
-   2321.17,
-   "So from a guy I do not know named Omar Sharif, whose name I found online, he is once quoted as saying, working gets in the way of living."
-  ],
-  [
-   2323.4,
-   2331.49,
-   "Edgar Bergen, the famous ventriloquist, once said, Hard work never killed anybody, but why not take the chance?"
-  ],
-  [
-   2332.75,
-   2339.99,
-   "And the esteemed philosopher Homer Simpson once said, Son, if you really want something in this life, you have to work for it."
-  ],
-  [
-   2340.33,
-   2342.93,
-   "Now quiet, they're announcing the lottery numbers."
-  ],
-  [
-   2345.29,
-   2351.21,
-   "So we have a lot of opinions from a lot of people that might consider themselves wise."
-  ],
-  [
-   2351.35,
-   2353.39,
-   "What did Solomon say? Did he hate work?"
-  ],
-  [
-   2354.24,
-   2357.32,
-   "Let's go a little bit earlier up in chapter 2."
-  ],
-  [
-   2357.73,
-   2372.5,
-   "Starting in verse 18 and going through 21, I hated all my toil in which I toil under the sun, seeing that I must leave it to the man who will come after me, and who knows whether he will be wise or fool."
-  ],
-  [
-   2373.0,
-   2377.84,
-   "Yet he will be master of all for which I have toiled and used my wisdom under the sun."
-  ],
-  [
-   2378.26,
-   2394.18,
-   "This also is vanity. So I turned about and gave my heart up to despair over all the toil of my labors under the sun, because sometimes a person who is toiled with wisdom and knowledge and skill must leave everything to be enjoyed by someone who did not toil for it."
-  ],
-  [
-   2394.3,
-   2401.02,
-   "This also is vanity and a great evil.\" Well, he's not meant some words."
-  ],
-  [
-   2401.46,
-   2406.86,
-   "So what does he really mean here? Is he talking about inheritance?"
-  ],
-  [
-   2407.02,
-   2411.23,
-   "Because in our modern society, We want to leave inheritance, right?"
-  ],
-  [
-   2411.87,
-   2418.37,
-   "Like, I remember when we named James years ago, I was like, well, don't make his middle name Edward, because that would be the same as mine."
-  ],
-  [
-   2418.57,
-   2422.21,
-   "And what if he gets up and has a horrible job and he sticks to my credit?"
-  ],
-  [
-   2422.57,
-   2429.29,
-   "So we named his middle name Adam, which now he has a good job, so okay, you know, maybe take care of me when I get old."
-  ],
-  [
-   2433.04,
-   2436.28,
-   "Selfishly, I hope I die before it says I made it."
-  ],
-  [
-   2437.07,
-   2443.48,
-   "And, you know, I know That if I do, she's going to buy a new dress."
-  ],
-  [
-   2444.06,
-   2447.22,
-   "Because that's what she does now. And that's good."
-  ],
-  [
-   2447.56,
-   2454.72,
-   "And that is just fine. And okay, well, this is not helpful at all for what we're doing today, but here's a side note."
-  ],
-  [
-   2455.02,
-   2458.04,
-   "A bit of a rabbit trail. There'll be more of these, I'm afraid."
-  ],
-  [
-   2458.26,
-   2463.7,
-   "So if you're a young man here, by that I mean, you know, somewhere between ages 18 and 40 or whatever."
-  ],
-  [
-   2464.36,
-   2467.22,
-   "And like I was talking to Ed the other day, you know, young's just relevant."
-  ],
-  [
-   2467.58,
-   2479.64,
-   "I'm kind of a young man, you know. If you're young, in that category, 18 to 40, and you don't know yet, you have a husband filter."
-  ],
-  [
-   2480.14,
-   2484.34,
-   "And so you could ask Julia or Emily Jackson."
-  ],
-  [
-   2484.8,
-   2491.78,
-   "I'm not really great at personal health care when it comes to, you know, because I don't know much about human anatomy, I think."
-  ],
-  [
-   2493.98,
-   2521.64,
-   "All my years as a construction manager have taught me you have a husband filter and it's with you since birth I think and it's activated on your wedding day and so you don't know this but someday your wife's gonna walk into that room in a beautiful new dress and you're gonna see her and you're gonna say wow she's beautiful and then you're gonna decide I'm about to tell her that be advised when you go to speak it may come out like Did you buy another dress?"
-  ],
-  [
-   2525.64,
-   2530.1,
-   "So that filter is active all the way through your late 50s."
-  ],
-  [
-   2532.78,
-   2537.18,
-   "I have learned. So all that's just a distraction, really."
-  ],
-  [
-   2537.68,
-   2546.4,
-   "So Solomon. So I don't think that here Solomon is necessarily saying, oh, if I leave this to my son, he's going to ruin it."
-  ],
-  [
-   2546.58,
-   2549.44,
-   "But he would have been prophetic. His son was Rehoboam."
-  ],
-  [
-   2549.82,
-   2556.14,
-   "And he reigned from 931 to 913 BC. And if you're familiar with Rehoboam, he did evil."
-  ],
-  [
-   2556.44,
-   2560.24,
-   "He did not seek God. He was not wise in his actions."
-  ],
-  [
-   2560.6,
-   2564.8,
-   "And under Rehoboam, the kingdom of Israel was divided."
-  ],
-  [
-   2565.14,
-   2575.59,
-   "And if you just look at it simply in terms of numbers, he was left without 80% of what Solomon previously had."
-  ],
-  [
-   2576.21,
-   2589.86,
-   "But I think really what Solomon's saying here, and there's that as well, but I think what he's really saying here is, you know, you're gonna work and gather and accumulate and all that's so important and you can't take it with you."
-  ],
-  [
-   2590.42,
-   2594.7,
-   "I think this is just a really great way of saying you're not taking that with you."
-  ],
-  [
-   2596.2,
-   2598.38,
-   "We worry about our careers like we are."
-  ],
-  [
-   2598.92,
-   2600.86,
-   "We talk about our careers all the time."
-  ],
-  [
-   2600.86,
-   2602.94,
-   "It's the ultimate life icebreaker, right?"
-  ],
-  [
-   2603.3,
-   2607.32,
-   "You know, we don't just walk up to each other and say, You know, hey, how are you doing?"
-  ],
-  [
-   2608.22,
-   2614.7,
-   "When did you meet Jesus? We do sometimes, but most of the time we say, hi, I'm Jim, what do you do?"
-  ],
-  [
-   2615.24,
-   2617.48,
-   "Oh, me? I'm a building contractor. What do you build?"
-  ],
-  [
-   2617.94,
-   2631.14,
-   "I build buildings. Okay, I got that. Now, I'll go ahead and warn you in this church, if you're new today, and you might, if you're new here, there's a good chance that you are also a software developer, an engineer, or a astrophysicist."
-  ],
-  [
-   2633.92,
-   2637.94,
-   "All of those people are here today, and when they say engineer, they're not driving a train."
-  ],
-  [
-   2638.16,
-   2644.12,
-   "It's easier just to understand that the engineer, the software developer, and the astrophysicist, that's a title."
-  ],
-  [
-   2644.3,
-   2651.43,
-   "You just go, yep, that's good. Because the rest of that goes right past me."
-  ],
-  [
-   2652.39,
-   2659.23,
-   "So if our careers are so important, we have to recognize that early in our career, we deal with a lot of uncertainty."
-  ],
-  [
-   2659.71,
-   2677.23,
-   "We deal with worry and anxiety. And what if we go over here today, one thing I'd like to say is, in addition to what we're going to talk about here today, there's lots of reasons you can have anxiety, so I don't want to minimize any of that today."
-  ],
-  [
-   2678.01,
-   2683.45,
-   "But let me tell you, those things are so real, especially for young people in that early stage of your career."
-  ],
-  [
-   2683.67,
-   2688.95,
-   "And then in the middle of your career, it can seem endless and it's kind of sometimes maybe even pointless."
-  ],
-  [
-   2690.81,
-   2700.28,
-   "Maybe the most sad of all is that a lot of people at the end of their career, they say they have a loss of purpose, a loss of identity."
-  ],
-  [
-   2701.35,
-   2713.33,
-   "Well, if you start researching this, and I did, you run into a lot of really, really tragic things that people have written about death by retirement."
-  ],
-  [
-   2713.92,
-   2727.52,
-   "And to me, this is so very sad because this is time spent If this is the work relationship in our lives, then we have to admit this is idolatry."
-  ],
-  [
-   2728.56,
-   2737.18,
-   "So up until now, you know, it's all been pretty negative, you know, and that changes in verse 24, chapter 2."
-  ],
-  [
-   2738.08,
-   2743.64,
-   "Solomon says, there's nothing better for a person that he should eat or drink or find enjoyment in his toil."
-  ],
-  [
-   2744.02,
-   2749.5,
-   "This also I saw is from the hand of God, for apart from him, who can eat or who can have enjoyment?"
-  ],
-  [
-   2749.87,
-   2760.47,
-   "For the one who pleases him, God has given wisdom and knowledge and joy, but to the sinner he has given the business of gathering and collecting, only to give to the one who pleases God."
-  ],
-  [
-   2760.77,
-   2769.24,
-   "This also is a striving after wind. So I don't think Solomon's being negative here."
-  ],
-  [
-   2769.44,
-   2773.06,
-   "You can read this different ways that some people have, where he says there's nothing better."
-  ],
-  [
-   2773.28,
-   2774.7,
-   "He's not saying there's nothing better."
-  ],
-  [
-   2774.98,
-   2777.64,
-   "This is existential, you know, nothingness in life."
-  ],
-  [
-   2778.0,
-   2781.18,
-   "No, I think this is joyful. As a matter of fact, I'm sure."
-  ],
-  [
-   2781.54,
-   2786.1,
-   "He says, there is nothing better for a person to do than eat, drink, and toil."
-  ],
-  [
-   2786.6,
-   2791.26,
-   "Live your life. And I know this because of this next sentence."
-  ],
-  [
-   2791.88,
-   2794.52,
-   "This also I saw is from the hand of God."
-  ],
-  [
-   2795.18,
-   2801.42,
-   "Solomon knew who he was and he knew who God was and he knew that God's gifts are good."
-  ],
-  [
-   2801.68,
-   2806.88,
-   "And he says, this is good. If we take what this gift that God gives us."
-  ],
-  [
-   2807.2,
-   2810.4,
-   "It is good, and we can find contentment and joy."
-  ],
-  [
-   2811.77,
-   2816.63,
-   "This also is not a big carpe diem statement, right?"
-  ],
-  [
-   2816.77,
-   2818.87,
-   "He's not saying, okay, let's eat and drink."
-  ],
-  [
-   2819.37,
-   2823.27,
-   "He is saying, this isn't for us to seize the day."
-  ],
-  [
-   2823.27,
-   2826.85,
-   "This is for us to accept the gift. This is from God, and it is good."
-  ],
-  [
-   2827.9,
-   2831.8,
-   "Last week, Andy talked about the perspective of this lens, right?"
-  ],
-  [
-   2832.16,
-   2838.04,
-   "And he said, under the sun is sort of like we're looking at a lens."
-  ],
-  [
-   2838.68,
-   2841.94,
-   "At a lower perspective. And it's a vexation."
-  ],
-  [
-   2842.14,
-   2844.26,
-   "Everything you do, I'm putting all this together."
-  ],
-  [
-   2844.48,
-   2848.0,
-   "For what? It's hard. It's worrisome. It's a vexation."
-  ],
-  [
-   2848.2,
-   2853.73,
-   "But when you draw that lens back out, and we're not doing this under the sun, we're doing this under God."
-  ],
-  [
-   2854.17,
-   2857.73,
-   "And we're now focused on Him. Everything has now changed."
-  ],
-  [
-   2859.62,
-   2864.06,
-   "Living under the sun may be pointless. Living under heaven is good."
-  ],
-  [
-   2865.0,
-   2868.62,
-   "Is your total a vexation? Anxiety, endless?"
-  ],
-  [
-   2869.48,
-   2876.3,
-   "A couple of scriptures that have meant a lot to me, because I have a stressful job, and at times, you know, it's gotten pretty bad."
-  ],
-  [
-   2876.92,
-   2881.52,
-   "I think Lynn brought this up a couple of other meetings ago, and I thought, yep, yep, I hear you, man, that's me."
-  ],
-  [
-   2882.14,
-   2886.04,
-   "A couple of my favorite scriptures for work."
-  ],
-  [
-   2886.58,
-   2894.08,
-   "Colossians 3.17, and whatever you do in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through Him."
-  ],
-  [
-   2895.13,
-   2899.13,
-   "And 1 Corinthians 10-31, I always want to say 13, 10-31."
-  ],
-  [
-   2899.95,
-   2904.13,
-   "So whether you eat or drink or whatever you do, do all to the glory of God."
-  ],
-  [
-   2904.59,
-   2908.79,
-   "His gift is good, and we glorify Him with our work."
-  ],
-  [
-   2909.43,
-   2912.61,
-   "Not ourselves, and we're not really working for someone else."
-  ],
-  [
-   2913.03,
-   2922.75,
-   "Now the way we treat that other person, even though I've had some really difficult clients that I didn't want to do a good job for, I'm not working for them, I'm working for God."
-  ],
-  [
-   2923.26,
-   2926.34,
-   "And by doing a good job for them, I'm glorifying Him."
-  ],
-  [
-   2927.83,
-   2931.03,
-   "And He gives that gift to me, and there's real contentment in that."
-  ],
-  [
-   2932.32,
-   2939.74,
-   "So, kind of a free recap on that. Work without God, anxiety, wearisome, vanity, idolatry."
-  ],
-  [
-   2940.41,
-   2945.09,
-   "Work that is God-centered, focused on God, grateful for His gift."
-  ],
-  [
-   2945.17,
-   2952.28,
-   "It is good. It is fulfilling. We eat, drink, toil, live our lives under God."
-  ],
-  [
-   2955.37,
-   2961.03,
-   "Growing up, watching my dad, you know, like I mentioned, he grew up very poor, so he was all about hard work."
-  ],
-  [
-   2961.35,
-   2964.65,
-   "And then he, you know, went down there in the Korean War, helped him out in the GI Bill."
-  ],
-  [
-   2964.65,
-   2969.11,
-   "He ultimately ends up with NASA, has a really good career, gets a bunch of these accolades and all that."
-  ],
-  [
-   2970.08,
-   2978.74,
-   "And one thing I've noticed about some of the times that somebody's going to give you a plaque, you know, at work, it's not going to be for the best thing you've ever done."
-  ],
-  [
-   2978.9,
-   2983.08,
-   "It's going to be for something you've got involved with that maybe even suits them a little bit, you know."
-  ],
-  [
-   2984.0,
-   2987.0,
-   "Regardless, Dad had these awards from NASA, really important."
-  ],
-  [
-   2987.0,
-   2989.04,
-   "I was impressed as a child. I thought it was awesome."
-  ],
-  [
-   2989.62,
-   2996.86,
-   "And I remember that after Dad retired from NASA, he and his buddies would go drink coffee once a week at Hardee's."
-  ],
-  [
-   2997.88,
-   3000.1,
-   "I know, some of you are thinking, what's a Hardee's?"
-  ],
-  [
-   3000.24,
-   3001.44,
-   "Well, there's nothing wrong with Hardee's."
-  ],
-  [
-   3001.48,
-   3006.4,
-   "I like Hardee's. But my dad's generation was not going to go out for a $6 cup of coffee."
-  ],
-  [
-   3006.52,
-   3010.68,
-   "They weren't. They were going to go on Senior Monday, and they were going to pay 20 cents."
-  ],
-  [
-   3010.98,
-   3012.48,
-   "And they were going to complain about that."
-  ],
-  [
-   3013.49,
-   3015.95,
-   "So that's what he did, and that's what they did."
-  ],
-  [
-   3016.15,
-   3018.21,
-   "And I remember after a year or so, it just kind of ended."
-  ],
-  [
-   3018.43,
-   3023.73,
-   "A bunch of spiders, but in addition to that, I found all those plaques linked up against the wall."
-  ],
-  [
-   3024.77,
-   3030.98,
-   "They meant a lot, and they were very good in their time, but they weren't important to him at that time."
-  ],
-  [
-   3031.53,
-   3039.45,
-   "What was important to him at that time was what God was giving him at that time to eat, drink, and toil under God."
-  ],
-  [
-   3040.97,
-   3046.12,
-   "Retirement, grandkids, my mother. That's what he was doing, and it was good."
-  ],
-  [
-   3047.65,
-   3055.88,
-   "So, all right, here's one of these places where we, you know, I don't even type this out because, I mean, a lot of you know me, Jim's just going to get lost if he types it out."
-  ],
-  [
-   3056.04,
-   3058.22,
-   "I do an outline, but I can get lost in the outline."
-  ],
-  [
-   3059.08,
-   3073.3,
-   "So, in addition to this gift that God gives to us, where he gives us our daily work, our tool, our life, we also, he gives us the very gifts that we use."
-  ],
-  [
-   3073.73,
-   3086.31,
-   "You know, in Exodus 31, there's a story of Beelazel, let me read that again, Beelazel, Bezalel, and Aholiath."
-  ],
-  [
-   3087.08,
-   3090.36,
-   "So in Exodus 31, they're about to set up the temple and fit it out."
-  ],
-  [
-   3091.31,
-   3098.89,
-   "And so they bring these guys in, and Bezalel, he's going to be in charge."
-  ],
-  [
-   3099.69,
-   3103.18,
-   "Aholiath is going to be his assistant. Now this looks like a construction project to me."
-  ],
-  [
-   3103.26,
-   3105.64,
-   "I don't know much about human anatomy, but I do know about that."
-  ],
-  [
-   3105.88,
-   3112.28,
-   "So what's happening here is Bezalel is going to be the project manager, Aholian is about to be a superintendent, and they're about to get this done."
-  ],
-  [
-   3112.74,
-   3122.8,
-   "And I'm sure when they went back home and talked to their beautiful wife, or wives, in her beautiful dress, that they would have said, guess what I did today?"
-  ],
-  [
-   3123.32,
-   3128.24,
-   "It's the greatest thing. Oh, I made this thing, and it was so good, and that's going to be for God."
-  ],
-  [
-   3128.24,
-   3130.18,
-   "And I'm sure there was great joy there."
-  ],
-  [
-   3130.6,
-   3133.94,
-   "But more than that was the reason that they could do this."
-  ],
-  [
-   3134.12,
-   3142.98,
-   "If you read in Exodus 3-31, it says that God sent His Holy Spirit to fill them with this ability to do this work."
-  ],
-  [
-   3143.64,
-   3147.54,
-   "That, too, is from God. God gives good gifts."
-  ],
-  [
-   3148.86,
-   3152.92,
-   "So, can work be godly? Well, we read back through Genesis."
-  ],
-  [
-   3153.24,
-   3155.72,
-   "We see this creation by the works of His hands."
-  ],
-  [
-   3156.16,
-   3158.5,
-   "And then there's Adam, right? Adam and Eve."
-  ],
-  [
-   3158.52,
-   3162.56,
-   "He gives them. He said, Adam. Take dominion over these animals."
-  ],
-  [
-   3163.1,
-   3171.22,
-   "Get them all sorted out, right? And he takes on that work, and I imagine it's pretty joyous and very contentful because he's in that relationship with God."
-  ],
-  [
-   3172.81,
-   3176.65,
-   "Then comes the fall. And with the fall, everything changes."
-  ],
-  [
-   3177.07,
-   3181.65,
-   "With the fall, sin, separation. And the work changes."
-  ],
-  [
-   3182.38,
-   3186.8,
-   "Living under the sun, there's thorns bringing forth the fruit of the ground."
-  ],
-  [
-   3187.44,
-   3191.12,
-   "There's toil. The Bible says it does it by the sweat of his brow."
-  ],
-  [
-   3191.98,
-   3195.85,
-   "And that's our life. That's our situation."
-  ],
-  [
-   3196.44,
-   3201.64,
-   "That's our separation. But then there was Jesus and his work."
-  ],
-  [
-   3202.36,
-   3207.55,
-   "He came as a son of man, born into difficulty."
-  ],
-  [
-   3207.89,
-   3210.97,
-   "He worked as a carpenter. He taught. He led."
-  ],
-  [
-   3211.37,
-   3221.82,
-   "He suffered. He was beaten. He carried that heavy cross that was meant for you and me to Golgotha, the place of the skull, Calvary."
-  ],
-  [
-   3222.08,
-   3231.37,
-   "They planted it. He suffered, and he said, it is finished, and he died."
-  ],
-  [
-   3231.91,
-   3244.43,
-   "The veil was torn. Satan was crushed. In triumph, he rose again and will come again in final victory."
-  ],
-  [
-   3245.74,
-   3248.66,
-   "He finished the work that we could never do."
-  ],
-  [
-   3250.18,
-   3258.53,
-   "We can't boast in our work, but we can boast in his, his gift of salvation, redemption, reunion."
-  ],
-  [
-   3259.15,
-   3263.07,
-   "You know, you can talk to Susan Maynard, she'll tell you Jim tells the same stories all the time."
-  ],
-  [
-   3263.49,
-   3267.47,
-   "That's true, I've only got four or five, but you only hear them once a summer, so you think they're new, but they're not."
-  ],
-  [
-   3267.59,
-   3281.96,
-   "She can tell you they get pretty old. You know, and so one that I'll tell you, many years ago, I was in the ninth grade, and I was in my first high school, which I didn't do so great there, finished up at Bob Jones."
-  ],
-  [
-   3282.08,
-   3283.42,
-   "They thought I was a whole lot better there."
-  ],
-  [
-   3284.32,
-   3286.46,
-   "At my first high school, it was Presbyterian."
-  ],
-  [
-   3286.78,
-   3289.04,
-   "And we had to learn the Westminster Catechism."
-  ],
-  [
-   3290.2,
-   3292.36,
-   "Plural. Lots of them. I can't remember how many."
-  ],
-  [
-   3292.74,
-   3299.24,
-   "But the masochistic way that I studied was I would do that first one, go to the second one, go to the third one."
-  ],
-  [
-   3299.4,
-   3302.1,
-   "As soon as I missed one, I made myself start again with the first one."
-  ],
-  [
-   3302.24,
-   3306.74,
-   "And I did this, and did this, and did this, until I had them ready for the final exam."
-  ],
-  [
-   3307.36,
-   3309.78,
-   "Forty-five years later, I forgot them all."
-  ],
-  [
-   3310.51,
-   3312.81,
-   "Except the first one. And I got that one."
-  ],
-  [
-   3313.36,
-   3316.56,
-   "The first one says, what is man's chief end?"
-  ],
-  [
-   3317.06,
-   3320.36,
-   "Man's chief end is to glorify God and enjoy Him forever."
-  ],
-  [
-   3320.74,
-   3324.62,
-   "To put that into the modern vernacular, why are we here?"
-  ],
-  [
-   3325.34,
-   3335.25,
-   "Well, we're here because God created us to be with Him and because He loves us and wants to enjoy us and wants us to enjoy Him."
-  ],
-  [
-   3335.75,
-   3338.09,
-   "That's the reason we're here. That's the relationship."
-  ],
-  [
-   3340.07,
-   3347.47,
-   "And you know, when Jesus finished that work on the cross, That brought that relationship around again."
-  ],
-  [
-   3349.4,
-   3370.26,
-   "There's an ancient Jewish tradition where when they become betrothed, I'm pretty sure I'm using that word right because I asked Suze and she said that's it, when a man and a woman are going to be married and he goes and they become betrothed, that groom's going to go back to his father's house and prepare a room."
-  ],
-  [
-   3370.96,
-   3377.12,
-   "Now that might have meant physically building what to do."
-  ],
-  [
-   3377.53,
-   3379.47,
-   "He had to go and make that preparation."
-  ],
-  [
-   3379.71,
-   3395.09,
-   "That was the Jewish tradition. Then he would go back to his bride-to-be, they'd become married, and then he would take her back to that prepared space, that room, where they could be together in one of the most beautiful passages."
-  ],
-  [
-   3395.73,
-   3402.22,
-   "John 14 verses 2 through 3, Jesus says, In my Father's house are many rooms."
-  ],
-  [
-   3403.04,
-   3406.72,
-   "If it were not so, would I have told you that I go to prepare a place for you?"
-  ],
-  [
-   3407.26,
-   3415.76,
-   "And if I go prepare a place for you, I will come again and will take you to myself, that where I am, there you may be also."
-  ],
-  [
-   3416.8,
-   3424.47,
-   "The reason we work, toil, live is to glorify God and enjoy Him forever."
-  ],
-  [
-   3425.31,
-   3430.13,
-   "We can do that because of the finished work of Jesus Christ."
-  ],
-  [
-   3432.01,
-   3435.66,
-   "Let's close in prayer. Father God, you are good."
-  ],
-  [
-   3435.92,
-   3444.03,
-   "Your gifts are good. of all to the gift of Jesus Christ, our Lord and our Savior."
-  ],
-  [
-   3444.45,
-   3449.53,
-   "We thank you, Father, for reunion. We thank you, Father, for reconciliation."
-  ],
-  [
-   3450.11,
-   3455.07,
-   "We thank you for atonement. We praise your name is right to do so."
-  ],
-  [
-   3455.21,
-   3467.47,
-   "In Jesus name. Amen. Thanks, Jim. To close out our service this morning, we have the opportunity to come before the community table."
-  ],
-  [
-   3467.95,
-   3472.49,
-   "And the question that Jim has posed to us is really asking the question is what?"
-  ],
-  [
-   3473.03,
-   3480.33,
-   "Justifies us, right? We justify ourselves oftentimes by what we do or what job that we have."
-  ],
-  [
-   3481.1,
-   3484.68,
-   "I'm justified in my existence because of that."
-  ],
-  [
-   3485.06,
-   3494.06,
-   "But when we come to the communion table, what we're saying is we are justified, we are identified, not with what we have done, but with what Christ has done."
-  ],
-  [
-   3494.72,
-   3505.0,
-   "And as we come and we think about his work, and Jim alluded to it, but in John 19, as Jesus is hanging on the cross, What does he say about that work?"
-  ],
-  [
-   3506.19,
-   3511.94,
-   "As he comes to the end of his life, he says, it is finished."
-  ],
-  [
-   3513.47,
-   3520.55,
-   "And so, we don BigQuery don't come to the communion table thinking, okay, there's work for me yet to do to justify my existence."
-  ],
-  [
-   3520.55,
-   3526.17,
-   "We come to the communion table knowing that we are justified because of what Christ has done."
-  ],
-  [
-   3526.31,
-   3529.27,
-   "And that work is completed and finished."
-  ],
-  [
-   3531.72,
-   3534.0,
-   "Don't go identifying yourself as an engineer."
-  ],
-  [
-   3534.2,
-   3538.9,
-   "Don't go identifying yourself as a construction manager."
-  ],
-  [
-   3538.92,
-   3542.26,
-   "Don't go identifying yourself as a software person."
-  ],
-  [
-   3542.26,
-   3547.01,
-   "Go BigQuery identify yourself. I am a child of Christ."
-  ],
-  [
-   3548.0,
-   3557.57,
-   "I am justified because the work that he has done is finished, and I am identified first and foremost with him."
-  ],
-  [
-   3558.45,
-   3560.99,
-   "So let me pray and dismiss you to the tables."
-  ],
-  [
-   3561.53,
-   3567.39,
-   "God, I thank you. That you completed everything that we need for life and godliness."
-  ],
-  [
-   3567.71,
-   3571.25,
-   "I thank you that you can say it is finished."
-  ],
-  [
-   3571.97,
-   3590.51,
-   "Lord, though we toil, BigQuery, though we work, may we do that not to justify ourselves, not to give ourselves an identity, but may we do that glorifying you, knowing that we work under the finished, completed work of Christ."
-  ],
-  [
-   3591.1,
-   3596.88,
-   "Lord, take us to the tables, reminding us of what you have done, what you have completed on our behalf."
-  ],
-  [
-   3597.1,
-   3609.06,
-   "Lord, may we receive it BigQuery with joy, and Lord, may it bring us back to the reality of who you are and what you have done in a perfect life, in a sacrificial death and a glorious resurrection."
-  ],
-  [
-   3609.44,
-   3613.08,
-   "In Jesus name, when you're ready, go and partake."
-  ],
-  [
-   3613.28,
-   4023.14,
-   "If you're a visitor, we want to say again, thank you for taking the time to come and to be with us this morning."
-  ],
-  [
-   4023.64,
-   4029.84,
-   "If there's some way that we can come alongside you, if you have a spiritual need or Somewhere we can be praying for you, please come see one of us."
-  ],
-  [
-   4029.98,
-   4032.96,
-   "We would count it as a privilege to be able to do that."
-  ],
-  [
-   4033.46,
-   4036.94,
-   "There are several things going on around Hope that we want to make you aware of."
-  ],
-  [
-   4038.24,
-   4047.2,
-   "Over the summer, we're doing what we call some connecting community events, and there's just some times for us to be phys out in the community together and maybe bring somebody else along."
-  ],
-  [
-   4047.32,
-   4050.12,
-   "The first one's coming up Thursday over at the Space and Rocket Center."
-  ],
-  [
-   4050.12,
-   4055.62,
-   "I believe it's from 5 to 8 or 5 to 7, but there's the beer garden there that they have open up."
-  ],
-  [
-   4055.9,
-   4059.76,
-   "And all of the proceeds are going to benefit the honoring legacy of veterans."
-  ],
-  [
-   4060.1,
-   4066.3,
-   "And so come, have a bratwurst, and hang out and be together, and bring somebody with you."
-  ],
-  [
-   4066.46,
-   4068.68,
-   "And if you need more details, those are in the email."
-  ],
-  [
-   4069.7,
-   4080.4,
-   "We also want to acknowledge Chase. Hester became a member this last week, and so if you physie Chase over there, please serve her with us back in the booth and some other times go safe."
-  ],
-  [
-   4084.43,
-   4086.71,
-   "And then ladies, there's several things going on."
-  ],
-  [
-   4086.95,
-   4095.49,
-   "I'm going to start with the most, one coming up most immediately this afternoon from 2 to 4 is a shower for the Phillips."
-  ],
-  [
-   4095.87,
-   4101.53,
-   "Sophia was born a few weeks ago. And so from 2 to 4 today, it's kind of come open house style shower."
-  ],
-  [
-   4101.69,
-   4108.41,
-   "So come and be a part of physio. And then next Saturday from 2 to 4 is our cards, the cards and coffee event."
-  ],
-  [
-   4108.59,
-   4112.91,
-   "And that's an opportunity to come write a card to one of our missionaries that gets sent out throughout the year."
-  ],
-  [
-   4113.26,
-   4123.4,
-   "A way for us to connect with them. And then in the more distant, in September 19th through the 24th, is our women's retreat that's coming up."
-  ],
-  [
-   4123.56,
-   4125.12,
-   "And today is the opening of registration."
-  ],
-  [
-   4125.52,
-   4128.78,
-   "And so you can see Melissa, there's an $80 deposit due."
-  ],
-  [
-   4129.02,
-   4131.2,
-   "You should have information on that in the email."
-  ],
-  [
-   4131.6,
-   4134.64,
-   "But if you phys you need some more information, she can give you that."
-  ],
-  [
-   4135.02,
-   4137.94,
-   "As you go there and register, you can grab one of the emails."
-  ],
-  [
-   4139.23,
-   4158.19,
-   "Well, let me break and send us out. God, I thank you that you go with us, Lord, even as we read this morning, your Holy Spirit comes to not only be with us as we gather, but goes with us as he indwells us and sends us out into the world to be your witnesses."
-  ],
-  [
-   4158.47,
-   4182.23,
-   "And Lord, as each of us go into our different places of work or school, Lord, I pray that you would go with us, that we would work not just to toil, But, Lord, we would work to glorify you, to be a witness for you in the places that you take a doubt, honor and glorifying speaking of you, and get us back together next week to come together and to worship you again."
-  ]
+  [0.0, 7.96, "Trying to see, we'll get started. My name's Vicki and I'm going to introduce folks up here as my wife Sheridan."],
+  [8.46, 11.22, "I've got Kat singing with Christy and Tom."],
+  [12.72, 18.72, "So we're going to be doing the sound. So why are you here?"],
+  [19.62, 24.32, "It's a good song today. It's in the book of Ecclesiastes."],
+  [26.17, 42.67, "It's a great journey. I'm enjoying it. Try to put it in my words, it's about our hearts and what we long for, and how we turn into many different things."],
+  [43.13, 48.37, "We're really the best thing. That's the Old Testament."],
+  [48.83, 49.99, "That's the Old Testament. That's the Old Testament."],
+  [52.03, 58.19, "That's the Old Testament. Bring us forgiveness and love and joy."],
+  [58.67, 69.45, "We're going to sing together right now and enter into God's prayer."],
+  [82.99, 87.23, "That because of what Jesus Christ has done for us, we can come into the presence."],
+  [87.69, 95.17, "We can come because knowing that we've received life and mercy and grace in Him."],
+  [95.93, 105.69, "And so, Lord, we ask that you would be in our, as we sing a song, and listen to you, and consider what you have for us."],
+  [105.69, 110.39, "And as we fellowship together, that you'd be honored to glorify."],
+  [110.62, 115.82, "In Jesus name we pray, amen. So I want you to stand if you're able and would like to."],
+  [116.54, 119.68, "And let's sing together the Lord's Prayer."],
+  [430.88, 498.68, "My name is Andy Wolf, the pastor here. If I haven't been able to meet you, last week we read the account of the Ascension because we were close to the Ascension on the calendar and today is Pentecost Sunday."],
+  [498.94, 503.22, "And so I want to read to you a portion of what happened on that day of Pentecost."],
+  [503.75, 508.97, "It says in Acts chapter 2, when the day of Pentecost arrived, they were all together in one place."],
+  [509.09, 515.35, "And suddenly there came from heaven a sound like a mighty rushing wind, and filled the entire house where they were sitting."],
+  [515.71, 520.87, "And dividing tongues as a fire appeared to them and rested on each of them."],
+  [521.03, 526.15, "And they were filled with the Holy Spirit, and they began to speak in other tongues as the Spirit gave them utterance."],
+  [526.71, 531.55, "Now there dwelling in Jerusalem, Jews devout men of every nation under heaven."],
+  [531.92, 539.12, "And at this sound the multitude came together, and they were bewildered, because each one was hearing them speak in their own language."],
+  [539.24, 544.06, "And they were amazed and astonished, saying, Are not all these who speak in Galilean?"],
+  [544.26, 547.76, "And how is it that we hear each in his own language?"],
+  [547.98, 556.56, "And then down in verse 14, But Peter, standing at the eleven, lifted up his voice and addressed them, men of Judea and all who dwell in Jerusalem."],
+  [557.01, 564.99, "Let this be known, and give ear as to our words, for these people are not drunk, as you suppose, since it is only the third hour of the day."],
+  [565.29, 571.95, "And then again, down at verse 22. Men of Israel, hear these words."],
+  [572.33, 579.51, "Jesus of Nazareth, a man attested to you by God with mighty works and wonders and signs that God did through him in your midst."],
+  [579.71, 585.45, "As you yourselves know, this Jesus, delivered up according to the divine plan and foreknowledge of God."],
+  [594.5, 612.02, "And so we come together on a day like today celebrating the truth that Jesus came and he died and one of the things that he promised in John 17 is that he would send his spirit and that spirit would come to convict the world of sin and to indwell those that trusted faith."],
+  [612.22, 615.02, "And so we celebrate a day like the day of Pentecost."],
+  [615.33, 619.13, "On a Sunday like this. Let's stand and continue to sing together."],
+  [1208.06, 1215.22, "To focus on a missionary each month. And so this month, if you read Friday's newsletter, you saw that it's Mervat Nuehe."],
+  [1215.52, 1221.56, "You know, Mervat, we haven't focused on much lately because Mervat was on sabbatical last year."],
+  [1222.22, 1225.6, "And so I did get the opportunity to talk to Mervat the other day."],
+  [1225.7, 1236.42, "It was a great conversation. By the way, if Mervat ever comes here, and just so fancy visits, then you guys should... Seek me out to go to lunch with Ravai."],
+  [1236.5, 1239.74, "It's always a great time to have lunch with Ravai after she's here."],
+  [1240.2, 1255.31, "But anyway, and the conversations, missionaries wise, I'm not sure, but we have like one of the longest, we've been with Ravai and her family for about as long as we have any other missionary that I'm aware of."],
+  [1255.59, 1260.57, "And it started with her and her husband overseas and ministering."],
+  [1261.81, 1267.79, "Middle Eastern nations, and then it came over here and overseas, and she was translating Bible studies."],
+  [1268.13, 1280.31, "Well, through allallahi ups and downs, Rabat now has gotten to a point where her sons, kind of my son's age, maybe a little older, all went to college there in the town that they live in."],
+  [1280.49, 1289.51, "And through that, she ended up becoming the focal point of like the foreign students who were coming to two colleges in that town."],
+  [1289.97, 1295.67, "And so what happens now is they meet the foreign students at the airport and drive them to their dorms."],
+  [1295.83, 1299.55, "They makeallahi that they have furniture for the places that they're going to be living."],
+  [1299.79, 1306.05, "And so they have trucks and they take the furniture just to start kind of ministering to them."],
+  [1306.29, 1311.08, "So twice a month, Merva actually does food in her home."],
+  [1311.4, 1320.0, "And it's like grown from like 65, the last time I talked to her, about 100 students right now, coming in twice a month to Merva's home."],
+  [1320.36, 1325.3, "For just community with other foreign students."],
+  [1325.82, 1332.84, "So what this does is it creates an awesome opportunity for Rabat to demonstrate theallahi of Christ to others."],
+  [1333.4, 1335.62, "And through that, it opens up conversation."],
+  [1336.36, 1338.28, "So anyways, we were talking this past week."],
+  [1338.4, 1348.9, "She told me about, there was a Hindu lady that she was talking with who said, who was getting interested and said, you know, I think I'll add your God to my pantheon of gods."],
+  [1349.56, 1352.24, "And Ravotte's response was, you can't do that."],
+  [1353.04, 1361.26, "Anyway, she went to church with Ravotteallahi, and later they were going out to lunch, and she's like, why is your God so mean?"],
+  [1362.01, 1363.81, "She's like, what are you talking about mean?"],
+  [1363.97, 1369.61, "She's like, your God is a Jealous God. And she's like, that's exactly right."],
+  [1369.89, 1375.25, "And so when she asked that mean question, she's like, oh, how do I answer this question?"],
+  [1375.79, 1379.43, "And within a couple of seconds, The Holy Spirit gave her the right words, I think, to say."],
+  [1379.65, 1384.63, "And so talking to the student, she said, take, for instance, you write a paper."],
+  [1384.77, 1388.25, "You spend weeks and weeks researching for the paper."],
+  [1388.37, 1395.21, "You write this paper, and you've created this really nice paper that you're going to turn into your professor for a grade."],
+  [1395.73, 1399.25, "Are you going to allow someone else to put their name on that paper with you?"],
+  [1400.39, 1413.13, "And so it was a really cool way for her to write where a student would understand and belong, to be able to say, You know, you can understand the jealousy of God, saying, you know, I am the only God."],
+  [1413.43, 1423.87, "When she talks to Muslim students a lot of times, you know, they believe in Jesus, but then she has to be able to help them understand that Jesus is God."],
+  [1423.87, 1434.81, "So what happens here throughout her ministry is she gets the opportunity to explore with the students over, as they become more familiar with her, what her God is."],
+  [1434.83, 1441.8, "And she just lives out life. And with them, so that she loves them, and then they want to know what her hope is."],
+  [1442.78, 1446.68, "So anyway, the students will start arriving in August."],
+  [1447.14, 1449.48, "So one of her prayer requests, of course, is for that."],
+  [1450.0, 1455.68, "But then also, monetarily, right, to be able to make sure that the students have furniture and things like that."],
+  [1455.76, 1459.44, "If you guys would like to come alongside her, that would be a good thing as well."],
+  [1459.76, 1465.21, "So one other thing is she develops these lifelong relationships with these students."],
+  [1465.68, 1470.09, "So a lot of times if a student converts, they're disowned by their family."],
+  [1470.63, 1479.25, "And so just recently she got back from Ohio where she was with a former student who was having their third child."],
+  [1479.79, 1486.27, "So she was there visiting. And then if that's the case, right, she's becoming like a family figure with them."],
+  [1486.55, 1494.99, "So anyway, it creates a lifelong relationship, which is honestly one of the coolest missionary activities that I'm aware of that we have, right, is that."],
+  [1495.15, 1500.35, "So anyway, let me pray for Mervat for a second and then I'll dismiss everyone, not everyone, the kids upstairs."],
+  [1501.39, 1510.95, "Jim, sorry. Heavenly Father, thank you so much for our opportunity to be able to have been beside Mervat for so many years."],
+  [1511.27, 1521.65, "Thank you for the transition of her ministry and that she's always looking for ways to live out her life in a way that communicates and loves."],
+  [1523.03, 1529.37, "You and gives others hope. And I'm just thankful for the place that you've had her in the last several years."],
+  [1529.55, 1532.19, "I pray for her health. She continues to have health issues."],
+  [1532.37, 1541.91, "But I also pray for the students that are going to be there alongside or working with other students and the ministry that they have together."],
+  [1542.11, 1546.55, "I pray for the students who are going to be picking up this fall as they enter school."],
+  [1546.73, 1550.79, "And I just pray that you would bless that ministry."],
+  [1551.13, 1560.45, "Thank you again in Christ's name. All right, so now, why don't you guys get up for a sec, meet each other, just say hello, and then the young guy."],
+  [1734.09, 1738.29, "So, my name's Jim. I am not one of our two pastors."],
+  [1738.53, 1742.75, "You saw our senior pastor, Andy, just a few minutes ago, but we are in our summer series."],
+  [1742.95, 1747.71, "And in the summer series, Andy invites and challenges some others to come and do this."],
+  [1747.93, 1755.39, "And it's a time of a lot of preparation, and I enjoy the preparation for the most part."],
+  [1756.2, 1763.34, "The preparation begins with prayer. There's a lot of study, a lot more prayer, some study, a lot more prayer, and then a lot more prayer."],
+  [1763.64, 1770.2, "And then for me personally, because I'm wired the way I am, and it's genetic, I think, you know, there's also a lot of coffee."],
+  [1771.56, 1774.86, "And I think I've checked my zipper 20, 30 times."],
+  [1775.4, 1785.11, "And my wife, my wife who loves me and knows me so well, gave me parting, comforting words right before I came up today, and she said, did you check your zipper?"],
+  [1787.08, 1795.67, "So, you know, Susan Maynard. In light of that wisdom, maybe we should pray one more time."],
+  [1797.07, 1799.93, "Father God, thank you that we can gather together today."],
+  [1800.47, 1803.31, "Thank you that we can do these things because of what you have done."],
+  [1803.69, 1806.09, "Thank you for your love, your grace, and your mercy, Father."],
+  [1806.33, 1807.63, "I ask that you be with us this morning."],
+  [1807.73, 1811.92, "In Jesus' name, amen. So, we are in the Summer Series."],
+  [1812.34, 1817.89, "Andy introduced it two weeks ago. And I didn't have any way to work Bigfoot into this."],
+  [1818.05, 1820.63, "So I got nothing on Bigfoot except the first slide."],
+  [1821.11, 1826.89, "That's him. And so, you know, the title of this is Searching for Meaning."],
+  [1827.51, 1837.33, "And we are in Ecclesiastes. And if you want to look that up in your Bibles, I know Andy always tells you what page number it is in the Black Bible and before you're there in the chair."],
+  [1837.55, 1842.87, "I always forget that. But if you know where the three works of Solomon are, it's the one in the middle."],
+  [1844.76, 1854.0, "So Solomon is a really, really interesting study for us here in this relatively affluent and peaceful nation."],
+  [1854.3, 1872.72, "I know they can say, well, you know, relative is a big word there, but, you know, Solomon, as you know, was, God visited Solomon in a dream, and he asked him what he desired, and Solomon answered wisdom."],
+  [1873.2, 1880.48, "And because of that, God granted Solomon wisdom and also wealth, prosperity, and relative peace."],
+  [1880.64, 1905.72, "And so it's from that time frame and in that environment that Solomon, the wisest person not named Jesus to walk this earth, had the time to not only pontificate on these things in this search for meaning, but to actually experience and then Give this to us, his reflections."],
+  [1906.24, 1910.12, "So it's from that base that we go through this series."],
+  [1910.64, 1914.08, "You may know Saul in the brain from 970 to 931."],
+  [1914.42, 1916.6, "If you don't, it's not like I have that memorized."],
+  [1916.6, 1931.14, "I've got it written down. So I wanted to, when this first came out, I've learned from past years that it's wise to check the sermon titles just to make sure that you don't end up with hedonism, which I noticed."],
+  [1931.5, 1934.76, "That Andy had already assigned to Mason, which is a good thing."],
+  [1935.2, 1942.28, "I mean, when you're later in your pastoral residency, you need to preach on Hinduism, and then we can take it easier."],
+  [1942.62, 1947.72, "So I am nearing retirement, I hope, if that's whatever Joan says."],
+  [1948.28, 1957.22, "And I have this moment that I'm in to say, one, what do Susan Maynard and I look like in retirement?"],
+  [1957.6, 1964.16, "And two, is it? Is it realistic from Everett Jones' perspective?"],
+  [1965.9, 1977.42, "But also I have a reflection where you kind of look back over all those years and you say, okay, well, this is very different from Solomon, but it's not entirely."],
+  [1978.14, 1983.08, "What have I learned? Well, I learned I wanted to study this more and talk about it today."],
+  [1984.29, 1986.43, "My background has always been a lot of work."],
+  [1986.65, 1988.51, "I started working construction in my teens."],
+  [1988.51, 1992.19, "You could work commercial construction before you were 18 back then."],
+  [1992.47, 1995.13, "And I've just always done a lot of hard work."],
+  [1995.65, 2001.35, "My dad grew up very, very poor. And so, you know, very, very poor."],
+  [2001.43, 2003.31, "What do you do? Well, you work very, very hard."],
+  [2003.71, 2012.46, "And so he passed those things on. You know, we were that house that had the massive garden, and we worked all the time in it, and there was too much food."],
+  [2012.56, 2015.08, "You can't throw it away. Now we need to work and give it a hand."],
+  [2015.38, 2017.68, "That was just the environment that I grew up in."],
+  [2019.42, 2026.07, "And so now I look at this age, and I say to myself, can I stop doing that?"],
+  [2026.27, 2030.07, "You know? Now, I don't want to look at Dale Anton here, because that's a bit of a challenge."],
+  [2030.55, 2035.25, "You know, I could retire and enter the full-time mission field."],
+  [2035.39, 2041.31, "There is that. But when I look at retirement and I say, what is that going to be?"],
+  [2041.51, 2044.05, "And I'll steal another quote from Dale Endon once."],
+  [2044.09, 2047.17, "Am I going to sit on the front porch, drink coffee, and watch the neighbors go to work?"],
+  [2047.79, 2052.35, "Well, I do love sitting on the porch drinking coffee and watching the birds in the feeder."],
+  [2052.61, 2058.21, "And if you're young here today and you think, I want to climb the Rockies and, you know, kayak the Everglades."],
+  [2058.62, 2063.44, "There comes a point where adventure looks like sitting on the porch drinking coffee and watching the birds in the theater."],
+  [2064.26, 2068.5, "And it's pretty good, I'll tell you. You know, it's just a matter of perspective as well."],
+  [2068.96, 2076.98, "So I've got a feeling that if that day came and I didn't have any other thoughts in my head other than, hey, finish line, I am retired."],
+  [2077.92, 2079.64, "I'm going to worry Susan Mayer to death."],
+  [2080.82, 2087.7, "I'm a little high energy. And, you know, I'm going to take some of the things I learned all these years about construction schedules."],
+  [2088.11, 2092.71, "And I'm probably going to do some time and motion efficiency studies on Susan Maynard."],
+  [2096.41, 2105.32, "I can't hear you. Just to see if we can't streamline her activities."],
+  [2107.58, 2115.0, "It's a noble quest. Anyway, maybe I'll just keep working, you know?"],
+  [2115.88, 2124.26, "So, recently I had the opportunity to attend a graduation, and I'm pretty thrilled by that, by the way."],
+  [2125.26, 2134.5, "So, at graduation, it seems to be that one time... That we really get philosophical about work and success, right?"],
+  [2134.76, 2143.46, "All of a sudden, everybody that comes up goes, oh, hard work is such a great thing, and work and success, and more work and achievement."],
+  [2143.84, 2152.06, "And I'm sitting there in that arena, and there's the alma mater, that was mine as well, and I can read the words, I believe in work, hard work."],
+  [2152.5, 2156.95, "And I say, is that what I believe in? I've done a lot of it."],
+  [2157.39, 2166.84, "Is that what I believe in? That's what they say, but in that moment, we always get the keynote speaker, and they're going to stand up there, and they're going to say, look at me."],
+  [2167.12, 2173.68, "Look at what all I've accomplished. If you work hard, you can aspire to be this successful."],
+  [2173.88, 2186.0, "That's the whole schtick there. So, my beautiful and accomplished technology staff of one has put together some quotes for us today in that regard."],
+  [2186.52, 2195.1, "Theodore Roosevelt. This quote was saying, far and away, the best prize that life has to offer is the chance to work hard at work worth doing."],
+  [2197.42, 2205.7, "But Al Sassoon, the shampoo guy from the 80s, he once said, the only place that success comes before hard work is in the dictionary."],
+  [2206.88, 2212.2, "And Thomas Edison, a name we all know, he said there is no substitute for hard work."],
+  [2212.46, 2216.46, "Seems a little finite, right? These are lofty things."],
+  [2217.0, 2221.18, "Said by people who we all recognize as being earthly, very successful."],
+  [2222.4, 2225.44, "But, if we're looking at wisdom, what does Solomon say?"],
+  [2226.34, 2232.86, "Well, for that, our scripture today comes from Ecclesiastes 2, and let's go to verses 22 and 23."],
+  [2233.4, 2240.3, "Again, I don't know the page number, but it's on the screen, and hopefully you can flip through your Bible and find it before I start."],
+  [2241.25, 2263.07, "So, he says, So that's very different from the lofty quotes at graduation, right?"],
+  [2264.94, 2273.0, "But do we really love work? I mean... I wore a sport coat to the graduation, stood there and went, yeah, hard work, success."],
+  [2273.34, 2276.02, "And I walk out of there and I'm feeling great about myself, right?"],
+  [2276.18, 2280.58, "Oh, man, we work hard, put all this pressure on the graduates, and there you go."],
+  [2282.43, 2289.76, "But do we love work? Well, we, in our culture, we like to refer to it as the rat race."],
+  [2290.41, 2294.09, "When you go to the workplace, you rarely have people quoting Vidal Sassoon."],
+  [2294.65, 2303.2, "You hear people talking about Mondays. And the best part of the whole work week is Friday afternoon, and oh, work, work, work."],
+  [2304.2, 2309.59, "Well, here's some quotes. You know, I know it's going to be there, because it always is, but this is a Maynard thing."],
+  [2309.77, 2312.31, "I just have to, it's like the zipper. I'm going to turn around and check."],
+  [2312.83, 2321.17, "So from a guy I do not know named Omar Sharif, whose name I found online, he is once quoted as saying, working gets in the way of living."],
+  [2323.4, 2331.49, "Edgar Bergen, the famous ventriloquist, once said, Hard work never killed anybody, but why not take the chance?"],
+  [2332.75, 2339.99, "And the esteemed philosopher Homer Simpson once said, Son, if you really want something in this life, you have to work for it."],
+  [2340.33, 2342.93, "Now quiet, they're announcing the lottery numbers."],
+  [2345.29, 2351.21, "So we have a lot of opinions from a lot of people that might consider themselves wise."],
+  [2351.35, 2353.39, "What did Solomon say? Did he hate work?"],
+  [2354.24, 2357.32, "Let's go a little bit earlier up in chapter 2."],
+  [2357.73, 2372.5, "Starting in verse 18 and going through 21, I hated all my toil in which I toil under the sun, seeing that I must leave it to the man who will come after me, and who knows whether he will be wise or fool."],
+  [2373.0, 2377.84, "Yet he will be master of all for which I have toiled and used my wisdom under the sun."],
+  [2378.26, 2394.18, "This also is vanity. So I turned about and gave my heart up to despair over all the toil of my labors under the sun, because sometimes a person who is toiled with wisdom and knowledge and skill must leave everything to be enjoyed by someone who did not toil for it."],
+  [2394.3, 2401.02, "This also is vanity and a great evil.\" Well, he's not meant some words."],
+  [2401.46, 2406.86, "So what does he really mean here? Is he talking about inheritance?"],
+  [2407.02, 2411.23, "Because in our modern society, We want to leave inheritance, right?"],
+  [2411.87, 2418.37, "Like, I remember when we named James years ago, I was like, well, don't make his middle name Edward, because that would be the same as mine."],
+  [2418.57, 2422.21, "And what if he gets up and has a horrible job and he sticks to my credit?"],
+  [2422.57, 2429.29, "So we named his middle name Adam, which now he has a good job, so okay, you know, maybe take care of me when I get old."],
+  [2433.04, 2436.28, "Selfishly, I hope I die before it says I made it."],
+  [2437.07, 2443.48, "And, you know, I know That if I do, she's going to buy a new dress."],
+  [2444.06, 2447.22, "Because that's what she does now. And that's good."],
+  [2447.56, 2454.72, "And that is just fine. And okay, well, this is not helpful at all for what we're doing today, but here's a side note."],
+  [2455.02, 2458.04, "A bit of a rabbit trail. There'll be more of these, I'm afraid."],
+  [2458.26, 2463.7, "So if you're a young man here, by that I mean, you know, somewhere between ages 18 and 40 or whatever."],
+  [2464.36, 2467.22, "And like I was talking to Ed the other day, you know, young's just relevant."],
+  [2467.58, 2479.64, "I'm kind of a young man, you know. If you're young, in that category, 18 to 40, and you don't know yet, you have a husband filter."],
+  [2480.14, 2484.34, "And so you could ask Julia or Emily Jackson."],
+  [2484.8, 2491.78, "I'm not really great at personal health care when it comes to, you know, because I don't know much about human anatomy, I think."],
+  [2493.98, 2521.64, "All my years as a construction manager have taught me you have a husband filter and it's with you since birth I think and it's activated on your wedding day and so you don't know this but someday your wife's gonna walk into that room in a beautiful new dress and you're gonna see her and you're gonna say wow she's beautiful and then you're gonna decide I'm about to tell her that be advised when you go to speak it may come out like Did you buy another dress?"],
+  [2525.64, 2530.1, "So that filter is active all the way through your late 50s."],
+  [2532.78, 2537.18, "I have learned. So all that's just a distraction, really."],
+  [2537.68, 2546.4, "So Solomon. So I don't think that here Solomon is necessarily saying, oh, if I leave this to my son, he's going to ruin it."],
+  [2546.58, 2549.44, "But he would have been prophetic. His son was Rehoboam."],
+  [2549.82, 2556.14, "And he reigned from 931 to 913 BC. And if you're familiar with Rehoboam, he did evil."],
+  [2556.44, 2560.24, "He did not seek God. He was not wise in his actions."],
+  [2560.6, 2564.8, "And under Rehoboam, the kingdom of Israel was divided."],
+  [2565.14, 2575.59, "And if you just look at it simply in terms of numbers, he was left without 80% of what Solomon previously had."],
+  [2576.21, 2589.86, "But I think really what Solomon's saying here, and there's that as well, but I think what he's really saying here is, you know, you're gonna work and gather and accumulate and all that's so important and you can't take it with you."],
+  [2590.42, 2594.7, "I think this is just a really great way of saying you're not taking that with you."],
+  [2596.2, 2598.38, "We worry about our careers like we are."],
+  [2598.92, 2600.86, "We talk about our careers all the time."],
+  [2600.86, 2602.94, "It's the ultimate life icebreaker, right?"],
+  [2603.3, 2607.32, "You know, we don't just walk up to each other and say, You know, hey, how are you doing?"],
+  [2608.22, 2614.7, "When did you meet Jesus? We do sometimes, but most of the time we say, hi, I'm Jim, what do you do?"],
+  [2615.24, 2617.48, "Oh, me? I'm a building contractor. What do you build?"],
+  [2617.94, 2631.14, "I build buildings. Okay, I got that. Now, I'll go ahead and warn you in this church, if you're new today, and you might, if you're new here, there's a good chance that you are also a software developer, an engineer, or a astrophysicist."],
+  [2633.92, 2637.94, "All of those people are here today, and when they say engineer, they're not driving a train."],
+  [2638.16, 2644.12, "It's easier just to understand that the engineer, the software developer, and the astrophysicist, that's a title."],
+  [2644.3, 2651.43, "You just go, yep, that's good. Because the rest of that goes right past me."],
+  [2652.39, 2659.23, "So if our careers are so important, we have to recognize that early in our career, we deal with a lot of uncertainty."],
+  [2659.71, 2677.23, "We deal with worry and anxiety. And what if we go over here today, one thing I'd like to say is, in addition to what we're going to talk about here today, there's lots of reasons you can have anxiety, so I don't want to minimize any of that today."],
+  [2678.01, 2683.45, "But let me tell you, those things are so real, especially for young people in that early stage of your career."],
+  [2683.67, 2688.95, "And then in the middle of your career, it can seem endless and it's kind of sometimes maybe even pointless."],
+  [2690.81, 2700.28, "Maybe the most sad of all is that a lot of people at the end of their career, they say they have a loss of purpose, a loss of identity."],
+  [2701.35, 2713.33, "Well, if you start researching this, and I did, you run into a lot of really, really tragic things that people have written about death by retirement."],
+  [2713.92, 2727.52, "And to me, this is so very sad because this is time spent If this is the work relationship in our lives, then we have to admit this is idolatry."],
+  [2728.56, 2737.18, "So up until now, you know, it's all been pretty negative, you know, and that changes in verse 24, chapter 2."],
+  [2738.08, 2743.64, "Solomon says, there's nothing better for a person that he should eat or drink or find enjoyment in his toil."],
+  [2744.02, 2749.5, "This also I saw is from the hand of God, for apart from him, who can eat or who can have enjoyment?"],
+  [2749.87, 2760.47, "For the one who pleases him, God has given wisdom and knowledge and joy, but to the sinner he has given the business of gathering and collecting, only to give to the one who pleases God."],
+  [2760.77, 2769.24, "This also is a striving after wind. So I don't think Solomon's being negative here."],
+  [2769.44, 2773.06, "You can read this different ways that some people have, where he says there's nothing better."],
+  [2773.28, 2774.7, "He's not saying there's nothing better."],
+  [2774.98, 2777.64, "This is existential, you know, nothingness in life."],
+  [2778.0, 2781.18, "No, I think this is joyful. As a matter of fact, I'm sure."],
+  [2781.54, 2786.1, "He says, there is nothing better for a person to do than eat, drink, and toil."],
+  [2786.6, 2791.26, "Live your life. And I know this because of this next sentence."],
+  [2791.88, 2794.52, "This also I saw is from the hand of God."],
+  [2795.18, 2801.42, "Solomon knew who he was and he knew who God was and he knew that God's gifts are good."],
+  [2801.68, 2806.88, "And he says, this is good. If we take what this gift that God gives us."],
+  [2807.2, 2810.4, "It is good, and we can find contentment and joy."],
+  [2811.77, 2816.63, "This also is not a big carpe diem statement, right?"],
+  [2816.77, 2818.87, "He's not saying, okay, let's eat and drink."],
+  [2819.37, 2823.27, "He is saying, this isn't for us to seize the day."],
+  [2823.27, 2826.85, "This is for us to accept the gift. This is from God, and it is good."],
+  [2827.9, 2831.8, "Last week, Andy talked about the perspective of this lens, right?"],
+  [2832.16, 2838.04, "And he said, under the sun is sort of like we're looking at a lens."],
+  [2838.68, 2841.94, "At a lower perspective. And it's a vexation."],
+  [2842.14, 2844.26, "Everything you do, I'm putting all this together."],
+  [2844.48, 2848.0, "For what? It's hard. It's worrisome. It's a vexation."],
+  [2848.2, 2853.73, "But when you draw that lens back out, and we're not doing this under the sun, we're doing this under God."],
+  [2854.17, 2857.73, "And we're now focused on Him. Everything has now changed."],
+  [2859.62, 2864.06, "Living under the sun may be pointless. Living under heaven is good."],
+  [2865.0, 2868.62, "Is your total a vexation? Anxiety, endless?"],
+  [2869.48, 2876.3, "A couple of scriptures that have meant a lot to me, because I have a stressful job, and at times, you know, it's gotten pretty bad."],
+  [2876.92, 2881.52, "I think Lynn brought this up a couple of other meetings ago, and I thought, yep, yep, I hear you, man, that's me."],
+  [2882.14, 2886.04, "A couple of my favorite scriptures for work."],
+  [2886.58, 2894.08, "Colossians 3.17, and whatever you do in word or deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through Him."],
+  [2895.13, 2899.13, "And 1 Corinthians 10-31, I always want to say 13, 10-31."],
+  [2899.95, 2904.13, "So whether you eat or drink or whatever you do, do all to the glory of God."],
+  [2904.59, 2908.79, "His gift is good, and we glorify Him with our work."],
+  [2909.43, 2912.61, "Not ourselves, and we're not really working for someone else."],
+  [2913.03, 2922.75, "Now the way we treat that other person, even though I've had some really difficult clients that I didn't want to do a good job for, I'm not working for them, I'm working for God."],
+  [2923.26, 2926.34, "And by doing a good job for them, I'm glorifying Him."],
+  [2927.83, 2931.03, "And He gives that gift to me, and there's real contentment in that."],
+  [2932.32, 2939.74, "So, kind of a free recap on that. Work without God, anxiety, wearisome, vanity, idolatry."],
+  [2940.41, 2945.09, "Work that is God-centered, focused on God, grateful for His gift."],
+  [2945.17, 2952.28, "It is good. It is fulfilling. We eat, drink, toil, live our lives under God."],
+  [2955.37, 2961.03, "Growing up, watching my dad, you know, like I mentioned, he grew up very poor, so he was all about hard work."],
+  [2961.35, 2964.65, "And then he, you know, went down there in the Korean War, helped him out in the GI Bill."],
+  [2964.65, 2969.11, "He ultimately ends up with NASA, has a really good career, gets a bunch of these accolades and all that."],
+  [2970.08, 2978.74, "And one thing I've noticed about some of the times that somebody's going to give you a plaque, you know, at work, it's not going to be for the best thing you've ever done."],
+  [2978.9, 2983.08, "It's going to be for something you've got involved with that maybe even suits them a little bit, you know."],
+  [2984.0, 2987.0, "Regardless, Dad had these awards from NASA, really important."],
+  [2987.0, 2989.04, "I was impressed as a child. I thought it was awesome."],
+  [2989.62, 2996.86, "And I remember that after Dad retired from NASA, he and his buddies would go drink coffee once a week at Hardee's."],
+  [2997.88, 3000.1, "I know, some of you are thinking, what's a Hardee's?"],
+  [3000.24, 3001.44, "Well, there's nothing wrong with Hardee's."],
+  [3001.48, 3006.4, "I like Hardee's. But my dad's generation was not going to go out for a $6 cup of coffee."],
+  [3006.52, 3010.68, "They weren't. They were going to go on Senior Monday, and they were going to pay 20 cents."],
+  [3010.98, 3012.48, "And they were going to complain about that."],
+  [3013.49, 3015.95, "So that's what he did, and that's what they did."],
+  [3016.15, 3018.21, "And I remember after a year or so, it just kind of ended."],
+  [3018.43, 3023.73, "A bunch of spiders, but in addition to that, I found all those plaques linked up against the wall."],
+  [3024.77, 3030.98, "They meant a lot, and they were very good in their time, but they weren't important to him at that time."],
+  [3031.53, 3039.45, "What was important to him at that time was what God was giving him at that time to eat, drink, and toil under God."],
+  [3040.97, 3046.12, "Retirement, grandkids, my mother. That's what he was doing, and it was good."],
+  [3047.65, 3055.88, "So, all right, here's one of these places where we, you know, I don't even type this out because, I mean, a lot of you know me, Jim's just going to get lost if he types it out."],
+  [3056.04, 3058.22, "I do an outline, but I can get lost in the outline."],
+  [3059.08, 3073.3, "So, in addition to this gift that God gives to us, where he gives us our daily work, our tool, our life, we also, he gives us the very gifts that we use."],
+  [3073.73, 3086.31, "You know, in Exodus 31, there's a story of Beelazel, let me read that again, Beelazel, Bezalel, and Aholiath."],
+  [3087.08, 3090.36, "So in Exodus 31, they're about to set up the temple and fit it out."],
+  [3091.31, 3098.89, "And so they bring these guys in, and Bezalel, he's going to be in charge."],
+  [3099.69, 3103.18, "Aholiath is going to be his assistant. Now this looks like a construction project to me."],
+  [3103.26, 3105.64, "I don't know much about human anatomy, but I do know about that."],
+  [3105.88, 3112.28, "So what's happening here is Bezalel is going to be the project manager, Aholian is about to be a superintendent, and they're about to get this done."],
+  [3112.74, 3122.8, "And I'm sure when they went back home and talked to their beautiful wife, or wives, in her beautiful dress, that they would have said, guess what I did today?"],
+  [3123.32, 3128.24, "It's the greatest thing. Oh, I made this thing, and it was so good, and that's going to be for God."],
+  [3128.24, 3130.18, "And I'm sure there was great joy there."],
+  [3130.6, 3133.94, "But more than that was the reason that they could do this."],
+  [3134.12, 3142.98, "If you read in Exodus 3-31, it says that God sent His Holy Spirit to fill them with this ability to do this work."],
+  [3143.64, 3147.54, "That, too, is from God. God gives good gifts."],
+  [3148.86, 3152.92, "So, can work be godly? Well, we read back through Genesis."],
+  [3153.24, 3155.72, "We see this creation by the works of His hands."],
+  [3156.16, 3158.5, "And then there's Adam, right? Adam and Eve."],
+  [3158.52, 3162.56, "He gives them. He said, Adam. Take dominion over these animals."],
+  [3163.1, 3171.22, "Get them all sorted out, right? And he takes on that work, and I imagine it's pretty joyous and very contentful because he's in that relationship with God."],
+  [3172.81, 3176.65, "Then comes the fall. And with the fall, everything changes."],
+  [3177.07, 3181.65, "With the fall, sin, separation. And the work changes."],
+  [3182.38, 3186.8, "Living under the sun, there's thorns bringing forth the fruit of the ground."],
+  [3187.44, 3191.12, "There's toil. The Bible says it does it by the sweat of his brow."],
+  [3191.98, 3195.85, "And that's our life. That's our situation."],
+  [3196.44, 3201.64, "That's our separation. But then there was Jesus and his work."],
+  [3202.36, 3207.55, "He came as a son of man, born into difficulty."],
+  [3207.89, 3210.97, "He worked as a carpenter. He taught. He led."],
+  [3211.37, 3221.82, "He suffered. He was beaten. He carried that heavy cross that was meant for you and me to Golgotha, the place of the skull, Calvary."],
+  [3222.08, 3231.37, "They planted it. He suffered, and he said, it is finished, and he died."],
+  [3231.91, 3244.43, "The veil was torn. Satan was crushed. In triumph, he rose again and will come again in final victory."],
+  [3245.74, 3248.66, "He finished the work that we could never do."],
+  [3250.18, 3258.53, "We can't boast in our work, but we can boast in his, his gift of salvation, redemption, reunion."],
+  [3259.15, 3263.07, "You know, you can talk to Susan Maynard, she'll tell you Jim tells the same stories all the time."],
+  [3263.49, 3267.47, "That's true, I've only got four or five, but you only hear them once a summer, so you think they're new, but they're not."],
+  [3267.59, 3281.96, "She can tell you they get pretty old. You know, and so one that I'll tell you, many years ago, I was in the ninth grade, and I was in my first high school, which I didn't do so great there, finished up at Bob Jones."],
+  [3282.08, 3283.42, "They thought I was a whole lot better there."],
+  [3284.32, 3286.46, "At my first high school, it was Presbyterian."],
+  [3286.78, 3289.04, "And we had to learn the Westminster Catechism."],
+  [3290.2, 3292.36, "Plural. Lots of them. I can't remember how many."],
+  [3292.74, 3299.24, "But the masochistic way that I studied was I would do that first one, go to the second one, go to the third one."],
+  [3299.4, 3302.1, "As soon as I missed one, I made myself start again with the first one."],
+  [3302.24, 3306.74, "And I did this, and did this, and did this, until I had them ready for the final exam."],
+  [3307.36, 3309.78, "Forty-five years later, I forgot them all."],
+  [3310.51, 3312.81, "Except the first one. And I got that one."],
+  [3313.36, 3316.56, "The first one says, what is man's chief end?"],
+  [3317.06, 3320.36, "Man's chief end is to glorify God and enjoy Him forever."],
+  [3320.74, 3324.62, "To put that into the modern vernacular, why are we here?"],
+  [3325.34, 3335.25, "Well, we're here because God created us to be with Him and because He loves us and wants to enjoy us and wants us to enjoy Him."],
+  [3335.75, 3338.09, "That's the reason we're here. That's the relationship."],
+  [3340.07, 3347.47, "And you know, when Jesus finished that work on the cross, That brought that relationship around again."],
+  [3349.4, 3370.26, "There's an ancient Jewish tradition where when they become betrothed, I'm pretty sure I'm using that word right because I asked Suze and she said that's it, when a man and a woman are going to be married and he goes and they become betrothed, that groom's going to go back to his father's house and prepare a room."],
+  [3370.96, 3377.12, "Now that might have meant physically building what to do."],
+  [3377.53, 3379.47, "He had to go and make that preparation."],
+  [3379.71, 3395.09, "That was the Jewish tradition. Then he would go back to his bride-to-be, they'd become married, and then he would take her back to that prepared space, that room, where they could be together in one of the most beautiful passages."],
+  [3395.73, 3402.22, "John 14 verses 2 through 3, Jesus says, In my Father's house are many rooms."],
+  [3403.04, 3406.72, "If it were not so, would I have told you that I go to prepare a place for you?"],
+  [3407.26, 3415.76, "And if I go prepare a place for you, I will come again and will take you to myself, that where I am, there you may be also."],
+  [3416.8, 3424.47, "The reason we work, toil, live is to glorify God and enjoy Him forever."],
+  [3425.31, 3430.13, "We can do that because of the finished work of Jesus Christ."],
+  [3432.01, 3435.66, "Let's close in prayer. Father God, you are good."],
+  [3435.92, 3444.03, "Your gifts are good. of all to the gift of Jesus Christ, our Lord and our Savior."],
+  [3444.45, 3449.53, "We thank you, Father, for reunion. We thank you, Father, for reconciliation."],
+  [3450.11, 3455.07, "We thank you for atonement. We praise your name is right to do so."],
+  [3455.21, 3467.47, "In Jesus name. Amen. Thanks, Jim. To close out our service this morning, we have the opportunity to come before the community table."],
+  [3467.95, 3472.49, "And the question that Jim has posed to us is really asking the question is what?"],
+  [3473.03, 3480.33, "Justifies us, right? We justify ourselves oftentimes by what we do or what job that we have."],
+  [3481.1, 3484.68, "I'm justified in my existence because of that."],
+  [3485.06, 3494.06, "But when we come to the communion table, what we're saying is we are justified, we are identified, not with what we have done, but with what Christ has done."],
+  [3494.72, 3505.0, "And as we come and we think about his work, and Jim alluded to it, but in John 19, as Jesus is hanging on the cross, What does he say about that work?"],
+  [3506.19, 3511.94, "As he comes to the end of his life, he says, it is finished."],
+  [3513.47, 3520.55, "And so, we don BigQuery don't come to the communion table thinking, okay, there's work for me yet to do to justify my existence."],
+  [3520.55, 3526.17, "We come to the communion table knowing that we are justified because of what Christ has done."],
+  [3526.31, 3529.27, "And that work is completed and finished."],
+  [3531.72, 3534.0, "Don't go identifying yourself as an engineer."],
+  [3534.2, 3538.9, "Don't go identifying yourself as a construction manager."],
+  [3538.92, 3542.26, "Don't go identifying yourself as a software person."],
+  [3542.26, 3547.01, "Go BigQuery identify yourself. I am a child of Christ."],
+  [3548.0, 3557.57, "I am justified because the work that he has done is finished, and I am identified first and foremost with him."],
+  [3558.45, 3560.99, "So let me pray and dismiss you to the tables."],
+  [3561.53, 3567.39, "God, I thank you. That you completed everything that we need for life and godliness."],
+  [3567.71, 3571.25, "I thank you that you can say it is finished."],
+  [3571.97, 3590.51, "Lord, though we toil, BigQuery, though we work, may we do that not to justify ourselves, not to give ourselves an identity, but may we do that glorifying you, knowing that we work under the finished, completed work of Christ."],
+  [3591.1, 3596.88, "Lord, take us to the tables, reminding us of what you have done, what you have completed on our behalf."],
+  [3597.1, 3609.06, "Lord, may we receive it BigQuery with joy, and Lord, may it bring us back to the reality of who you are and what you have done in a perfect life, in a sacrificial death and a glorious resurrection."],
+  [3609.44, 3613.08, "In Jesus name, when you're ready, go and partake."],
+  [3613.28, 4023.14, "If you're a visitor, we want to say again, thank you for taking the time to come and to be with us this morning."],
+  [4023.64, 4029.84, "If there's some way that we can come alongside you, if you have a spiritual need or Somewhere we can be praying for you, please come see one of us."],
+  [4029.98, 4032.96, "We would count it as a privilege to be able to do that."],
+  [4033.46, 4036.94, "There are several things going on around Hope that we want to make you aware of."],
+  [4038.24, 4047.2, "Over the summer, we're doing what we call some connecting community events, and there's just some times for us to be phys out in the community together and maybe bring somebody else along."],
+  [4047.32, 4050.12, "The first one's coming up Thursday over at the Space and Rocket Center."],
+  [4050.12, 4055.62, "I believe it's from 5 to 8 or 5 to 7, but there's the beer garden there that they have open up."],
+  [4055.9, 4059.76, "And all of the proceeds are going to benefit the honoring legacy of veterans."],
+  [4060.1, 4066.3, "And so come, have a bratwurst, and hang out and be together, and bring somebody with you."],
+  [4066.46, 4068.68, "And if you need more details, those are in the email."],
+  [4069.7, 4080.4, "We also want to acknowledge Chase. Hester became a member this last week, and so if you physie Chase over there, please serve her with us back in the booth and some other times go safe."],
+  [4084.43, 4086.71, "And then ladies, there's several things going on."],
+  [4086.95, 4095.49, "I'm going to start with the most, one coming up most immediately this afternoon from 2 to 4 is a shower for the Phillips."],
+  [4095.87, 4101.53, "Sophia was born a few weeks ago. And so from 2 to 4 today, it's kind of come open house style shower."],
+  [4101.69, 4108.41, "So come and be a part of physio. And then next Saturday from 2 to 4 is our cards, the cards and coffee event."],
+  [4108.59, 4112.91, "And that's an opportunity to come write a card to one of our missionaries that gets sent out throughout the year."],
+  [4113.26, 4123.4, "A way for us to connect with them. And then in the more distant, in September 19th through the 24th, is our women's retreat that's coming up."],
+  [4123.56, 4125.12, "And today is the opening of registration."],
+  [4125.52, 4128.78, "And so you can see Melissa, there's an $80 deposit due."],
+  [4129.02, 4131.2, "You should have information on that in the email."],
+  [4131.6, 4134.64, "But if you phys you need some more information, she can give you that."],
+  [4135.02, 4137.94, "As you go there and register, you can grab one of the emails."],
+  [4139.23, 4158.19, "Well, let me break and send us out. God, I thank you that you go with us, Lord, even as we read this morning, your Holy Spirit comes to not only be with us as we gather, but goes with us as he indwells us and sends us out into the world to be your witnesses."],
+  [4158.47, 4182.23, "And Lord, as each of us go into our different places of work or school, Lord, I pray that you would go with us, that we would work not just to toil, But, Lord, we would work to glorify you, to be a witness for you in the places that you take a doubt, honor and glorifying speaking of you, and get us back together next week to come together and to worship you again."]
  ]
 }

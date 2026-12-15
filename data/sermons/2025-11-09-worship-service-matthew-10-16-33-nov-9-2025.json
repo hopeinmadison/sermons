@@ -1,16 +1,59 @@
 {
  "id": "2025-11-09-worship-service-matthew-10-16-33-nov-9-2025",
- "guid": "1KYPc8MSVMQ",
- "title": "Worship Service - Matthew 10: 16-33 - Nov. 9, 2025",
+ "title": "The Danger of Being the King's Messenger",
  "date": "2025-11-09",
- "published": "2025-11-09T17:43:50+00:00",
- "speaker": "",
  "passage": "Matthew 10:16-33",
- "summary": "",
+ "summary": "In this sermon on Matthew 10:16-33, Andy looks at Jesus' warning that his messengers will face persecution. He shows that persecution comes because of Jesus and makes disciples like him, that it comes from various sources, and that the Spirit helps believers speak under pressure. Jesus repeatedly says do not fear: honor will be vindicated, persecutors' power is limited, God cares for the least, and he acknowledges those who acknowledge him. Andy calls listeners to be aware of persecuted believers and look to the cross.",
+ "topics": [
+  "Persecution"
+ ],
+ "sections": [
+  {"topic": "Anxiety and Peace", "start": 3255, "end": 3939, "note": "Reasons Jesus gives his followers not to fear persecution"}
+ ],
  "duration": 5291,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=1KYPc8MSVMQ",
- "image": "https://i.ytimg.com/vi/1KYPc8MSVMQ/hqdefault.jpg",
- "youtube_id": "1KYPc8MSVMQ"
+ "published": "2025-11-09T17:43:50+00:00",
+ "bounds": {
+  "start": 1742,
+  "end": 4826
+ },
+ "transcript": {
+  "file": "transcripts/2025-11-09-worship-service-matthew-10-16-33-nov-9-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5290.75
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/1KYPc8MSVMQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "1KYPc8MSVMQ",
+   "url": "https://www.youtube.com/watch?v=1KYPc8MSVMQ",
+   "at": "2025-11-09T17:43:50+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 10: 16-33 - Nov. 9, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

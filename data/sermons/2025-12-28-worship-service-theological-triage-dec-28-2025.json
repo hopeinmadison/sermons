@@ -1,16 +1,60 @@
 {
  "id": "2025-12-28-worship-service-theological-triage-dec-28-2025",
- "guid": "NODQpGz8d-s",
- "title": "Worship Service - Theological Triage - Dec. 28, 2025",
+ "title": "Theological Triage",
  "date": "2025-12-28",
- "published": "2025-12-28T17:40:34+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "topical": true,
+ "summary": "In this sermon on theological triage, Andy teaches how to tell essential truths from secondary ones, beginning with Paul's words in 1 Corinthians 15 that the gospel is of first importance. He urges clarity without becoming separatists and unity without becoming minimalists, holding essentials tightly and non-essentials with charity. He notes that believers often divide over applications of truth rather than the truth itself, and calls listeners to humility and worship, and to come to the communion table in unity.",
+ "topics": [
+  "Unity",
+  "The Gospel"
+ ],
+ "sections": [
+  {"topic": "Humility", "start": 3464, "end": 3774, "note": "Rightly held doctrine should lead to humility and worship, not pride"}
+ ],
  "duration": 4889,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=NODQpGz8d-s",
- "image": "https://i.ytimg.com/vi/NODQpGz8d-s/hqdefault.jpg",
- "youtube_id": "NODQpGz8d-s"
+ "published": "2025-12-28T17:40:34+00:00",
+ "bounds": {
+  "start": 1523,
+  "end": 4552
+ },
+ "transcript": {
+  "file": "transcripts/2025-12-28-worship-service-theological-triage-dec-28-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4889.34
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/NODQpGz8d-s/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "NODQpGz8d-s",
+   "url": "https://www.youtube.com/watch?v=NODQpGz8d-s",
+   "at": "2025-12-28T17:40:34+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Theological Triage - Dec. 28, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

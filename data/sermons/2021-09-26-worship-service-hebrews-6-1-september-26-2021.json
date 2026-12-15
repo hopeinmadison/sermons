@@ -1,16 +1,33 @@
 {
  "id": "2021-09-26-worship-service-hebrews-6-1-september-26-2021",
- "guid": "Diq_1ooFMeg",
  "title": "Worship Service - Hebrews 6:1 - September 26, 2021",
  "date": "2021-09-26",
- "published": "2021-09-26T18:35:18+00:00",
- "speaker": "",
  "passage": "Hebrews 6:1",
- "summary": "",
  "duration": 4441,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=Diq_1ooFMeg",
- "image": "https://i.ytimg.com/vi/Diq_1ooFMeg/hqdefault.jpg",
- "youtube_id": "Diq_1ooFMeg"
+ "published": "2021-09-26T18:35:18+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/Diq_1ooFMeg/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "Diq_1ooFMeg",
+   "url": "https://www.youtube.com/watch?v=Diq_1ooFMeg",
+   "at": "2021-09-26T18:35:18+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

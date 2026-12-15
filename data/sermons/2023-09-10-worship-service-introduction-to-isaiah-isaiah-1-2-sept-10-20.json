@@ -1,16 +1,33 @@
 {
  "id": "2023-09-10-worship-service-introduction-to-isaiah-isaiah-1-2-sept-10-20",
- "guid": "ha8MbR6m-ZM",
  "title": "Worship Service - Introduction to Isaiah - Isaiah 1-2 - Sept 10, 2023",
  "date": "2023-09-10",
- "published": "2023-09-10T18:38:03+00:00",
- "speaker": "",
  "passage": "Isaiah; Isaiah 1",
- "summary": "",
  "duration": 5437,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=ha8MbR6m-ZM",
- "image": "https://i.ytimg.com/vi/ha8MbR6m-ZM/hqdefault.jpg",
- "youtube_id": "ha8MbR6m-ZM"
+ "published": "2023-09-10T18:38:03+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/ha8MbR6m-ZM/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "ha8MbR6m-ZM",
+   "url": "https://www.youtube.com/watch?v=ha8MbR6m-ZM",
+   "at": "2023-09-10T18:38:03+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

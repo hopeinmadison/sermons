@@ -1,16 +1,59 @@
 {
  "id": "2025-05-11-worship-service-matthew-6-19-24-may-11-2025",
- "guid": "hl7VBkTPopY",
- "title": "Worship Service - Matthew 6:19-24 - May 11, 2025",
+ "title": "Kingdom Financials",
  "date": "2025-05-11",
- "published": "2025-05-11T18:26:53+00:00",
- "speaker": "",
  "passage": "Matthew 6:19-24",
- "summary": "",
+ "summary": "In this sermon on Matthew 6:19-24, Andy draws three principles for kingdom investment from Jesus' teaching on treasure. He teaches that earthly treasures are insecure, so we should invest eternally, that greed is a blinding sin and we need clear vision about our possessions, and that we either use our money or are used by it, since no one can serve two masters. Andy calls listeners to ask what they treasure, to see themselves as stewards rather than owners, to use a budget, and to make Christ their ultimate treasure.",
+ "topics": [
+  "Money and Generosity"
+ ],
+ "sections": [
+  {"topic": "Seeking God", "start": 4374, "end": 4610, "note": "Making Christ our ultimate treasure"}
+ ],
  "duration": 5520,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=hl7VBkTPopY",
- "image": "https://i.ytimg.com/vi/hl7VBkTPopY/hqdefault.jpg",
- "youtube_id": "hl7VBkTPopY"
+ "published": "2025-05-11T18:26:53+00:00",
+ "bounds": {
+  "start": 2230,
+  "end": 4610
+ },
+ "transcript": {
+  "file": "transcripts/2025-05-11-worship-service-matthew-6-19-24-may-11-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5519.89
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/hl7VBkTPopY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "hl7VBkTPopY",
+   "url": "https://www.youtube.com/watch?v=hl7VBkTPopY",
+   "at": "2025-05-11T18:26:53+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 6:19-24 - May 11, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

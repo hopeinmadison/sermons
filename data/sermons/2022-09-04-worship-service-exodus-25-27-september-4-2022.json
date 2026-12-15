@@ -1,16 +1,33 @@
 {
  "id": "2022-09-04-worship-service-exodus-25-27-september-4-2022",
- "guid": "Q6R5kww4Wh0",
  "title": "Worship Service - Exodus 25-27 - September 4, 2022",
  "date": "2022-09-04",
- "published": "2022-09-04T17:17:24+00:00",
- "speaker": "",
  "passage": "Exodus 25",
- "summary": "",
  "duration": 4676,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=Q6R5kww4Wh0",
- "image": "https://i.ytimg.com/vi/Q6R5kww4Wh0/hqdefault.jpg",
- "youtube_id": "Q6R5kww4Wh0"
+ "published": "2022-09-04T17:17:24+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/Q6R5kww4Wh0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "Q6R5kww4Wh0",
+   "url": "https://www.youtube.com/watch?v=Q6R5kww4Wh0",
+   "at": "2022-09-04T17:17:24+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

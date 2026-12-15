@@ -1,16 +1,60 @@
 {
  "id": "2025-10-12-worship-service-matthew-9-14-17-oct-12-2025",
- "guid": "ujLzqulrjFk",
- "title": "Worship Service - Matthew 9:14-17 - Oct. 12, 2025",
+ "title": "The King Changes Everything",
  "date": "2025-10-12",
- "published": "2025-10-12T16:43:45+00:00",
- "speaker": "",
  "passage": "Matthew 9:14-17",
- "summary": "",
+ "summary": "In this sermon on Matthew 9:14-17, Andy explains why John's disciples asked why Jesus' disciples did not fast. Jesus answers that the bridegroom is present, so it is a time for celebration, though days will come when he is taken away. Through the pictures of unshrunk cloth and new wine, Jesus shows that his coming changes how people approach God, and the old ways were shadows of the reality now present. Andy calls listeners to read the Old Testament with Jesus in view and celebrate what Christ has done.",
+ "topics": [
+  "Worship",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Baptism and the Lord's Supper", "start": 4191, "end": 4560, "note": "Jesus transformed the Passover meal into the communion meal"}
+ ],
  "duration": 5308,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=ujLzqulrjFk",
- "image": "https://i.ytimg.com/vi/ujLzqulrjFk/hqdefault.jpg",
- "youtube_id": "ujLzqulrjFk"
+ "published": "2025-10-12T16:43:45+00:00",
+ "bounds": {
+  "start": 1881,
+  "end": 5118
+ },
+ "transcript": {
+  "file": "transcripts/2025-10-12-worship-service-matthew-9-14-17-oct-12-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5307.73
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/ujLzqulrjFk/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "ujLzqulrjFk",
+   "url": "https://www.youtube.com/watch?v=ujLzqulrjFk",
+   "at": "2025-10-12T16:43:45+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 9:14-17 - Oct. 12, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

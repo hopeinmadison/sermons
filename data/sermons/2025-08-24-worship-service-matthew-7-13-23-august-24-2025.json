@@ -1,16 +1,61 @@
 {
  "id": "2025-08-24-worship-service-matthew-7-13-23-august-24-2025",
- "guid": "aSOY_ErBOF4",
- "title": "Worship Service - Matthew 7:13-23 - August 24, 2025",
+ "title": "Matthew 7:13-23",
  "date": "2025-08-24",
- "published": "2025-08-24T17:04:19+00:00",
- "speaker": "",
  "passage": "Matthew 7:13-23",
- "summary": "",
+ "summary": "In this sermon on Matthew 7:13-23, Mason examines three of Jesus' closing illustrations: the narrow and wide gates, the healthy and diseased trees, and those who say \"Lord, Lord.\" The narrow path of following Jesus leads to life, while the wide road leads to destruction. The fruit that exposes false prophets and false disciples is a repentant heart, not outward religious activity, and works are the sign, not the cause, of salvation by grace. Mason calls listeners to enter by the narrow gate and points doubting believers to Christ.",
+ "topics": [
+  "Following Jesus",
+  "Repentance"
+ ],
+ "sections": [
+  {"topic": "False Teaching", "start": 3231, "end": 4229, "note": "False prophets are wolves in sheep's clothing, recognized by the fruit of repentance"},
+  {"topic": "Assurance of Salvation", "start": 5068, "end": 5329, "note": "Encouragement for sensitive believers who doubt whether they are truly saved"}
+ ],
  "duration": 6127,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=aSOY_ErBOF4",
- "image": "https://i.ytimg.com/vi/aSOY_ErBOF4/hqdefault.jpg",
- "youtube_id": "aSOY_ErBOF4"
+ "published": "2025-08-24T17:04:19+00:00",
+ "bounds": {
+  "start": 2503,
+  "end": 5329
+ },
+ "transcript": {
+  "file": "transcripts/2025-08-24-worship-service-matthew-7-13-23-august-24-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 6127.32
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/aSOY_ErBOF4/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "aSOY_ErBOF4",
+   "url": "https://www.youtube.com/watch?v=aSOY_ErBOF4",
+   "at": "2025-08-24T17:04:19+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 7:13-23 - August 24, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

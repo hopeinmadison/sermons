@@ -1,16 +1,33 @@
 {
  "id": "2022-01-23-worship-service-exodus-3-january-23-2022",
- "guid": "eMflHaBAj20",
  "title": "Worship Service - Exodus 3 - January 23, 2022",
  "date": "2022-01-23",
- "published": "2022-01-23T19:00:37+00:00",
- "speaker": "",
  "passage": "Exodus 3",
- "summary": "",
  "duration": 4793,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=eMflHaBAj20",
- "image": "https://i.ytimg.com/vi/eMflHaBAj20/hqdefault.jpg",
- "youtube_id": "eMflHaBAj20"
+ "published": "2022-01-23T19:00:37+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/eMflHaBAj20/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "eMflHaBAj20",
+   "url": "https://www.youtube.com/watch?v=eMflHaBAj20",
+   "at": "2022-01-23T19:00:37+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

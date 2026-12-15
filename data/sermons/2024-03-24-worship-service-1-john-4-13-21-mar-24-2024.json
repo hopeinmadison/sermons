@@ -1,16 +1,33 @@
 {
  "id": "2024-03-24-worship-service-1-john-4-13-21-mar-24-2024",
- "guid": "dIY1l5fPH00",
  "title": "Worship Service - 1 John 4:13-21 - Mar 24, 2024",
  "date": "2024-03-24",
- "published": "2024-03-24T18:32:18+00:00",
- "speaker": "",
  "passage": "1 John 4:13-21",
- "summary": "",
  "duration": 4997,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=dIY1l5fPH00",
- "image": "https://i.ytimg.com/vi/dIY1l5fPH00/hqdefault.jpg",
- "youtube_id": "dIY1l5fPH00"
+ "published": "2024-03-24T18:32:18+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/dIY1l5fPH00/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "dIY1l5fPH00",
+   "url": "https://www.youtube.com/watch?v=dIY1l5fPH00",
+   "at": "2024-03-24T18:32:18+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,61 @@
 {
  "id": "2026-04-12-worship-service-matthew-14-1-13-april-12-2026",
- "guid": "XmST2MjpV1w",
- "title": "Worship Service - Matthew 14:1-13 - April. 12, 2026",
+ "title": "Matthew 14:1-13",
  "date": "2026-04-12",
- "published": "2026-04-12T16:42:17+00:00",
- "speaker": "",
  "passage": "Matthew 14:1-13",
- "summary": "",
+ "summary": "In this sermon on Matthew 14:1-13, Andy recounts the martyrdom of John the Baptist, the prophet who confronted Herod over his sin and was beheaded to save the face of a weak king. He shows that Jesus withdrew grieving, understanding the brokenness of the world experientially, and that Herod saw Jesus only as a curiosity and superstition, never as Savior and God. Andy calls listeners to lament the world's brokenness, move on mission, and worship Jesus as Savior and King rather than treating him as a curiosity.",
+ "topics": [
+  "Persecution",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Suffering and Trials", "start": 3538, "end": 3711, "note": "Jesus withdraws grieving John's death, showing he knows the world's brokenness experientially"},
+  {"topic": "Worship", "start": 3711, "end": 3978, "note": "Herod saw Jesus as a curiosity; the call is to worship him as Savior and King"}
+ ],
  "duration": 5073,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=XmST2MjpV1w",
- "image": "https://i.ytimg.com/vi/XmST2MjpV1w/hqdefault.jpg",
- "youtube_id": "XmST2MjpV1w"
+ "published": "2026-04-12T16:42:17+00:00",
+ "bounds": {
+  "start": 1529,
+  "end": 4409
+ },
+ "transcript": {
+  "file": "transcripts/2026-04-12-worship-service-matthew-14-1-13-april-12-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5072.47
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/XmST2MjpV1w/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "XmST2MjpV1w",
+   "url": "https://www.youtube.com/watch?v=XmST2MjpV1w",
+   "at": "2026-04-12T16:42:17+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 14:1-13 - April. 12, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

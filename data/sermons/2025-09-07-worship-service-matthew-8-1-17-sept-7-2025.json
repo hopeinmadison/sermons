@@ -1,16 +1,59 @@
 {
  "id": "2025-09-07-worship-service-matthew-8-1-17-sept-7-2025",
- "guid": "tHN3tSWSNC0",
- "title": "Worship Service - Matthew 8:1-17 - Sept 7, 2025",
+ "title": "The Kingdom Emerges",
  "date": "2025-09-07",
- "published": "2025-09-07T16:49:38+00:00",
- "speaker": "",
  "passage": "Matthew 8:1-17",
- "summary": "",
+ "summary": "In this sermon on Matthew 8:1-17, Andy shows the kingdom emerging as Jesus cleanses an unclean leper, heals a centurion's servant, and heals Peter's mother-in-law. He teaches that the kingdom extends beyond expected bounds to the unclean, Gentiles and women, that the king shows tenderness rather than distance, and that he comes to make the unclean clean. Quoting Isaiah 53, Matthew shows Jesus addressing the root problem of sin, not symptoms. Andy calls listeners to faith like the centurion's and see Jesus as the king who cleanses unclean sinners.",
+ "topics": [
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Faith", "start": 3044, "end": 3353, "note": "The centurion's faith, greater than any Jesus found in Israel"}
+ ],
  "duration": 5300,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=tHN3tSWSNC0",
- "image": "https://i.ytimg.com/vi/tHN3tSWSNC0/hqdefault.jpg",
- "youtube_id": "tHN3tSWSNC0"
+ "published": "2025-09-07T16:49:38+00:00",
+ "bounds": {
+  "start": 2024,
+  "end": 5067
+ },
+ "transcript": {
+  "file": "transcripts/2025-09-07-worship-service-matthew-8-1-17-sept-7-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5299.52
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/tHN3tSWSNC0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "tHN3tSWSNC0",
+   "url": "https://www.youtube.com/watch?v=tHN3tSWSNC0",
+   "at": "2025-09-07T16:49:38+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 8:1-17 - Sept 7, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

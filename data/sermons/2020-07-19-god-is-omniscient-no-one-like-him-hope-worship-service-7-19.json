@@ -1,16 +1,31 @@
 {
  "id": "2020-07-19-god-is-omniscient-no-one-like-him-hope-worship-service-7-19",
- "guid": "llx-5l3Y5dw",
  "title": "God is Omniscient - No One Like Him - Hope Worship Service - 7-19-20",
  "date": "2020-07-19",
- "published": "2020-07-19T15:06:36+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 3280,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=llx-5l3Y5dw",
- "image": "https://i.ytimg.com/vi/llx-5l3Y5dw/hqdefault.jpg",
- "youtube_id": "llx-5l3Y5dw"
+ "published": "2020-07-19T15:06:36+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/llx-5l3Y5dw/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "llx-5l3Y5dw",
+   "url": "https://www.youtube.com/watch?v=llx-5l3Y5dw",
+   "at": "2020-07-19T15:06:36+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

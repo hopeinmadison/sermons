@@ -1,16 +1,60 @@
 {
  "id": "2026-02-15-worship-service-matthew-12-33-45-feb-15-2026",
- "guid": "e-VT9pRDVEQ",
- "title": "Worship Service - Matthew 12:33-45 - Feb. 15, 2026",
+ "title": "Christianity Without Christ?",
  "date": "2026-02-15",
- "published": "2026-02-15T17:36:57+00:00",
- "speaker": "",
  "passage": "Matthew 12:33-45",
- "summary": "",
+ "summary": "In this sermon on Matthew 12:33-45, Andy asks what Christianity looks like when Christ is removed, as with the religious Pharisees who opposed Jesus. He shows three dangers of religion without Christ: a mismatch between the heart and the mouth, arrogance instead of worship, and a worse final state, like the house left empty for returning spirits. Andy calls listeners to examine their hearts, humbly trust and rest in Christ, and worship him rather than relying on their own goodness.",
+ "topics": [
+  "False Teaching"
+ ],
+ "sections": [
+  {"topic": "Our Words", "start": 2915, "end": 3391, "note": "Words are a window into the heart; outward religion cannot fix the heart"},
+  {"topic": "Humility", "start": 3391, "end": 3969, "note": "Demanding a sign shows arrogance; religion without Christ fosters pride instead of worship"}
+ ],
  "duration": 5001,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=e-VT9pRDVEQ",
- "image": "https://i.ytimg.com/vi/e-VT9pRDVEQ/hqdefault.jpg",
- "youtube_id": "e-VT9pRDVEQ"
+ "published": "2026-02-15T17:36:57+00:00",
+ "bounds": {
+  "start": 2465,
+  "end": 4909
+ },
+ "transcript": {
+  "file": "transcripts/2026-02-15-worship-service-matthew-12-33-45-feb-15-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5001.09
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/e-VT9pRDVEQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "e-VT9pRDVEQ",
+   "url": "https://www.youtube.com/watch?v=e-VT9pRDVEQ",
+   "at": "2026-02-15T17:36:57+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 12:33-45 - Feb. 15, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,33 @@
 {
  "id": "2022-06-05-worship-service-john-6-june-5-2022",
- "guid": "cacaLhRnOCc",
  "title": "Worship Service - John 6 - June 5, 2022",
  "date": "2022-06-05",
- "published": "2022-06-05T18:23:23+00:00",
- "speaker": "",
  "passage": "John 6",
- "summary": "",
  "duration": 4522,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=cacaLhRnOCc",
- "image": "https://i.ytimg.com/vi/cacaLhRnOCc/hqdefault.jpg",
- "youtube_id": "cacaLhRnOCc"
+ "published": "2022-06-05T18:23:23+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/cacaLhRnOCc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "cacaLhRnOCc",
+   "url": "https://www.youtube.com/watch?v=cacaLhRnOCc",
+   "at": "2022-06-05T18:23:23+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

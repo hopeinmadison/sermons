@@ -1,16 +1,33 @@
 {
  "id": "2020-09-06-philippians-1-12-18-hope-worship-service-9-6-20",
- "guid": "6OmiSCh9aZQ",
  "title": "Philippians 1:12-18 - Hope Worship Service - 9-6-20",
  "date": "2020-09-06",
- "published": "2020-09-06T16:58:53+00:00",
- "speaker": "",
  "passage": "Philippians 1:12-18",
- "summary": "",
  "duration": 3381,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=6OmiSCh9aZQ",
- "image": "https://i.ytimg.com/vi/6OmiSCh9aZQ/hqdefault.jpg",
- "youtube_id": "6OmiSCh9aZQ"
+ "published": "2020-09-06T16:58:53+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/6OmiSCh9aZQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "6OmiSCh9aZQ",
+   "url": "https://www.youtube.com/watch?v=6OmiSCh9aZQ",
+   "at": "2020-09-06T16:58:53+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

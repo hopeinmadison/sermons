@@ -1,16 +1,62 @@
 {
  "id": "2026-11-15-worship-service-matthew-20-29-34-nov-15-2026",
- "guid": "oTozEx0zxO4",
- "title": "Worship Service - Matthew 20:29-34 - Nov. 15, 2026",
+ "title": "The Merciful King",
  "date": "2026-11-15",
- "published": "2026-11-15T17:42:09+00:00",
- "speaker": "",
  "passage": "Matthew 20:29-34",
- "summary": "",
+ "summary": "In this sermon on Matthew 20:29-34, Andy watches Jesus stop on the road to Jerusalem, in spite of the crowd and his mission, to show mercy to two blind beggars who cry out to him in desperation. The men receive their sight and follow him. The sermon calls listeners to see people, to be compassionate and wise, to remember the greatest need is spiritual, and to follow Jesus as those who have received mercy.",
+ "topics": [
+  "God's Love and Mercy",
+  "Love for Others"
+ ],
+ "sections": [
+  {"topic": "Faith", "start": 2466, "end": 2724, "note": "The beggars cry out to the Lord in desperate dependence"},
+  {"topic": "Following Jesus", "start": 3321, "end": 3674, "note": "The healed men follow Jesus as the one who showed mercy"},
+  {"topic": "Sharing the Gospel", "start": 4050, "end": 4174, "note": "Meeting physical needs while remembering the greatest, spiritual need"}
+ ],
  "duration": 5079,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=oTozEx0zxO4",
- "image": "https://i.ytimg.com/vi/oTozEx0zxO4/hqdefault.jpg",
- "youtube_id": "oTozEx0zxO4"
+ "published": "2026-11-15T17:42:09+00:00",
+ "bounds": {
+  "start": 1820,
+  "end": 4734
+ },
+ "transcript": {
+  "file": "transcripts/2026-11-15-worship-service-matthew-20-29-34-nov-15-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5079.08
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/oTozEx0zxO4/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "oTozEx0zxO4",
+   "url": "https://www.youtube.com/watch?v=oTozEx0zxO4",
+   "at": "2026-11-15T17:42:09+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Matthew 20:29-34 - Nov. 15, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

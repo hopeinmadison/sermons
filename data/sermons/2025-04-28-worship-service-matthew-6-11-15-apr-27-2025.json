@@ -1,16 +1,60 @@
 {
  "id": "2025-04-28-worship-service-matthew-6-11-15-apr-27-2025",
- "guid": "T6koxckwBHQ",
- "title": "Worship Service - Matthew 6:11-15 - Apr 27, 2025",
+ "title": "The School of Prayer: Looking Around",
  "date": "2025-04-28",
- "published": "2025-04-28T15:59:08+00:00",
- "speaker": "",
  "passage": "Matthew 6:11-15",
- "summary": "",
+ "summary": "In this sermon on Matthew 6:11-15, Andy describes the Lord's Prayer's second half as looking around for three needs. He teaches that asking for daily bread calls us to dependence on God, that asking for forgiveness means confessing our debt to God and forgiving others because God has forgiven us, and that asking for deliverance seeks God's help against temptation from within and the evil one. Andy calls listeners to pray in dependence, make confession regular practice, ask God to change their desires, and remember Christ as their greatest provision.",
+ "topics": [
+  "Prayer"
+ ],
+ "sections": [
+  {"topic": "Forgiveness and Conflict", "start": 2967, "end": 3687, "note": "Asking God for forgiveness and forgiving others"},
+  {"topic": "Sin and Temptation", "start": 3687, "end": 4043, "note": "Praying for deliverance from temptation and evil"}
+ ],
  "duration": 5288,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=T6koxckwBHQ",
- "image": "https://i.ytimg.com/vi/T6koxckwBHQ/hqdefault.jpg",
- "youtube_id": "T6koxckwBHQ"
+ "published": "2025-04-28T15:59:08+00:00",
+ "bounds": {
+  "start": 1942,
+  "end": 4848
+ },
+ "transcript": {
+  "file": "transcripts/2025-04-28-worship-service-matthew-6-11-15-apr-27-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5288.3
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/T6koxckwBHQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "T6koxckwBHQ",
+   "url": "https://www.youtube.com/watch?v=T6koxckwBHQ",
+   "at": "2025-04-28T15:59:08+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 6:11-15 - Apr 27, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

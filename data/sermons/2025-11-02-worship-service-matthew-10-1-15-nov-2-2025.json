@@ -1,16 +1,60 @@
 {
  "id": "2025-11-02-worship-service-matthew-10-1-15-nov-2-2025",
- "guid": "RR5SVRwT3QM",
- "title": "Worship Service - Matthew 10:1-15 - Nov/ 2, 2025",
+ "title": "Matthew 10:1-15",
  "date": "2025-11-02",
- "published": "2025-11-02T17:39:11+00:00",
- "speaker": "",
  "passage": "Matthew 10:1-15",
- "summary": "",
+ "summary": "In this sermon on Matthew 10:1-15, Mason looks at Jesus calling the twelve apostles, empowering them, and sending them out to join his mission. He notes that they were ordinary men who depended on Jesus' authority, and that Jesus' instructions were for a particular mission, so they must be applied thoughtfully today. Their task was to proclaim the kingdom, show God's care, and trust God to provide. Mason calls listeners to freely share the grace they have received and be honest about the judgment awaiting those who reject Christ.",
+ "topics": [
+  "Sharing the Gospel"
+ ],
+ "sections": [
+  {"topic": "Unity", "start": 2473, "end": 2624, "note": "Jesus joins together people who would not normally associate with each other"},
+  {"topic": "Judgment and Hell", "start": 3862, "end": 4111, "note": "Rejecting the gospel brings judgment, so believers should speak honestly about it"}
+ ],
  "duration": 5038,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=RR5SVRwT3QM",
- "image": "https://i.ytimg.com/vi/RR5SVRwT3QM/hqdefault.jpg",
- "youtube_id": "RR5SVRwT3QM"
+ "published": "2025-11-02T17:39:11+00:00",
+ "bounds": {
+  "start": 1947,
+  "end": 4718
+ },
+ "transcript": {
+  "file": "transcripts/2025-11-02-worship-service-matthew-10-1-15-nov-2-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5038.38
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/RR5SVRwT3QM/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "RR5SVRwT3QM",
+   "url": "https://www.youtube.com/watch?v=RR5SVRwT3QM",
+   "at": "2025-11-02T17:39:11+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 10:1-15 - Nov/ 2, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,33 @@
 {
  "id": "2021-03-14-hebrews-3-1-12-worship-service-march-14-2021",
- "guid": "C-4dfur0h1Y",
  "title": "Hebrews 3:1-12 - Worship Service - March 14, 2021",
  "date": "2021-03-14",
- "published": "2021-03-14T17:49:21+00:00",
- "speaker": "",
  "passage": "Hebrews 3:1-12",
- "summary": "",
  "duration": 4683,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=C-4dfur0h1Y",
- "image": "https://i.ytimg.com/vi/C-4dfur0h1Y/hqdefault.jpg",
- "youtube_id": "C-4dfur0h1Y"
+ "published": "2021-03-14T17:49:21+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/C-4dfur0h1Y/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "C-4dfur0h1Y",
+   "url": "https://www.youtube.com/watch?v=C-4dfur0h1Y",
+   "at": "2021-03-14T17:49:21+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

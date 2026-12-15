@@ -1,16 +1,61 @@
 {
  "id": "2026-08-09-worship-service-zechariah-aug-9-2026",
- "guid": "y9Pai0daA9c",
- "title": "Worship Service - Zechariah - Aug. 9, 2026",
+ "title": "Zechariah",
  "date": "2026-08-09",
- "published": "2026-08-09T16:53:10+00:00",
- "speaker": "",
  "passage": "Zechariah",
- "summary": "",
+ "summary": "In this sermon on Zechariah, we see how the prophet's message of hope points to the Messiah King in three stages: the meek Messiah who rode into Jerusalem on a donkey, the suffering Savior betrayed for thirty pieces of silver, and the coming King who will return to the Mount of Olives. Dan shows how these prophecies were fulfilled in Jesus and will be fulfilled again. The sermon calls listeners to be right with God by faith in Christ and ready for his return.",
+ "topics": [
+  "Christ's Return",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Easter", "start": 3069, "end": 3496, "note": "Zechariah's meek Messiah fulfilled in Jesus' entry into Jerusalem"},
+  {"topic": "The Cross", "start": 3496, "end": 3739, "note": "The suffering Savior, the thirty pieces of silver, and Christ's ascension"}
+ ],
  "duration": 5510,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=y9Pai0daA9c",
- "image": "https://i.ytimg.com/vi/y9Pai0daA9c/hqdefault.jpg",
- "youtube_id": "y9Pai0daA9c"
+ "published": "2026-08-09T16:53:10+00:00",
+ "bounds": {
+  "start": 1654,
+  "end": 4603
+ },
+ "transcript": {
+  "file": "transcripts/2026-08-09-worship-service-zechariah-aug-9-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5509.8
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/y9Pai0daA9c/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "y9Pai0daA9c",
+   "url": "https://www.youtube.com/watch?v=y9Pai0daA9c",
+   "at": "2026-08-09T16:53:10+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Zechariah - Aug. 9, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

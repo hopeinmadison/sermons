@@ -1,16 +1,59 @@
 {
  "id": "2025-03-09-worship-service-matthew-5-31-32-march-9-2025",
- "guid": "AVr78Azy5t0",
- "title": "Worship Service - Matthew 5:31-32 - March 9, 2025",
+ "title": "A New Law: Divorce",
  "date": "2025-03-09",
- "published": "2025-03-09T18:51:01+00:00",
- "speaker": "",
  "passage": "Matthew 5:31-32",
- "summary": "",
+ "summary": "In this sermon on Matthew 5:31-32, Andy looks at Jesus' teaching on divorce, starting from God's design of marriage as a covenant union of a man and a woman before God for a lifetime. He explains that divorce was allowed for hardness of heart, with exceptions for sexual immorality and abandonment, and that Scripture never commands divorce. Andy calls listeners to drop their self-righteousness toward those touched by divorce, to receive the gospel, to honor God in their present state, and to honor marriage by working through its difficulties.",
+ "topics": [
+  "Marriage"
+ ],
+ "sections": [
+  {"topic": "The Gospel", "start": 3650, "end": 3853, "note": "The gospel is for those touched by divorce"}
+ ],
  "duration": 5273,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=AVr78Azy5t0",
- "image": "https://i.ytimg.com/vi/AVr78Azy5t0/hqdefault.jpg",
- "youtube_id": "AVr78Azy5t0"
+ "published": "2025-03-09T18:51:01+00:00",
+ "bounds": {
+  "start": 1514,
+  "end": 5088
+ },
+ "transcript": {
+  "file": "transcripts/2025-03-09-worship-service-matthew-5-31-32-march-9-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5272.47
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/AVr78Azy5t0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "AVr78Azy5t0",
+   "url": "https://www.youtube.com/watch?v=AVr78Azy5t0",
+   "at": "2025-03-09T18:51:01+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 5:31-32 - March 9, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

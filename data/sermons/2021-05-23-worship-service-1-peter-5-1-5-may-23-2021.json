@@ -1,16 +1,33 @@
 {
  "id": "2021-05-23-worship-service-1-peter-5-1-5-may-23-2021",
- "guid": "Y1QmIaAzo_I",
  "title": "Worship Service - 1 Peter 5:1-5 - May 23, 2021",
  "date": "2021-05-23",
- "published": "2021-05-23T19:17:12+00:00",
- "speaker": "",
  "passage": "1 Peter 5:1-5",
- "summary": "",
  "duration": 5269,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=Y1QmIaAzo_I",
- "image": "https://i.ytimg.com/vi/Y1QmIaAzo_I/hqdefault.jpg",
- "youtube_id": "Y1QmIaAzo_I"
+ "published": "2021-05-23T19:17:12+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/Y1QmIaAzo_I/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "Y1QmIaAzo_I",
+   "url": "https://www.youtube.com/watch?v=Y1QmIaAzo_I",
+   "at": "2021-05-23T19:17:12+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,33 @@
 {
  "id": "2021-08-15-worship-service-hebrews-9-1-14-august-15-2021",
- "guid": "vAAmgtq08jA",
  "title": "Worship Service - Hebrews 9:1-14 - August 15, 2021",
  "date": "2021-08-15",
- "published": "2021-08-15T17:46:10+00:00",
- "speaker": "",
  "passage": "Hebrews 9:1-14",
- "summary": "",
  "duration": 4175,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=vAAmgtq08jA",
- "image": "https://i.ytimg.com/vi/vAAmgtq08jA/hqdefault.jpg",
- "youtube_id": "vAAmgtq08jA"
+ "published": "2021-08-15T17:46:10+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/vAAmgtq08jA/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "vAAmgtq08jA",
+   "url": "https://www.youtube.com/watch?v=vAAmgtq08jA",
+   "at": "2021-08-15T17:46:10+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

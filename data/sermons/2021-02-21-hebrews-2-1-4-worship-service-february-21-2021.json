@@ -1,16 +1,33 @@
 {
  "id": "2021-02-21-hebrews-2-1-4-worship-service-february-21-2021",
- "guid": "_1KHcsQA41s",
  "title": "Hebrews 2:1-4 - Worship Service - February 21, 2021",
  "date": "2021-02-21",
- "published": "2021-02-21T20:59:14+00:00",
- "speaker": "",
  "passage": "Hebrews 2:1-4",
- "summary": "",
  "duration": 3620,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=_1KHcsQA41s",
- "image": "https://i.ytimg.com/vi/_1KHcsQA41s/hqdefault.jpg",
- "youtube_id": "_1KHcsQA41s"
+ "published": "2021-02-21T20:59:14+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/_1KHcsQA41s/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "_1KHcsQA41s",
+   "url": "https://www.youtube.com/watch?v=_1KHcsQA41s",
+   "at": "2021-02-21T20:59:14+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

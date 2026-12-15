@@ -1,16 +1,60 @@
 {
  "id": "2026-01-18-worship-service-matthew-11-25-30-jan-18-2026",
- "guid": "u09nV_IiNEQ",
- "title": "Worship Service - Matthew 11:25-30 - Jan. 18, 2026",
+ "title": "The Path to Rest",
  "date": "2026-01-18",
- "published": "2026-01-18T17:52:03+00:00",
- "speaker": "",
  "passage": "Matthew 11:25-30",
- "summary": "",
+ "summary": "In this sermon on Matthew 11:25-30, Andy shows that Jesus reveals the path to rest. The Father reveals these things to little children, the humble and receptive, and that revelation is grace; the Son alone knows the Father and reveals him. Jesus invites those weighed down by religious burdens to come, take his yoke and learn from him, finding rest for their souls in a loving relationship rather than a checklist. Andy calls listeners to come to Jesus and rest in him, and ask whether their hearts have grown cold.",
+ "topics": [
+  "Rest and Priorities"
+ ],
+ "sections": [
+  {"topic": "Grace", "start": 2272, "end": 2433, "note": "God owes revelation to no one, so revealing himself to rebels is grace"},
+  {"topic": "Who Jesus Is", "start": 2433, "end": 2929, "note": "The Father and the Son know each other fully, and only the Son reveals the Father"}
+ ],
  "duration": 5475,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=u09nV_IiNEQ",
- "image": "https://i.ytimg.com/vi/u09nV_IiNEQ/hqdefault.jpg",
- "youtube_id": "u09nV_IiNEQ"
+ "published": "2026-01-18T17:52:03+00:00",
+ "bounds": {
+  "start": 1668,
+  "end": 5352
+ },
+ "transcript": {
+  "file": "transcripts/2026-01-18-worship-service-matthew-11-25-30-jan-18-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5474.94
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/u09nV_IiNEQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "u09nV_IiNEQ",
+   "url": "https://www.youtube.com/watch?v=u09nV_IiNEQ",
+   "at": "2026-01-18T17:52:03+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 11:25-30 - Jan. 18, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

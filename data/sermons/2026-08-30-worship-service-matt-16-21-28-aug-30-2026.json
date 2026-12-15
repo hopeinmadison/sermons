@@ -1,16 +1,61 @@
 {
  "id": "2026-08-30-worship-service-matt-16-21-28-aug-30-2026",
- "guid": "xoMgkhZPLF8",
- "title": "Worship Service - Matt. 16:21-28 - Aug. 30, 2026",
+ "title": "His Death, Our Death",
  "date": "2026-08-30",
- "published": "2026-08-30T16:45:36+00:00",
- "speaker": "",
  "passage": "Matthew 16:21-28",
- "summary": "",
+ "summary": "In this sermon on Matthew 16:21-28, the preacher sets Luther's theology of glory against the theology of the cross and listens to Jesus describe his mission. Jesus tells his disciples he must suffer and die, rebukes Peter for tempting him to glory without the cross, and calls his followers to deny themselves, take up their cross and lose their lives to find them. Listeners are urged to see Jesus as both glorious King and suffering Savior, and not to put glory before the cross.",
+ "topics": [
+  "The Cross",
+  "Following Jesus"
+ ],
+ "sections": [
+  {"topic": "Spiritual Warfare", "start": 2477, "end": 2664, "note": "Jesus calls Peter Satan and a stumbling block"},
+  {"topic": "Christ's Return", "start": 3663, "end": 3873, "note": "Glory comes after the cross when the Son of Man returns"}
+ ],
  "duration": 5004,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=xoMgkhZPLF8",
- "image": "https://i.ytimg.com/vi/xoMgkhZPLF8/hqdefault.jpg",
- "youtube_id": "xoMgkhZPLF8"
+ "published": "2026-08-30T16:45:36+00:00",
+ "bounds": {
+  "start": 1382,
+  "end": 4712
+ },
+ "transcript": {
+  "file": "transcripts/2026-08-30-worship-service-matt-16-21-28-aug-30-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5003.58
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/xoMgkhZPLF8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "xoMgkhZPLF8",
+   "url": "https://www.youtube.com/watch?v=xoMgkhZPLF8",
+   "at": "2026-08-30T16:45:36+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Matt. 16:21-28 - Aug. 30, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,31 @@
 {
  "id": "2021-06-13-worship-service-the-body-of-christ-june-13-2021",
- "guid": "YYygihejo7k",
  "title": "Worship Service - The Body of Christ - June 13, 2021",
  "date": "2021-06-13",
- "published": "2021-06-13T17:48:11+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4450,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=YYygihejo7k",
- "image": "https://i.ytimg.com/vi/YYygihejo7k/hqdefault.jpg",
- "youtube_id": "YYygihejo7k"
+ "published": "2021-06-13T17:48:11+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/YYygihejo7k/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "YYygihejo7k",
+   "url": "https://www.youtube.com/watch?v=YYygihejo7k",
+   "at": "2021-06-13T17:48:11+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

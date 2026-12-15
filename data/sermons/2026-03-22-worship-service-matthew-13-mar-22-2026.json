@@ -1,16 +1,60 @@
 {
  "id": "2026-03-22-worship-service-matthew-13-mar-22-2026",
- "guid": "Fxa3SDsdUZw",
- "title": "Worship Service - Matthew 13 - Mar. 22, 2026",
+ "title": "Matthew 13",
  "date": "2026-03-22",
- "published": "2026-03-22T16:42:58+00:00",
- "speaker": "",
- "passage": "Matthew 13",
- "summary": "",
+ "passage": "Matthew 13:31-50",
+ "summary": "In this sermon on the parables of Matthew 13, Andy works backward through the net, the treasure and the pearl, and the mustard seed and leaven. He teaches that the kingdom will end with a decisive separation of the righteous and the evil, that it is of inestimable value worth giving everything for, and that it begins small and unimpressive yet grows to fill the world. Andy calls listeners to consider where they will stand in that sorting, to ask what they truly value, and not to despise small things.",
+ "topics": [
+  "God's Sovereignty"
+ ],
+ "sections": [
+  {"topic": "Judgment and Hell", "start": 2104, "end": 2598, "note": "The parable of the net pictures the final separation of the righteous and the evil"},
+  {"topic": "Rest and Priorities", "start": 2598, "end": 3267, "note": "The treasure and pearl show the kingdom's value, resetting what we prize most"}
+ ],
  "duration": 4820,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=Fxa3SDsdUZw",
- "image": "https://i.ytimg.com/vi/Fxa3SDsdUZw/hqdefault.jpg",
- "youtube_id": "Fxa3SDsdUZw"
+ "published": "2026-03-22T16:42:58+00:00",
+ "bounds": {
+  "start": 1787,
+  "end": 4617
+ },
+ "transcript": {
+  "file": "transcripts/2026-03-22-worship-service-matthew-13-mar-22-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4820.29
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/Fxa3SDsdUZw/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "Fxa3SDsdUZw",
+   "url": "https://www.youtube.com/watch?v=Fxa3SDsdUZw",
+   "at": "2026-03-22T16:42:58+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 13 - Mar. 22, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Matthew 13"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

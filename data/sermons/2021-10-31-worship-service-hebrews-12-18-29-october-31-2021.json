@@ -1,16 +1,33 @@
 {
  "id": "2021-10-31-worship-service-hebrews-12-18-29-october-31-2021",
- "guid": "aCx_q78QoRQ",
  "title": "Worship Service - Hebrews 12:18-29 - October 31. 2021",
  "date": "2021-10-31",
- "published": "2021-10-31T19:12:49+00:00",
- "speaker": "",
  "passage": "Hebrews 12:18-29",
- "summary": "",
  "duration": 5386,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=aCx_q78QoRQ",
- "image": "https://i.ytimg.com/vi/aCx_q78QoRQ/hqdefault.jpg",
- "youtube_id": "aCx_q78QoRQ"
+ "published": "2021-10-31T19:12:49+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/aCx_q78QoRQ/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "aCx_q78QoRQ",
+   "url": "https://www.youtube.com/watch?v=aCx_q78QoRQ",
+   "at": "2021-10-31T19:12:49+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

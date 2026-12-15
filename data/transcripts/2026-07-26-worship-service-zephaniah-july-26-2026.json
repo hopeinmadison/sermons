@@ -2,2100 +2,424 @@
  "model": "large-v3-turbo",
  "duration": 4712.81,
  "segments": [
-  [
-   14.21,
-   18.57,
-   "Good morning. How's everyone? Good morning."
-  ],
-  [
-   18.99,
-   21.77,
-   "Good morning. That was a really nice visit."
-  ],
-  [
-   22.65,
-   24.09,
-   "All right. Hope you're all are doing well."
-  ],
-  [
-   24.23,
-   26.43,
-   "Thank you for coming today. If you are a visitor, welcome."
-  ],
-  [
-   26.63,
-   35.45,
-   "If you are not a visitor, welcome. Let's go to the Lord in prayer, and then we will start our first worship song."
-  ],
-  [
-   36.6,
-   41.66,
-   "Lord, I thank you for bringing us here together to learn about you, to grow in community with each other."
-  ],
-  [
-   41.9,
-   50.22,
-   "Pray that our hearts are surrendered to worship you, and learn what you have to share with us today, and teach us through Lynn's words in history."
-  ],
-  [
-   51.08,
-   57.55,
-   "In Jesus' name, amen. All right, if you'll stand, we will sing worship music."
-  ],
-  [
-   58.09,
-   596.87,
-   "Let's worship. There we sat down and remembered Zion."
-  ],
-  [
-   597.46,
-   599.68,
-   "On the willows there we hung up our ears."
-  ],
-  [
-   600.1,
-   607.9,
-   "For there our captors required of us songs and our tormentors mirth, saying, Sing us one of the songs of Zion."
-  ],
-  [
-   608.36,
-   611.18,
-   "How shall we sing the Lord's song in a foreign land?"
-  ],
-  [
-   611.44,
-   615.4,
-   "If I forget you, O Jerusalem, let my right hand forget its skill."
-  ],
-  [
-   615.92,
-   622.88,
-   "Let my tongue stick to the roof of my mouth if I do not remember you, if I do not set Jerusalem above my highest joy."
-  ],
-  [
-   623.64,
-   631.98,
-   "Remember, O Lord, against the Edomites the day of Jerusalem, how they said, Lay it bare, lay it bare, down to its foundations."
-  ],
-  [
-   632.5,
-   639.56,
-   "O daughter of Babylon, doomed to be destroyed, blessed shall he be who repays you with what you have done to us."
-  ],
-  [
-   640.06,
-   644.26,
-   "Blessed shall he be who takes your little ones and dashes them against the rock."
-  ],
-  [
-   1248.36,
-   1257.46,
-   "My receipt will get started. I told Amy this morning I had to cut three pages out of this, so my goal is to make sure this isn't too long."
-  ],
-  [
-   1257.98,
-   1264.79,
-   "I'll just tell you that because if it isn't good, then the good stuff was left on the cutting room floor, right?"
-  ],
-  [
-   1265.23,
-   1276.59,
-   "Anyway, my name is Lynn Oaks, and I am not going to be able to shear, but somehow I finagled my way in to be able to do one of the messages anyway this summer, so I appreciate that."
-  ],
-  [
-   1278.5,
-   1285.34,
-   "And if you've been with us this summer, then you realize that we've been doing a series of sermons on the minor prophets."
-  ],
-  [
-   1285.8,
-   1291.54,
-   "And most of us have told you that they're minor not because their words were less important."
-  ],
-  [
-   1291.84,
-   1296.58,
-   "It's simply because they use fewer of them than the more verbose major prophets."
-  ],
-  [
-   1297.28,
-   1306.5,
-   "So today we get to look at Zephaniah. And as you can tell by the title here, he's going to talk a lot about the day of the Lord."
-  ],
-  [
-   1308.36,
-   1313.54,
-   "I don't know about you guys, but when I think of the day of the Lord, I think of punishment."
-  ],
-  [
-   1314.0,
-   1316.14,
-   "And when I think of punishment, I think of my mom."
-  ],
-  [
-   1317.32,
-   1325.08,
-   "So let me explain. So when I was growing up, my parents practiced both evil and behavioral punishment."
-  ],
-  [
-   1325.08,
-   1326.9,
-   "And when I was little, it was horrible, right?"
-  ],
-  [
-   1327.22,
-   1332.16,
-   "And so I had a preference as to which of my two parents filled out the spankings."
-  ],
-  [
-   1332.88,
-   1337.64,
-   "My dad, the worst part of that was waiting for him to actually come home, right?"
-  ],
-  [
-   1338.19,
-   1340.71,
-   "You knew you were going to get a whipping, but you were waiting."
-  ],
-  [
-   1341.41,
-   1344.89,
-   "And then, the great thing, though, with my dad, though, was always one, two, three, and we're out."
-  ],
-  [
-   1345.03,
-   1348.31,
-   "It's like boom, boom, boom. And it didn't matter if I was crying or not."
-  ],
-  [
-   1348.51,
-   1356.39,
-   "It was just one, two, three, and out. But my mom, on the other hand, there was always one, two, three, and if you weren't crying yet, it was four, five, six, right?"
-  ],
-  [
-   1356.45,
-   1358.75,
-   "And she would be chasing you around in that circle because you were running."
-  ],
-  [
-   1359.43,
-   1361.57,
-   "And she was going to go until you were crying."
-  ],
-  [
-   1362.53,
-   1368.19,
-   "Anyway, that's not the worst of it. The worst of it is when I graduated from spankings to grounding."
-  ],
-  [
-   1368.82,
-   1381.21,
-   "So when I graduated from spankings to grounding, my mom had this, what I considered a rhetorical word that she used when she interrogated me."
-  ],
-  [
-   1382.03,
-   1386.45,
-   "And so let's say, for instance, that I would do something like stay out too late."
-  ],
-  [
-   1386.69,
-   1390.89,
-   "You know, she told me to be home when the street lights turned off, and maybe I didn't."
-  ],
-  [
-   1391.23,
-   1396.4,
-   "So then I'd get home. And the first thing that would start would be the interrogation."
-  ],
-  [
-   1396.78,
-   1400.08,
-   "Didn't I tell you yesterday that you had to be home when the street lights turned on?"
-  ],
-  [
-   1400.4,
-   1405.82,
-   "Say. And didn't we have the same conversation last week?"
-  ],
-  [
-   1407.01,
-   1414.11,
-   "Say. It was that word say that was kind of a question mark hanging at the end that I thought was a rhetorical saying."
-  ],
-  [
-   1415.11,
-   1420.89,
-   "But somewhere in the middle of the interrogation, my mom would say it twice."
-  ],
-  [
-   1421.66,
-   1427.61,
-   "She would say something like, Did you know that the street light had already turned on?"
-  ],
-  [
-   1428.49,
-   1433.17,
-   "Say. Say. Well, that second say always tripped me up."
-  ],
-  [
-   1433.29,
-   1435.55,
-   "I thought, well, she must want an answer, right?"
-  ],
-  [
-   1435.85,
-   1443.19,
-   "And so, all of a sudden, I'd answer. And one of the moments I answered, she would say, don't interrupt me when I'm talking to you."
-  ],
-  [
-   1443.41,
-   1448.89,
-   "You interrupt me. Then that's going to end up two weeks of being grounded instead of one week of being grounded."
-  ],
-  [
-   1449.21,
-   1452.09,
-   "So anyway. My mom's at my house this past week."
-  ],
-  [
-   1452.19,
-   1456.81,
-   "I brought that story up to her. I was like, that rhetorical question killed me every time."
-  ],
-  [
-   1457.47,
-   1465.71,
-   "And anyway, when I thought about, as I studied Zephaniah, I thought about that rhetorical saying today, and we'll come back to that later, and I'll explain why."
-  ],
-  [
-   1466.71,
-   1476.53,
-   "But, so today we're going to dig into Zephaniah, and you can find that book on, I think it's page 788, so I'm sorry, 748 of the Black Bibles in front of you."
-  ],
-  [
-   1477.02,
-   1481.84,
-   "Although I did look at another one, it was a 748, so I think there might be two versions of black Bible slip."
-  ],
-  [
-   1484.88,
-   1499.62,
-   "So anyway, Zephaniah prophesied about the day of the Lord in three chapters, and I'm hopeful that by the end of our time today, you will see that Zephaniah's prophecies are important today as they were when he gave them to Judah and Jerusalem."
-  ],
-  [
-   1500.18,
-   1512.64,
-   "So let's pray for this message. Our great Lord, we are thankful for The words that you give us and the minor prophets as well as the rest of the scripture and the fact that we get to look on this and understand from you."
-  ],
-  [
-   1512.78,
-   1523.84,
-   "I pray that today that we would get some understanding from Zephaniah who you are and what you require of us and I pray that we would be able to open our eyes and understand more of it today in Christ's name."
-  ],
-  [
-   1525.63,
-   1531.65,
-   "So we get more information about who Zephaniah is than we do for most prophets."
-  ],
-  [
-   1532.03,
-   1536.47,
-   "So, Zephaniah tells us in chapter, I'm sorry, verse 1, exactly who he is."
-  ],
-  [
-   1537.25,
-   1540.67,
-   "We see that Zephaniah is of royal descent."
-  ],
-  [
-   1541.07,
-   1553.47,
-   "In fact, he's the only prophet of royal descent, and he is the great-great-grandson of Hezekiah, who was the king of Judah about 700 years before Christ."
-  ],
-  [
-   1554.05,
-   1556.55,
-   "This means that he was probably pretty well connected."
-  ],
-  [
-   1556.87,
-   1564.81,
-   "He probably had a lot to lose for speaking out, but... He had access to the royalty in Jerusalem."
-  ],
-  [
-   1565.92,
-   1571.08,
-   "So Hezekiah was a good king, and you can tell that because I put his name in green on my slide, right?"
-  ],
-  [
-   1571.48,
-   1573.22,
-   "Hezekiah is very high Christmas colors."
-  ],
-  [
-   1574.94,
-   1584.62,
-   "So he was a good king. But if you've read Chronicles or Kings, then you're probably aware that most of the kings were not good kings."
-  ],
-  [
-   1584.86,
-   1589.02,
-   "In fact, in the northern kingdom of Israel, none of the kings were good."
-  ],
-  [
-   1589.5,
-   1598.96,
-   "And Judah didn't do much better. Of the 20 kings in Judah, five of them were considered good, with a couple of them dabbling in being good every once in a while."
-  ],
-  [
-   1599.22,
-   1605.34,
-   "So basically, the other 12 to 13 were evil in Judah."
-  ],
-  [
-   1606.32,
-   1613.52,
-   "So after Hezekiah, there were two evil kings, that was Manasseh and Ammon, followed by the last good king, Josiah."
-  ],
-  [
-   1614.92,
-   1622.34,
-   "Note that in verse 1 of Zephaniah, it tells us that Zephaniah prophesied during the reign of Josiah."
-  ],
-  [
-   1623.07,
-   1635.43,
-   "So this likely means that Zephaniah lived through the evil reigns of the prior two kings, and that he was probably speaking somewhere between 640 and maybe 630 BC."
-  ],
-  [
-   1637.01,
-   1643.05,
-   "So as we look at Zephaniah's prophecies regarding the day of the Lord, we're going to kind of look at three themes."
-  ],
-  [
-   1644.73,
-   1649.79,
-   "I found a book from 1960 on my shelf. I was reading it, and I found these three little categories."
-  ],
-  [
-   1649.91,
-   1653.01,
-   "I liked them. That's the only thing I took from that book, but we're going to use them."
-  ],
-  [
-   1653.35,
-   1655.77,
-   "So looking within, there's wrath on Judah."
-  ],
-  [
-   1655.97,
-   1657.95,
-   "That's going to be the first thing that we talk about."
-  ],
-  [
-   1658.17,
-   1662.03,
-   "Second is looking around. There's wrath on all the nations."
-  ],
-  [
-   1662.35,
-   1665.73,
-   "And then finally, looking beyond, healing after the wrath."
-  ],
-  [
-   1668.06,
-   1673.4,
-   "So many of the prophets mention the day of the Lord, but none of them mention it as much as Zephaniah does."
-  ],
-  [
-   1674.92,
-   1686.9,
-   "So Zephaniah mentions Day of the Lord four times in the book, and he then refers to it as the day, that day, another 19 times."
-  ],
-  [
-   1686.9,
-   1692.46,
-   "So in total, he talks about the Day of the Lord 23 times in three chapters."
-  ],
-  [
-   1692.56,
-   1696.78,
-   "So no one talks about Day of the Lord more than Zephaniah does."
-  ],
-  [
-   1697.5,
-   1703.06,
-   "So Andy shared a really good article with me, and they had this definition of Day of the Lord."
-  ],
-  [
-   1703.44,
-   1706.38,
-   "And I think it's really good that we can refer to it."
-  ],
-  [
-   1706.46,
-   1712.96,
-   "It says, the day of the Lord is any period of time when God sovereignly intervenes in judgment upon any people."
-  ],
-  [
-   1713.38,
-   1722.06,
-   "So I think if you're like me, sometimes you read the Bible and you read the day of the Lord and you're trying to figure out, is this a day that's coming soon?"
-  ],
-  [
-   1722.14,
-   1723.54,
-   "Is this a day that's coming in the future?"
-  ],
-  [
-   1723.78,
-   1728.74,
-   "And the answer is yes. I mean, they can be multiple days of the Lord."
-  ],
-  [
-   1728.88,
-   1731.14,
-   "We're going to find out the stuff in the eye of the day he's talking about."
-  ],
-  [
-   1735.27,
-   1745.32,
-   "And another thing is though, as we look at in chapter 1, God pronounces coming judgment on Judah and Jerusalem."
-  ],
-  [
-   1745.68,
-   1753.54,
-   "So in verse 4, God tells Zephaniah that he will stretch out his hand against Judah and the inhabitants of Jerusalem."
-  ],
-  [
-   1753.92,
-   1758.6,
-   "And then verses 7 and 14 specifically call this the day of the Lord."
-  ],
-  [
-   1758.88,
-   1764.86,
-   "And so you might be immediately thinking, but aren't the children of Israel and Judah God's chosen people?"
-  ],
-  [
-   1765.27,
-   1772.41,
-   "So the question that we have, first of all, is why in the world would God bring judgment on His chosen people?"
-  ],
-  [
-   1773.36,
-   1780.3,
-   "So if you look at verses 4 through 6, we're informed that it's because the people were not following God."
-  ],
-  [
-   1780.84,
-   1789.04,
-   "In verse 4, they were worshiping Baal. They had astrologers and idolatrous priests bowing down to the heavens."
-  ],
-  [
-   1789.53,
-   1792.23,
-   "And other gods in addition to the Lord."
-  ],
-  [
-   1792.41,
-   1798.63,
-   "In fact, verse 5 tells us that they were bowing down to the Lord and swearing by Milcom."
-  ],
-  [
-   1799.29,
-   1802.85,
-   "I didn't actually know who Milcom was. I had to look up and up."
-  ],
-  [
-   1802.99,
-   1812.23,
-   "Milcom was the god of the Ammonites, and most scholars associate him as being the same as Molech, who was the god of the Canaanites."
-  ],
-  [
-   1812.67,
-   1817.27,
-   "So this was the culture of Jerusalem that Zephaniah found himself in."
-  ],
-  [
-   1817.6,
-   1820.66,
-   "And it had been this culture for 300 years."
-  ],
-  [
-   1821.62,
-   1836.94,
-   "So a king tells us that King Solomon started this slippery slope for Israel when he started to build high places for his foreign wives to burn incense and sacrifice to their gods."
-  ],
-  [
-   1837.36,
-   1862.62,
-   "So for 300 years now, we've had all of this tainting of true worship of God with So the worship of God had been slowly adulterated over these 400 years, and verse 6 tells us that the people had turned back from following the Lord and that they no longer seek him."
-  ],
-  [
-   1862.86,
-   1870.62,
-   "So in a nutshell, the people in Judah and Jerusalem had compromised true worship for unity in a pagan world."
-  ],
-  [
-   1873.45,
-   1876.97,
-   "So let's think about what that might look like today in our culture."
-  ],
-  [
-   1877.74,
-   1887.26,
-   "So our current culture has torn down God and Christianity to the point that believing in a God that would pass judgment is considered politically incorrect."
-  ],
-  [
-   1887.84,
-   1890.76,
-   "You know, a good God wouldn't do that, right?"
-  ],
-  [
-   1892.3,
-   1899.8,
-   "Our culture has watered down religion so much so that Americans believe that God accepts worship from all religions."
-  ],
-  [
-   1900.12,
-   1916.06,
-   "So there was a LifeWay survey in 2025 where 65% of Americans Agreed with the statement, God accepts the worship of all religions, including Christianity, Judaism, and Islam."
-  ],
-  [
-   1917.16,
-   1920.68,
-   "And you guys are thinking, yeah, that's just Americans, right?"
-  ],
-  [
-   1921.48,
-   1930.94,
-   "Au contraire, that same survey found that almost half of evangelicals agree with that same statement."
-  ],
-  [
-   1937.27,
-   1944.43,
-   "That God accepts the worship of all religions, including Christianity, Judaism, and Islam."
-  ],
-  [
-   1945.77,
-   1956.15,
-   "So the word for this is called syncretism, which means that the amalgamation or the attempted amalgamation of different religions, cultures, or schools of thought."
-  ],
-  [
-   1956.39,
-   1966.77,
-   "It's a pluralistic blending of worship practices resulting in politically incorrect worship, false doctrine, and denial of God."
-  ],
-  [
-   1968.21,
-   1974.45,
-   "So the remainder of chapter 1 then provides a vivid description of this approaching day of the Lord for Judah."
-  ],
-  [
-   1974.85,
-   1980.09,
-   "Verses 7 and 14 tell us that this day is near."
-  ],
-  [
-   1980.69,
-   1986.93,
-   "And verse 7 also tells us that God has consecrated his guest who will deliver this judgment."
-  ],
-  [
-   1987.36,
-   1990.08,
-   "So those are kind of strange words, right?"
-  ],
-  [
-   1990.34,
-   1994.56,
-   "God has consecrated his guest who will deliver this judgment."
-  ],
-  [
-   1997.38,
-   2005.72,
-   "That Habakkuk was struggling with the fact that God would use the Chaldeans to bring judgment on Jerusalem."
-  ],
-  [
-   2006.0,
-   2008.02,
-   "And that's exactly what he was doing here."
-  ],
-  [
-   2008.24,
-   2016.02,
-   "The Chaldeans were the ruling class of the Babylonians, and it is the Babylonians who defeated Judah."
-  ],
-  [
-   2016.34,
-   2025.12,
-   "So God's plan was already in motion when this prophecy from Zephaniah was being shared with the children of Judah."
-  ],
-  [
-   2026.79,
-   2036.11,
-   "So Babylon had conquered Jerusalem at 587, which is probably about 50 years or so after Zephaniah had written these words."
-  ],
-  [
-   2037.13,
-   2041.95,
-   "But the northern kingdom of Israel had already fallen to Assyria about 100 years earlier."
-  ],
-  [
-   2043.48,
-   2052.1,
-   "Actually, 130 years earlier. Assyria itself had fallen to the Babylonians in 612 BC."
-  ],
-  [
-   2052.54,
-   2055.94,
-   "So what you've got is Assyria defeated Israel."
-  ],
-  [
-   2056.31,
-   2060.33,
-   "And we have former prophets telling Israel that that was going to happen."
-  ],
-  [
-   2060.91,
-   2071.69,
-   "Judah had that with us. And now all of a sudden, Zephaniah and Habakkuk are telling Judah that the same thing is going to happen to you, but it's going to be a different army."
-  ],
-  [
-   2071.99,
-   2081.83,
-   "That army God used to defeat Assyria. 26 years later, that army came down and defeated Jerusalem."
-  ],
-  [
-   2084.01,
-   2094.15,
-   "So the point is that Judah and Jerusalem already had these prophecies from Amos, Hosea, Micah as proof that he would deliver his pronounced judgment."
-  ],
-  [
-   2096.25,
-   2106.09,
-   "So in verses 8 through 13, foretell how comprehensive this judgment will be and what the impact that will impact all the inhabitants of Judah and Jerusalem."
-  ],
-  [
-   2106.61,
-   2115.43,
-   "So verse 8 in chapter 1 says that the officials, the king's sons, and foreigners And verse 9 says those who commit violence and fraud."
-  ],
-  [
-   2115.87,
-   2123.21,
-   "But then you get to verse 10 and it talks about cries from the fish gate and a whale from the second quarter and a loud crash from the hills."
-  ],
-  [
-   2123.45,
-   2127.93,
-   "And as you peel that apart, you realize that these are the residents of Jerusalem."
-  ],
-  [
-   2128.52,
-   2137.32,
-   "And so I think most of us probably look at the first bit about kings and officials and fraud and violence and think, well, that's okay, they probably deserve it."
-  ],
-  [
-   2137.68,
-   2139.82,
-   "But what about all the individual people?"
-  ],
-  [
-   2148.1,
-   2155.88,
-   "So God tells us that the judgment on Jerusalem will be intense and thorough."
-  ],
-  [
-   2156.24,
-   2160.92,
-   "It states that God will search Jerusalem with lamps."
-  ],
-  [
-   2161.12,
-   2163.92,
-   "So there's nowhere that's going to be left to hide."
-  ],
-  [
-   2164.5,
-   2166.7,
-   "It's going to be a thorough search of Jerusalem."
-  ],
-  [
-   2168.94,
-   2182.06,
-   "And if you look at it, it goes on to say that it It tells us that this judgment on the people is because they are complacent and say in their hearts that the Lord won't do anything good or bad."
-  ],
-  [
-   2183.26,
-   2194.6,
-   "So complacent means marked by satisfaction with the status quo, especially when accompanied by unawareness of actual dangers or deficiencies."
-  ],
-  [
-   2195.15,
-   2203.32,
-   "So I find that scary. So satisfaction with the status quo, I think I resemble that a lot."
-  ],
-  [
-   2204.81,
-   2217.98,
-   "Maybe you guys do too. Am I complacent being a Christian on Sunday for two hours a week and not thinking of God or worshiping my God correctly the other 166 hours in between?"
-  ],
-  [
-   2220.11,
-   2228.07,
-   "Am I complacent making money but not investing it into the kingdom of God through his local church or missionaries?"
-  ],
-  [
-   2229.57,
-   2245.09,
-   "Am I complacent sitting in church with like-minded believers When, meanwhile, 22% or more of the 500,000 people surrounding this church are religiously unaffiliated."
-  ],
-  [
-   2246.22,
-   2249.96,
-   "Such 22% of the people surrounding this church are just not affiliated."
-  ],
-  [
-   2250.14,
-   2256.52,
-   "That doesn't have anything to say about those that do have a belief that maybe that belief isn't actually accurate."
-  ],
-  [
-   2258.03,
-   2261.75,
-   "Anyway, and then thinking that God won't act."
-  ],
-  [
-   2261.97,
-   2264.47,
-   "I don't know about you guys, but I probably thought that as well."
-  ],
-  [
-   2267.65,
-   2269.75,
-   "I sold this. I don't know where I got it from."
-  ],
-  [
-   2270.15,
-   2277.85,
-   "The Puritans had a pretty good definition of a practical atheist, and I'm actually concerned that when I look at that, my life might look like that a little too much."
-  ],
-  [
-   2281.11,
-   2286.79,
-   "So the first chapter ends describing how desolate the day of the Lord will be for Jerusalem."
-  ],
-  [
-   2287.3,
-   2291.36,
-   "It will be bitter, and mighty men will cry aloud."
-  ],
-  [
-   2291.66,
-   2298.06,
-   "It's a day of wrath, distress, anguish, a day of ruin, devastation, darkness, and gloom."
-  ],
-  [
-   2298.37,
-   2303.31,
-   "For the inhabitants of Jerusalem, this was a complete and utter day of the Lord."
-  ],
-  [
-   2303.71,
-   2308.17,
-   "You'll recall that Reed read Psalm 137 earlier."
-  ],
-  [
-   2309.03,
-   2320.46,
-   "Those were someone who was from Jerusalem in Babylon, pining over Jerusalem as he was in captivity."
-  ],
-  [
-   2320.72,
-   2327.72,
-   "And he couldn't sing songs. He was pining for the fact that everything had been destroyed."
-  ],
-  [
-   2329.22,
-   2333.68,
-   "That was a confirmation that what God said was going to happen happened."
-  ],
-  [
-   2335.58,
-   2345.08,
-   "So that Judah and Jerusalem were warned by Zephaniah in chapter 1, but then Zephaniah begins in chapter 2 calling the children of Israel to repentance."
-  ],
-  [
-   2346.08,
-   2354.9,
-   "He calls Judah a shameless nation and he calls them to gather together to seek the Lord, to seek the Lord, righteousness, and humility."
-  ],
-  [
-   2355.31,
-   2363.05,
-   "So it's not a given, but I like to think that Josiah, the last good king of Judah, might have taken these warnings seriously."
-  ],
-  [
-   2363.27,
-   2369.52,
-   "Because if you remember, Zephaniah was prophesying during the reign of Josiah."
-  ],
-  [
-   2369.84,
-   2376.14,
-   "Josiah was eight years old when he became king, and he ruled for 31 years."
-  ],
-  [
-   2376.44,
-   2385.43,
-   "But Chronicles tells us that Josiah did what was right in the eyes of the Lord, and he started seeking God."
-  ],
-  [
-   2385.82,
-   2397.67,
-   "David, when he was 16 years old, and he found the book of the law, and he had his high priest read it to the people when he was 18 years old."
-  ],
-  [
-   2397.93,
-   2412.83,
-   "And then when he was 20, he started implementing other reforms in Judah and Jerusalem, including doing away with the high places and carved metal images, and he chopped down the altars and the bales, and he burned the bones of the priest in there."
-  ],
-  [
-   2413.31,
-   2416.63,
-   "He burned the bones of the priests on their altars."
-  ],
-  [
-   2417.34,
-   2420.12,
-   "So Josiah had made all these really great reforms."
-  ],
-  [
-   2420.12,
-   2430.84,
-   "I tend to think that some of that was probably because of Zephaniah's prophecy, but it was only enough to kind of delay what was happening."
-  ],
-  [
-   2431.32,
-   2435.32,
-   "God had already said that this day of the Lord was coming, and it did."
-  ],
-  [
-   2435.66,
-   2442.68,
-   "So after Josiah, there were four additional evil kings, and then Jerusalem."
-  ],
-  [
-   2446.19,
-   2454.41,
-   "So as we look further at chapter 2, we find then that God's judgment was not reserved only for Judah and Jerusalem."
-  ],
-  [
-   2454.92,
-   2461.28,
-   "In verses 4 through 15, we see that God also pronounces judgment on Judah's surrounding enemies."
-  ],
-  [
-   2461.56,
-   2466.8,
-   "So to the west, you have the Philistines on the coast."
-  ],
-  [
-   2466.9,
-   2471.3,
-   "So that included Gaza, Ashkelon, Ashgod, Akron."
-  ],
-  [
-   2471.75,
-   2479.63,
-   "They were all, there were four of the five major city-states for the Philistines were called out by God in this."
-  ],
-  [
-   2479.83,
-   2491.63,
-   "And you know from your study of Judges and Joshua and probably 1 Samuel, the Philistines were a major impediment to Israel."
-  ],
-  [
-   2493.64,
-   2501.64,
-   "And so God said that the day of the Lord was going to come from the Philistines to the east."
-  ],
-  [
-   2501.88,
-   2508.68,
-   "He called out Moab and Haman. Now, they were distant relatives of the Israelites, and they opposed their coming."
-  ],
-  [
-   2510.4,
-   2516.74,
-   "Before they even entered the land of Canaan, they had opposed them even entering the land of Canaan, so they had interfered with that."
-  ],
-  [
-   2517.28,
-   2520.98,
-   "To the south, he mentions Cush, and that one's a little harder to define."
-  ],
-  [
-   2521.1,
-   2524.1,
-   "It's actually off the map, and I've met my map because it's really small to see it."
-  ],
-  [
-   2524.62,
-   2531.14,
-   "Yeah, so down here is Cush. Cush is probably northern Sudan, northern Ethiopia, and southern West."
-  ],
-  [
-   2532.5,
-   2538.48,
-   "But in the Bible, there are spots where Cush was kind of a nuisance to Judah on the lower border."
-  ],
-  [
-   2538.74,
-   2546.2,
-   "And there was also a time where it appears that Cush may have actually been an ally with Hezekiah in fighting against the seer."
-  ],
-  [
-   2546.6,
-   2556.42,
-   "So I think what you get there is regardless of whether you're an ally or an oppressor, there was a judgment that was going to come and it was going to include Cush."
-  ],
-  [
-   2557.08,
-   2564.74,
-   "And then finally, to the north, Verses 13-15 call out that this judgment would include Assyria and Nineveh."
-  ],
-  [
-   2565.51,
-   2576.75,
-   "So having conquered Israel already, Assyria was the first major superpower in the world, and they also would come under judgment."
-  ],
-  [
-   2577.32,
-   2586.22,
-   "So I think the guide calls out these four directions just to kind of prove the fact that all nations come under his authority."
-  ],
-  [
-   2586.96,
-   2593.18,
-   "He made sure that it was all the directions that the Israelites would have been closely aware of."
-  ],
-  [
-   2594.12,
-   2599.0,
-   "And I think this is also the first foreshadowing of Christ, and we're going to see more of that in chapter 3."
-  ],
-  [
-   2599.24,
-   2606.56,
-   "But Jesus teaches us in Matthew 25, 32, that all nations will be gathered before him at the final judgment."
-  ],
-  [
-   2607.86,
-   2612.54,
-   "Christ actually says all nations will come before him for final judgment."
-  ],
-  [
-   2613.9,
-   2625.1,
-   "So the language used to describe these nations after judgments include deserted, uprooted, destroyed, a waste forever, like a desert, devastated, and bare."
-  ],
-  [
-   2625.48,
-   2632.88,
-   "They're people will be driven out, plundered, slain, and I will famish all the gods of the earth."
-  ],
-  [
-   2635.49,
-   2639.21,
-   "So in verse 13, he states that Nineveh will become a desolation."
-  ],
-  [
-   2639.53,
-   2650.86,
-   "So Nineveh was the capital of Syria. In verse 15 states, He calls it the exultant city that lives securely, and said in her heart, I am and there is no one."
-  ],
-  [
-   2651.4,
-   2670.24,
-   "By the way, I looked it up, and from what I understand, the I am in verse 15 is the same Hebrew root as that used by God in Exodus 3.14, indicated to me that Nineveh was the ultimate example of a society replacing God and depending on itself instead."
-  ],
-  [
-   2671.62,
-   2678.2,
-   "So I found the language hauntingly similar to that from Verse 11, I'm sorry, verse 12 in chapter 1."
-  ],
-  [
-   2678.77,
-   2686.55,
-   "There we have complacent men said in their hearts, the Lord will not do good, nor good, nor evil."
-  ],
-  [
-   2687.27,
-   2690.67,
-   "So our culture today is devoid of God and self-centered."
-  ],
-  [
-   2691.01,
-   2701.75,
-   "Our culture has created its own version of God and Jesus wrapped in warm, fuzzy love, devoid of other attributes like wrath and mercy and grace."
-  ],
-  [
-   2702.64,
-   2714.62,
-   "So if we compare these two verses, The clause about the judgment coming on Nineveh is not entirely different than the cause of the judgment coming on Jerusalem."
-  ],
-  [
-   2715.39,
-   2721.04,
-   "Kind of similar. Now, of course, these prophecies from Zephaniah were in the future."
-  ],
-  [
-   2721.36,
-   2728.28,
-   "They hadn't happened yet, but Judah already had seen that Israel fell and knew that there were prophecies against that."
-  ],
-  [
-   2728.44,
-   2736.26,
-   "They had fallen 100 years earlier. But one of the great things we have is 2,500 years later, We can determine what happened to these nations."
-  ],
-  [
-   2737.22,
-   2752.96,
-   "So the coastal inhabitants, the Philistines, were defeated first by Assyria, and they were made a vassal state, but then they were ultimately conquered by Babylon in 604, which is about 20 years before Jerusalem fell."
-  ],
-  [
-   2753.98,
-   2762.08,
-   "So Moab and Ammon were also conquered by the Babylonians, but that was in 582, so that was four years after Judah fell."
-  ],
-  [
-   2764.07,
-   2777.75,
-   "Suffered from political instability and weakening political power over several centuries, so that in the year 330 after Christ, their capital city was finally attacked and destroyed."
-  ],
-  [
-   2778.74,
-   2792.4,
-   "And Assyria was conquered by Babylon around 609 BC, and the Battle of Nineveh took place in 612 BC, left that city completely destroyed, depopulated, and in ruins."
-  ],
-  [
-   2794.14,
-   2802.71,
-   "In our retrospect, we can look at these prophecies and see that God carried out what exactly he said."
-  ],
-  [
-   2802.83,
-   2805.41,
-   "There's a reason that these nations don't exist today."
-  ],
-  [
-   2805.65,
-   2813.94,
-   "And there's a reason that no one worships Baal, or Dagon, or Molech, or Milchon."
-  ],
-  [
-   2814.68,
-   2818.18,
-   "These nations were wiped out, and their false gods were wiped out with them."
-  ],
-  [
-   2818.56,
-   2822.92,
-   "And these are examples of God delivering on the day of the Lord."
-  ],
-  [
-   2826.8,
-   2833.1,
-   "So the day of the Lord is coming fast for Judah and Jerusalem, but it's also coming for the surrounding nations."
-  ],
-  [
-   2833.62,
-   2840.08,
-   "But in the midst of these harsh judgments, in chapter 3, Zephaniah turns us to hope."
-  ],
-  [
-   2841.0,
-   2849.38,
-   "We've already seen that God's mercy in chapter 2, verses 1 through 3, where Zephaniah encouraged Judah to seek repentance."
-  ],
-  [
-   2849.7,
-   2855.5,
-   "And he said that if you seek repentance, that's not going to stop the day of judgment."
-  ],
-  [
-   2855.91,
-   2857.37,
-   "It could just hide you from the judgment."
-  ],
-  [
-   2857.78,
-   2861.16,
-   "And that's what repentance can do. It can hide you from the judgment."
-  ],
-  [
-   2861.46,
-   2863.1,
-   "But it's not going to stop the judgment."
-  ],
-  [
-   2865.04,
-   2870.64,
-   "And in verse 3-8, God encouraged them to wait for me in the coming judgment."
-  ],
-  [
-   2870.82,
-   2877.98,
-   "Because after his judgment, God restores and his restoration is more than just the returning children of Israel."
-  ],
-  [
-   2879.0,
-   2884.86,
-   "God tells us in verse 12 that he will remain, that he will maintain a remnant of believers."
-  ],
-  [
-   2885.43,
-   2892.83,
-   "And if you look at verse 12, it says that it's a people humble and lowly, and they shall seek refuge in the name of the Lord."
-  ],
-  [
-   2893.13,
-   2896.59,
-   "So humble and lowly kind of caught my attention, right?"
-  ],
-  [
-   2896.67,
-   2901.57,
-   "Because it sounded terribly familiar to Jesus' words in Matthew 11, 29."
-  ],
-  [
-   2902.11,
-   2908.01,
-   "Jesus had just been speaking judgment against the cities that he had done miracles in that had ignored him."
-  ],
-  [
-   2908.25,
-   2923.24,
-   "And then he said, and encouraged people to take on his yoke, he said, So I love how compatible scripture is."
-  ],
-  [
-   2923.74,
-   2927.34,
-   "If you look at just how much these fit together."
-  ],
-  [
-   2927.64,
-   2934.0,
-   "In Zephaniah 12, it tells us that these people will seek refuge in the name of the Lord."
-  ],
-  [
-   2934.32,
-   2940.16,
-   "And that's not a place, it's not a temple, that's not Jerusalem, but it's in the name of the Lord."
-  ],
-  [
-   2942.72,
-   2947.82,
-   "And Matthew tells them to take on his yoke, and they will find rest for their soul."
-  ],
-  [
-   2948.63,
-   2954.53,
-   "Rest, refuge. So there's these hints in chapter 3 already of a coming Christ."
-  ],
-  [
-   2955.29,
-   2963.25,
-   "And while God returns the children of Israel from exile, his language here is broader and more inclusive than simply the children of Israel."
-  ],
-  [
-   2963.67,
-   2970.59,
-   "Look in verse 9, chapter 3. He states that he will change the speech of the peoples to a pure speech."
-  ],
-  [
-   2971.13,
-   2974.17,
-   "And he didn't say the children of Israel there, he said the peoples."
-  ],
-  [
-   2974.49,
-   2979.97,
-   "And in verse 10 he tells us the worshipers will come from beyond the rivers of Cush."
-  ],
-  [
-   2980.66,
-   2990.04,
-   "And I love how he ties that in to the fact that of all of the ones that he kind of keyed in on as being under judgment, Cush is one of them."
-  ],
-  [
-   2990.16,
-   2994.86,
-   "And he says people are going to come from beyond the rivers of Cush, and Cush wasn't even on our map."
-  ],
-  [
-   2995.86,
-   3009.6,
-   "Revelation 7-9. John saw, when he saw the revelation that was provided to him, look and behold a great multitude that no one could number from every nation, from all tribes and peoples and languages."
-  ],
-  [
-   3012.3,
-   3015.04,
-   "So one of my favorite parts of chapter 3 is verse 11."
-  ],
-  [
-   3015.44,
-   3022.76,
-   "It tells us that on that day you shall not be put to shame because of the deeds by which you rebelled against me."
-  ],
-  [
-   3023.39,
-   3026.95,
-   "So that language looked beyond the judgment that was already."
-  ],
-  [
-   3027.32,
-   3029.26,
-   "Think about it. He already pronounced judgment."
-  ],
-  [
-   3029.64,
-   3037.26,
-   "He already delivered that judgment. He pronounced that judgment in chapter 1 and chapter 2, and he already delivered that judgment in chapter 1 and chapter 2."
-  ],
-  [
-   3037.44,
-   3048.13,
-   "But here he's telling them that they shall not be put to shame because of the deeds by which you have rebelled against me."
-  ],
-  [
-   3048.31,
-   3050.95,
-   "So he can't be talking about those two previous judgments."
-  ],
-  [
-   3051.31,
-   3054.81,
-   "And the only way that happens is through Christ."
-  ],
-  [
-   3055.55,
-   3062.49,
-   "Paul tells us in the letter to the Romans that for believers there is now no condemnation for those who are in Jesus Christ."
-  ],
-  [
-   3063.92,
-   3066.64,
-   "And then let's look closely at verses 14 and 15."
-  ],
-  [
-   3067.81,
-   3072.09,
-   "Verses 14 and 15 tells us to rejoice and exalt with all your heart."
-  ],
-  [
-   3072.47,
-   3076.49,
-   "The Lord has taken away the judgments against you and has cleared away your enemies."
-  ],
-  [
-   3076.85,
-   3080.37,
-   "The King of Israel, the Lord, is in your midst."
-  ],
-  [
-   3080.8,
-   3104.49,
-   "So while the exiles were returned from captivity, So, at the day of Pentecost, Peter was preaching, and he actually kicked back and quoted from Joel, the prophet Joel."
-  ],
-  [
-   3104.77,
-   3108.39,
-   "And he spoke to the onlookers there, and they had just gotten the Holy Spirit."
-  ],
-  [
-   3108.61,
-   3116.91,
-   "And he was basically saying this was partial Fulfillment of what Joel said."
-  ],
-  [
-   3117.43,
-   3124.91,
-   "And Joel said, before the day of the Lord comes, the great magnificent day, that this would happen, the coming of the Holy Spirit."
-  ],
-  [
-   3125.55,
-   3130.09,
-   "And it shall come to pass that everyone who calls upon the name of the Lord shall be saved."
-  ],
-  [
-   3130.61,
-   3144.3,
-   "Men of Israel, hear these words. Jesus of Nazareth, a man attested to you by God with mighty works and wonders and signs that God did through him in your midst."
-  ],
-  [
-   3144.97,
-   3151.15,
-   "So we have Zephaniah talking about the king of Israel being in your midst."
-  ],
-  [
-   3151.47,
-   3159.75,
-   "Then we have Christ coming and taking on our sin, and there's no condemnation on us because of that."
-  ],
-  [
-   3159.87,
-   3168.31,
-   "Our salvation is through him. And Peter is saying that this is part of Joel's prophecy."
-  ],
-  [
-   3168.69,
-   3173.87,
-   "And Joel's prophecy, by the way, has a great and magnificent day of the Lord."
-  ],
-  [
-   3174.15,
-   3176.55,
-   "That's still another day of the Lord that's to come."
-  ],
-  [
-   3179.59,
-   3191.59,
-   "So anyway, I think Zephaniah's prophecy in chapter 3 is of the coming king and of the coming kingdom, therefore two additional days, and this is basically the first and second advent of Christ."
-  ],
-  [
-   3192.76,
-   3201.86,
-   "So now that we've kind of looked at and benefited from a survey of Zephaniah, let's summarize just a few notes that I think we can take away."
-  ],
-  [
-   3202.46,
-   3209.86,
-   "So the first one is days of the Lord. There have been many days of the Lord, and there will be one more."
-  ],
-  [
-   3211.45,
-   3221.43,
-   "This summer we've heard about the judgments coming on the northern kingdom of Israel, and the past two messages have focused on the coming judgment of Judah and Jerusalem."
-  ],
-  [
-   3221.99,
-   3227.13,
-   "And then Zephaniah 3 tells us about the coming of a king in our midst."
-  ],
-  [
-   3227.39,
-   3235.36,
-   "So those are all days of the Lord. We have the benefit of seeing that these days have already been fulfilled."
-  ],
-  [
-   3235.84,
-   3238.56,
-   "And that's a benefit that we have that they didn't have."
-  ],
-  [
-   3238.76,
-   3245.0,
-   "And I bring that out because that's a testament that the coming day of the Lord is also coming."
-  ],
-  [
-   3245.74,
-   3250.41,
-   "It's the other things that have been said in the Bible have become true."
-  ],
-  [
-   3250.83,
-   3253.11,
-   "There's a future day of the Lord coming."
-  ],
-  [
-   3253.57,
-   3259.53,
-   "That's also true. So we can be more confident of that great and magnificent day."
-  ],
-  [
-   3259.75,
-   3270.43,
-   "So as a believer, it should be encouraging that There is a coming day and that repentance and belief in Christ is what's going to save us on that day of the Lord."
-  ],
-  [
-   3270.99,
-   3277.71,
-   "If you're not a believer, then it should probably make you think twice about what that coming day of the Lord looks like."
-  ],
-  [
-   3279.71,
-   3286.39,
-   "The second item that I would take away from this is just the fact and the question to myself, am I complacent?"
-  ],
-  [
-   3287.25,
-   3291.53,
-   "Does the way I live my life look too much like the inhabitants of Jerusalem?"
-  ],
-  [
-   3292.14,
-   3295.61,
-   "Am I complacent? And okay with the status quo?"
-  ],
-  [
-   3296.13,
-   3303.45,
-   "Have I allowed culture to invade and water down my beliefs, so much so that I'm in danger of not worshiping God correctly?"
-  ],
-  [
-   3305.15,
-   3307.53,
-   "Zephaniah instructs Jerusalem to repent."
-  ],
-  [
-   3308.44,
-   3316.76,
-   "And am I truly repentant of my sins against God, or do I treat repentance as more of a rhetorical question?"
-  ],
-  [
-   3320.02,
-   3325.38,
-   "Because God hasn't acted, do I hold it against him and think that he won't act?"
-  ],
-  [
-   3326.06,
-   3328.74,
-   "I actually think Peter gives us the best answer to that."
-  ],
-  [
-   3329.24,
-   3342.76,
-   "In 2 Peter 3, he says, The Lord is not slow to fulfill his promise, as some count slowest, but is patient toward you, not wishing that any should bear us, but that all should reach repentance."
-  ],
-  [
-   3343.22,
-   3347.62,
-   "So what I think we in the world sometimes take is, well, God is inactive."
-  ],
-  [
-   3348.1,
-   3353.64,
-   "It's really God's long suffering to allow us to have time to repent."
-  ],
-  [
-   3354.32,
-   3367.68,
-   "And I think that's true for us as believers, but it's also true of the 22% of unaffiliated, as well as those who just have the correct belief in God."
-  ],
-  [
-   3372.76,
-   3381.13,
-   "And then finally, God is merciful. Regardless of the coming day of the Lord, God is true to his word, and he wants relationship."
-  ],
-  [
-   3381.53,
-   3393.15,
-   "He encouraged the inhabitants of Jerusalem to repent, and he told them, That was their way of being able to hide during the coming judgment."
-  ],
-  [
-   3393.73,
-   3408.14,
-   "And so repentance and belief and understanding of Jesus Christ and the work that was done by him is our way to have a relationship with Christ that will allow us to have a more appropriate appreciation for the coming day of the Lord."
-  ],
-  [
-   3408.71,
-   3411.41,
-   "He does that in an ultimate sense of the word."
-  ],
-  [
-   3411.61,
-   3426.08,
-   "Zephaniah tells of a coming king of Israel that would be in their midst and how We will rejoice that he has taken our judgment away from us by taking judgment on himself so that we therefore have no condemnation."
-  ],
-  [
-   3426.88,
-   3432.88,
-   "Heavenly Father, we are thankful for your word."
-  ],
-  [
-   3433.0,
-   3436.9,
-   "Thank you for Zephaniah and so much that you packed in there."
-  ],
-  [
-   3437.14,
-   3448.44,
-   "The fact that we see the punishment in your judgment for not following you."
-  ],
-  [
-   3448.81,
-   3459.99,
-   "And yet we see your love reaching out to us for repentance, reaching out to us for the fact that you were going to provide a king of Israel in which we could take refuge."
-  ],
-  [
-   3460.31,
-   3468.17,
-   "Thank you for providing that, and thank you for the illustrations today from Zephaniah that allow us to see that and the promise that comes true to us."
-  ],
-  [
-   3468.41,
-   3484.02,
-   "In Christ's name, amen. Thanks, Len. In 1 Corinthians chapter 11, Paul says these words."
-  ],
-  [
-   3484.54,
-   3487.2,
-   "For I received from the Lord what I also delivered to you."
-  ],
-  [
-   3487.83,
-   3491.09,
-   "But the Lord Jesus, on the night which he was betrayed, took bread."
-  ],
-  [
-   3491.49,
-   3493.45,
-   "And when he had given thanks, he broke it."
-  ],
-  [
-   3493.57,
-   3498.27,
-   "And when he had given thanks, he broke it and he said, This is my body, which is for you."
-  ],
-  [
-   3498.49,
-   3502.72,
-   "Do this in remembrance of me. In the same way also he took the cup."
-  ],
-  [
-   3502.94,
-   3506.64,
-   "And after supper, saying, This cup is the new covenant, my blood."
-  ],
-  [
-   3506.98,
-   3509.9,
-   "Do this as often as you drink it in remembrance of me."
-  ],
-  [
-   3510.38,
-   3513.5,
-   "For as often as you eat this bread and you drink this cup."
-  ],
-  [
-   3513.82,
-   3516.28,
-   "You proclaim the Lord's death until he comes."
-  ],
-  [
-   3517.17,
-   3526.29,
-   "We've been listening to the minor prophets and the regular drumbeat in the minor prophets is this idea of the day of the Lord."
-  ],
-  [
-   3526.92,
-   3529.56,
-   "That God is coming to set things right."
-  ],
-  [
-   3529.84,
-   3538.36,
-   "That he was coming to set things right in the ancient days in Israel, but ultimately it points us to a day when he's coming to set things right."
-  ],
-  [
-   3538.62,
-   3543.02,
-   "And you read a passage like this and you think, well, this seems distant and disconnected."
-  ],
-  [
-   3543.66,
-   3549.3,
-   "From that reality. And yet you read that last phrase, right?"
-  ],
-  [
-   3550.36,
-   3554.38,
-   "A passage that we're very familiar with as we come to the communion table."
-  ],
-  [
-   3554.7,
-   3559.99,
-   "And the last phrase says, you proclaim the Lord's death until he comes."
-  ],
-  [
-   3562.99,
-   3569.42,
-   "That is another day of the Lord. It's another statement that the Lord is coming back."
-  ],
-  [
-   3569.6,
-   3575.98,
-   "And it's, in a sense, the same spot that the prophets set, that they were declaring this day of the Lord that was coming."
-  ],
-  [
-   3576.78,
-   3584.38,
-   "We sit in a similar spot where we declare and we see the day of the Lord is coming."
-  ],
-  [
-   3586.7,
-   3590.8,
-   "The difference is what comes before that."
-  ],
-  [
-   3591.72,
-   3595.08,
-   "And Lynn alluded to this, but Jesus makes it clear."
-  ],
-  [
-   3596.42,
-   3600.6,
-   "The way that we look at the day of the Lord might be a moment of fear, right?"
-  ],
-  [
-   3601.02,
-   3609.06,
-   "We think, well, God's going to come back, and He's going to set all these judgments, and He's going to right all these wrongs, which is exactly what He will do."
-  ],
-  [
-   3611.72,
-   3618.61,
-   "But even in this passage, He tells us what that judgment is ultimately going to be set on."
-  ],
-  [
-   3620.09,
-   3625.57,
-   "Because as He says, this is my body that was broken, this is my blood that was shed."
-  ],
-  [
-   3625.69,
-   3631.87,
-   "You see, the principle that holds throughout Scripture is that salvation comes through judgment."
-  ],
-  [
-   3634.57,
-   3639.35,
-   "The question becomes, is what is that judgment ultimately laid on?"
-  ],
-  [
-   3640.55,
-   3642.89,
-   "He will judge. He will set everything right."
-  ],
-  [
-   3643.31,
-   3648.5,
-   "Every sin will be reckoned for. Sins that are both individual and corporate."
-  ],
-  [
-   3650.28,
-   3653.3,
-   "And when that day comes, God will set everything right."
-  ],
-  [
-   3654.38,
-   3664.88,
-   "But here, as we come to a passage like this, what He calls us to celebrate, what He calls us to remember, is the escape from that judgment for us."
-  ],
-  [
-   3665.39,
-   3671.81,
-   "It's as we look to what Christ has done in a perfect life and a sacrificial death and a glorious resurrection."
-  ],
-  [
-   3673.39,
-   3676.41,
-   "And so we don't look to the day of the Lord with dread."
-  ],
-  [
-   3677.09,
-   3688.33,
-   "We don't look at it trembling. We look at it in awe because we realize what it is that Christ has done for us in taking the judgment that we deserved."
-  ],
-  [
-   3690.36,
-   3693.58,
-   "And then as we come to the table, then we celebrate that."
-  ],
-  [
-   3694.61,
-   3713.06,
-   "We come remembering that. And coming to the fact that we will come and we will take that bread and we will take that cup as we take him in to ourselves as we reminded that he is the one and he is the only reason that we do not suffer that same judgment."
-  ],
-  [
-   3716.45,
-   3734.98,
-   "And so as you come to the table today don't come wondering will I suffer that day of the Lord but come in confidence entering the throne room of grace knowing that as you come Realizing what Christ has done for you, taking your punishment."
-  ],
-  [
-   3737.01,
-   3742.43,
-   "Come in faith, receiving the gifts of grace that He has given to us."
-  ],
-  [
-   3746.6,
-   3765.89,
-   "Celebrating the reality, and even as the Scripture says, asking, even so come over Jesus, that things would be set right, knowing that we know and we understand this judgment, but we also understand the Savior who has taken that judgment."
-  ],
-  [
-   3768.27,
-   3778.28,
-   "Let me pray in relation to the tables. God, I thank you that as we have learned, as we've heard the drumbeat of the prophets, that there is a day of the Lord coming."
-  ],
-  [
-   3778.68,
-   3785.96,
-   "Lord, may that quicken our hearts and our souls to come in faith and repentance to you."
-  ],
-  [
-   3787.87,
-   3800.21,
-   "Lord, as we come to the table, may we come fearing you, but also in worship of you as the one who has taken our punishment."
-  ],
-  [
-   3801.22,
-   3815.26,
-   "The one who has given himself for the punishment that we deserve, Lord, may we come worshiping you, seeking to set ourselves right before you."
-  ],
-  [
-   3816.42,
-   3824.93,
-   "May we come in faith, Lord, receiving those elements under ourselves and receiving that grace that you have in them."
-  ],
-  [
-   3826.68,
-   3835.31,
-   "Lord, thank you that we can see your purposes and plans, and that we can also see the reality of your salvation."
-  ],
-  [
-   3836.54,
-   3839.24,
-   "Lord, encourage our faith even through this time."
-  ],
-  [
-   3839.5,
-   3843.34,
-   "In Jesus' name, amen. When you're prepared, go and receive."
-  ],
-  [
-   3844.58,
-   4290.02,
-   "Pastor here at Hope, and I want to thank you for coming and being a part, especially if you're a visitor."
-  ],
-  [
-   4290.62,
-   4292.46,
-   "Thank you for coming and worshiping with us."
-  ],
-  [
-   4292.56,
-   4303.63,
-   "Back on the table there, there is some information about who we are and what we do, and a copy of our email that kind of acts as our bulletin to tell you a little bit more about what's going on around Hope."
-  ],
-  [
-   4304.05,
-   4312.75,
-   "If there's a way that we can come alongside you, that we can serve you, whether that be spiritually or physically, please come and find one of us that has been up here."
-  ],
-  [
-   4312.93,
-   4316.83,
-   "It would be our pleasure to pray with you and see how we might meet some of those needs."
-  ],
-  [
-   4317.31,
-   4319.67,
-   "A couple things going on to make you aware of."
-  ],
-  [
-   4319.79,
-   4326.09,
-   "Our kids came back from camp, and I heard great reports of fun times that they had and things that they heard."
-  ],
-  [
-   4326.53,
-   4331.95,
-   "But because of that, there's not going to be any youth tonight, and so nothing's going to be happening tonight."
-  ],
-  [
-   4333.26,
-   4334.64,
-   "He needs to take a break and take a nap."
-  ],
-  [
-   4334.88,
-   4342.68,
-   "So there won't be any youth tonight. We do have men's breakfast coming up in a couple of weeks on August 8th on Saturday."
-  ],
-  [
-   4342.92,
-   4344.76,
-   "So kind of take note of that's coming up in August."
-  ],
-  [
-   4345.02,
-   4349.24,
-   "And then as we get into August and into September, we have several things coming up."
-  ],
-  [
-   4349.86,
-   4357.4,
-   "And I am going to have Natalie come up and tell you a little bit more about something coming up in the ladies ministry that you probably heard about already."
-  ],
-  [
-   4358.0,
-   4362.0,
-   "But a reminder, we're going to give you a little bit more information."
-  ],
-  [
-   4364.33,
-   4366.93,
-   "Thank you. Like Annie said, my name is Natalie."
-  ],
-  [
-   4367.19,
-   4369.33,
-   "I'm part of the Events Committee here at Hope."
-  ],
-  [
-   4369.63,
-   4373.91,
-   "And on September 19th, we're going to have a day-long ladies' conference."
-  ],
-  [
-   4374.53,
-   4387.75,
-   "And I just want to make sure that if you did not receive a white envelope that has all of our information in it, they are located on the credenza to your left, or wherever, just right there."
-  ],
-  [
-   4388.73,
-   4391.11,
-   "Or in the ladies' alcove in the hallway."
-  ],
-  [
-   4391.35,
-   4399.45,
-   "So just exit any of the doors and then right in front of, before you hit the kitchen, just turn around and there's a ladies' alcove with information."
-  ],
-  [
-   4400.27,
-   4408.17,
-   "These are due on September 6th and then the event will be on the 19th."
-  ],
-  [
-   4408.27,
-   4411.23,
-   "So all the information, our theme is anchored."
-  ],
-  [
-   4411.56,
-   4422.76,
-   "Armored and adored by Jesus Christ. Without further ado, our events committee put together a video from our speaker, who's all the way out in Oregon."
-  ],
-  [
-   4423.22,
-   4426.76,
-   "She'll be coming in, but please enjoy our promotional video."
-  ],
-  [
-   4429.65,
-   4432.77,
-   "Good morning, Hope Church. I'm a little bit famous."
-  ],
-  [
-   4432.95,
-   4440.79,
-   "I am Spencer's grandma. My name is Sonia Anderson, and I'm going to be joining you on September 19th."
-  ],
-  [
-   4441.07,
-   4448.97,
-   "For the Hope Ladies Conference, our theme is going to be anchored, armed, and adored."
-  ],
-  [
-   4449.49,
-   4460.77,
-   "We're going to have an adventure as we dive into scripture and see what the Bible tells us about Jesus and some of the tools that he gives us as we grow and walk with him."
-  ],
-  [
-   4461.48,
-   4472.79,
-   "I'm a quilter, I'm a gardener, and I also have been spending a lot of time Writing devotions and speaking to women in various women's ministries for many, many years."
-  ],
-  [
-   4473.23,
-   4478.39,
-   "I am very much looking forward to getting to know all of you and getting to know me."
-  ],
-  [
-   4478.69,
-   4490.35,
-   "It's not just going to be me talking. As we explore scripture together, we're going to get to know each other and have some very, very encouraging and engaging conversations."
-  ],
-  [
-   4490.49,
-   4495.09,
-   "So I hope you'll join us while the conference is September 19th."
-  ],
-  [
-   4495.38,
-   4498.76,
-   "You need to have your registration in by September 6th."
-  ],
-  [
-   4499.0,
-   4501.82,
-   "Mark your calendars and I will see you then."
-  ],
-  [
-   4504.67,
-   4508.09,
-   "So ladies, make sure you get those in. And they go to Melissa today."
-  ],
-  [
-   4508.25,
-   4511.23,
-   "You can see Melissa. You can see Natalie if you have questions."
-  ],
-  [
-   4511.83,
-   4515.13,
-   "And so just head on back there to the credenza."
-  ],
-  [
-   4515.37,
-   4518.39,
-   "I always say the lighted credenza because I can never figure out what to do."
-  ],
-  [
-   4519.35,
-   4527.33,
-   "Perfect. Thank you. One last thing that I will kind of give you a... Preview of coming attractions in September."
-  ],
-  [
-   4527.91,
-   4534.49,
-   "We have a couple things you need to be kicking off, and I want you to kind of put those in the back of your mind because you'll be hearing more about them."
-  ],
-  [
-   4535.19,
-   4538.29,
-   "But after Labor Day, we're going to have a three-week class."
-  ],
-  [
-   4538.53,
-   4542.53,
-   "For those of you that are not members but are interested in finding out what does that mean?"
-  ],
-  [
-   4542.63,
-   4544.45,
-   "What does it look like to be a part of Hope Church?"
-  ],
-  [
-   4545.25,
-   4549.23,
-   "And so that's going to kick off after the service on Sundays."
-  ],
-  [
-   4549.23,
-   4552.23,
-   "We're going to meet over in the fellowship hall for about 45 minutes."
-  ],
-  [
-   4552.62,
-   4556.02,
-   "And you're going to hear for three weeks different things of what it means to be a part."
-  ],
-  [
-   4556.3,
-   4565.8,
-   "So whether you have grown up here hope and never become a member or whether you're just here and being a part, it'll be a great opportunity to hear a little bit more of what that looks like."
-  ],
-  [
-   4566.08,
-   4573.52,
-   "And then also kicking off after Labor Day is we're going to start a new adult equipment class on Sunday evenings during youth from 4.30 to 6."
-  ],
-  [
-   4573.92,
-   4590.0,
-   "And maybe you've been coming here for a while and you have heard these messages trying to... Look at different portions of the Bible, and you're like, man, I feel a little bit lost because we're kind of diving in deep into a certain spot, and I have no idea what's going on."
-  ],
-  [
-   4590.52,
-   4601.0,
-   "And so what we're going to do in that class is go through a book called 30 Days to Understanding the Bible that takes the big 10,000-foot overview and answers two big questions."
-  ],
-  [
-   4601.58,
-   4604.38,
-   "What's the storyline of the Bible? How does the Bible fit together?"
-  ],
-  [
-   4604.48,
-   4614.52,
-   "And what does the Bible teach? And we're going to take a real quick 10,000 foot overview to answer those two questions in about eight weeks, eight to nine weeks."
-  ],
-  [
-   4614.82,
-   4626.68,
-   "And I want to encourage you, if you're in that spot, that that would be a great place for you to come and to grow, especially if you have somebody in youth in junior high or high school."
-  ],
-  [
-   4626.8,
-   4628.28,
-   "They're going to be doing that at the same time."
-  ],
-  [
-   4628.34,
-   4632.18,
-   "And so you can come, drop them off, come to the fellowship hall, go through that."
-  ],
-  [
-   4632.3,
-   4635.82,
-   "But even if you don't, we would love for you to come to be a part of that."
-  ],
-  [
-   4636.14,
-   4642.9,
-   "And I think for those that have gone through something like that before, it's a great way to have a map, right?"
-  ],
-  [
-   4644.28,
-   4653.12,
-   "Figuring out where, when you jump into your Bible, where you're at, and help you give some orientation to be able to understand what God's Word has to say."
-  ],
-  [
-   4653.3,
-   4661.62,
-   "So put those in the back of your mind. You'll be hearing a lot more about those things in the coming weeks, but those are some things that are coming up as we head into August and September."
-  ],
-  [
-   4662.04,
-   4669.3,
-   "Let me pray and send us out. God. Thank you for the opportunity together this morning to worship with your people."
-  ],
-  [
-   4669.92,
-   4675.94,
-   "Lord, we thank you for the encouragement that it is to be among your people and to be pointed towards you in worship."
-  ],
-  [
-   4676.22,
-   4688.18,
-   "And I pray that as we have been encouraged, as we have seen what you demand and what we have seen what you have done, that our hearts would be opened and worshiping you."
-  ],
-  [
-   4688.54,
-   4701.11,
-   "And as you take us into our workplaces, into our schools, into the neighborhoods that you have around, Lord, make us a voice for you, a voice that declares the reality of who you are and what you have done."
-  ],
-  [
-   4701.45,
-   4711.59,
-   "And Lord, we look forward to gathering together again next week, to worship together, to be encouraged and pointed towards you, and to be encouraging one another in Jesus' name."
-  ]
+  [14.21, 18.57, "Good morning. How's everyone? Good morning."],
+  [18.99, 21.77, "Good morning. That was a really nice visit."],
+  [22.65, 24.09, "All right. Hope you're all are doing well."],
+  [24.23, 26.43, "Thank you for coming today. If you are a visitor, welcome."],
+  [26.63, 35.45, "If you are not a visitor, welcome. Let's go to the Lord in prayer, and then we will start our first worship song."],
+  [36.6, 41.66, "Lord, I thank you for bringing us here together to learn about you, to grow in community with each other."],
+  [41.9, 50.22, "Pray that our hearts are surrendered to worship you, and learn what you have to share with us today, and teach us through Lynn's words in history."],
+  [51.08, 57.55, "In Jesus' name, amen. All right, if you'll stand, we will sing worship music."],
+  [58.09, 596.87, "Let's worship. There we sat down and remembered Zion."],
+  [597.46, 599.68, "On the willows there we hung up our ears."],
+  [600.1, 607.9, "For there our captors required of us songs and our tormentors mirth, saying, Sing us one of the songs of Zion."],
+  [608.36, 611.18, "How shall we sing the Lord's song in a foreign land?"],
+  [611.44, 615.4, "If I forget you, O Jerusalem, let my right hand forget its skill."],
+  [615.92, 622.88, "Let my tongue stick to the roof of my mouth if I do not remember you, if I do not set Jerusalem above my highest joy."],
+  [623.64, 631.98, "Remember, O Lord, against the Edomites the day of Jerusalem, how they said, Lay it bare, lay it bare, down to its foundations."],
+  [632.5, 639.56, "O daughter of Babylon, doomed to be destroyed, blessed shall he be who repays you with what you have done to us."],
+  [640.06, 644.26, "Blessed shall he be who takes your little ones and dashes them against the rock."],
+  [1248.36, 1257.46, "My receipt will get started. I told Amy this morning I had to cut three pages out of this, so my goal is to make sure this isn't too long."],
+  [1257.98, 1264.79, "I'll just tell you that because if it isn't good, then the good stuff was left on the cutting room floor, right?"],
+  [1265.23, 1276.59, "Anyway, my name is Lynn Oaks, and I am not going to be able to shear, but somehow I finagled my way in to be able to do one of the messages anyway this summer, so I appreciate that."],
+  [1278.5, 1285.34, "And if you've been with us this summer, then you realize that we've been doing a series of sermons on the minor prophets."],
+  [1285.8, 1291.54, "And most of us have told you that they're minor not because their words were less important."],
+  [1291.84, 1296.58, "It's simply because they use fewer of them than the more verbose major prophets."],
+  [1297.28, 1306.5, "So today we get to look at Zephaniah. And as you can tell by the title here, he's going to talk a lot about the day of the Lord."],
+  [1308.36, 1313.54, "I don't know about you guys, but when I think of the day of the Lord, I think of punishment."],
+  [1314.0, 1316.14, "And when I think of punishment, I think of my mom."],
+  [1317.32, 1325.08, "So let me explain. So when I was growing up, my parents practiced both evil and behavioral punishment."],
+  [1325.08, 1326.9, "And when I was little, it was horrible, right?"],
+  [1327.22, 1332.16, "And so I had a preference as to which of my two parents filled out the spankings."],
+  [1332.88, 1337.64, "My dad, the worst part of that was waiting for him to actually come home, right?"],
+  [1338.19, 1340.71, "You knew you were going to get a whipping, but you were waiting."],
+  [1341.41, 1344.89, "And then, the great thing, though, with my dad, though, was always one, two, three, and we're out."],
+  [1345.03, 1348.31, "It's like boom, boom, boom. And it didn't matter if I was crying or not."],
+  [1348.51, 1356.39, "It was just one, two, three, and out. But my mom, on the other hand, there was always one, two, three, and if you weren't crying yet, it was four, five, six, right?"],
+  [1356.45, 1358.75, "And she would be chasing you around in that circle because you were running."],
+  [1359.43, 1361.57, "And she was going to go until you were crying."],
+  [1362.53, 1368.19, "Anyway, that's not the worst of it. The worst of it is when I graduated from spankings to grounding."],
+  [1368.82, 1381.21, "So when I graduated from spankings to grounding, my mom had this, what I considered a rhetorical word that she used when she interrogated me."],
+  [1382.03, 1386.45, "And so let's say, for instance, that I would do something like stay out too late."],
+  [1386.69, 1390.89, "You know, she told me to be home when the street lights turned off, and maybe I didn't."],
+  [1391.23, 1396.4, "So then I'd get home. And the first thing that would start would be the interrogation."],
+  [1396.78, 1400.08, "Didn't I tell you yesterday that you had to be home when the street lights turned on?"],
+  [1400.4, 1405.82, "Say. And didn't we have the same conversation last week?"],
+  [1407.01, 1414.11, "Say. It was that word say that was kind of a question mark hanging at the end that I thought was a rhetorical saying."],
+  [1415.11, 1420.89, "But somewhere in the middle of the interrogation, my mom would say it twice."],
+  [1421.66, 1427.61, "She would say something like, Did you know that the street light had already turned on?"],
+  [1428.49, 1433.17, "Say. Say. Well, that second say always tripped me up."],
+  [1433.29, 1435.55, "I thought, well, she must want an answer, right?"],
+  [1435.85, 1443.19, "And so, all of a sudden, I'd answer. And one of the moments I answered, she would say, don't interrupt me when I'm talking to you."],
+  [1443.41, 1448.89, "You interrupt me. Then that's going to end up two weeks of being grounded instead of one week of being grounded."],
+  [1449.21, 1452.09, "So anyway. My mom's at my house this past week."],
+  [1452.19, 1456.81, "I brought that story up to her. I was like, that rhetorical question killed me every time."],
+  [1457.47, 1465.71, "And anyway, when I thought about, as I studied Zephaniah, I thought about that rhetorical saying today, and we'll come back to that later, and I'll explain why."],
+  [1466.71, 1476.53, "But, so today we're going to dig into Zephaniah, and you can find that book on, I think it's page 788, so I'm sorry, 748 of the Black Bibles in front of you."],
+  [1477.02, 1481.84, "Although I did look at another one, it was a 748, so I think there might be two versions of black Bible slip."],
+  [1484.88, 1499.62, "So anyway, Zephaniah prophesied about the day of the Lord in three chapters, and I'm hopeful that by the end of our time today, you will see that Zephaniah's prophecies are important today as they were when he gave them to Judah and Jerusalem."],
+  [1500.18, 1512.64, "So let's pray for this message. Our great Lord, we are thankful for The words that you give us and the minor prophets as well as the rest of the scripture and the fact that we get to look on this and understand from you."],
+  [1512.78, 1523.84, "I pray that today that we would get some understanding from Zephaniah who you are and what you require of us and I pray that we would be able to open our eyes and understand more of it today in Christ's name."],
+  [1525.63, 1531.65, "So we get more information about who Zephaniah is than we do for most prophets."],
+  [1532.03, 1536.47, "So, Zephaniah tells us in chapter, I'm sorry, verse 1, exactly who he is."],
+  [1537.25, 1540.67, "We see that Zephaniah is of royal descent."],
+  [1541.07, 1553.47, "In fact, he's the only prophet of royal descent, and he is the great-great-grandson of Hezekiah, who was the king of Judah about 700 years before Christ."],
+  [1554.05, 1556.55, "This means that he was probably pretty well connected."],
+  [1556.87, 1564.81, "He probably had a lot to lose for speaking out, but... He had access to the royalty in Jerusalem."],
+  [1565.92, 1571.08, "So Hezekiah was a good king, and you can tell that because I put his name in green on my slide, right?"],
+  [1571.48, 1573.22, "Hezekiah is very high Christmas colors."],
+  [1574.94, 1584.62, "So he was a good king. But if you've read Chronicles or Kings, then you're probably aware that most of the kings were not good kings."],
+  [1584.86, 1589.02, "In fact, in the northern kingdom of Israel, none of the kings were good."],
+  [1589.5, 1598.96, "And Judah didn't do much better. Of the 20 kings in Judah, five of them were considered good, with a couple of them dabbling in being good every once in a while."],
+  [1599.22, 1605.34, "So basically, the other 12 to 13 were evil in Judah."],
+  [1606.32, 1613.52, "So after Hezekiah, there were two evil kings, that was Manasseh and Ammon, followed by the last good king, Josiah."],
+  [1614.92, 1622.34, "Note that in verse 1 of Zephaniah, it tells us that Zephaniah prophesied during the reign of Josiah."],
+  [1623.07, 1635.43, "So this likely means that Zephaniah lived through the evil reigns of the prior two kings, and that he was probably speaking somewhere between 640 and maybe 630 BC."],
+  [1637.01, 1643.05, "So as we look at Zephaniah's prophecies regarding the day of the Lord, we're going to kind of look at three themes."],
+  [1644.73, 1649.79, "I found a book from 1960 on my shelf. I was reading it, and I found these three little categories."],
+  [1649.91, 1653.01, "I liked them. That's the only thing I took from that book, but we're going to use them."],
+  [1653.35, 1655.77, "So looking within, there's wrath on Judah."],
+  [1655.97, 1657.95, "That's going to be the first thing that we talk about."],
+  [1658.17, 1662.03, "Second is looking around. There's wrath on all the nations."],
+  [1662.35, 1665.73, "And then finally, looking beyond, healing after the wrath."],
+  [1668.06, 1673.4, "So many of the prophets mention the day of the Lord, but none of them mention it as much as Zephaniah does."],
+  [1674.92, 1686.9, "So Zephaniah mentions Day of the Lord four times in the book, and he then refers to it as the day, that day, another 19 times."],
+  [1686.9, 1692.46, "So in total, he talks about the Day of the Lord 23 times in three chapters."],
+  [1692.56, 1696.78, "So no one talks about Day of the Lord more than Zephaniah does."],
+  [1697.5, 1703.06, "So Andy shared a really good article with me, and they had this definition of Day of the Lord."],
+  [1703.44, 1706.38, "And I think it's really good that we can refer to it."],
+  [1706.46, 1712.96, "It says, the day of the Lord is any period of time when God sovereignly intervenes in judgment upon any people."],
+  [1713.38, 1722.06, "So I think if you're like me, sometimes you read the Bible and you read the day of the Lord and you're trying to figure out, is this a day that's coming soon?"],
+  [1722.14, 1723.54, "Is this a day that's coming in the future?"],
+  [1723.78, 1728.74, "And the answer is yes. I mean, they can be multiple days of the Lord."],
+  [1728.88, 1731.14, "We're going to find out the stuff in the eye of the day he's talking about."],
+  [1735.27, 1745.32, "And another thing is though, as we look at in chapter 1, God pronounces coming judgment on Judah and Jerusalem."],
+  [1745.68, 1753.54, "So in verse 4, God tells Zephaniah that he will stretch out his hand against Judah and the inhabitants of Jerusalem."],
+  [1753.92, 1758.6, "And then verses 7 and 14 specifically call this the day of the Lord."],
+  [1758.88, 1764.86, "And so you might be immediately thinking, but aren't the children of Israel and Judah God's chosen people?"],
+  [1765.27, 1772.41, "So the question that we have, first of all, is why in the world would God bring judgment on His chosen people?"],
+  [1773.36, 1780.3, "So if you look at verses 4 through 6, we're informed that it's because the people were not following God."],
+  [1780.84, 1789.04, "In verse 4, they were worshiping Baal. They had astrologers and idolatrous priests bowing down to the heavens."],
+  [1789.53, 1792.23, "And other gods in addition to the Lord."],
+  [1792.41, 1798.63, "In fact, verse 5 tells us that they were bowing down to the Lord and swearing by Milcom."],
+  [1799.29, 1802.85, "I didn't actually know who Milcom was. I had to look up and up."],
+  [1802.99, 1812.23, "Milcom was the god of the Ammonites, and most scholars associate him as being the same as Molech, who was the god of the Canaanites."],
+  [1812.67, 1817.27, "So this was the culture of Jerusalem that Zephaniah found himself in."],
+  [1817.6, 1820.66, "And it had been this culture for 300 years."],
+  [1821.62, 1836.94, "So a king tells us that King Solomon started this slippery slope for Israel when he started to build high places for his foreign wives to burn incense and sacrifice to their gods."],
+  [1837.36, 1862.62, "So for 300 years now, we've had all of this tainting of true worship of God with So the worship of God had been slowly adulterated over these 400 years, and verse 6 tells us that the people had turned back from following the Lord and that they no longer seek him."],
+  [1862.86, 1870.62, "So in a nutshell, the people in Judah and Jerusalem had compromised true worship for unity in a pagan world."],
+  [1873.45, 1876.97, "So let's think about what that might look like today in our culture."],
+  [1877.74, 1887.26, "So our current culture has torn down God and Christianity to the point that believing in a God that would pass judgment is considered politically incorrect."],
+  [1887.84, 1890.76, "You know, a good God wouldn't do that, right?"],
+  [1892.3, 1899.8, "Our culture has watered down religion so much so that Americans believe that God accepts worship from all religions."],
+  [1900.12, 1916.06, "So there was a LifeWay survey in 2025 where 65% of Americans Agreed with the statement, God accepts the worship of all religions, including Christianity, Judaism, and Islam."],
+  [1917.16, 1920.68, "And you guys are thinking, yeah, that's just Americans, right?"],
+  [1921.48, 1930.94, "Au contraire, that same survey found that almost half of evangelicals agree with that same statement."],
+  [1937.27, 1944.43, "That God accepts the worship of all religions, including Christianity, Judaism, and Islam."],
+  [1945.77, 1956.15, "So the word for this is called syncretism, which means that the amalgamation or the attempted amalgamation of different religions, cultures, or schools of thought."],
+  [1956.39, 1966.77, "It's a pluralistic blending of worship practices resulting in politically incorrect worship, false doctrine, and denial of God."],
+  [1968.21, 1974.45, "So the remainder of chapter 1 then provides a vivid description of this approaching day of the Lord for Judah."],
+  [1974.85, 1980.09, "Verses 7 and 14 tell us that this day is near."],
+  [1980.69, 1986.93, "And verse 7 also tells us that God has consecrated his guest who will deliver this judgment."],
+  [1987.36, 1990.08, "So those are kind of strange words, right?"],
+  [1990.34, 1994.56, "God has consecrated his guest who will deliver this judgment."],
+  [1997.38, 2005.72, "That Habakkuk was struggling with the fact that God would use the Chaldeans to bring judgment on Jerusalem."],
+  [2006.0, 2008.02, "And that's exactly what he was doing here."],
+  [2008.24, 2016.02, "The Chaldeans were the ruling class of the Babylonians, and it is the Babylonians who defeated Judah."],
+  [2016.34, 2025.12, "So God's plan was already in motion when this prophecy from Zephaniah was being shared with the children of Judah."],
+  [2026.79, 2036.11, "So Babylon had conquered Jerusalem at 587, which is probably about 50 years or so after Zephaniah had written these words."],
+  [2037.13, 2041.95, "But the northern kingdom of Israel had already fallen to Assyria about 100 years earlier."],
+  [2043.48, 2052.1, "Actually, 130 years earlier. Assyria itself had fallen to the Babylonians in 612 BC."],
+  [2052.54, 2055.94, "So what you've got is Assyria defeated Israel."],
+  [2056.31, 2060.33, "And we have former prophets telling Israel that that was going to happen."],
+  [2060.91, 2071.69, "Judah had that with us. And now all of a sudden, Zephaniah and Habakkuk are telling Judah that the same thing is going to happen to you, but it's going to be a different army."],
+  [2071.99, 2081.83, "That army God used to defeat Assyria. 26 years later, that army came down and defeated Jerusalem."],
+  [2084.01, 2094.15, "So the point is that Judah and Jerusalem already had these prophecies from Amos, Hosea, Micah as proof that he would deliver his pronounced judgment."],
+  [2096.25, 2106.09, "So in verses 8 through 13, foretell how comprehensive this judgment will be and what the impact that will impact all the inhabitants of Judah and Jerusalem."],
+  [2106.61, 2115.43, "So verse 8 in chapter 1 says that the officials, the king's sons, and foreigners And verse 9 says those who commit violence and fraud."],
+  [2115.87, 2123.21, "But then you get to verse 10 and it talks about cries from the fish gate and a whale from the second quarter and a loud crash from the hills."],
+  [2123.45, 2127.93, "And as you peel that apart, you realize that these are the residents of Jerusalem."],
+  [2128.52, 2137.32, "And so I think most of us probably look at the first bit about kings and officials and fraud and violence and think, well, that's okay, they probably deserve it."],
+  [2137.68, 2139.82, "But what about all the individual people?"],
+  [2148.1, 2155.88, "So God tells us that the judgment on Jerusalem will be intense and thorough."],
+  [2156.24, 2160.92, "It states that God will search Jerusalem with lamps."],
+  [2161.12, 2163.92, "So there's nowhere that's going to be left to hide."],
+  [2164.5, 2166.7, "It's going to be a thorough search of Jerusalem."],
+  [2168.94, 2182.06, "And if you look at it, it goes on to say that it It tells us that this judgment on the people is because they are complacent and say in their hearts that the Lord won't do anything good or bad."],
+  [2183.26, 2194.6, "So complacent means marked by satisfaction with the status quo, especially when accompanied by unawareness of actual dangers or deficiencies."],
+  [2195.15, 2203.32, "So I find that scary. So satisfaction with the status quo, I think I resemble that a lot."],
+  [2204.81, 2217.98, "Maybe you guys do too. Am I complacent being a Christian on Sunday for two hours a week and not thinking of God or worshiping my God correctly the other 166 hours in between?"],
+  [2220.11, 2228.07, "Am I complacent making money but not investing it into the kingdom of God through his local church or missionaries?"],
+  [2229.57, 2245.09, "Am I complacent sitting in church with like-minded believers When, meanwhile, 22% or more of the 500,000 people surrounding this church are religiously unaffiliated."],
+  [2246.22, 2249.96, "Such 22% of the people surrounding this church are just not affiliated."],
+  [2250.14, 2256.52, "That doesn't have anything to say about those that do have a belief that maybe that belief isn't actually accurate."],
+  [2258.03, 2261.75, "Anyway, and then thinking that God won't act."],
+  [2261.97, 2264.47, "I don't know about you guys, but I probably thought that as well."],
+  [2267.65, 2269.75, "I sold this. I don't know where I got it from."],
+  [2270.15, 2277.85, "The Puritans had a pretty good definition of a practical atheist, and I'm actually concerned that when I look at that, my life might look like that a little too much."],
+  [2281.11, 2286.79, "So the first chapter ends describing how desolate the day of the Lord will be for Jerusalem."],
+  [2287.3, 2291.36, "It will be bitter, and mighty men will cry aloud."],
+  [2291.66, 2298.06, "It's a day of wrath, distress, anguish, a day of ruin, devastation, darkness, and gloom."],
+  [2298.37, 2303.31, "For the inhabitants of Jerusalem, this was a complete and utter day of the Lord."],
+  [2303.71, 2308.17, "You'll recall that Reed read Psalm 137 earlier."],
+  [2309.03, 2320.46, "Those were someone who was from Jerusalem in Babylon, pining over Jerusalem as he was in captivity."],
+  [2320.72, 2327.72, "And he couldn't sing songs. He was pining for the fact that everything had been destroyed."],
+  [2329.22, 2333.68, "That was a confirmation that what God said was going to happen happened."],
+  [2335.58, 2345.08, "So that Judah and Jerusalem were warned by Zephaniah in chapter 1, but then Zephaniah begins in chapter 2 calling the children of Israel to repentance."],
+  [2346.08, 2354.9, "He calls Judah a shameless nation and he calls them to gather together to seek the Lord, to seek the Lord, righteousness, and humility."],
+  [2355.31, 2363.05, "So it's not a given, but I like to think that Josiah, the last good king of Judah, might have taken these warnings seriously."],
+  [2363.27, 2369.52, "Because if you remember, Zephaniah was prophesying during the reign of Josiah."],
+  [2369.84, 2376.14, "Josiah was eight years old when he became king, and he ruled for 31 years."],
+  [2376.44, 2385.43, "But Chronicles tells us that Josiah did what was right in the eyes of the Lord, and he started seeking God."],
+  [2385.82, 2397.67, "David, when he was 16 years old, and he found the book of the law, and he had his high priest read it to the people when he was 18 years old."],
+  [2397.93, 2412.83, "And then when he was 20, he started implementing other reforms in Judah and Jerusalem, including doing away with the high places and carved metal images, and he chopped down the altars and the bales, and he burned the bones of the priest in there."],
+  [2413.31, 2416.63, "He burned the bones of the priests on their altars."],
+  [2417.34, 2420.12, "So Josiah had made all these really great reforms."],
+  [2420.12, 2430.84, "I tend to think that some of that was probably because of Zephaniah's prophecy, but it was only enough to kind of delay what was happening."],
+  [2431.32, 2435.32, "God had already said that this day of the Lord was coming, and it did."],
+  [2435.66, 2442.68, "So after Josiah, there were four additional evil kings, and then Jerusalem."],
+  [2446.19, 2454.41, "So as we look further at chapter 2, we find then that God's judgment was not reserved only for Judah and Jerusalem."],
+  [2454.92, 2461.28, "In verses 4 through 15, we see that God also pronounces judgment on Judah's surrounding enemies."],
+  [2461.56, 2466.8, "So to the west, you have the Philistines on the coast."],
+  [2466.9, 2471.3, "So that included Gaza, Ashkelon, Ashgod, Akron."],
+  [2471.75, 2479.63, "They were all, there were four of the five major city-states for the Philistines were called out by God in this."],
+  [2479.83, 2491.63, "And you know from your study of Judges and Joshua and probably 1 Samuel, the Philistines were a major impediment to Israel."],
+  [2493.64, 2501.64, "And so God said that the day of the Lord was going to come from the Philistines to the east."],
+  [2501.88, 2508.68, "He called out Moab and Haman. Now, they were distant relatives of the Israelites, and they opposed their coming."],
+  [2510.4, 2516.74, "Before they even entered the land of Canaan, they had opposed them even entering the land of Canaan, so they had interfered with that."],
+  [2517.28, 2520.98, "To the south, he mentions Cush, and that one's a little harder to define."],
+  [2521.1, 2524.1, "It's actually off the map, and I've met my map because it's really small to see it."],
+  [2524.62, 2531.14, "Yeah, so down here is Cush. Cush is probably northern Sudan, northern Ethiopia, and southern West."],
+  [2532.5, 2538.48, "But in the Bible, there are spots where Cush was kind of a nuisance to Judah on the lower border."],
+  [2538.74, 2546.2, "And there was also a time where it appears that Cush may have actually been an ally with Hezekiah in fighting against the seer."],
+  [2546.6, 2556.42, "So I think what you get there is regardless of whether you're an ally or an oppressor, there was a judgment that was going to come and it was going to include Cush."],
+  [2557.08, 2564.74, "And then finally, to the north, Verses 13-15 call out that this judgment would include Assyria and Nineveh."],
+  [2565.51, 2576.75, "So having conquered Israel already, Assyria was the first major superpower in the world, and they also would come under judgment."],
+  [2577.32, 2586.22, "So I think the guide calls out these four directions just to kind of prove the fact that all nations come under his authority."],
+  [2586.96, 2593.18, "He made sure that it was all the directions that the Israelites would have been closely aware of."],
+  [2594.12, 2599.0, "And I think this is also the first foreshadowing of Christ, and we're going to see more of that in chapter 3."],
+  [2599.24, 2606.56, "But Jesus teaches us in Matthew 25, 32, that all nations will be gathered before him at the final judgment."],
+  [2607.86, 2612.54, "Christ actually says all nations will come before him for final judgment."],
+  [2613.9, 2625.1, "So the language used to describe these nations after judgments include deserted, uprooted, destroyed, a waste forever, like a desert, devastated, and bare."],
+  [2625.48, 2632.88, "They're people will be driven out, plundered, slain, and I will famish all the gods of the earth."],
+  [2635.49, 2639.21, "So in verse 13, he states that Nineveh will become a desolation."],
+  [2639.53, 2650.86, "So Nineveh was the capital of Syria. In verse 15 states, He calls it the exultant city that lives securely, and said in her heart, I am and there is no one."],
+  [2651.4, 2670.24, "By the way, I looked it up, and from what I understand, the I am in verse 15 is the same Hebrew root as that used by God in Exodus 3.14, indicated to me that Nineveh was the ultimate example of a society replacing God and depending on itself instead."],
+  [2671.62, 2678.2, "So I found the language hauntingly similar to that from Verse 11, I'm sorry, verse 12 in chapter 1."],
+  [2678.77, 2686.55, "There we have complacent men said in their hearts, the Lord will not do good, nor good, nor evil."],
+  [2687.27, 2690.67, "So our culture today is devoid of God and self-centered."],
+  [2691.01, 2701.75, "Our culture has created its own version of God and Jesus wrapped in warm, fuzzy love, devoid of other attributes like wrath and mercy and grace."],
+  [2702.64, 2714.62, "So if we compare these two verses, The clause about the judgment coming on Nineveh is not entirely different than the cause of the judgment coming on Jerusalem."],
+  [2715.39, 2721.04, "Kind of similar. Now, of course, these prophecies from Zephaniah were in the future."],
+  [2721.36, 2728.28, "They hadn't happened yet, but Judah already had seen that Israel fell and knew that there were prophecies against that."],
+  [2728.44, 2736.26, "They had fallen 100 years earlier. But one of the great things we have is 2,500 years later, We can determine what happened to these nations."],
+  [2737.22, 2752.96, "So the coastal inhabitants, the Philistines, were defeated first by Assyria, and they were made a vassal state, but then they were ultimately conquered by Babylon in 604, which is about 20 years before Jerusalem fell."],
+  [2753.98, 2762.08, "So Moab and Ammon were also conquered by the Babylonians, but that was in 582, so that was four years after Judah fell."],
+  [2764.07, 2777.75, "Suffered from political instability and weakening political power over several centuries, so that in the year 330 after Christ, their capital city was finally attacked and destroyed."],
+  [2778.74, 2792.4, "And Assyria was conquered by Babylon around 609 BC, and the Battle of Nineveh took place in 612 BC, left that city completely destroyed, depopulated, and in ruins."],
+  [2794.14, 2802.71, "In our retrospect, we can look at these prophecies and see that God carried out what exactly he said."],
+  [2802.83, 2805.41, "There's a reason that these nations don't exist today."],
+  [2805.65, 2813.94, "And there's a reason that no one worships Baal, or Dagon, or Molech, or Milchon."],
+  [2814.68, 2818.18, "These nations were wiped out, and their false gods were wiped out with them."],
+  [2818.56, 2822.92, "And these are examples of God delivering on the day of the Lord."],
+  [2826.8, 2833.1, "So the day of the Lord is coming fast for Judah and Jerusalem, but it's also coming for the surrounding nations."],
+  [2833.62, 2840.08, "But in the midst of these harsh judgments, in chapter 3, Zephaniah turns us to hope."],
+  [2841.0, 2849.38, "We've already seen that God's mercy in chapter 2, verses 1 through 3, where Zephaniah encouraged Judah to seek repentance."],
+  [2849.7, 2855.5, "And he said that if you seek repentance, that's not going to stop the day of judgment."],
+  [2855.91, 2857.37, "It could just hide you from the judgment."],
+  [2857.78, 2861.16, "And that's what repentance can do. It can hide you from the judgment."],
+  [2861.46, 2863.1, "But it's not going to stop the judgment."],
+  [2865.04, 2870.64, "And in verse 3-8, God encouraged them to wait for me in the coming judgment."],
+  [2870.82, 2877.98, "Because after his judgment, God restores and his restoration is more than just the returning children of Israel."],
+  [2879.0, 2884.86, "God tells us in verse 12 that he will remain, that he will maintain a remnant of believers."],
+  [2885.43, 2892.83, "And if you look at verse 12, it says that it's a people humble and lowly, and they shall seek refuge in the name of the Lord."],
+  [2893.13, 2896.59, "So humble and lowly kind of caught my attention, right?"],
+  [2896.67, 2901.57, "Because it sounded terribly familiar to Jesus' words in Matthew 11, 29."],
+  [2902.11, 2908.01, "Jesus had just been speaking judgment against the cities that he had done miracles in that had ignored him."],
+  [2908.25, 2923.24, "And then he said, and encouraged people to take on his yoke, he said, So I love how compatible scripture is."],
+  [2923.74, 2927.34, "If you look at just how much these fit together."],
+  [2927.64, 2934.0, "In Zephaniah 12, it tells us that these people will seek refuge in the name of the Lord."],
+  [2934.32, 2940.16, "And that's not a place, it's not a temple, that's not Jerusalem, but it's in the name of the Lord."],
+  [2942.72, 2947.82, "And Matthew tells them to take on his yoke, and they will find rest for their soul."],
+  [2948.63, 2954.53, "Rest, refuge. So there's these hints in chapter 3 already of a coming Christ."],
+  [2955.29, 2963.25, "And while God returns the children of Israel from exile, his language here is broader and more inclusive than simply the children of Israel."],
+  [2963.67, 2970.59, "Look in verse 9, chapter 3. He states that he will change the speech of the peoples to a pure speech."],
+  [2971.13, 2974.17, "And he didn't say the children of Israel there, he said the peoples."],
+  [2974.49, 2979.97, "And in verse 10 he tells us the worshipers will come from beyond the rivers of Cush."],
+  [2980.66, 2990.04, "And I love how he ties that in to the fact that of all of the ones that he kind of keyed in on as being under judgment, Cush is one of them."],
+  [2990.16, 2994.86, "And he says people are going to come from beyond the rivers of Cush, and Cush wasn't even on our map."],
+  [2995.86, 3009.6, "Revelation 7-9. John saw, when he saw the revelation that was provided to him, look and behold a great multitude that no one could number from every nation, from all tribes and peoples and languages."],
+  [3012.3, 3015.04, "So one of my favorite parts of chapter 3 is verse 11."],
+  [3015.44, 3022.76, "It tells us that on that day you shall not be put to shame because of the deeds by which you rebelled against me."],
+  [3023.39, 3026.95, "So that language looked beyond the judgment that was already."],
+  [3027.32, 3029.26, "Think about it. He already pronounced judgment."],
+  [3029.64, 3037.26, "He already delivered that judgment. He pronounced that judgment in chapter 1 and chapter 2, and he already delivered that judgment in chapter 1 and chapter 2."],
+  [3037.44, 3048.13, "But here he's telling them that they shall not be put to shame because of the deeds by which you have rebelled against me."],
+  [3048.31, 3050.95, "So he can't be talking about those two previous judgments."],
+  [3051.31, 3054.81, "And the only way that happens is through Christ."],
+  [3055.55, 3062.49, "Paul tells us in the letter to the Romans that for believers there is now no condemnation for those who are in Jesus Christ."],
+  [3063.92, 3066.64, "And then let's look closely at verses 14 and 15."],
+  [3067.81, 3072.09, "Verses 14 and 15 tells us to rejoice and exalt with all your heart."],
+  [3072.47, 3076.49, "The Lord has taken away the judgments against you and has cleared away your enemies."],
+  [3076.85, 3080.37, "The King of Israel, the Lord, is in your midst."],
+  [3080.8, 3104.49, "So while the exiles were returned from captivity, So, at the day of Pentecost, Peter was preaching, and he actually kicked back and quoted from Joel, the prophet Joel."],
+  [3104.77, 3108.39, "And he spoke to the onlookers there, and they had just gotten the Holy Spirit."],
+  [3108.61, 3116.91, "And he was basically saying this was partial Fulfillment of what Joel said."],
+  [3117.43, 3124.91, "And Joel said, before the day of the Lord comes, the great magnificent day, that this would happen, the coming of the Holy Spirit."],
+  [3125.55, 3130.09, "And it shall come to pass that everyone who calls upon the name of the Lord shall be saved."],
+  [3130.61, 3144.3, "Men of Israel, hear these words. Jesus of Nazareth, a man attested to you by God with mighty works and wonders and signs that God did through him in your midst."],
+  [3144.97, 3151.15, "So we have Zephaniah talking about the king of Israel being in your midst."],
+  [3151.47, 3159.75, "Then we have Christ coming and taking on our sin, and there's no condemnation on us because of that."],
+  [3159.87, 3168.31, "Our salvation is through him. And Peter is saying that this is part of Joel's prophecy."],
+  [3168.69, 3173.87, "And Joel's prophecy, by the way, has a great and magnificent day of the Lord."],
+  [3174.15, 3176.55, "That's still another day of the Lord that's to come."],
+  [3179.59, 3191.59, "So anyway, I think Zephaniah's prophecy in chapter 3 is of the coming king and of the coming kingdom, therefore two additional days, and this is basically the first and second advent of Christ."],
+  [3192.76, 3201.86, "So now that we've kind of looked at and benefited from a survey of Zephaniah, let's summarize just a few notes that I think we can take away."],
+  [3202.46, 3209.86, "So the first one is days of the Lord. There have been many days of the Lord, and there will be one more."],
+  [3211.45, 3221.43, "This summer we've heard about the judgments coming on the northern kingdom of Israel, and the past two messages have focused on the coming judgment of Judah and Jerusalem."],
+  [3221.99, 3227.13, "And then Zephaniah 3 tells us about the coming of a king in our midst."],
+  [3227.39, 3235.36, "So those are all days of the Lord. We have the benefit of seeing that these days have already been fulfilled."],
+  [3235.84, 3238.56, "And that's a benefit that we have that they didn't have."],
+  [3238.76, 3245.0, "And I bring that out because that's a testament that the coming day of the Lord is also coming."],
+  [3245.74, 3250.41, "It's the other things that have been said in the Bible have become true."],
+  [3250.83, 3253.11, "There's a future day of the Lord coming."],
+  [3253.57, 3259.53, "That's also true. So we can be more confident of that great and magnificent day."],
+  [3259.75, 3270.43, "So as a believer, it should be encouraging that There is a coming day and that repentance and belief in Christ is what's going to save us on that day of the Lord."],
+  [3270.99, 3277.71, "If you're not a believer, then it should probably make you think twice about what that coming day of the Lord looks like."],
+  [3279.71, 3286.39, "The second item that I would take away from this is just the fact and the question to myself, am I complacent?"],
+  [3287.25, 3291.53, "Does the way I live my life look too much like the inhabitants of Jerusalem?"],
+  [3292.14, 3295.61, "Am I complacent? And okay with the status quo?"],
+  [3296.13, 3303.45, "Have I allowed culture to invade and water down my beliefs, so much so that I'm in danger of not worshiping God correctly?"],
+  [3305.15, 3307.53, "Zephaniah instructs Jerusalem to repent."],
+  [3308.44, 3316.76, "And am I truly repentant of my sins against God, or do I treat repentance as more of a rhetorical question?"],
+  [3320.02, 3325.38, "Because God hasn't acted, do I hold it against him and think that he won't act?"],
+  [3326.06, 3328.74, "I actually think Peter gives us the best answer to that."],
+  [3329.24, 3342.76, "In 2 Peter 3, he says, The Lord is not slow to fulfill his promise, as some count slowest, but is patient toward you, not wishing that any should bear us, but that all should reach repentance."],
+  [3343.22, 3347.62, "So what I think we in the world sometimes take is, well, God is inactive."],
+  [3348.1, 3353.64, "It's really God's long suffering to allow us to have time to repent."],
+  [3354.32, 3367.68, "And I think that's true for us as believers, but it's also true of the 22% of unaffiliated, as well as those who just have the correct belief in God."],
+  [3372.76, 3381.13, "And then finally, God is merciful. Regardless of the coming day of the Lord, God is true to his word, and he wants relationship."],
+  [3381.53, 3393.15, "He encouraged the inhabitants of Jerusalem to repent, and he told them, That was their way of being able to hide during the coming judgment."],
+  [3393.73, 3408.14, "And so repentance and belief and understanding of Jesus Christ and the work that was done by him is our way to have a relationship with Christ that will allow us to have a more appropriate appreciation for the coming day of the Lord."],
+  [3408.71, 3411.41, "He does that in an ultimate sense of the word."],
+  [3411.61, 3426.08, "Zephaniah tells of a coming king of Israel that would be in their midst and how We will rejoice that he has taken our judgment away from us by taking judgment on himself so that we therefore have no condemnation."],
+  [3426.88, 3432.88, "Heavenly Father, we are thankful for your word."],
+  [3433.0, 3436.9, "Thank you for Zephaniah and so much that you packed in there."],
+  [3437.14, 3448.44, "The fact that we see the punishment in your judgment for not following you."],
+  [3448.81, 3459.99, "And yet we see your love reaching out to us for repentance, reaching out to us for the fact that you were going to provide a king of Israel in which we could take refuge."],
+  [3460.31, 3468.17, "Thank you for providing that, and thank you for the illustrations today from Zephaniah that allow us to see that and the promise that comes true to us."],
+  [3468.41, 3484.02, "In Christ's name, amen. Thanks, Len. In 1 Corinthians chapter 11, Paul says these words."],
+  [3484.54, 3487.2, "For I received from the Lord what I also delivered to you."],
+  [3487.83, 3491.09, "But the Lord Jesus, on the night which he was betrayed, took bread."],
+  [3491.49, 3493.45, "And when he had given thanks, he broke it."],
+  [3493.57, 3498.27, "And when he had given thanks, he broke it and he said, This is my body, which is for you."],
+  [3498.49, 3502.72, "Do this in remembrance of me. In the same way also he took the cup."],
+  [3502.94, 3506.64, "And after supper, saying, This cup is the new covenant, my blood."],
+  [3506.98, 3509.9, "Do this as often as you drink it in remembrance of me."],
+  [3510.38, 3513.5, "For as often as you eat this bread and you drink this cup."],
+  [3513.82, 3516.28, "You proclaim the Lord's death until he comes."],
+  [3517.17, 3526.29, "We've been listening to the minor prophets and the regular drumbeat in the minor prophets is this idea of the day of the Lord."],
+  [3526.92, 3529.56, "That God is coming to set things right."],
+  [3529.84, 3538.36, "That he was coming to set things right in the ancient days in Israel, but ultimately it points us to a day when he's coming to set things right."],
+  [3538.62, 3543.02, "And you read a passage like this and you think, well, this seems distant and disconnected."],
+  [3543.66, 3549.3, "From that reality. And yet you read that last phrase, right?"],
+  [3550.36, 3554.38, "A passage that we're very familiar with as we come to the communion table."],
+  [3554.7, 3559.99, "And the last phrase says, you proclaim the Lord's death until he comes."],
+  [3562.99, 3569.42, "That is another day of the Lord. It's another statement that the Lord is coming back."],
+  [3569.6, 3575.98, "And it's, in a sense, the same spot that the prophets set, that they were declaring this day of the Lord that was coming."],
+  [3576.78, 3584.38, "We sit in a similar spot where we declare and we see the day of the Lord is coming."],
+  [3586.7, 3590.8, "The difference is what comes before that."],
+  [3591.72, 3595.08, "And Lynn alluded to this, but Jesus makes it clear."],
+  [3596.42, 3600.6, "The way that we look at the day of the Lord might be a moment of fear, right?"],
+  [3601.02, 3609.06, "We think, well, God's going to come back, and He's going to set all these judgments, and He's going to right all these wrongs, which is exactly what He will do."],
+  [3611.72, 3618.61, "But even in this passage, He tells us what that judgment is ultimately going to be set on."],
+  [3620.09, 3625.57, "Because as He says, this is my body that was broken, this is my blood that was shed."],
+  [3625.69, 3631.87, "You see, the principle that holds throughout Scripture is that salvation comes through judgment."],
+  [3634.57, 3639.35, "The question becomes, is what is that judgment ultimately laid on?"],
+  [3640.55, 3642.89, "He will judge. He will set everything right."],
+  [3643.31, 3648.5, "Every sin will be reckoned for. Sins that are both individual and corporate."],
+  [3650.28, 3653.3, "And when that day comes, God will set everything right."],
+  [3654.38, 3664.88, "But here, as we come to a passage like this, what He calls us to celebrate, what He calls us to remember, is the escape from that judgment for us."],
+  [3665.39, 3671.81, "It's as we look to what Christ has done in a perfect life and a sacrificial death and a glorious resurrection."],
+  [3673.39, 3676.41, "And so we don't look to the day of the Lord with dread."],
+  [3677.09, 3688.33, "We don't look at it trembling. We look at it in awe because we realize what it is that Christ has done for us in taking the judgment that we deserved."],
+  [3690.36, 3693.58, "And then as we come to the table, then we celebrate that."],
+  [3694.61, 3713.06, "We come remembering that. And coming to the fact that we will come and we will take that bread and we will take that cup as we take him in to ourselves as we reminded that he is the one and he is the only reason that we do not suffer that same judgment."],
+  [3716.45, 3734.98, "And so as you come to the table today don't come wondering will I suffer that day of the Lord but come in confidence entering the throne room of grace knowing that as you come Realizing what Christ has done for you, taking your punishment."],
+  [3737.01, 3742.43, "Come in faith, receiving the gifts of grace that He has given to us."],
+  [3746.6, 3765.89, "Celebrating the reality, and even as the Scripture says, asking, even so come over Jesus, that things would be set right, knowing that we know and we understand this judgment, but we also understand the Savior who has taken that judgment."],
+  [3768.27, 3778.28, "Let me pray in relation to the tables. God, I thank you that as we have learned, as we've heard the drumbeat of the prophets, that there is a day of the Lord coming."],
+  [3778.68, 3785.96, "Lord, may that quicken our hearts and our souls to come in faith and repentance to you."],
+  [3787.87, 3800.21, "Lord, as we come to the table, may we come fearing you, but also in worship of you as the one who has taken our punishment."],
+  [3801.22, 3815.26, "The one who has given himself for the punishment that we deserve, Lord, may we come worshiping you, seeking to set ourselves right before you."],
+  [3816.42, 3824.93, "May we come in faith, Lord, receiving those elements under ourselves and receiving that grace that you have in them."],
+  [3826.68, 3835.31, "Lord, thank you that we can see your purposes and plans, and that we can also see the reality of your salvation."],
+  [3836.54, 3839.24, "Lord, encourage our faith even through this time."],
+  [3839.5, 3843.34, "In Jesus' name, amen. When you're prepared, go and receive."],
+  [3844.58, 4290.02, "Pastor here at Hope, and I want to thank you for coming and being a part, especially if you're a visitor."],
+  [4290.62, 4292.46, "Thank you for coming and worshiping with us."],
+  [4292.56, 4303.63, "Back on the table there, there is some information about who we are and what we do, and a copy of our email that kind of acts as our bulletin to tell you a little bit more about what's going on around Hope."],
+  [4304.05, 4312.75, "If there's a way that we can come alongside you, that we can serve you, whether that be spiritually or physically, please come and find one of us that has been up here."],
+  [4312.93, 4316.83, "It would be our pleasure to pray with you and see how we might meet some of those needs."],
+  [4317.31, 4319.67, "A couple things going on to make you aware of."],
+  [4319.79, 4326.09, "Our kids came back from camp, and I heard great reports of fun times that they had and things that they heard."],
+  [4326.53, 4331.95, "But because of that, there's not going to be any youth tonight, and so nothing's going to be happening tonight."],
+  [4333.26, 4334.64, "He needs to take a break and take a nap."],
+  [4334.88, 4342.68, "So there won't be any youth tonight. We do have men's breakfast coming up in a couple of weeks on August 8th on Saturday."],
+  [4342.92, 4344.76, "So kind of take note of that's coming up in August."],
+  [4345.02, 4349.24, "And then as we get into August and into September, we have several things coming up."],
+  [4349.86, 4357.4, "And I am going to have Natalie come up and tell you a little bit more about something coming up in the ladies ministry that you probably heard about already."],
+  [4358.0, 4362.0, "But a reminder, we're going to give you a little bit more information."],
+  [4364.33, 4366.93, "Thank you. Like Annie said, my name is Natalie."],
+  [4367.19, 4369.33, "I'm part of the Events Committee here at Hope."],
+  [4369.63, 4373.91, "And on September 19th, we're going to have a day-long ladies' conference."],
+  [4374.53, 4387.75, "And I just want to make sure that if you did not receive a white envelope that has all of our information in it, they are located on the credenza to your left, or wherever, just right there."],
+  [4388.73, 4391.11, "Or in the ladies' alcove in the hallway."],
+  [4391.35, 4399.45, "So just exit any of the doors and then right in front of, before you hit the kitchen, just turn around and there's a ladies' alcove with information."],
+  [4400.27, 4408.17, "These are due on September 6th and then the event will be on the 19th."],
+  [4408.27, 4411.23, "So all the information, our theme is anchored."],
+  [4411.56, 4422.76, "Armored and adored by Jesus Christ. Without further ado, our events committee put together a video from our speaker, who's all the way out in Oregon."],
+  [4423.22, 4426.76, "She'll be coming in, but please enjoy our promotional video."],
+  [4429.65, 4432.77, "Good morning, Hope Church. I'm a little bit famous."],
+  [4432.95, 4440.79, "I am Spencer's grandma. My name is Sonia Anderson, and I'm going to be joining you on September 19th."],
+  [4441.07, 4448.97, "For the Hope Ladies Conference, our theme is going to be anchored, armed, and adored."],
+  [4449.49, 4460.77, "We're going to have an adventure as we dive into scripture and see what the Bible tells us about Jesus and some of the tools that he gives us as we grow and walk with him."],
+  [4461.48, 4472.79, "I'm a quilter, I'm a gardener, and I also have been spending a lot of time Writing devotions and speaking to women in various women's ministries for many, many years."],
+  [4473.23, 4478.39, "I am very much looking forward to getting to know all of you and getting to know me."],
+  [4478.69, 4490.35, "It's not just going to be me talking. As we explore scripture together, we're going to get to know each other and have some very, very encouraging and engaging conversations."],
+  [4490.49, 4495.09, "So I hope you'll join us while the conference is September 19th."],
+  [4495.38, 4498.76, "You need to have your registration in by September 6th."],
+  [4499.0, 4501.82, "Mark your calendars and I will see you then."],
+  [4504.67, 4508.09, "So ladies, make sure you get those in. And they go to Melissa today."],
+  [4508.25, 4511.23, "You can see Melissa. You can see Natalie if you have questions."],
+  [4511.83, 4515.13, "And so just head on back there to the credenza."],
+  [4515.37, 4518.39, "I always say the lighted credenza because I can never figure out what to do."],
+  [4519.35, 4527.33, "Perfect. Thank you. One last thing that I will kind of give you a... Preview of coming attractions in September."],
+  [4527.91, 4534.49, "We have a couple things you need to be kicking off, and I want you to kind of put those in the back of your mind because you'll be hearing more about them."],
+  [4535.19, 4538.29, "But after Labor Day, we're going to have a three-week class."],
+  [4538.53, 4542.53, "For those of you that are not members but are interested in finding out what does that mean?"],
+  [4542.63, 4544.45, "What does it look like to be a part of Hope Church?"],
+  [4545.25, 4549.23, "And so that's going to kick off after the service on Sundays."],
+  [4549.23, 4552.23, "We're going to meet over in the fellowship hall for about 45 minutes."],
+  [4552.62, 4556.02, "And you're going to hear for three weeks different things of what it means to be a part."],
+  [4556.3, 4565.8, "So whether you have grown up here hope and never become a member or whether you're just here and being a part, it'll be a great opportunity to hear a little bit more of what that looks like."],
+  [4566.08, 4573.52, "And then also kicking off after Labor Day is we're going to start a new adult equipment class on Sunday evenings during youth from 4.30 to 6."],
+  [4573.92, 4590.0, "And maybe you've been coming here for a while and you have heard these messages trying to... Look at different portions of the Bible, and you're like, man, I feel a little bit lost because we're kind of diving in deep into a certain spot, and I have no idea what's going on."],
+  [4590.52, 4601.0, "And so what we're going to do in that class is go through a book called 30 Days to Understanding the Bible that takes the big 10,000-foot overview and answers two big questions."],
+  [4601.58, 4604.38, "What's the storyline of the Bible? How does the Bible fit together?"],
+  [4604.48, 4614.52, "And what does the Bible teach? And we're going to take a real quick 10,000 foot overview to answer those two questions in about eight weeks, eight to nine weeks."],
+  [4614.82, 4626.68, "And I want to encourage you, if you're in that spot, that that would be a great place for you to come and to grow, especially if you have somebody in youth in junior high or high school."],
+  [4626.8, 4628.28, "They're going to be doing that at the same time."],
+  [4628.34, 4632.18, "And so you can come, drop them off, come to the fellowship hall, go through that."],
+  [4632.3, 4635.82, "But even if you don't, we would love for you to come to be a part of that."],
+  [4636.14, 4642.9, "And I think for those that have gone through something like that before, it's a great way to have a map, right?"],
+  [4644.28, 4653.12, "Figuring out where, when you jump into your Bible, where you're at, and help you give some orientation to be able to understand what God's Word has to say."],
+  [4653.3, 4661.62, "So put those in the back of your mind. You'll be hearing a lot more about those things in the coming weeks, but those are some things that are coming up as we head into August and September."],
+  [4662.04, 4669.3, "Let me pray and send us out. God. Thank you for the opportunity together this morning to worship with your people."],
+  [4669.92, 4675.94, "Lord, we thank you for the encouragement that it is to be among your people and to be pointed towards you in worship."],
+  [4676.22, 4688.18, "And I pray that as we have been encouraged, as we have seen what you demand and what we have seen what you have done, that our hearts would be opened and worshiping you."],
+  [4688.54, 4701.11, "And as you take us into our workplaces, into our schools, into the neighborhoods that you have around, Lord, make us a voice for you, a voice that declares the reality of who you are and what you have done."],
+  [4701.45, 4711.59, "And Lord, we look forward to gathering together again next week, to worship together, to be encouraged and pointed towards you, and to be encouraging one another in Jesus' name."]
  ]
 }

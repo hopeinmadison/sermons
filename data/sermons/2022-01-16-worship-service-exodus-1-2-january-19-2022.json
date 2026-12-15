@@ -1,16 +1,33 @@
 {
  "id": "2022-01-16-worship-service-exodus-1-2-january-19-2022",
- "guid": "EkvWQzO9Cts",
  "title": "Worship Service - Exodus 1-2 - January 19. 2022",
  "date": "2022-01-16",
- "published": "2022-01-16T19:33:55+00:00",
- "speaker": "",
  "passage": "Exodus 1",
- "summary": "",
  "duration": 5673,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=EkvWQzO9Cts",
- "image": "https://i.ytimg.com/vi/EkvWQzO9Cts/hqdefault.jpg",
- "youtube_id": "EkvWQzO9Cts"
+ "published": "2022-01-16T19:33:55+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/EkvWQzO9Cts/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "EkvWQzO9Cts",
+   "url": "https://www.youtube.com/watch?v=EkvWQzO9Cts",
+   "at": "2022-01-16T19:33:55+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

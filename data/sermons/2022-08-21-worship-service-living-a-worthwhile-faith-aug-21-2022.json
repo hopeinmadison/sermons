@@ -1,16 +1,31 @@
 {
  "id": "2022-08-21-worship-service-living-a-worthwhile-faith-aug-21-2022",
- "guid": "6atSnKCcWJI",
  "title": "Worship Service - Living a Worthwhile Faith - Aug 21, 2022",
  "date": "2022-08-21",
- "published": "2022-08-21T17:20:44+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4184,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=6atSnKCcWJI",
- "image": "https://i.ytimg.com/vi/6atSnKCcWJI/hqdefault.jpg",
- "youtube_id": "6atSnKCcWJI"
+ "published": "2022-08-21T17:20:44+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/6atSnKCcWJI/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "6atSnKCcWJI",
+   "url": "https://www.youtube.com/watch?v=6atSnKCcWJI",
+   "at": "2022-08-21T17:20:44+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

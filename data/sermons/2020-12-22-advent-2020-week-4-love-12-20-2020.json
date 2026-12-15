@@ -1,16 +1,31 @@
 {
  "id": "2020-12-22-advent-2020-week-4-love-12-20-2020",
- "guid": "HQNGZw4wAY8",
  "title": "Advent 2020 - Week 4 - Love - 12/20/2020",
  "date": "2020-12-22",
- "published": "2020-12-22T19:18:59+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 3747,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=HQNGZw4wAY8",
- "image": "https://i.ytimg.com/vi/HQNGZw4wAY8/hqdefault.jpg",
- "youtube_id": "HQNGZw4wAY8"
+ "published": "2020-12-22T19:18:59+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/HQNGZw4wAY8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "HQNGZw4wAY8",
+   "url": "https://www.youtube.com/watch?v=HQNGZw4wAY8",
+   "at": "2020-12-22T19:18:59+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,31 @@
 {
  "id": "2020-04-10-good-friday-a-harmony-of-account",
- "guid": "-3eKR8ghFDk",
  "title": "Good Friday - A Harmony of Account",
  "date": "2020-04-10",
- "published": "2020-04-10T17:00:10+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 1014,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=-3eKR8ghFDk",
- "image": "https://i.ytimg.com/vi/-3eKR8ghFDk/hqdefault.jpg",
- "youtube_id": "-3eKR8ghFDk"
+ "published": "2020-04-10T17:00:10+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/-3eKR8ghFDk/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "-3eKR8ghFDk",
+   "url": "https://www.youtube.com/watch?v=-3eKR8ghFDk",
+   "at": "2020-04-10T17:00:10+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

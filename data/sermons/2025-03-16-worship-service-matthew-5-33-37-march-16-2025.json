@@ -1,16 +1,59 @@
 {
  "id": "2025-03-16-worship-service-matthew-5-33-37-march-16-2025",
- "guid": "pNZCCveD6l8",
- "title": "Worship Service - Matthew 5:33-37 - March 16, 2025",
+ "title": "A New Law: Lying",
  "date": "2025-03-16",
- "published": "2025-03-16T18:12:44+00:00",
- "speaker": "",
  "passage": "Matthew 5:33-37",
- "summary": "",
+ "summary": "In this sermon on Matthew 5:33-37, Andy looks at Jesus' teaching on oaths. He shows that Scripture calls God's people to be truthful, that God hates lying, and that oaths exist because of our bent toward falsehood. The religious leaders had made oaths a way to lie, but Jesus cuts through it and calls his followers to let their yes be yes and their no be no. Andy calls listeners to drop their self-righteousness about words, receive the gospel as liars, build integrity, and ask what drives them to lie.",
+ "topics": [
+  "Honesty"
+ ],
+ "sections": [
+  {"topic": "The Gospel", "start": 3262, "end": 3430, "note": "The gospel is for liars"}
+ ],
  "duration": 4555,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=pNZCCveD6l8",
- "image": "https://i.ytimg.com/vi/pNZCCveD6l8/hqdefault.jpg",
- "youtube_id": "pNZCCveD6l8"
+ "published": "2025-03-16T18:12:44+00:00",
+ "bounds": {
+  "start": 1547,
+  "end": 4360
+ },
+ "transcript": {
+  "file": "transcripts/2025-03-16-worship-service-matthew-5-33-37-march-16-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4554.69
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/pNZCCveD6l8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "pNZCCveD6l8",
+   "url": "https://www.youtube.com/watch?v=pNZCCveD6l8",
+   "at": "2025-03-16T18:12:44+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 5:33-37 - March 16, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

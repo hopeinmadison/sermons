@@ -1,16 +1,31 @@
 {
  "id": "2022-05-29-worship-service-i-am-introduction-may-29-2022",
- "guid": "uvO2_msUHl8",
  "title": "Worship Service - \"I Am\" Introduction - May 29, 2022",
  "date": "2022-05-29",
- "published": "2022-05-29T18:23:56+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4845,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=uvO2_msUHl8",
- "image": "https://i.ytimg.com/vi/uvO2_msUHl8/hqdefault.jpg",
- "youtube_id": "uvO2_msUHl8"
+ "published": "2022-05-29T18:23:56+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/uvO2_msUHl8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "uvO2_msUHl8",
+   "url": "https://www.youtube.com/watch?v=uvO2_msUHl8",
+   "at": "2022-05-29T18:23:56+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

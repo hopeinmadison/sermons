@@ -1,16 +1,33 @@
 {
  "id": "2021-08-01-worship-service-1-peter-1-13-21-august-1-2021",
- "guid": "TZR2R1zXeRg",
  "title": "Worship Service - 1 Peter 1:13-21 - August 1, 2021",
  "date": "2021-08-01",
- "published": "2021-08-01T17:52:19+00:00",
- "speaker": "",
  "passage": "1 Peter 1:13-21",
- "summary": "",
  "duration": 4267,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=TZR2R1zXeRg",
- "image": "https://i.ytimg.com/vi/TZR2R1zXeRg/hqdefault.jpg",
- "youtube_id": "TZR2R1zXeRg"
+ "published": "2021-08-01T17:52:19+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/TZR2R1zXeRg/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "TZR2R1zXeRg",
+   "url": "https://www.youtube.com/watch?v=TZR2R1zXeRg",
+   "at": "2021-08-01T17:52:19+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,33 @@
 {
  "id": "2020-05-24-no-one-like-you-intro-5-24-2020-acts-17-romans-1",
- "guid": "1FLX8cwNPNU",
  "title": "No One Like You: Intro - 5/24/2020 - Acts 17, Romans 1",
  "date": "2020-05-24",
- "published": "2020-05-25T00:09:07+00:00",
- "speaker": "",
  "passage": "Acts 17; Romans 1",
- "summary": "",
  "duration": 1662,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=1FLX8cwNPNU",
- "image": "https://i.ytimg.com/vi/1FLX8cwNPNU/hqdefault.jpg",
- "youtube_id": "1FLX8cwNPNU"
+ "published": "2020-05-25T00:09:07+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/1FLX8cwNPNU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "1FLX8cwNPNU",
+   "url": "https://www.youtube.com/watch?v=1FLX8cwNPNU",
+   "at": "2020-05-25T00:09:07+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

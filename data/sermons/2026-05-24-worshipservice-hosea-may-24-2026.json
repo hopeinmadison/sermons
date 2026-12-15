@@ -1,16 +1,62 @@
 {
  "id": "2026-05-24-worshipservice-hosea-may-24-2026",
- "guid": "XhF1KMpOLN4",
- "title": "WorshipService - Hosea - May 24, 2026",
+ "title": "Permiscuous People Faithful God",
  "date": "2026-05-24",
- "published": "2026-05-24T16:43:40+00:00",
- "speaker": "",
  "passage": "Hosea",
- "summary": "",
+ "summary": "In this sermon on Hosea, which opens a series on the Minor Prophets, Andy shows how the prophet's marriage to an unfaithful wife pictures Israel's unfaithfulness to a jealous God who judges sin yet pursues and redeems his people. It points to the new covenant and to Christ, who changes hearts from the inside. The sermon calls listeners to examine how single-hearted their devotion to God is, resting in the love they have received in Christ.",
+ "topics": [
+  "God's Love and Mercy",
+  "Marriage"
+ ],
+ "sections": [
+  {"topic": "Judgment and Hell", "start": 2754, "end": 3042, "note": "God's jealousy over idolatry brings judgment, sowing wind and reaping whirlwind"},
+  {"topic": "Grace", "start": 3147, "end": 3411, "note": "Hosea buys back Gomer; God allures and redeems unfaithful Israel"},
+  {"topic": "Holiness", "start": 3764, "end": 4043, "note": "Examining single-hearted fidelity to God in light of Christ's love"}
+ ],
  "duration": 4808,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=XhF1KMpOLN4",
- "image": "https://i.ytimg.com/vi/XhF1KMpOLN4/hqdefault.jpg",
- "youtube_id": "XhF1KMpOLN4"
+ "published": "2026-05-24T16:43:40+00:00",
+ "bounds": {
+  "start": 1381,
+  "end": 4567
+ },
+ "transcript": {
+  "file": "transcripts/2026-05-24-worshipservice-hosea-may-24-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4808.41
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/XhF1KMpOLN4/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "XhF1KMpOLN4",
+   "url": "https://www.youtube.com/watch?v=XhF1KMpOLN4",
+   "at": "2026-05-24T16:43:40+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "WorshipService - Hosea - May 24, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

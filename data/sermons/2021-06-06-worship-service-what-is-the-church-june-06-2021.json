@@ -1,16 +1,31 @@
 {
  "id": "2021-06-06-worship-service-what-is-the-church-june-06-2021",
- "guid": "qzg7UIvIt5c",
  "title": "Worship Service - What Is The Church? - June 06, 2021",
  "date": "2021-06-06",
- "published": "2021-06-06T18:47:37+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4672,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=qzg7UIvIt5c",
- "image": "https://i.ytimg.com/vi/qzg7UIvIt5c/hqdefault.jpg",
- "youtube_id": "qzg7UIvIt5c"
+ "published": "2021-06-06T18:47:37+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/qzg7UIvIt5c/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "qzg7UIvIt5c",
+   "url": "https://www.youtube.com/watch?v=qzg7UIvIt5c",
+   "at": "2021-06-06T18:47:37+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

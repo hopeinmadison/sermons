@@ -1,16 +1,61 @@
 {
  "id": "2026-08-23-worship-service-matt-16-13-20-august-23-2026",
- "guid": "TFs_DP4gdSE",
- "title": "Worship Service - Matt. 16:13-20 - August. 23, 2026",
+ "title": "Matt. 16:13-20",
  "date": "2026-08-23",
- "published": "2026-08-23T17:14:11+00:00",
- "speaker": "",
  "passage": "Matthew 16:13-20",
- "summary": "",
+ "summary": "In this sermon on Matthew 16:13-20, we hear Jesus ask his disciples who they say he is and Peter's confession that he is the Christ, the Son of the living God, a truth revealed by the Father. Andy shows that Jesus will build his church on that confession, that death cannot stop it, and that it is his church alone. Listeners are called to answer the question personally, to worship Jesus as King, and to stand with courage in his mission.",
+ "topics": [
+  "Who Jesus Is",
+  "The Local Church"
+ ],
+ "sections": [
+  {"topic": "Leadership", "start": 4159, "end": 4272, "note": "The church is Jesus' alone; leaders are under-shepherds, not owners"},
+  {"topic": "Baptism and the Lord's Supper", "start": 4666, "end": 4874, "note": "Coming to the King's table, answering who Jesus is"}
+ ],
  "duration": 5656,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=TFs_DP4gdSE",
- "image": "https://i.ytimg.com/vi/TFs_DP4gdSE/hqdefault.jpg",
- "youtube_id": "TFs_DP4gdSE"
+ "published": "2026-08-23T17:14:11+00:00",
+ "bounds": {
+  "start": 1510,
+  "end": 4874
+ },
+ "transcript": {
+  "file": "transcripts/2026-08-23-worship-service-matt-16-13-20-august-23-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 5655.98
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/TFs_DP4gdSE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "TFs_DP4gdSE",
+   "url": "https://www.youtube.com/watch?v=TFs_DP4gdSE",
+   "at": "2026-08-23T17:14:11+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Matt. 16:13-20 - August. 23, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

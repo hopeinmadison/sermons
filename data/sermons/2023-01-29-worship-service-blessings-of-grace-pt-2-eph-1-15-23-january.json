@@ -1,16 +1,33 @@
 {
  "id": "2023-01-29-worship-service-blessings-of-grace-pt-2-eph-1-15-23-january",
- "guid": "4xWbLz1RCNE",
  "title": "Worship Service - Blessings Of Grace, pt. 2 - Eph. 1:15-23 - January 29, 2023",
  "date": "2023-01-29",
- "published": "2023-01-29T18:42:01+00:00",
- "speaker": "",
  "passage": "Ephesians 1:15-23",
- "summary": "",
  "duration": 5635,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=4xWbLz1RCNE",
- "image": "https://i.ytimg.com/vi/4xWbLz1RCNE/hqdefault.jpg",
- "youtube_id": "4xWbLz1RCNE"
+ "published": "2023-01-29T18:42:01+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/4xWbLz1RCNE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "4xWbLz1RCNE",
+   "url": "https://www.youtube.com/watch?v=4xWbLz1RCNE",
+   "at": "2023-01-29T18:42:01+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

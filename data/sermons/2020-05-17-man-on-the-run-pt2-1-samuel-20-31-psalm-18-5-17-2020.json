@@ -1,16 +1,33 @@
 {
  "id": "2020-05-17-man-on-the-run-pt2-1-samuel-20-31-psalm-18-5-17-2020",
- "guid": "CIiV_3IhxGY",
  "title": "Man on the Run Pt2 - 1 Samuel 20-31 / Psalm 18 - 5-17-2020",
  "date": "2020-05-17",
- "published": "2020-05-17T23:32:15+00:00",
- "speaker": "",
  "passage": "1 Samuel 20-31; Psalm 18",
- "summary": "",
  "duration": 3117,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=CIiV_3IhxGY",
- "image": "https://i.ytimg.com/vi/CIiV_3IhxGY/hqdefault.jpg",
- "youtube_id": "CIiV_3IhxGY"
+ "published": "2020-05-17T23:32:15+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/CIiV_3IhxGY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "CIiV_3IhxGY",
+   "url": "https://www.youtube.com/watch?v=CIiV_3IhxGY",
+   "at": "2020-05-17T23:32:15+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

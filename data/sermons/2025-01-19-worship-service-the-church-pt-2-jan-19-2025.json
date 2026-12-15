@@ -1,16 +1,61 @@
 {
  "id": "2025-01-19-worship-service-the-church-pt-2-jan-19-2025",
- "guid": "nmBEbBzhmBY",
- "title": "Worship Service - The Church, pt. 2, Jan 19, 2025",
+ "title": "The Church, pt. 2",
  "date": "2025-01-19",
- "published": "2025-01-19T19:09:32+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "topical": true,
+ "summary": "In this sermon, Mason teaches that God has entrusted the truth of the gospel to the whole church, making every member a steward of it. He unpacks three responsibilities: safeguarding the gospel and its essential doctrines from false teaching, speaking the truth to one another in love and wisdom, and spreading the gospel to others through missions and personal witness. Mason calls listeners to encourage and correct fellow believers with biblical truth, and share the gospel clearly rather than leaving that work to others.",
+ "topics": [
+  "The Local Church",
+  "The Gospel"
+ ],
+ "sections": [
+  {"topic": "False Teaching", "start": 2089, "end": 2681, "note": "Safeguarding the gospel from doctrinal error"},
+  {"topic": "Sharing the Gospel", "start": 3438, "end": 4000, "note": "Spreading the gospel through missions and witness"}
+ ],
  "duration": 4680,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=nmBEbBzhmBY",
- "image": "https://i.ytimg.com/vi/nmBEbBzhmBY/hqdefault.jpg",
- "youtube_id": "nmBEbBzhmBY"
+ "published": "2025-01-19T19:09:32+00:00",
+ "bounds": {
+  "start": 1679,
+  "end": 4452
+ },
+ "transcript": {
+  "file": "transcripts/2025-01-19-worship-service-the-church-pt-2-jan-19-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4679.68
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/nmBEbBzhmBY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "nmBEbBzhmBY",
+   "url": "https://www.youtube.com/watch?v=nmBEbBzhmBY",
+   "at": "2025-01-19T19:09:32+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - The Church, pt. 2, Jan 19, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topical": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

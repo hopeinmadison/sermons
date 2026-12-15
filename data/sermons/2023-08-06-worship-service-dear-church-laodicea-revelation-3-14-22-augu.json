@@ -1,16 +1,33 @@
 {
  "id": "2023-08-06-worship-service-dear-church-laodicea-revelation-3-14-22-augu",
- "guid": "qfhbzEQ3w38",
  "title": "Worship Service - Dear Church, Laodicea - Revelation 3:14-22 - August 6, 2023",
  "date": "2023-08-06",
- "published": "2023-08-06T19:10:45+00:00",
- "speaker": "",
  "passage": "Revelation 3:14-22",
- "summary": "",
  "duration": 6406,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=qfhbzEQ3w38",
- "image": "https://i.ytimg.com/vi/qfhbzEQ3w38/hqdefault.jpg",
- "youtube_id": "qfhbzEQ3w38"
+ "published": "2023-08-06T19:10:45+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/qfhbzEQ3w38/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "qfhbzEQ3w38",
+   "url": "https://www.youtube.com/watch?v=qfhbzEQ3w38",
+   "at": "2023-08-06T19:10:45+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,33 @@
 {
  "id": "2024-04-07-worship-service-1-john-5-1-5-apr-7-2024",
- "guid": "3SvHT06Jyp0",
  "title": "Worship Service - 1 John 5:1-5 - Apr 7, 2024",
  "date": "2024-04-07",
- "published": "2024-04-07T18:12:46+00:00",
- "speaker": "",
  "passage": "1 John 5:1-5",
- "summary": "",
  "duration": 4649,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=3SvHT06Jyp0",
- "image": "https://i.ytimg.com/vi/3SvHT06Jyp0/hqdefault.jpg",
- "youtube_id": "3SvHT06Jyp0"
+ "published": "2024-04-07T18:12:46+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/3SvHT06Jyp0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "3SvHT06Jyp0",
+   "url": "https://www.youtube.com/watch?v=3SvHT06Jyp0",
+   "at": "2024-04-07T18:12:46+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

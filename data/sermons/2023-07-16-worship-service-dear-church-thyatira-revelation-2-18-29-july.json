@@ -1,16 +1,33 @@
 {
  "id": "2023-07-16-worship-service-dear-church-thyatira-revelation-2-18-29-july",
- "guid": "VTvtR9vQQoY",
  "title": "Worship Service - Dear Church, Thyatira - Revelation 2:18-29 - July 16, 2023",
  "date": "2023-07-16",
- "published": "2023-07-16T18:07:29+00:00",
- "speaker": "",
  "passage": "Revelation 2:18-29",
- "summary": "",
  "duration": 4719,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=VTvtR9vQQoY",
- "image": "https://i.ytimg.com/vi/VTvtR9vQQoY/hqdefault.jpg",
- "youtube_id": "VTvtR9vQQoY"
+ "published": "2023-07-16T18:07:29+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/VTvtR9vQQoY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "VTvtR9vQQoY",
+   "url": "https://www.youtube.com/watch?v=VTvtR9vQQoY",
+   "at": "2023-07-16T18:07:29+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,59 @@
 {
  "id": "2025-06-08-worship-service-ecclesiastes-2-17-24-june-8-2025",
- "guid": "kYxuzFZu06o",
- "title": "Worship Service - Ecclesiastes 2:17-24 - June 8, 2025",
+ "title": "Ecclesiastes 2:17-24",
  "date": "2025-06-08",
- "published": "2025-06-08T16:33:04+00:00",
- "speaker": "",
  "passage": "Ecclesiastes 2:17-24",
- "summary": "",
+ "summary": "In this sermon on Ecclesiastes 2:17-24, Jim asks whether work can give meaning to life. Solomon hated his toil because everything he worked for must be left to someone else, and Jim describes work without God as anxious, wearisome and even idolatrous. Yet Solomon also says eating, drinking and enjoying our toil are gifts from the hand of God. Jim calls listeners to work under God rather than under the sun, doing everything for his glory, and to rest in the finished work of Jesus.",
+ "topics": [
+  "Work and Diligence"
+ ],
+ "sections": [
+  {"topic": "The Cross", "start": 3172, "end": 3290, "note": "Jesus finished the work we could never do, so we boast in his work, not ours"}
+ ],
  "duration": 4183,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=kYxuzFZu06o",
- "image": "https://i.ytimg.com/vi/kYxuzFZu06o/hqdefault.jpg",
- "youtube_id": "kYxuzFZu06o"
+ "published": "2025-06-08T16:33:04+00:00",
+ "bounds": {
+  "start": 1787,
+  "end": 3494
+ },
+ "transcript": {
+  "file": "transcripts/2025-06-08-worship-service-ecclesiastes-2-17-24-june-8-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4182.68
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/kYxuzFZu06o/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "kYxuzFZu06o",
+   "url": "https://www.youtube.com/watch?v=kYxuzFZu06o",
+   "at": "2025-06-08T16:33:04+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Ecclesiastes 2:17-24 - June 8, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

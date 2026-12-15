@@ -1,16 +1,33 @@
 {
  "id": "2021-01-10-jonah-1-worship-service-2021-01-10",
- "guid": "FM548CmXxqI",
  "title": "Jonah 1 - Worship Service - 2021 01 10",
  "date": "2021-01-10",
- "published": "2021-01-10T17:55:07+00:00",
- "speaker": "",
  "passage": "Jonah 1",
- "summary": "",
  "duration": 4366,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=FM548CmXxqI",
- "image": "https://i.ytimg.com/vi/FM548CmXxqI/hqdefault.jpg",
- "youtube_id": "FM548CmXxqI"
+ "published": "2021-01-10T17:55:07+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/FM548CmXxqI/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "FM548CmXxqI",
+   "url": "https://www.youtube.com/watch?v=FM548CmXxqI",
+   "at": "2021-01-10T17:55:07+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

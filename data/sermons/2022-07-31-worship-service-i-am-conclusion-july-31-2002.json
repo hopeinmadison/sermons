@@ -1,16 +1,31 @@
 {
  "id": "2022-07-31-worship-service-i-am-conclusion-july-31-2002",
- "guid": "DUuVYyLE1VE",
  "title": "Worship Service - \"I Am\" Conclusion - July 31, 2002",
  "date": "2022-07-31",
- "published": "2022-07-31T17:37:39+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 4651,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=DUuVYyLE1VE",
- "image": "https://i.ytimg.com/vi/DUuVYyLE1VE/hqdefault.jpg",
- "youtube_id": "DUuVYyLE1VE"
+ "published": "2022-07-31T17:37:39+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/DUuVYyLE1VE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "DUuVYyLE1VE",
+   "url": "https://www.youtube.com/watch?v=DUuVYyLE1VE",
+   "at": "2022-07-31T17:37:39+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

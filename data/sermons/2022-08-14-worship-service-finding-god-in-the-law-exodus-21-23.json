@@ -1,16 +1,33 @@
 {
  "id": "2022-08-14-worship-service-finding-god-in-the-law-exodus-21-23",
- "guid": "uSqlpwdRvZ0",
  "title": "Worship Service - Finding God in the Law - Exodus 21-23",
  "date": "2022-08-14",
- "published": "2022-08-14T17:41:54+00:00",
- "speaker": "",
  "passage": "Exodus 21-23",
- "summary": "",
  "duration": 5346,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=uSqlpwdRvZ0",
- "image": "https://i.ytimg.com/vi/uSqlpwdRvZ0/hqdefault.jpg",
- "youtube_id": "uSqlpwdRvZ0"
+ "published": "2022-08-14T17:41:54+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/uSqlpwdRvZ0/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "uSqlpwdRvZ0",
+   "url": "https://www.youtube.com/watch?v=uSqlpwdRvZ0",
+   "at": "2022-08-14T17:41:54+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

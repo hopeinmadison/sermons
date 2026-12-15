@@ -1,16 +1,60 @@
 {
  "id": "2026-01-25-worship-service-matthew-12-1-14-january-25-2026",
- "guid": "0WYAMfho-7w",
- "title": "Worship Service - Matthew 12:1-14 - January 25, 2026",
+ "title": "Matthew 12:1-14",
  "date": "2026-01-25",
- "published": "2026-01-25T21:52:15+00:00",
- "speaker": "",
  "passage": "Matthew 12:1-14",
- "summary": "",
+ "summary": "In this sermon on Matthew 12:1-14, Mason looks at two Sabbath conflicts between Jesus and the Pharisees. He shows that the Pharisees wrongly condemned Jesus because they failed to recognize who he is and the mission God gave him, and that Jesus, Lord of the Sabbath, carries out God's mercy, which takes priority over ritual. The Pharisees had turned the Sabbath into a burden, but Jesus gives true rest. Mason calls listeners not to reject Jesus like the Pharisees, but to receive him and his promised rest through faith.",
+ "topics": [
+  "Who Jesus Is",
+  "Rest and Priorities"
+ ],
+ "sections": [
+  {"topic": "God's Love and Mercy", "start": 2963, "end": 3277, "note": "Jesus explains mercy as compassionate care, and his mission as God's outpouring of mercy"}
+ ],
  "duration": 4581,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=0WYAMfho-7w",
- "image": "https://i.ytimg.com/vi/0WYAMfho-7w/hqdefault.jpg",
- "youtube_id": "0WYAMfho-7w"
+ "published": "2026-01-25T21:52:15+00:00",
+ "bounds": {
+  "start": 1725,
+  "end": 4461
+ },
+ "transcript": {
+  "file": "transcripts/2026-01-25-worship-service-matthew-12-1-14-january-25-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4581.01
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/0WYAMfho-7w/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "0WYAMfho-7w",
+   "url": "https://www.youtube.com/watch?v=0WYAMfho-7w",
+   "at": "2026-01-25T21:52:15+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 12:1-14 - January 25, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

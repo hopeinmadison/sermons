@@ -1,16 +1,33 @@
 {
  "id": "2024-06-09-worship-service-genesis-22-june-9-2024",
- "guid": "aovtGbnJ_IY",
  "title": "Worship Service - Genesis 22 - June 9, 2024",
  "date": "2024-06-09",
- "published": "2024-06-09T17:57:31+00:00",
- "speaker": "",
  "passage": "Genesis 22",
- "summary": "",
  "duration": 4632,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=aovtGbnJ_IY",
- "image": "https://i.ytimg.com/vi/aovtGbnJ_IY/hqdefault.jpg",
- "youtube_id": "aovtGbnJ_IY"
+ "published": "2024-06-09T17:57:31+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/aovtGbnJ_IY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "aovtGbnJ_IY",
+   "url": "https://www.youtube.com/watch?v=aovtGbnJ_IY",
+   "at": "2024-06-09T17:57:31+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,31 @@
 {
  "id": "2020-03-29-the-church-more-than-a-meeting",
- "guid": "Ssdx7zofnNc",
  "title": "The Church: More Than a Meeting",
  "date": "2020-03-29",
- "published": "2020-03-29T15:00:11+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 2796,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=Ssdx7zofnNc",
- "image": "https://i.ytimg.com/vi/Ssdx7zofnNc/hqdefault.jpg",
- "youtube_id": "Ssdx7zofnNc"
+ "published": "2020-03-29T15:00:11+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/Ssdx7zofnNc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "Ssdx7zofnNc",
+   "url": "https://www.youtube.com/watch?v=Ssdx7zofnNc",
+   "at": "2020-03-29T15:00:11+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

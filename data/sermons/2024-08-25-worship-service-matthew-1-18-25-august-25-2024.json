@@ -1,16 +1,33 @@
 {
  "id": "2024-08-25-worship-service-matthew-1-18-25-august-25-2024",
- "guid": "SuNSrB25qFY",
  "title": "Worship Service - Matthew 1:18-25 - August 25, 2024",
  "date": "2024-08-25",
- "published": "2024-08-25T18:42:30+00:00",
- "speaker": "",
  "passage": "Matthew 1:18-25",
- "summary": "",
  "duration": 5338,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=SuNSrB25qFY",
- "image": "https://i.ytimg.com/vi/SuNSrB25qFY/hqdefault.jpg",
- "youtube_id": "SuNSrB25qFY"
+ "published": "2024-08-25T18:42:30+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/SuNSrB25qFY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "SuNSrB25qFY",
+   "url": "https://www.youtube.com/watch?v=SuNSrB25qFY",
+   "at": "2024-08-25T18:42:30+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

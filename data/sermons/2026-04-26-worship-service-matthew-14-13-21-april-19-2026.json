@@ -1,16 +1,59 @@
 {
  "id": "2026-04-26-worship-service-matthew-14-13-21-april-19-2026",
- "guid": "DrvwMN6FqX8",
- "title": "Worship Service - Matthew 14:13-21 - April. 19, 2026",
+ "title": "Matthew 14:13-21",
  "date": "2026-04-26",
- "published": "2026-04-26T16:55:18+00:00",
- "speaker": "",
  "passage": "Matthew 14:13-21",
- "summary": "",
+ "summary": "In this sermon on Matthew 14:13-21, Mason walks through the feeding of the five thousand. He shows the depth of Jesus' compassion on the crowds, his power working through his disciples' insufficient offering to provide more than enough, and the miracle's purpose of revealing Jesus as the Messiah, the bread of life who satisfies our souls. Mason calls listeners to imitate Jesus' compassion toward those around them, to offer what they have to him, and to come to him in faith.",
+ "topics": [
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Love for Others", "start": 2514, "end": 2691, "note": "Listeners are called to imitate Jesus' compassion with practical, present care for people"}
+ ],
  "duration": 4292,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=DrvwMN6FqX8",
- "image": "https://i.ytimg.com/vi/DrvwMN6FqX8/hqdefault.jpg",
- "youtube_id": "DrvwMN6FqX8"
+ "published": "2026-04-26T16:55:18+00:00",
+ "bounds": {
+  "start": 1946,
+  "end": 3659
+ },
+ "transcript": {
+  "file": "transcripts/2026-04-26-worship-service-matthew-14-13-21-april-19-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4291.61
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/DrvwMN6FqX8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "DrvwMN6FqX8",
+   "url": "https://www.youtube.com/watch?v=DrvwMN6FqX8",
+   "at": "2026-04-26T16:55:18+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 14:13-21 - April. 19, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,60 @@
 {
  "id": "2026-12-06-worship-service-christmas-letters-1-john-dec-6-2026",
- "guid": "wlqMmEQ83rY",
- "title": "Worship Service - Christmas Letters (1 John) - Dec. 6, 2026",
+ "title": "Christmas Letters",
  "date": "2026-12-06",
- "published": "2026-12-06T17:53:45+00:00",
- "speaker": "",
- "passage": "1 John",
- "summary": "",
+ "passage": "1 John 4:7-12",
+ "summary": "In this sermon on 1 John 4:7-12, we see that God is the source of love and that he showed his love by sending his only Son as the propitiation for our sins. Jake explains that this love does not oppose God's justice and holiness, and that we love because we have been loved, out of gratitude rather than crushing duty. The sermon calls listeners to let the gospel shape their picture of love and to love one another as a witness to the world.",
+ "topics": [
+  "God's Love and Mercy",
+  "Love for Others"
+ ],
+ "sections": [
+  {"topic": "The Cross", "start": 2211, "end": 2399, "note": "Christ paid our debt; remember the cross at Christmas"}
+ ],
  "duration": 3513,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=wlqMmEQ83rY",
- "image": "https://i.ytimg.com/vi/wlqMmEQ83rY/hqdefault.jpg",
- "youtube_id": "wlqMmEQ83rY"
+ "published": "2026-12-06T17:53:45+00:00",
+ "bounds": {
+  "start": 1334,
+  "end": 3322
+ },
+ "transcript": {
+  "file": "transcripts/2026-12-06-worship-service-christmas-letters-1-john-dec-6-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 3512.62
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/wlqMmEQ83rY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "wlqMmEQ83rY",
+   "url": "https://www.youtube.com/watch?v=wlqMmEQ83rY",
+   "at": "2026-12-06T17:53:45+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Christmas Letters (1 John) - Dec. 6, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "1 John"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

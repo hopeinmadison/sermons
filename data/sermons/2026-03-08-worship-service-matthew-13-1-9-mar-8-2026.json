@@ -1,16 +1,60 @@
 {
  "id": "2026-03-08-worship-service-matthew-13-1-9-mar-8-2026",
- "guid": "iGeg-Q_PJRc",
- "title": "Worship Service - Matthew 13:1-9 - Mar 8, 2026",
+ "title": "Finding Fertile Soil",
  "date": "2026-03-08",
- "published": "2026-03-08T16:59:48+00:00",
- "speaker": "",
  "passage": "Matthew 13:1-9",
- "summary": "",
+ "summary": "In this sermon on the parable of the sower in Matthew 13, Andy walks through the four soils that receive the seed, the word of the kingdom. He describes the hard soil of a hardened heart, even among religious people, the shallow soil that falls away under trial, the thorny soil choked by cares and riches, and the good soil that bears fruit. Andy calls listeners to ask what kind of soil they are, sow the gospel without fear, and pray that God would till hearts and give growth.",
+ "topics": [
+  "The Bible"
+ ],
+ "sections": [
+  {"topic": "Endurance", "start": 3519, "end": 3854, "note": "The shallow soil receives the word with joy but falls away when trouble comes"},
+  {"topic": "Sharing the Gospel", "start": 4278, "end": 4446, "note": "Believers are called to sow the seed; how people respond is up to God"}
+ ],
  "duration": 6007,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=iGeg-Q_PJRc",
- "image": "https://i.ytimg.com/vi/iGeg-Q_PJRc/hqdefault.jpg",
- "youtube_id": "iGeg-Q_PJRc"
+ "published": "2026-03-08T16:59:48+00:00",
+ "bounds": {
+  "start": 1953,
+  "end": 5492
+ },
+ "transcript": {
+  "file": "transcripts/2026-03-08-worship-service-matthew-13-1-9-mar-8-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 6007.08
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/iGeg-Q_PJRc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "iGeg-Q_PJRc",
+   "url": "https://www.youtube.com/watch?v=iGeg-Q_PJRc",
+   "at": "2026-03-08T16:59:48+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 13:1-9 - Mar 8, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

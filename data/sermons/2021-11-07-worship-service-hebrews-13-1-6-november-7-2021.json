@@ -1,16 +1,33 @@
 {
  "id": "2021-11-07-worship-service-hebrews-13-1-6-november-7-2021",
- "guid": "0wR0rOV2C6E",
  "title": "Worship Service - Hebrews 13:1-6 - November 7, 2021",
  "date": "2021-11-07",
- "published": "2021-11-07T19:32:58+00:00",
- "speaker": "",
  "passage": "Hebrews 13:1-6",
- "summary": "",
  "duration": 5263,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=0wR0rOV2C6E",
- "image": "https://i.ytimg.com/vi/0wR0rOV2C6E/hqdefault.jpg",
- "youtube_id": "0wR0rOV2C6E"
+ "published": "2021-11-07T19:32:58+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/0wR0rOV2C6E/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "0wR0rOV2C6E",
+   "url": "https://www.youtube.com/watch?v=0wR0rOV2C6E",
+   "at": "2021-11-07T19:32:58+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

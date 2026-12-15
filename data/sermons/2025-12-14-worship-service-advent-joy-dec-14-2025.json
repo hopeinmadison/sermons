@@ -1,16 +1,59 @@
 {
  "id": "2025-12-14-worship-service-advent-joy-dec-14-2025",
- "guid": "wC9T2pz8GRs",
- "title": "Worship Service- Advent (Joy) - Dec 14, 2025",
+ "title": "Lasting Joy",
  "date": "2025-12-14",
- "published": "2025-12-14T17:54:16+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "passage": "Luke 1:46-55",
+ "summary": "In this Advent sermon on Mary's song in Luke 1:46-55, Andy distinguishes Advent joy from the happiness and pleasure of the season, noting that Mary rejoiced even amid uncertainty. He teaches that our desire for happiness points beyond itself to something greater, and that true joy is the settled happiness that comes from resting in the person and work of Christ. Mary rejoiced because this child is her Savior, bringing mercy and coming to judge and restore. Andy calls listeners to look beyond seasonal moods to Jesus, their greatest joy.",
+ "topics": [
+  "Thankfulness and Joy"
+ ],
+ "sections": [
+  {"topic": "Suffering and Trials", "start": 1972, "end": 2204, "note": "Joy differs from happiness and can be found in the midst of trials"}
+ ],
  "duration": 4362,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=wC9T2pz8GRs",
- "image": "https://i.ytimg.com/vi/wC9T2pz8GRs/hqdefault.jpg",
- "youtube_id": "wC9T2pz8GRs"
+ "published": "2025-12-14T17:54:16+00:00",
+ "bounds": {
+  "start": 1618,
+  "end": 3770
+ },
+ "transcript": {
+  "file": "transcripts/2025-12-14-worship-service-advent-joy-dec-14-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4362.01
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/wC9T2pz8GRs/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "wC9T2pz8GRs",
+   "url": "https://www.youtube.com/watch?v=wC9T2pz8GRs",
+   "at": "2025-12-14T17:54:16+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service- Advent (Joy) - Dec 14, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

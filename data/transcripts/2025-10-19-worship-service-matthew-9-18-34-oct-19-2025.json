@@ -2,2320 +2,468 @@
  "model": "large-v3-turbo",
  "duration": 4887.21,
  "segments": [
-  [
-   0.5,
-   4.54,
-   "It's 10.03 at Hope Church on Sunday morning, so you guys know what that means."
-  ],
-  [
-   4.72,
-   11.26,
-   "It's time to get church started. If you guys are new here, my name is Brenner Oaks."
-  ],
-  [
-   11.32,
-   12.94,
-   "I'm one of the worship leaders here at Hope."
-  ],
-  [
-   13.08,
-   14.7,
-   "It's always a privilege to be out here."
-  ],
-  [
-   14.7,
-   16.66,
-   "I say that about every week, but it really is true."
-  ],
-  [
-   17.28,
-   19.98,
-   "I'm joined here this morning with Troy on the keyboard."
-  ],
-  [
-   20.32,
-   24.96,
-   "I got Kat singing vocals with me, Tom on the bass, and Christy back on the drums."
-  ],
-  [
-   25.88,
-   31.54,
-   "If you guys would... Stand, we can go ahead and get into some worship."
-  ],
-  [
-   32.5,
-   37.48,
-   "Dear Lord, we just come together once again, just very grateful to be here in this place with these people."
-  ],
-  [
-   37.72,
-   54.52,
-   "I pray this morning that you put whatever message that you want on each one of their hearts and just allow us all to leave here today with something new and something that we maybe didn't know before, something that we've been struggling with, something that we can apply to our lives from here forward."
-  ],
-  [
-   54.68,
-   60.74,
-   "So I just pray that you'd be with everybody in here and just... Open everyone's heart as you see fit."
-  ],
-  [
-   60.88,
-   66.24,
-   "In Jesus' name, amen. This morning we're going to open up with Joy to the World."
-  ],
-  [
-   66.42,
-   80.0,
-   "It's kind of regarded as a Christmas song, but it got me thinking last week that we were talking about Jesus actually being with the people on earth and how things were changing, and that was a glorious thing, and that's kind of what this song speaks to."
-  ],
-  [
-   80.58,
-   88.21,
-   "Anyway, so just while we're in Matthew with Jesus down on earth, I think we should... Be joyous and celebrate a little bit."
-  ],
-  [
-   773.32,
-   777.26,
-   "Behold, your God will come with vengeance, with the recompense of God."
-  ],
-  [
-   777.48,
-   784.09,
-   "He will come and save you. Then the eyes of the blind shall be opened, and the ears of the deaf unstopped."
-  ],
-  [
-   784.27,
-   789.23,
-   "Then shall the lame man leap like a deer, and the tongue of the mute sing for joy."
-  ],
-  [
-   789.55,
-   793.05,
-   "For waters break forth in the wilderness, and streams in the desert."
-  ],
-  [
-   793.35,
-   797.79,
-   "The burning sand shall become a pool, and the thirsty ground springs of water."
-  ],
-  [
-   798.29,
-   802.63,
-   "In the haunt of jackals, where they lie down, the grass shall become reeds and rushes."
-  ],
-  [
-   803.18,
-   807.02,
-   "And a highway shall be there, and it shall be called the Way of Holiness."
-  ],
-  [
-   808.5,
-   813.3,
-   "The unclean shall not pass over it. It shall belong to those who walk on the way."
-  ],
-  [
-   813.56,
-   815.92,
-   "Even if they are fools, they shall not go astray."
-  ],
-  [
-   816.24,
-   820.0,
-   "No lion shall be there, nor shall any ravenous beast come up on it."
-  ],
-  [
-   820.26,
-   823.36,
-   "They shall not be found there, but the redeemed shall walk there."
-  ],
-  [
-   823.52,
-   827.7,
-   "And the ransomed of the Lord shall return and come to Zion with singing."
-  ],
-  [
-   828.36,
-   830.28,
-   "Everlasting joy shall be upon their heads."
-  ],
-  [
-   830.48,
-   834.54,
-   "They shall obtain gladness and joy. And sorrow and sighing shall flee away."
-  ],
-  [
-   838.47,
-   841.73,
-   "Thank you for the scripture reading. You guys can stand if you'd like."
-  ],
-  [
-   852.73,
-   1388.86,
-   "I know, cause I know, the cross of salvation through you."
-  ],
-  [
-   1390.09,
-   1394.83,
-   "I appreciate just everything that you do this morning, that you be with Mason as he preaches."
-  ],
-  [
-   1395.05,
-   1397.97,
-   "Just be in this congregation as we go forth from here."
-  ],
-  [
-   1400.13,
-   1403.15,
-   "If you guys would like to greet one another, now's the time to do so."
-  ],
-  [
-   1403.67,
-   1686.53,
-   "And children, all right, for those of you who may not Good to know me."
-  ],
-  [
-   1686.63,
-   1689.41,
-   "My name is Mason Phillips. I'm the pastoral resident here at Hope Church."
-  ],
-  [
-   1689.43,
-   1696.93,
-   "This morning, we're going to be continuing our series through the Gospel of Matthew by looking at Matthew chapter 9, verses 18 through 34."
-  ],
-  [
-   1697.17,
-   1702.33,
-   "You can find it on page 813 of the Bibles that are underneath the seats."
-  ],
-  [
-   1703.36,
-   1706.68,
-   "So again, that's Matthew chapter 9, starting in verse 18."
-  ],
-  [
-   1707.22,
-   1714.14,
-   "I think the only announcement I really have for you guys is the flowers and chocolate event this upcoming Saturday for the ladies."
-  ],
-  [
-   1714.59,
-   1720.09,
-   "So if you haven't RSVP'd for that, go ahead and do so through the evites that is in the email."
-  ],
-  [
-   1720.43,
-   1722.65,
-   "And if you have any questions, you can talk to me in this right here."
-  ],
-  [
-   1723.81,
-   1726.99,
-   "Hopefully you're there. I'll go ahead and read the passage, and then we'll pray."
-  ],
-  [
-   1727.92,
-   1739.34,
-   "So Matthew chapter 9, verse 18. While he was saying these things to them, behold, a ruler came in and knelt before him, saying, My daughter has just died."
-  ],
-  [
-   1739.68,
-   1742.28,
-   "But come and lay your hand on her, and she will live."
-  ],
-  [
-   1743.4,
-   1746.22,
-   "And Jesus rose and followed him with his disciples."
-  ],
-  [
-   1746.56,
-   1754.24,
-   "And behold, a woman who had suffered from a discharge of blood for twelve years came up behind him and touched the fringe of his garment."
-  ],
-  [
-   1754.54,
-   1758.78,
-   "For she said to herself, If I only touch his garment, I will be made well."
-  ],
-  [
-   1760.2,
-   1763.76,
-   "Jesus turned. And seeing her, he said, Take heart, daughter."
-  ],
-  [
-   1764.16,
-   1769.0,
-   "Your faith has made you well. And instantly the woman was made well."
-  ],
-  [
-   1769.42,
-   1778.19,
-   "And when Jesus came to the ruler's house and saw the flute players and the crowd making a commotion, he said, Go away, for the girl is not dead, but sleeping."
-  ],
-  [
-   1778.47,
-   1784.95,
-   "And they laughed at him. But when the crowd had been put outside, he went in and took her by the hand, and the girl arose."
-  ],
-  [
-   1786.11,
-   1788.45,
-   "And the report of this went through all that district."
-  ],
-  [
-   1789.32,
-   1794.94,
-   "And as Jesus passed on from there, two blind men followed him, crying aloud, Have mercy on us, son of David."
-  ],
-  [
-   1795.66,
-   1800.96,
-   "And when he entered the house, the blind men came to him, and Jesus said to them, Do you believe that I am able to do this?"
-  ],
-  [
-   1801.46,
-   1808.28,
-   "And they said to him, Yes, Lord. And then he touched their eyes, saying, According to your faith, be it done to you."
-  ],
-  [
-   1809.43,
-   1816.45,
-   "And their eyes were opened. And Jesus sternly, sternly warned them, See that no one knows about it."
-  ],
-  [
-   1817.14,
-   1820.32,
-   "But they went away and spread his fame through all that mystery."
-  ],
-  [
-   1821.42,
-   1826.44,
-   "And as they were going away, behold, a pressed man who was mute was brought to him."
-  ],
-  [
-   1826.68,
-   1829.14,
-   "And when the demon had been cast out, the mute man spoke."
-  ],
-  [
-   1829.61,
-   1833.35,
-   "And the crowds marveled, saying, Never was anything like this seen in Israel."
-  ],
-  [
-   1833.99,
-   1838.03,
-   "The Pharisee said, He casts out demons by the prints of demons."
-  ],
-  [
-   1838.86,
-   1842.93,
-   "Let's go ahead and pray. Oh, Father, we thank you for this morning."
-  ],
-  [
-   1842.93,
-   1847.89,
-   "We thank you for the opportunity to worship you and to hear your word."
-  ],
-  [
-   1848.21,
-   1849.75,
-   "Thank you for the gift that is your word."
-  ],
-  [
-   1850.45,
-   1852.75,
-   "Thank you, Holy Spirit, that you are present with us."
-  ],
-  [
-   1854.02,
-   1857.52,
-   "We ask that you would work now in our hearts and our minds."
-  ],
-  [
-   1860.02,
-   1866.26,
-   "Proclaim your word faithfully. Pray that you would prepare the hearts of everyone here to receive it, Lord."
-  ],
-  [
-   1866.38,
-   1875.95,
-   "Help us to not be distracted. Help us to not be drawn away by all the other concerns and cares of this life."
-  ],
-  [
-   1876.49,
-   1886.46,
-   "Help us also to be doers of your word. I thank you for the privilege that it is to be able to preach it and to shepherd the people with this passage, God."
-  ],
-  [
-   1886.78,
-   1898.97,
-   "I also want to pray for Peace throughout the world and the wars that are going on and the continuously violated ceasefires apparently."
-  ],
-  [
-   1899.79,
-   1906.65,
-   "And I don't know, Lord, I guess it's not surprising to tell us there will always be wars and rumors and rumors."
-  ],
-  [
-   1907.18,
-   1922.67,
-   "But we pray for peace nonetheless. And I pray for our government, governments of other countries around the world that they would be... Upholding justice, doing what is right, punishing the wrongdoer and protecting the weak."
-  ],
-  [
-   1925.34,
-   1939.73,
-   "In particular, Lord, I want to pray for our brothers and sisters in China and the parent increase in government restrictions on their ability to practice the faith, Lord, and to worship you, God."
-  ],
-  [
-   1939.87,
-   1946.08,
-   "So we pray for the church there, that you would give them courage to continue meeting."
-  ],
-  [
-   1946.51,
-   1952.95,
-   "And worshiping you and growing in the Lord and trusting you and proclaiming the gospel and all those things that you've called the people to do."
-  ],
-  [
-   1953.73,
-   1965.32,
-   "We pray for the government there, Lord, that you would lead them to repentance and to not rage against the Son, as Psalm 2 says."
-  ],
-  [
-   1967.22,
-   1975.24,
-   "But, you know, just as Paul says, that all of your people will be able to have peaceful, live peaceful and quiet lives in all of godliness and holiness."
-  ],
-  [
-   1976.36,
-   1983.64,
-   "So we just ask for that. We ask for your word now again as we preach and listen to this text in the same way."
-  ],
-  [
-   1983.9,
-   1997.85,
-   "Amen. All right, so I want to begin not with like any sort of illustration or story, but just by reviewing what we've been covering the last couple of months because we're nearing the end of a distinct unit or section of Matthew's Gospel."
-  ],
-  [
-   1998.94,
-   2003.34,
-   "So we saw in chapters 1 through 4 the introduction to Jesus and his ministry."
-  ],
-  [
-   2003.97,
-   2012.51,
-   "The Sermon on the Mount was chapters 5-7, so that's one of the first of a few important bodies of teaching that Matthew records."
-  ],
-  [
-   2013.13,
-   2017.41,
-   "And now in chapters 8 and 9, Matthew has recounted a number of miracles for his readers."
-  ],
-  [
-   2017.67,
-   2024.97,
-   "If you take a quick glance back over those chapters, you'll notice that Matthew has organized these episodes into three groups of three."
-  ],
-  [
-   2025.31,
-   2030.41,
-   "And between each triad of miracles, there's a section on discipleship."
-  ],
-  [
-   2031.37,
-   2038.33,
-   "And one of the overarching points of this section is to demonstrate Jesus' authority and his power to save his people."
-  ],
-  [
-   2038.81,
-   2043.59,
-   "So if you look back at the end of the Sermon on the Mount, at the end of chapter 7, what does Matthew say?"
-  ],
-  [
-   2043.67,
-   2047.49,
-   "He says that Jesus taught the crowds as one who had authority."
-  ],
-  [
-   2048.72,
-   2055.14,
-   "And then as chapters 8 and 9 unfold, Matthew is showing us that Jesus' authority was not just limited to his teaching."
-  ],
-  [
-   2056.2,
-   2067.82,
-   "He didn't just talk a big game, but he exercised power and authority over Diseases like leprosy and paralysis, he had authority over demons and the forces of nature even."
-  ],
-  [
-   2068.75,
-   2078.61,
-   "He even had authority to forgive sins. And again and again, he exercises that authority in order to save people, deliver people, and heal people."
-  ],
-  [
-   2079.68,
-   2083.22,
-   "We see the same themes come out in the discipleship section."
-  ],
-  [
-   2083.48,
-   2099.36,
-   "So that would be like chapter 8, verses 18-22, we saw that Jesus... As the Son of Man has the authority to demand our ultimate allegiance, and even over the loyalty and honor that we would be called to show to our parents, and even to the point of great personal cost."
-  ],
-  [
-   2100.08,
-   2116.33,
-   "And then in chapter 9, verses 9 through 17, so that's what we've talked about the last two weeks, we've seen Jesus call Matthew a tax collector to be a disciple, and Jesus chooses to associate with sinners because the kingdom is not reserved only for the spiritual elite."
-  ],
-  [
-   2116.83,
-   2125.13,
-   "And the invitation to follow Jesus isn't reserved only for the put together immoral people, but rather he's the physician who has come for the spiritually sick, the sinner in need of mercy."
-  ],
-  [
-   2125.97,
-   2131.47,
-   "And the one wielding power and authority uses it to save the needy and the helpless."
-  ],
-  [
-   2131.99,
-   2140.87,
-   "And of course last week we saw that Jesus' arrival inaugurated a new reality that warrants different expectations and behavior from his disciples."
-  ],
-  [
-   2141.11,
-   2144.05,
-   "So he was asked about fasting, he says it's no longer appropriate."
-  ],
-  [
-   2144.9,
-   2149.7,
-   "Because the bridegroom is here, and when the bridegroom goes away, then my disciples will pass."
-  ],
-  [
-   2150.57,
-   2152.73,
-   "But get rid of the old wineskins, he says."
-  ],
-  [
-   2152.87,
-   2154.31,
-   "It's time to use the new wineskins now."
-  ],
-  [
-   2155.59,
-   2161.21,
-   "And so think of this section, these two chapters, as Matthew filling in his messianic portrait of who Jesus is."
-  ],
-  [
-   2161.35,
-   2168.37,
-   "So he's not just a good teacher. Rather, these chapters demonstrate that Jesus is one with God-given power and authority."
-  ],
-  [
-   2168.61,
-   2189.77,
-   "He is the Son of Man. The title that we will see is characterized by... So in a sense, you might say that Matthew is laying out Jesus' messianic credentials."
-  ],
-  [
-   2190.77,
-   2193.87,
-   "But I don't think that means that these chapters are just apologetic."
-  ],
-  [
-   2194.15,
-   2206.72,
-   "I think they are also didactic. So Matthew's not just trying to prove that Jesus is the Messiah, he's also teaching us what kind of Messiah Jesus would be, namely a Savior, a Deliverer."
-  ],
-  [
-   2206.96,
-   2217.8,
-   "And this is why one scholar whose work on Matthew is kind of organized under theological categories, he gives these chapters the label, Introduction to the Doctrine of Salvation."
-  ],
-  [
-   2218.53,
-   2224.87,
-   "All right, because these stories are teaching us and priming us to understand the nature of Jesus's work as our Savior."
-  ],
-  [
-   2226.17,
-   2230.69,
-   "So with all that context to help get our minds on track, let's turn to our passage for this morning."
-  ],
-  [
-   2231.01,
-   2251.17,
-   "So in these verses, we've got the final triad of the miracle stories, and technically it's four, but they're clearly arranged into three sections, and so we'll walk through them, we'll unpack them a bit, and then in the latter part of the sermon, I want to zoom out and set forth for us some reflections on these stories, particularly what they have to teach us about saving faith."
-  ],
-  [
-   2252.05,
-   2254.17,
-   "Alright, so let's go ahead and turn to verse 18."
-  ],
-  [
-   2254.79,
-   2263.21,
-   "While he was saying these things to them, that is, while Jesus was wrapping up his response to John's disciples who had asked about fasting, behold, a ruler came in."
-  ],
-  [
-   2264.41,
-   2268.97,
-   "Now, the parallel passages in Mark and Luke tell us that this man was named Jairus."
-  ],
-  [
-   2269.67,
-   2274.21,
-   "And just as a side note, that's definitely not how his name was pronounced in the Greek, right?"
-  ],
-  [
-   2274.33,
-   2276.71,
-   "And so this is how it looks to us. It's, you know, in English."
-  ],
-  [
-   2276.93,
-   2283.95,
-   "And I just think it's kind of funny. There's probably going to be, like, tons of American Christians going up to this guy in heaven and be like, hey, Jairus, and they're totally mispronouncing his name."
-  ],
-  [
-   2285.02,
-   2292.26,
-   "Anyways, this morning, I'm going to keep calling him Jairus just for convention's sake, and frankly it's easier to say than Yahiros or whatever."
-  ],
-  [
-   2292.94,
-   2302.44,
-   "But anyways, Mark and Luke tell us that Jairus was a synagogue official, a synagogue ruler, which means that he would have overseen their worship gatherings and reading of the Torah and stuff."
-  ],
-  [
-   2303.04,
-   2306.1,
-   "Would have been a pretty prominent figure in the community."
-  ],
-  [
-   2306.26,
-   2310.28,
-   "And he comes in, and he gets down on his knees before Jesus, bowing his face to the ground."
-  ],
-  [
-   2310.84,
-   2320.3,
-   "Some of your translations might say, like, he worshiped Jesus if you have, like, the King James or something, which is a fair translation of the word in general, but I don't think it's quite what's going on in this context."
-  ],
-  [
-   2321.32,
-   2325.62,
-   "Matthew's just saying that he's prostrate before Jesus, and this is desperation."
-  ],
-  [
-   2325.8,
-   2330.08,
-   "This is humble desperation, begging. There's no niceties or polite address."
-  ],
-  [
-   2330.48,
-   2334.84,
-   "This isn't, you know, the sort of dignified behavior that we might expect from a ruler."
-  ],
-  [
-   2335.54,
-   2338.1,
-   "And we have to ask, what's driven him to this day?"
-  ],
-  [
-   2339.33,
-   2353.28,
-   "My daughter has just died. Luke adds that she was his only daughter, and her life was cut short at the age of 12, and in his grief and despair and desperation, he knew he could only turn to Jesus."
-  ],
-  [
-   2353.7,
-   2365.15,
-   "It was too late for any doctor or any sort of medicine, but perhaps this Jesus guy who had healed so many sick people and casted out so many demons, perhaps this Jesus' power was great enough even to overcome death."
-  ],
-  [
-   2366.2,
-   2368.74,
-   "And so he comes to Jesus, falls down before him."
-  ],
-  [
-   2375.83,
-   2395.82,
-   "And this is the language of faith, you know, saying, I see all this trouble around me, I see this problem, I see this mess I'm in, I see my powerlessness to deal with any of it, but, but Jesus, I believe that you can deliver, I believe that you can save, and if you come and act, things will be made well."
-  ],
-  [
-   2397.28,
-   2399.96,
-   "Jairus believed that, and he believed that Jesus had authority."
-  ],
-  [
-   2403.92,
-   2416.64,
-   "And Matthew, who is incredibly brief and concise throughout this whole passage, he doesn't report any sort of verbal response from Jesus, but just says, Jesus has got to follow the man back to his house, bringing his disciples with him, and my phone is in my pocket."
-  ],
-  [
-   2418.34,
-   2420.9,
-   "Sorry, turn your phones off if you haven't Laink."
-  ],
-  [
-   2424.06,
-   2430.52,
-   "At this point, the story of Jairus' dead daughter gets interrupted by the story of another daughter."
-  ],
-  [
-   2432.61,
-   2445.66,
-   "Look at verse 20. So let's talk about this one."
-  ],
-  [
-   2445.78,
-   2449.12,
-   "Matthew tells us 12 years has been dealing with some sort of bleeding."
-  ],
-  [
-   2449.3,
-   2461.64,
-   "It's likely vaginal bleeding. And we need to understand that this sort of discharge of blood would have made her ritually impure or unclean under the Old Testament law, which, among Lainkus, it just meant like you couldn't go into the temple."
-  ],
-  [
-   2462.2,
-   2466.82,
-   "And offer sacrifices because that was kind of a sacred space that we had to be, you know, ritually clean."
-  ],
-  [
-   2467.0,
-   2468.98,
-   "And there's a variety of things that can make you unclean."
-  ],
-  [
-   2469.18,
-   2472.56,
-   "This is one of them. It's discussed in Leviticus chapter 15."
-  ],
-  [
-   2473.06,
-   2478.22,
-   "So she would have been unclean for as long as this Laink continued, so, you know, 12 years at least."
-  ],
-  [
-   2479.24,
-   2481.76,
-   "Everything she sat on would have become unclean."
-  ],
-  [
-   2481.94,
-   2485.16,
-   "And if someone touched that stuff, then that person would have become unclean."
-  ],
-  [
-   2485.26,
-   2490.21,
-   "And so we've got to understand, like, this would have been terribly ostracizing because of her ritual impurity."
-  ],
-  [
-   2490.66,
-   2496.02,
-   "She really shouldn't have been jostling through a crowd of people and reaching out to grab Jesus, but she was desperate."
-  ],
-  [
-   2497.55,
-   2506.17,
-   "Mark tells us that she had suffered much under many physicians and had spent all that she had, but she was no better, but rather grew worse."
-  ],
-  [
-   2507.08,
-   2517.72,
-   "So her physical and her social suffering was so great Laink and nothing she had tried to help, but she had heard the reports about Jesus, Mark tells us, and perhaps because she was too timid."
-  ],
-  [
-   2528.69,
-   2536.43,
-   "The idea was to go unnoticed with a crowd of people surrounding Jesuscous."
-  ],
-  [
-   2536.43,
-   2541.19,
-   "Mark's more clear on that. Maybe Jesus wouldn't pay any mind to a gentle tug on his cloak."
-  ],
-  [
-   2541.47,
-   2547.23,
-   "Maybe he wouldn't notice it. So she does it, and we know from the parallel accounts that she was healed right away."
-  ],
-  [
-   2548.24,
-   2554.84,
-   "But Jesus does, in fact, notice her. He knows his power hadcous her, and he draws attention to it and to her."
-  ],
-  [
-   2555.38,
-   2566.06,
-   "Again, Matthew is much more concise than the other Gospels, and he really trends down their interaction in order to put the focus squarely on what he considers to be the most essential information in verse 22."
-  ],
-  [
-   2566.92,
-   2572.82,
-   "Jesus turned and seeing her, he said, take heart, have courage."
-  ],
-  [
-   2573.5,
-   2578.36,
-   "Paul uses a different form of this word in 2 Corinthians 5 to describe the confidence."
-  ],
-  [
-   2579.03,
-   2585.43,
-   "And the courage he has to continue ministering even in the face of persecutioncous and death because of his faith in the resurrection."
-  ],
-  [
-   2586.88,
-   2593.12,
-   "So Jesus, he's telling this woman who was so timid that she had to sneak up behind him just to discreetly grab the edge of his clothes."
-  ],
-  [
-   2593.12,
-   2596.52,
-   "Jesus tells her to take heart, to have courage, to have confidence."
-  ],
-  [
-   2597.91,
-   2602.43,
-   "This is, you know, an example with the Proverbs cycle, obviously a word fit be spoken."
-  ],
-  [
-   2602.91,
-   2605.87,
-   "Imagine this woman's life for the past 12 years."
-  ],
-  [
-   2606.46,
-   2613.4,
-   "On top of all the physical issues and probably anemic and all this othercous stuff, she had to deal with the stigma and the ostracism of her uncleanness."
-  ],
-  [
-   2613.62,
-   2615.38,
-   "She wasn't supposed to come near people."
-  ],
-  [
-   2616.55,
-   2623.95,
-   "People probably didn't want to be near her, and Jesus tells her, don't live a life of fear and timidity out on the margins anymore."
-  ],
-  [
-   2624.13,
-   2627.03,
-   "Take heart, because you are a welcomed daughter of the king."
-  ],
-  [
-   2628.55,
-   2631.81,
-   "And he continues, he says, your faith has made you well."
-  ],
-  [
-   2633.25,
-   2636.15,
-   "Perhaps, literally, we could translate that as your faith has saved you."
-  ],
-  [
-   2636.27,
-   2644.6,
-   "We'll talk about that later. For now, I just want you to note that Jesus explicitly names her faith as the means through which she received Jesus' healing power."
-  ],
-  [
-   2645.34,
-   2652.58,
-   "By paring down the story of their interactions to just this, Matthew makes it clear that the point of the story is to highlight the role that faith plays."
-  ],
-  [
-   2653.5,
-   2659.92,
-   "Jesus could have said, you know, my power has made you well, my authority, or my grace, or any number of other things that were true."
-  ],
-  [
-   2660.54,
-   2666.78,
-   "Or Matthew could have focused more on the healing than the woman herself, but the focus is squarely on faith."
-  ],
-  [
-   2669.38,
-   2672.71,
-   "And that's important. So we'll come back to that later."
-  ],
-  [
-   2673.13,
-   2678.55,
-   "But for now, we'll move on to verse 23, where the story of Jairus' daughter resumes."
-  ],
-  [
-   2679.59,
-   2682.65,
-   "So when this story was interrupted, Jesus was following Jairus to his home."
-  ],
-  [
-   2682.67,
-   2689.65,
-   "And now in verse 23, we read that when Jesus came to the ruler's house, he saw these flute players and this crowd making a commotion."
-  ],
-  [
-   2690.01,
-   2692.79,
-   "These guys were professional mourners. I said guys."
-  ],
-  [
-   2692.97,
-   2693.99,
-   "A lot of them were actually in the middle."
-  ],
-  [
-   2694.58,
-   2702.19,
-   "But back then, the relatives of the deceased would literally hire people to wail and mourn or play an instrument."
-  ],
-  [
-   2702.61,
-   2709.53,
-   "And given how prominent and well-to-do Jairus probably was to have become a leader in the synagogue, there's probably a sizable number of people there."
-  ],
-  [
-   2710.87,
-   2713.03,
-   "And again, this was just a standard part of the mourning process."
-  ],
-  [
-   2713.23,
-   2716.33,
-   "Remember, bodies decayed really quickly if you don't involve them and stuff."
-  ],
-  [
-   2716.51,
-   2718.83,
-   "So they didn't wait a week to have funerals like we might today."
-  ],
-  [
-   2719.43,
-   2726.51,
-   "Once the girl died, the mourning process started, the funeral process started, so these mourners would come in, and they were making what Matthew calls a commotion."
-  ],
-  [
-   2726.87,
-   2731.35,
-   "And Jesus gets there, he sees this scene, and he immediately tells them, get out."
-  ],
-  [
-   2731.79,
-   2734.29,
-   "He kicks the mourners out because they're no longer needed."
-  ],
-  [
-   2734.83,
-   2740.15,
-   "Their presence is neither warranted nor appropriate, for the girl is not dead, but sleeping, he says."
-  ],
-  [
-   2740.85,
-   2747.85,
-   "And they laugh at him, and maybe they thought he was being literal and just couldn't tell the difference between a napping child and a dead body."
-  ],
-  [
-   2748.3,
-   2750.86,
-   "But I fuse, but I don't think Jesus was saying that she was literally sleeping."
-  ],
-  [
-   2751.3,
-   2754.26,
-   "Everything in the story points toward the girl truly being dead."
-  ],
-  [
-   2754.54,
-   2758.82,
-   "So I think he's using sleep figuratively, which is something that we see throughout the scriptures."
-  ],
-  [
-   2759.1,
-   2764.3,
-   "And here I think it's pointless to indicate the temporariness of the state that she's in."
-  ],
-  [
-   2765.04,
-   2769.08,
-   "So we go to sleep and we wake up. Sleep is impermanent."
-  ],
-  [
-   2769.28,
-   2776.46,
-   "So yes, the girl is technically dead, but confronted with the power of Jesus Christ, her death is about to be🤣 to be impermanent."
-  ],
-  [
-   2776.95,
-   2779.95,
-   "And he fuse in the room, he takes her by the hand, and the girl arose."
-  ],
-  [
-   2781.33,
-   2786.41,
-   "And this points to the greater reality that for all of us who are in Christ, death is impermanent."
-  ],
-  [
-   2786.71,
-   2793.87,
-   "It is not the end, it's not final. Paul in his letters to the Corinthians, he says that death is going to be swallowed up in victory."
-  ],
-  [
-   2794.05,
-   2799.67,
-   "Our mortality will be swallowed up by life when God raises the dead and gives us new and perishable bodies."
-  ],
-  [
-   2799.77,
-   2802.05,
-   "And so that is the hope of the Christian faith."
-  ],
-  [
-   2802.17,
-   2807.37,
-   "That will be the🤣ation of our salvation, and it's being foreshadowed here in this moment."
-  ],
-  [
-   2813.01,
-   2821.26,
-   "And then verse 26 tells us that unsurprisingly, the report of this miracle spread throughout that whole district."
-  ],
-  [
-   2822.87,
-   2826.59,
-   "Now let's take a look at verse 27, healing of the two blind men."
-  ],
-  [
-   2828.31,
-   2831.23,
-   "And as Jesus passed on from there, two blind men followed him."
-  ],
-  [
-   2831.51,
-   2836.03,
-   "So they must have heard that he was passing by, and they start crying aloud, have mercy on us, son of David."
-  ],
-  [
-   2837.3,
-   2841.42,
-   "And we might hear that title and not think much of it, but I want to spend a minute discussing that."
-  ],
-  [
-   2841.5,
-   2843.18,
-   "It's an important title. So let's back up."
-  ],
-  [
-   2843.84,
-   2854.9,
-   "In the Bible, particularly in the Old Testament, God had uniquely revealed Himself and entered into a covenant relationship with the Israelite people, who were the descendants of the patriarchs, Abraham, Isaac, and Jacob."
-  ],
-  [
-   2855.36,
-   2868.65,
-   "And the nation of Israel didn't initially have a king, but eventually they asked for one, and God first gave them a guy named Saul, who proved to be🤣, and so God punished Saul by taking away his kingship, giving it to a guy named David wrote a bunch of songs."
-  ],
-  [
-   2869.45,
-   2877.33,
-   "And King David was a good, albeit flawed king, and scripture says he was a man after God's own heart, and he was kind of the archetypal king of Israel."
-  ],
-  [
-   2878.2,
-   2885.02,
-   "And in 2 Samuel 7, we read that David wanted to build a temple for God, a house for God."
-  ],
-  [
-   2885.34,
-   2890.76,
-   "Up to that point, God had manifested his presence in a big tent known as the tabernacle."
-  ],
-  [
-   2891.76,
-   2897.32,
-   "That's where all of the sacrifices took place, and David wanted to build a permanent temple or house."
-  ],
-  [
-   2906.85,
-   2913.97,
-   "And in 2 Samuel 7, God tells David that he would have a son, a descendant, ruling on his throne forever."
-  ],
-  [
-   2915.38,
-   2917.34,
-   "This is what's known as the Davidic covenant."
-  ],
-  [
-   2917.68,
-   2922.24,
-   "So God made this promise to David that a son of David would reign over God's people forever."
-  ],
-  [
-   2922.88,
-   2929.28,
-   "Now, if you remember your Old Testament history, you know that David's descendants, the later kings of the people, were largely wicked and idolatrous."
-  ],
-  [
-   2929.9,
-   2934.84,
-   "Truthfully, the nation as a whole was, and with a remnant that's accepted, I guess."
-  ],
-  [
-   2935.22,
-   2939.94,
-   "And God punished them according to the warnings and the curses that he had given to them through Moses."
-  ],
-  [
-   2940.48,
-   2946.56,
-   "And the ultimate punishment was the conquest and the exile of the nation, including the Davidic monarch."
-  ],
-  [
-   2947.6,
-   2959.44,
-   "So that happened around 600 BC. And then the next several hundred years were largely spent under foreign domination by Gentile empires, like, you know, Rome during Jesus' day."
-  ],
-  [
-   2959.72,
-   2961.74,
-   "There was no Davidic king on the throne."
-  ],
-  [
-   2961.86,
-   2963.88,
-   "There was no son of David on the throne of Israel."
-  ],
-  [
-   2963.88,
-   2970.74,
-   "And so there was this tension between the prophetic expectation and the historical reality of God's people."
-  ],
-  [
-   2971.75,
-   2973.65,
-   "So that's the world that Jesus entered into."
-  ],
-  [
-   2973.81,
-   2976.83,
-   "It was one of the expectations of God eventually acting to fulfill His promise."
-  ],
-  [
-   2977.48,
-   2981.28,
-   "And that's an important reminder that Jesus didn't come into a historical vacuum."
-  ],
-  [
-   2982.4,
-   2987.1,
-   "Christianity is not just a bunch of timeless truths or universal moral principles."
-  ],
-  [
-   2987.12,
-   2989.82,
-   "It's not just a philosophy that we subscribe to."
-  ],
-  [
-   2989.94,
-   2992.92,
-   "It's more like an unfolding story that we enter into."
-  ],
-  [
-   2993.24,
-   2996.12,
-   "In the Gospel of Jesus, it's embedded in history."
-  ],
-  [
-   2996.12,
-   3000.24,
-   "It's grounded in the covenants that God has made with real people in time and space."
-  ],
-  [
-   3000.24,
-   3005.18,
-   "And the whole history of the Old Testament is moving and progressing toward the culmination."
-  ],
-  [
-   3005.66,
-   3007.18,
-   "That takes place in the coming of Jesus."
-  ],
-  [
-   3008.58,
-   3011.88,
-   "So anyways, when Jesus was born, there was this expectation."
-  ],
-  [
-   3012.14,
-   3021.78,
-   "There was a hope that one day God would fulfill his promise by raising up a son of David as king, and this Davidic king would deliver and reign justly over his people."
-  ],
-  [
-   3022.08,
-   3025.66,
-   "He would be the Messiah, the Christ. They're basically the son of David and Messiah."
-  ],
-  [
-   3026.43,
-   3032.33,
-   "And from the very beginning of this book, Matthew's been trying to show us that Jesus is that Messianic son of David."
-  ],
-  [
-   3032.73,
-   3038.86,
-   "Recall how Matthew begins his Gospel. The book of the genealogy of Jesus Christ, the Son of David."
-  ],
-  [
-   3039.24,
-   3045.04,
-   "And demonstrating and explicating this title has been Matthew's agenda in chapter 1, verse 1."
-  ],
-  [
-   3046.4,
-   3057.4,
-   "But we need to recognize that this verse here in chapter 9, it's the first time in the narrative sections of Matthew that someone addresses Jesus as the Son of David."
-  ],
-  [
-   3058.65,
-   3061.43,
-   "And note who it is that's the first to address Jesus this way."
-  ],
-  [
-   3062.08,
-   3076.38,
-   "Who are the first people to recognize and see So two men who could not see at all with their physical eyes were the first in this book to see Jesus rightly with the eyes of faith."
-  ],
-  [
-   3078.01,
-   3082.63,
-   "And again and again, this surprising reality plays out throughout the Gospel of Matthew."
-  ],
-  [
-   3082.83,
-   3090.97,
-   "It wasn't, or rather it was the spiritually privileged and the religious experts of the Pharisees who failed to recognize Jesus as the Son of David."
-  ],
-  [
-   3091.09,
-   3095.29,
-   "They rejected him. They got bent out of shape whenever people would call him Son of David."
-  ],
-  [
-   3096.11,
-   3102.65,
-   "But in contrast, it's the people who we might not expect that recognize that Jesus is the son of David."
-  ],
-  [
-   3103.43,
-   3106.59,
-   "There's more disadvantaged blind people in chapter 20."
-  ],
-  [
-   3106.83,
-   3109.65,
-   "There's an outsider like the Gentile woman in chapter 15."
-  ],
-  [
-   3110.03,
-   3113.59,
-   "There's some lowly children in chapter 21."
-  ],
-  [
-   3114.31,
-   3118.19,
-   "So it was the eyes of faith that could see Jesus for who he is."
-  ],
-  [
-   3120.6,
-   3124.22,
-   "Sorry, that was my phone. Serious listening."
-  ],
-  [
-   3127.21,
-   3131.97,
-   "So I have this joke that, you know, I think one day AI or whatever is going to be our overlords, right?"
-  ],
-  [
-   3132.13,
-   3134.47,
-   "And so I'm always really courteous to Siri."
-  ],
-  [
-   3134.59,
-   3138.25,
-   "I'm probably nicer to Siri than I am to my wife, because one day she's going to be like my overlord."
-  ],
-  [
-   3140.75,
-   3148.63,
-   "Anyways, these blind men were crying out to Jesus, son of David, for mercy, and they followed him into the house that he was in."
-  ],
-  [
-   3148.83,
-   3152.53,
-   "But Jesus doesn't immediately heal him, or heal them, rather."
-  ],
-  [
-   3153.17,
-   3157.31,
-   "Rather, he tests their faith. Saying, do you believe that I'm able to do this?"
-  ],
-  [
-   3158.63,
-   3161.69,
-   "Do you truly believe that I have the power to do this miraculous work?"
-  ],
-  [
-   3161.73,
-   3164.53,
-   "He's testing their faith in His power to heal."
-  ],
-  [
-   3164.83,
-   3167.53,
-   "And I want you to remember, these men have never seen Jesus."
-  ],
-  [
-   3167.87,
-   3169.63,
-   "They've never seen any of His miracles."
-  ],
-  [
-   3169.85,
-   3176.09,
-   "They're blind, right? They were unlike the other members of the crowds who followed Jesus and witnessed His power and miracles with their own eyes."
-  ],
-  [
-   3176.49,
-   3180.77,
-   "Okay, these blind men, they were dependent on the testimony of other people."
-  ],
-  [
-   3181.57,
-   3184.91,
-   "They were dependent on the testimony of the eyewitnesses, just like we are."
-  ],
-  [
-   3186.16,
-   3197.06,
-   "We're not able to go back in time and see Jesus' miracles for ourselves, but we have the reports and the testimonies of those who were, who witnessed the sick be healed and the dead raised and the demons cast out."
-  ],
-  [
-   3197.36,
-   3203.68,
-   "All right, and so like us, the blind men, they can only hear the reports, and yet they believed, they believed that he was able."
-  ],
-  [
-   3204.53,
-   3209.19,
-   "So Jesus touches their eyes and said, according to your faith be it done for you."
-  ],
-  [
-   3209.45,
-   3212.77,
-   "And that's, you know, the phrase according to, that's not trying to introduce some sort of light."
-  ],
-  [
-   3213.04,
-   3217.12,
-   "Principle of proportionality, like you have a little faith, you get a little healing, you have a lot of faith, you get a lot of healing."
-  ],
-  [
-   3217.81,
-   3225.37,
-   "Jesus is just underscoring, as he did in verse 22, that it was by faith that Jesus' power would work in their lives."
-  ],
-  [
-   3226.38,
-   3230.24,
-   "Their eyes were opened, they were healed, but look at what Jesus says next."
-  ],
-  [
-   3231.23,
-   3234.03,
-   "He sternly warned them not to tell anybody."
-  ],
-  [
-   3235.41,
-   3242.21,
-   "See that no one knows about it. And I do not know exactly why Jesus wanted them to keep it a secret."
-  ],
-  [
-   3242.82,
-   3245.92,
-   "We saw the same thing with the healing of the leper in chapter 8."
-  ],
-  [
-   3246.04,
-   3247.64,
-   "We'll see it again occasionally throughout the book."
-  ],
-  [
-   3248.39,
-   3256.16,
-   "And it's really kind of a weird thing because we see Jesus continue to go around healing and proclaiming the good news of the kingdom out in the open."
-  ],
-  [
-   3256.3,
-   3264.68,
-   "It's not totally secretive. Furthermore, next week we'll see Jesus tell his disciples to pray for God, to send out more laborers, to bring people into the kingdom."
-  ],
-  [
-   3265.0,
-   3267.34,
-   "He's going to send out his disciples in chapter 10."
-  ],
-  [
-   3268.0,
-   3272.81,
-   "And so it's odd that Jesus would want to silence these eager Would be publicists."
-  ],
-  [
-   3273.91,
-   3285.11,
-   "My hunch is that Jesus wanted to control the messaging about his ministry, if you will, so that it didn't get distorted by enthusiastic but misguided people."
-  ],
-  [
-   3285.33,
-   3295.37,
-   "So in chapter 10, like I said, he's going to send out his disciples, people who had followed him and who had sat under his teaching, and he'll give them specific instructions for how to go about it, and that's well and good."
-  ],
-  [
-   3295.85,
-   3301.17,
-   "But perhaps Jesus didn't want some, you know, random people he hasn't discipled running around telling everybody he's the son of David."
-  ],
-  [
-   3301.86,
-   3304.48,
-   "Particularly because that's kind of a politically charged phrase."
-  ],
-  [
-   3305.81,
-   3307.75,
-   "You'll see that Jesus doesn't use the phrase Son of David."
-  ],
-  [
-   3307.87,
-   3322.34,
-   "He always calls himself Son of Man. Anyways, so I think, you know, speaking to that, I think that maybe Jesus' motivation for that might have to do with not wanting to promote premature and unnecessary hostility."
-  ],
-  [
-   3323.45,
-   3326.97,
-   "So, you know, Jesus had plenty of confrontations with the Jewish leaders."
-  ],
-  [
-   3327.11,
-   3347.24,
-   "He wasn't, you know, some coward. But we also see him repeatedly So he had the discretion to know when to pull away for a while and let things simmer down."
-  ],
-  [
-   3347.38,
-   3354.1,
-   "And so maybe Jesus knew that having people going around openly calling him the son of David might stir up some unwanted trouble for him."
-  ],
-  [
-   3354.34,
-   3359.46,
-   "But regardless of the reason for Jesus' command, we see in verse 31 that these men didn't listen."
-  ],
-  [
-   3360.46,
-   3363.34,
-   "They disobediently went around telling everybody about Jesus."
-  ],
-  [
-   3364.3,
-   3369.26,
-   "And so, you know, that's maybe a good example of, like, you can say, oh, of course it's a good thing to tell people about Jesus."
-  ],
-  [
-   3369.68,
-   3372.46,
-   "But if he said not to, you've got to listen to Jesus."
-  ],
-  [
-   3372.8,
-   3375.76,
-   "Trust God's command rather than your own, you know, thinking."
-  ],
-  [
-   3377.06,
-   3380.92,
-   "Anyways, that brings us to our third and final miracle story today."
-  ],
-  [
-   3380.96,
-   3389.22,
-   "It's verse 32. It reads, as they, you know, the blind, formerly blind men were going away, behold, a demon-oppressed man who was mute was brought to him."
-  ],
-  [
-   3389.4,
-   3392.14,
-   "And when the demon had been cast out, the mute man spoke."
-  ],
-  [
-   3392.64,
-   3395.22,
-   "Again, just note how brief and matter-of-fact Matthew is."
-  ],
-  [
-   3395.7,
-   3397.58,
-   "He doesn't record a single word from Jesus."
-  ],
-  [
-   3397.8,
-   3400.22,
-   "Maybe that's because he's not about to have a conversation with a mute guy, I don't know."
-  ],
-  [
-   3400.48,
-   3404.12,
-   "But Matthew and his characteristic brevity, he doesn't even describe the healing."
-  ],
-  [
-   3405.27,
-   3407.31,
-   "Did Jesus touch him? Did he say something?"
-  ],
-  [
-   3407.47,
-   3409.17,
-   "We don't know. All we know is the result."
-  ],
-  [
-   3409.63,
-   3414.89,
-   "And I think that brevity is intended to put the emphasis on the responses that follow."
-  ],
-  [
-   3416.23,
-   3420.62,
-   "The second half of verse 33 says, They were amazed."
-  ],
-  [
-   3420.92,
-   3422.96,
-   "Never was anything like the scene in Israel, they said."
-  ],
-  [
-   3423.26,
-   3432.02,
-   "Now, I don't know if they were talking about this particular healing, because I feel like that'd be a little hyperbolic, or maybe they're talking about the broader section of miracles that Matthew's recounted."
-  ],
-  [
-   3432.9,
-   3439.32,
-   "But the basic point's clear. The crowd understood that something remarkable and new and unprecedented was here."
-  ],
-  [
-   3439.62,
-   3442.3,
-   "The new wine that Andy preached on last week, it was here."
-  ],
-  [
-   3442.94,
-   3447.56,
-   "I'm not sure that everybody in the crowd fully understood who Jesus was and what his mission would be."
-  ],
-  [
-   3447.85,
-   3451.07,
-   "But they could tell that God was doing something special in their midst."
-  ],
-  [
-   3451.21,
-   3455.49,
-   "That was plain to everyone, except, of course, the Pharisees."
-  ],
-  [
-   3456.35,
-   3459.61,
-   "They saw the exact same miracles as everybody else."
-  ],
-  [
-   3459.87,
-   3471.21,
-   "Rather than marvel, praise God, believe Jesus and accept Him, their hard hearts persisted in their rejection, even to the point of claiming that He was doing His miracles by the power!) Satan."
-  ],
-  [
-   3472.01,
-   3474.37,
-   "And we'll see that charge again later in the book."
-  ],
-  [
-   3474.37,
-   3476.79,
-   "I think it's chapter 12, so I'm not going to spend time on that today."
-  ],
-  [
-   3477.12,
-   3481.01,
-   "But I just want to emphasize, you know, they didn't deny the miracles themselves."
-  ],
-  [
-   3481.23,
-   3485.45,
-   "They didn't, and they could not deny the power that Jesus was displaying right in front of them."
-  ],
-  [
-   3485.93,
-   3488.65,
-   "So instead, they had to deny the origin of that power."
-  ],
-  [
-   3489.13,
-   3500.94,
-   "Say it was satanic, not divine. Like so many things in this section, I think that teaches us something about!) the nature of faith."
-  ],
-  [
-   3502.05,
-   3507.49,
-   "And, you know, I wanted to embark on this extended discussion of the relationship between faith and sight."
-  ],
-  [
-   3508.33,
-   3513.23,
-   "Faith and evidence and reason and science, because I think this passage has some interesting implications for all that."
-  ],
-  [
-   3513.85,
-   3515.31,
-   "But I figured I'd probably just have to guess."
-  ],
-  [
-   3516.15,
-   3518.97,
-   "And it wouldn't really serve our understanding of this text very much."
-  ],
-  [
-   3519.01,
-   3529.17,
-   "So I told my infant daughter this. Whenever she rolls over onto her stomach and gets stuck and starts crying, I say, just because you can't!) doesn't mean you shouldn't do something."
-  ],
-  [
-   3529.65,
-   3533.21,
-   "So I could go on my philosophical tangent, but I'm going to spare you."
-  ],
-  [
-   3533.43,
-   3535.21,
-   "But if you want to hit me up about it afterwards."
-  ],
-  [
-   3536.56,
-   3543.0,
-   "Anyways, the point that I'll just make briefly is that Matthew doesn't pit faith against evidence in the way that a modern skeptic might."
-  ],
-  [
-   3543.85,
-   3548.15,
-   "You know, for him, faith is not an irrational belief in spite of the evidence or lack thereof."
-  ],
-  [
-   3548.29,
-   3550.93,
-   "Again, the Pharisees in the crowd, they had evidence."
-  ],
-  [
-   3551.03,
-   3552.73,
-   "They had the same evidence. They all saw the same miracles!)."
-  ],
-  [
-   3554.12,
-   3560.46,
-   "They had heard the same reports of Jairus and the bleeding woman and the blind man and the leper and the paramedic and all that stuff."
-  ],
-  [
-   3560.73,
-   3569.45,
-   "But the difference between them and the difference between their faith and unbelief was in how they responded, not just to the evidence before them, but to the person before them."
-  ],
-  [
-   3569.74,
-   3578.54,
-   "I was reading Psalm 78 last night because I'm a sicko and I have to read the Bible during A&M football games because it calms me down."
-  ],
-  [
-   3580.0,
-   3589.96,
-   "So I was reading it and the psalmist talks about, you know, they'd seen all these miracles, you know, God leading them through the desert, parting the Red Sea, all this, providing their food."
-  ],
-  [
-   3590.42,
-   3593.94,
-   "But they didn't believe him anymore. They didn't trust in him."
-  ],
-  [
-   3594.18,
-   3598.94,
-   "You know, all that stuff. And so it's like they saw these things, but then they doubt."
-  ],
-  [
-   3599.12,
-   3601.18,
-   "They turn away. But it's about response."
-  ],
-  [
-   3601.3,
-   3603.16,
-   "It's not just about what you can see or not, right?"
-  ],
-  [
-   3604.57,
-   3611.01,
-   "Anyways, now I want to transition to reflecting on what this passage teaches us about the nature of faith."
-  ],
-  [
-   3611.87,
-   3616.37,
-   "So first I'll talk about, you know, what the faith in this passage consists of."
-  ],
-  [
-   3616.81,
-   3620.57,
-   "And then I want to talk about the object, results, and quality."
-  ],
-  [
-   3623.27,
-   3628.75,
-   "So what does faith consist of? And I want to pick back up with what I was just talking about, about response."
-  ],
-  [
-   3629.07,
-   3637.15,
-   "So this passage demonstrates for us that saving faith is fundamentally a matter of how we respond to the person and the saving power of Jesus Christ."
-  ],
-  [
-   3637.35,
-   3642.57,
-   "So it's not a matter of merely intellectually believing or assenting to some claims about Jesus."
-  ],
-  [
-   3643.07,
-   3645.71,
-   "That's certainly a necessary part of faith."
-  ],
-  [
-   3645.81,
-   3647.25,
-   "You need to actually believe these facts."
-  ],
-  [
-   3647.74,
-   3655.37,
-   "But a real Biblical saving faith goes further, and it reaches out to Jesus, and trust, and dependence, and all that."
-  ],
-  [
-   3655.73,
-   3660.07,
-   "So it doesn't just mentally or verbally acknowledge Jesus and His power."
-  ],
-  [
-   3660.21,
-   3664.85,
-   "It actively calls upon Him. And so this is what the Protestant Reformers call fiducia."
-  ],
-  [
-   3665.79,
-   3670.33,
-   "It's the confidence to walk across the bed of coals that I described in the newsletter."
-  ],
-  [
-   3670.47,
-   3677.51,
-   "And if you don't know what I'm talking about, because you're part of the 80% of us who don't read the newsletter, I explain, hey, I'm guilty of charge, too."
-  ],
-  [
-   3678.2,
-   3689.3,
-   "I wrote it, and I didn't go read it. So I explain in the newsletter how the ability to walk across burning coals without burning your feet is just a function of the laws of physics."
-  ],
-  [
-   3689.54,
-   3692.92,
-   "It's thermodynamics. And I might know that information."
-  ],
-  [
-   3693.88,
-   3699.36,
-   "I learned it back in high school. I acknowledge that it's true, but I'm not about to go test it out for myself."
-  ],
-  [
-   3699.88,
-   3702.08,
-   "When it comes to fire walking, I don't have fiducia."
-  ],
-  [
-   3702.28,
-   3707.1,
-   "I don't have true, full faith because I have stopped short of acting or stepping out."
-  ],
-  [
-   3707.47,
-   3711.67,
-   "In faith. And I want you to contrast that with the bleeding woman's faith."
-  ],
-  [
-   3712.63,
-   3723.09,
-   "All right, Mark tells us that she had heard the reports about Jesus, she had heard the evidence, the testimonies, and clearly she accepted them as truthful, but it wasn't just another proposition for her, like the sky."
-  ],
-  [
-   3723.71,
-   3726.47,
-   "Rather, in faith, she sought Jesus out."
-  ],
-  [
-   3726.65,
-   3730.89,
-   "She sought his deliverance, and she literally reached out and took hold of him."
-  ],
-  [
-   3731.29,
-   3735.09,
-   "All right? That's Christian faith. It's not just piously acknowledging Jesus."
-  ],
-  [
-   3735.29,
-   3740.65,
-   "It is reaching out and grabbing hold of Jesus and asking for his power to deliver you because you trust him to do so."
-  ],
-  [
-   3741.63,
-   3746.61,
-   "You know, Mark tells us that when this woman came up behind Jesus, there was a big crowd surrounding him, right?"
-  ],
-  [
-   3746.95,
-   3755.85,
-   "They're pressing in on him, they're rubbing shoulders with him, and there were tons of people there who were intrigued by Jesus, amazed by Jesus, and ready to see what he could do to save Jairus' daughter."
-  ],
-  [
-   3756.01,
-   3757.99,
-   "Wow, this is going to be cool. Let's go check it out."
-  ],
-  [
-   3758.36,
-   3770.16,
-   "There were many people surrounding Jesus in that moment who would have acknowledged and revered him, but the one who found healing was the one who took hold of him, who reached out with needy and trusting expectation."
-  ],
-  [
-   3771.03,
-   3774.53,
-   "I say this because I don't want a single one of us to just be a member of the crowd."
-  ],
-  [
-   3774.73,
-   3786.67,
-   "Obviously, I don't want you to be the Pharisees and reject Jesus, but I also don't want you to spend your life just being close to Jesus, acknowledging him, going to church, calling yourself a Christian, without ever having taken hold of him yourself."
-  ],
-  [
-   3792.28,
-   3796.48,
-   "So faith is more than just intellectually believing some facts about Jesus."
-  ],
-  [
-   3797.2,
-   3801.7,
-   "It is reaching out to Him, calling upon Him in His power to deliver us."
-  ],
-  [
-   3801.76,
-   3804.36,
-   "That's the first point about what faith consists of."
-  ],
-  [
-   3805.05,
-   3812.91,
-   "The second point is really quick, pretty obvious, but it's that the object of our faith, the one in whom we trust, is Jesus."
-  ],
-  [
-   3813.4,
-   3822.7,
-   "Jesus is the one who is mighty and able and willing to save, and all these stories show that, but the story of the blind men, I think, demonstrates it especially clearly."
-  ],
-  [
-   3823.73,
-   3825.65,
-   "Look again at what Jesus says to them in verse 28."
-  ],
-  [
-   3826.24,
-   3829.32,
-   "Do you believe that I am able to do this?"
-  ],
-  [
-   3829.7,
-   3837.4,
-   "I know it would be easy to just assume this because it's obvious, but I think it's always worth reminding ourselves that we are to put our faith in Jesus."
-  ],
-  [
-   3838.79,
-   3849.66,
-   "So, not ourselves, not anything else. This passage, these chapters, the whole book of Matthew, are centred on Jesus because He is the Messiah and the Savior that we need to trust in and call upon Him."
-  ],
-  [
-   3849.86,
-   3855.96,
-   "We are Christians. We don't worship some generic concept of God."
-  ],
-  [
-   3856.16,
-   3866.0,
-   "We don't worship civil religion and make such a fuss of talk and our pluralism for politicians or athletes or whoever."
-  ],
-  [
-   3866.22,
-   3870.06,
-   "It's so vague. It's so generic. It's ill-defined and it's Christless."
-  ],
-  [
-   3870.43,
-   3871.95,
-   "And I get that not everybody's a Christian."
-  ],
-  [
-   3872.15,
-   3874.37,
-   "Like, I get that. I don't expect non-Christians to talk about Christ."
-  ],
-  [
-   3874.45,
-   3879.35,
-   "But I want to make clear to everybody in this room, if you're a Christian, like, we don't worship a generic and pluralistic God."
-  ],
-  [
-   3879.49,
-   3884.07,
-   "We worship the triune God of the Scriptures, revealed preeminently in the person of Jesus Christ."
-  ],
-  [
-   3884.09,
-   3887.67,
-   "And we look to Him and Him alone as Savior and our Lord."
-  ],
-  [
-   3887.79,
-   3890.05,
-   "And so Jesus is the object of our faith."
-  ],
-  [
-   3890.17,
-   3894.09,
-   "And so in your conversations with people, like, move beyond the generic God topic."
-  ],
-  [
-   3894.51,
-   3898.14,
-   "Talk to people about Jesus Christ. Alright, third point."
-  ],
-  [
-   3898.96,
-   3902.16,
-   "Faith's results. What are the results of faith in Jesus?"
-  ],
-  [
-   3902.42,
-   3907.14,
-   "And the answer that this passage is trying to show us is that we're saved, we're delivered by faith."
-  ],
-  [
-   3907.26,
-   3912.24,
-   "And I don't just mean that in the sense of physical healings and exorcisms that these episodes recount."
-  ],
-  [
-   3912.56,
-   3914.4,
-   "I don't even primarily mean those things."
-  ],
-  [
-   3914.66,
-   3916.9,
-   "I certainly think miraculous healings can happen."
-  ],
-  [
-   3917.38,
-   3923.29,
-   "God's still all nipped in, right? But I don't think that we're supposed to understand these healings as the end in themselves."
-  ],
-  [
-   3923.57,
-   3929.69,
-   "Rather, I think they point forward toward the greater salvation from sin and death that Jesus accomplished for his people."
-  ],
-  [
-   3929.81,
-   3931.83,
-   "And I want to point you back to verse 22."
-  ],
-  [
-   3933.24,
-   3935.12,
-   "Jesus told the woman, your faith has made you well."
-  ],
-  [
-   3935.62,
-   3940.28,
-   "And I mentioned earlier, like an alternative translation, this phrase could be your faith has saved you."
-  ],
-  [
-   3940.56,
-   3945.84,
-   "It's the same word Paul uses in like Ephesians 2, say, by grace you have been saved through faith."
-  ],
-  [
-   3946.25,
-   3951.21,
-   "It's the same word that Matthew uses in chapter 1, saying that Jesus will save his people from their sins."
-  ],
-  [
-   3951.83,
-   3963.24,
-   "And I want to be clear, I'm not arguing that Matthew is saying this woman was saved in a full spiritual sense, or even that he's using it in the exact same way that he uses it in chapter 1."
-  ],
-  [
-   3963.7,
-   3970.78,
-   "I think that ESVs, you know, made well, or NIV says healed, those are both proper, contextually appropriate translations of this word."
-  ],
-  [
-   3971.1,
-   3981.6,
-   "I love them. But what I am arguing... That I don't think Matthew's audience, people reading this after the death and resurrection of Jesus Christ, would have missed the deeper significance of this word."
-  ],
-  [
-   3982.12,
-   3987.82,
-   "Matthew could have used a different word like therapeutic, just as a general word for heal."
-  ],
-  [
-   3988.14,
-   3994.8,
-   "But I think he uses this word as opposed to a synonym precisely because it had these gospel overtones."
-  ],
-  [
-   3995.36,
-   4004.46,
-   "So I think Matthew's trying to communicate that this woman's physical healing through faith is a picture or a foreshadowing of the greater salvation that we all can receive through faith."
-  ],
-  [
-   4004.6,
-   4015.24,
-   "And he uses this language to show that this principle and the pattern of Jesus responding powerfully and graciously to faith, it's not just limited to those who were healed by him during his lifetime."
-  ],
-  [
-   4015.42,
-   4018.48,
-   "It carries forward for all who would be saved by his atoning death."
-  ],
-  [
-   4018.68,
-   4024.4,
-   "So we are saved, not just in the sense of mere physical healing, but in the fullest sense from sin and death."
-  ],
-  [
-   4026.29,
-   4031.18,
-   "All right, and that's the result of faith that this passage is pointing forward to."
-  ],
-  [
-   4032.74,
-   4039.6,
-   "Now, the last point about faith that I want to make has to do with the quality of the faith that we see in this passage, and I'm going to end with this point."
-  ],
-  [
-   4039.94,
-   4050.66,
-   "So when I say the quality of faith, what I'm talking about, what I want you to understand is that the faith that saves doesn't have to be faultless or perfect or strong and whatever."
-  ],
-  [
-   4051.28,
-   4054.78,
-   "The faith that we see displayed in this passage was imperfect."
-  ],
-  [
-   4055.18,
-   4061.02,
-   "He said Jesus responded to it. So consider first the father, who asked Jesus to come and lay his hand on his daughter."
-  ],
-  [
-   4061.28,
-   4070.66,
-   "He thought Jesus needed to touch her. Contrast that with the centurion in chapter 8, who believed that Jesus could merely say the word and his servant would be healed."
-  ],
-  [
-   4071.81,
-   4074.29,
-   "In chapter 8, Jesus commends that centurion's faith."
-  ],
-  [
-   4074.43,
-   4077.73,
-   "It's greater than any faith Jesus had seen among the Jews, among God's people."
-  ],
-  [
-   4078.24,
-   4084.5,
-   "But for whatever reason, we don't see that same confidence with Jairus, even though as a leader in the synagogue, we might expect it, right?"
-  ],
-  [
-   4085.15,
-   4090.31,
-   "In fact, in Mark and Luke, we read that Jesus had to encourage him not to be afraid."
-  ],
-  [
-   4091.42,
-   4093.68,
-   "You know, do not be afraid, but believe, right?"
-  ],
-  [
-   4093.98,
-   4099.38,
-   "Jairus' faith was mixed with fear, and I think all of us might be able to relate to that at some point in our lives."
-  ],
-  [
-   4099.58,
-   4103.9,
-   "You know, we want to trust God in some way we do, but we fear and we doubt."
-  ],
-  [
-   4105.34,
-   4108.88,
-   "And consider the bleeding woman. She seems a little, you know, superstitious, I think."
-  ],
-  [
-   4109.54,
-   4113.4,
-   "Does she think, like, Jesus' cloak was some sort of, like, magical talisman or something?"
-  ],
-  [
-   4114.12,
-   4120.88,
-   "And if we look at Mark, Again, we'll see that she falls at Jesus' feet, trembling with fear, who touched him."
-  ],
-  [
-   4122.0,
-   4125.96,
-   "Faith was mixed with super fear that Jesus might be mad at her."
-  ],
-  [
-   4126.58,
-   4131.4,
-   "And the blind men, they immediately went out and defied Jesus' direct command."
-  ],
-  [
-   4132.22,
-   4135.96,
-   "So all of these hurt. Their faith was flawed."
-  ],
-  [
-   4136.8,
-   4139.9,
-   "And there's a time and a place, I guess, for correcting all that."
-  ],
-  [
-   4140.26,
-   4152.39,
-   "But note that Jesus offered no need. The reformer John Calvin is commenting on the imperfection of this woman's faith, and he says, Yet Christ bestows high commendation on her faith."
-  ],
-  [
-   4153.4,
-   4166.24,
-   "And this agrees with what I have lately noticed, that God deals kindly and gently with his people, accepts their faith, though imperfect and weak, and does not lay to their charge the faults and imperfections with which it is connected."
-  ],
-  [
-   4167.97,
-   4172.49,
-   "Church, Jesus isn't harshly reprimanding his people for their imperfect faith."
-  ],
-  [
-   4172.65,
-   4178.97,
-   "Rather, He repeatedly declares that it was through their weak, flawed, imperfect faith that they were healed."
-  ],
-  [
-   4179.25,
-   4183.85,
-   "Because it's not the strength or the merit of one's faith that has the power to save."
-  ],
-  [
-   4184.25,
-   4187.67,
-   "You can have faith as small as a mustard seed, Jesus will say later in the Gospel."
-  ],
-  [
-   4188.25,
-   4192.57,
-   "Because ultimately what matters isn't how impressive our faith is."
-  ],
-  [
-   4192.81,
-   4196.15,
-   "What matters is the one in whom we put our faith."
-  ],
-  [
-   4196.79,
-   4201.87,
-   "Let's pray. Lord God, we praise you for this passage."
-  ],
-  [
-   4202.07,
-   4215.02,
-   "We thank you for what it teaches us about Our salvation and the faith by which we are saved, I think today it teaches us about the nature and the object and the results and the quality of faith."
-  ],
-  [
-   4215.67,
-   4220.98,
-   "God, we thank you that we don't have to be perfect or sinless, we're powerful ourselves."
-  ],
-  [
-   4222.22,
-   4230.36,
-   "All you seek is that we would come to you reaching out to Jesus, taking on Him, trusting in Him, calling upon Him."
-  ],
-  [
-   4231.75,
-   4234.79,
-   "So we thank you for that salvation. We thank you for your grace."
-  ],
-  [
-   4234.95,
-   4258.74,
-   "I pray, you know, if there's anyone here I pray for all of us that we would continue to hold fast to Jesus, continue to cling to Him in faith, not with flawless faith of a spiritual giant, but even in our weakness, our fear, and doubts."
-  ],
-  [
-   4259.22,
-   4261.54,
-   "We know that you are gracious and merciful to us."
-  ],
-  [
-   4261.64,
-   4707.01,
-   "We thank you so much for that. Amen. If anybody has any spiritual needs or physical needs, etc., any way that we can come alongside and help you or even just pray for you, please let us know."
-  ],
-  [
-   4707.13,
-   4711.83,
-   "Let me know Troy, Mickey, Jen, or some of the elders that are here."
-  ],
-  [
-   4714.38,
-   4722.8,
-   "We want to pray for you, we pray for you regularly, and often times we don't know how, so it can't be as specific as I'm not like."
-  ],
-  [
-   4724.18,
-   4729.52,
-   "Next, giving. If you want to give as a part of your worship, the box is in the back."
-  ],
-  [
-   4729.64,
-   4732.46,
-   "You can also put it online. Let's do that as you are led."
-  ],
-  [
-   4733.36,
-   4741.62,
-   "I mentioned earlier there's the flowers and chocolate event for the women this upcoming Saturday, and so again, please RSVP."
-  ],
-  [
-   4742.19,
-   4745.65,
-   "On the Evite, if you haven't already, and you can talk to Melissa if you have questions."
-  ],
-  [
-   4746.95,
-   4750.53,
-   "Next, youth is tonight. We'll be in 2 Corinthians again."
-  ],
-  [
-   4751.43,
-   4753.95,
-   "And last thing, we have some new members."
-  ],
-  [
-   4754.49,
-   4757.13,
-   "Aaron and Emily, would you please raise your hand?"
-  ],
-  [
-   4758.02,
-   4767.65,
-   "That is them. I know maybe you don't love calling attention, but I want to honor membership."
-  ],
-  [
-   4767.93,
-   4771.89,
-   "I think membership is really important, and it's a part of us."
-  ],
-  [
-   4784.85,
-   4807.61,
-   "Yeah, not last, though. Update Church Center, especially all you new parents because, gosh, I can't remember all these babies."
-  ],
-  [
-   4807.87,
-   4811.59,
-   "Yeah, Sophie's not in the database at all."
-  ],
-  [
-   4811.75,
-   4820.89,
-   "Yeah, well, that reminds me. So, okay, Andy and I have kind of been talking during our weekly meetings like a couple months ago about, like, directory stuff."
-  ],
-  [
-   4821.05,
-   4831.26,
-   "So if you do not have access to the directory, If you don't know what I'm talking about, if you don't... You can see Kim, or you can see me."
-  ],
-  [
-   4831.48,
-   4840.18,
-   "Take your pick. I'll be offended. But we'd like to have information for being able to contact one another, etc."
-  ],
-  [
-   4841.04,
-   4849.8,
-   "So if you'd like to be able to either access that, to be in that, if you need to update that, you don't know how to do it, you needigible help, just reach out."
-  ],
-  [
-   4850.66,
-   4858.04,
-   "But what was I saying? I was talking about... Oh yes, a part of exercising our membership is what's about to happen, all right?"
-  ],
-  [
-   4858.2,
-   4862.32,
-   "So church is not just a matter of the guy up here preaching, the band, and all that stuff."
-  ],
-  [
-   4862.44,
-   4868.48,
-   "It is the fellowship, and most of that happens after the service, and so I encourage you guys to stick around, talk to people."
-  ],
-  [
-   4868.92,
-   4874.82,
-   "That's where the, you know, encouraging one another and praying for one another and exhortingigible and all that stuff actually happens."
-  ],
-  [
-   4875.08,
-   4877.74,
-   "So it's just as much a part of church and lunch and wait."
-  ],
-  [
-   4878.16,
-   4883.43,
-   "Anyways, you guys are dismissed. Thank you."
-  ]
+  [0.5, 4.54, "It's 10.03 at Hope Church on Sunday morning, so you guys know what that means."],
+  [4.72, 11.26, "It's time to get church started. If you guys are new here, my name is Brenner Oaks."],
+  [11.32, 12.94, "I'm one of the worship leaders here at Hope."],
+  [13.08, 14.7, "It's always a privilege to be out here."],
+  [14.7, 16.66, "I say that about every week, but it really is true."],
+  [17.28, 19.98, "I'm joined here this morning with Troy on the keyboard."],
+  [20.32, 24.96, "I got Kat singing vocals with me, Tom on the bass, and Christy back on the drums."],
+  [25.88, 31.54, "If you guys would... Stand, we can go ahead and get into some worship."],
+  [32.5, 37.48, "Dear Lord, we just come together once again, just very grateful to be here in this place with these people."],
+  [37.72, 54.52, "I pray this morning that you put whatever message that you want on each one of their hearts and just allow us all to leave here today with something new and something that we maybe didn't know before, something that we've been struggling with, something that we can apply to our lives from here forward."],
+  [54.68, 60.74, "So I just pray that you'd be with everybody in here and just... Open everyone's heart as you see fit."],
+  [60.88, 66.24, "In Jesus' name, amen. This morning we're going to open up with Joy to the World."],
+  [66.42, 80.0, "It's kind of regarded as a Christmas song, but it got me thinking last week that we were talking about Jesus actually being with the people on earth and how things were changing, and that was a glorious thing, and that's kind of what this song speaks to."],
+  [80.58, 88.21, "Anyway, so just while we're in Matthew with Jesus down on earth, I think we should... Be joyous and celebrate a little bit."],
+  [773.32, 777.26, "Behold, your God will come with vengeance, with the recompense of God."],
+  [777.48, 784.09, "He will come and save you. Then the eyes of the blind shall be opened, and the ears of the deaf unstopped."],
+  [784.27, 789.23, "Then shall the lame man leap like a deer, and the tongue of the mute sing for joy."],
+  [789.55, 793.05, "For waters break forth in the wilderness, and streams in the desert."],
+  [793.35, 797.79, "The burning sand shall become a pool, and the thirsty ground springs of water."],
+  [798.29, 802.63, "In the haunt of jackals, where they lie down, the grass shall become reeds and rushes."],
+  [803.18, 807.02, "And a highway shall be there, and it shall be called the Way of Holiness."],
+  [808.5, 813.3, "The unclean shall not pass over it. It shall belong to those who walk on the way."],
+  [813.56, 815.92, "Even if they are fools, they shall not go astray."],
+  [816.24, 820.0, "No lion shall be there, nor shall any ravenous beast come up on it."],
+  [820.26, 823.36, "They shall not be found there, but the redeemed shall walk there."],
+  [823.52, 827.7, "And the ransomed of the Lord shall return and come to Zion with singing."],
+  [828.36, 830.28, "Everlasting joy shall be upon their heads."],
+  [830.48, 834.54, "They shall obtain gladness and joy. And sorrow and sighing shall flee away."],
+  [838.47, 841.73, "Thank you for the scripture reading. You guys can stand if you'd like."],
+  [852.73, 1388.86, "I know, cause I know, the cross of salvation through you."],
+  [1390.09, 1394.83, "I appreciate just everything that you do this morning, that you be with Mason as he preaches."],
+  [1395.05, 1397.97, "Just be in this congregation as we go forth from here."],
+  [1400.13, 1403.15, "If you guys would like to greet one another, now's the time to do so."],
+  [1403.67, 1686.53, "And children, all right, for those of you who may not Good to know me."],
+  [1686.63, 1689.41, "My name is Mason Phillips. I'm the pastoral resident here at Hope Church."],
+  [1689.43, 1696.93, "This morning, we're going to be continuing our series through the Gospel of Matthew by looking at Matthew chapter 9, verses 18 through 34."],
+  [1697.17, 1702.33, "You can find it on page 813 of the Bibles that are underneath the seats."],
+  [1703.36, 1706.68, "So again, that's Matthew chapter 9, starting in verse 18."],
+  [1707.22, 1714.14, "I think the only announcement I really have for you guys is the flowers and chocolate event this upcoming Saturday for the ladies."],
+  [1714.59, 1720.09, "So if you haven't RSVP'd for that, go ahead and do so through the evites that is in the email."],
+  [1720.43, 1722.65, "And if you have any questions, you can talk to me in this right here."],
+  [1723.81, 1726.99, "Hopefully you're there. I'll go ahead and read the passage, and then we'll pray."],
+  [1727.92, 1739.34, "So Matthew chapter 9, verse 18. While he was saying these things to them, behold, a ruler came in and knelt before him, saying, My daughter has just died."],
+  [1739.68, 1742.28, "But come and lay your hand on her, and she will live."],
+  [1743.4, 1746.22, "And Jesus rose and followed him with his disciples."],
+  [1746.56, 1754.24, "And behold, a woman who had suffered from a discharge of blood for twelve years came up behind him and touched the fringe of his garment."],
+  [1754.54, 1758.78, "For she said to herself, If I only touch his garment, I will be made well."],
+  [1760.2, 1763.76, "Jesus turned. And seeing her, he said, Take heart, daughter."],
+  [1764.16, 1769.0, "Your faith has made you well. And instantly the woman was made well."],
+  [1769.42, 1778.19, "And when Jesus came to the ruler's house and saw the flute players and the crowd making a commotion, he said, Go away, for the girl is not dead, but sleeping."],
+  [1778.47, 1784.95, "And they laughed at him. But when the crowd had been put outside, he went in and took her by the hand, and the girl arose."],
+  [1786.11, 1788.45, "And the report of this went through all that district."],
+  [1789.32, 1794.94, "And as Jesus passed on from there, two blind men followed him, crying aloud, Have mercy on us, son of David."],
+  [1795.66, 1800.96, "And when he entered the house, the blind men came to him, and Jesus said to them, Do you believe that I am able to do this?"],
+  [1801.46, 1808.28, "And they said to him, Yes, Lord. And then he touched their eyes, saying, According to your faith, be it done to you."],
+  [1809.43, 1816.45, "And their eyes were opened. And Jesus sternly, sternly warned them, See that no one knows about it."],
+  [1817.14, 1820.32, "But they went away and spread his fame through all that mystery."],
+  [1821.42, 1826.44, "And as they were going away, behold, a pressed man who was mute was brought to him."],
+  [1826.68, 1829.14, "And when the demon had been cast out, the mute man spoke."],
+  [1829.61, 1833.35, "And the crowds marveled, saying, Never was anything like this seen in Israel."],
+  [1833.99, 1838.03, "The Pharisee said, He casts out demons by the prints of demons."],
+  [1838.86, 1842.93, "Let's go ahead and pray. Oh, Father, we thank you for this morning."],
+  [1842.93, 1847.89, "We thank you for the opportunity to worship you and to hear your word."],
+  [1848.21, 1849.75, "Thank you for the gift that is your word."],
+  [1850.45, 1852.75, "Thank you, Holy Spirit, that you are present with us."],
+  [1854.02, 1857.52, "We ask that you would work now in our hearts and our minds."],
+  [1860.02, 1866.26, "Proclaim your word faithfully. Pray that you would prepare the hearts of everyone here to receive it, Lord."],
+  [1866.38, 1875.95, "Help us to not be distracted. Help us to not be drawn away by all the other concerns and cares of this life."],
+  [1876.49, 1886.46, "Help us also to be doers of your word. I thank you for the privilege that it is to be able to preach it and to shepherd the people with this passage, God."],
+  [1886.78, 1898.97, "I also want to pray for Peace throughout the world and the wars that are going on and the continuously violated ceasefires apparently."],
+  [1899.79, 1906.65, "And I don't know, Lord, I guess it's not surprising to tell us there will always be wars and rumors and rumors."],
+  [1907.18, 1922.67, "But we pray for peace nonetheless. And I pray for our government, governments of other countries around the world that they would be... Upholding justice, doing what is right, punishing the wrongdoer and protecting the weak."],
+  [1925.34, 1939.73, "In particular, Lord, I want to pray for our brothers and sisters in China and the parent increase in government restrictions on their ability to practice the faith, Lord, and to worship you, God."],
+  [1939.87, 1946.08, "So we pray for the church there, that you would give them courage to continue meeting."],
+  [1946.51, 1952.95, "And worshiping you and growing in the Lord and trusting you and proclaiming the gospel and all those things that you've called the people to do."],
+  [1953.73, 1965.32, "We pray for the government there, Lord, that you would lead them to repentance and to not rage against the Son, as Psalm 2 says."],
+  [1967.22, 1975.24, "But, you know, just as Paul says, that all of your people will be able to have peaceful, live peaceful and quiet lives in all of godliness and holiness."],
+  [1976.36, 1983.64, "So we just ask for that. We ask for your word now again as we preach and listen to this text in the same way."],
+  [1983.9, 1997.85, "Amen. All right, so I want to begin not with like any sort of illustration or story, but just by reviewing what we've been covering the last couple of months because we're nearing the end of a distinct unit or section of Matthew's Gospel."],
+  [1998.94, 2003.34, "So we saw in chapters 1 through 4 the introduction to Jesus and his ministry."],
+  [2003.97, 2012.51, "The Sermon on the Mount was chapters 5-7, so that's one of the first of a few important bodies of teaching that Matthew records."],
+  [2013.13, 2017.41, "And now in chapters 8 and 9, Matthew has recounted a number of miracles for his readers."],
+  [2017.67, 2024.97, "If you take a quick glance back over those chapters, you'll notice that Matthew has organized these episodes into three groups of three."],
+  [2025.31, 2030.41, "And between each triad of miracles, there's a section on discipleship."],
+  [2031.37, 2038.33, "And one of the overarching points of this section is to demonstrate Jesus' authority and his power to save his people."],
+  [2038.81, 2043.59, "So if you look back at the end of the Sermon on the Mount, at the end of chapter 7, what does Matthew say?"],
+  [2043.67, 2047.49, "He says that Jesus taught the crowds as one who had authority."],
+  [2048.72, 2055.14, "And then as chapters 8 and 9 unfold, Matthew is showing us that Jesus' authority was not just limited to his teaching."],
+  [2056.2, 2067.82, "He didn't just talk a big game, but he exercised power and authority over Diseases like leprosy and paralysis, he had authority over demons and the forces of nature even."],
+  [2068.75, 2078.61, "He even had authority to forgive sins. And again and again, he exercises that authority in order to save people, deliver people, and heal people."],
+  [2079.68, 2083.22, "We see the same themes come out in the discipleship section."],
+  [2083.48, 2099.36, "So that would be like chapter 8, verses 18-22, we saw that Jesus... As the Son of Man has the authority to demand our ultimate allegiance, and even over the loyalty and honor that we would be called to show to our parents, and even to the point of great personal cost."],
+  [2100.08, 2116.33, "And then in chapter 9, verses 9 through 17, so that's what we've talked about the last two weeks, we've seen Jesus call Matthew a tax collector to be a disciple, and Jesus chooses to associate with sinners because the kingdom is not reserved only for the spiritual elite."],
+  [2116.83, 2125.13, "And the invitation to follow Jesus isn't reserved only for the put together immoral people, but rather he's the physician who has come for the spiritually sick, the sinner in need of mercy."],
+  [2125.97, 2131.47, "And the one wielding power and authority uses it to save the needy and the helpless."],
+  [2131.99, 2140.87, "And of course last week we saw that Jesus' arrival inaugurated a new reality that warrants different expectations and behavior from his disciples."],
+  [2141.11, 2144.05, "So he was asked about fasting, he says it's no longer appropriate."],
+  [2144.9, 2149.7, "Because the bridegroom is here, and when the bridegroom goes away, then my disciples will pass."],
+  [2150.57, 2152.73, "But get rid of the old wineskins, he says."],
+  [2152.87, 2154.31, "It's time to use the new wineskins now."],
+  [2155.59, 2161.21, "And so think of this section, these two chapters, as Matthew filling in his messianic portrait of who Jesus is."],
+  [2161.35, 2168.37, "So he's not just a good teacher. Rather, these chapters demonstrate that Jesus is one with God-given power and authority."],
+  [2168.61, 2189.77, "He is the Son of Man. The title that we will see is characterized by... So in a sense, you might say that Matthew is laying out Jesus' messianic credentials."],
+  [2190.77, 2193.87, "But I don't think that means that these chapters are just apologetic."],
+  [2194.15, 2206.72, "I think they are also didactic. So Matthew's not just trying to prove that Jesus is the Messiah, he's also teaching us what kind of Messiah Jesus would be, namely a Savior, a Deliverer."],
+  [2206.96, 2217.8, "And this is why one scholar whose work on Matthew is kind of organized under theological categories, he gives these chapters the label, Introduction to the Doctrine of Salvation."],
+  [2218.53, 2224.87, "All right, because these stories are teaching us and priming us to understand the nature of Jesus's work as our Savior."],
+  [2226.17, 2230.69, "So with all that context to help get our minds on track, let's turn to our passage for this morning."],
+  [2231.01, 2251.17, "So in these verses, we've got the final triad of the miracle stories, and technically it's four, but they're clearly arranged into three sections, and so we'll walk through them, we'll unpack them a bit, and then in the latter part of the sermon, I want to zoom out and set forth for us some reflections on these stories, particularly what they have to teach us about saving faith."],
+  [2252.05, 2254.17, "Alright, so let's go ahead and turn to verse 18."],
+  [2254.79, 2263.21, "While he was saying these things to them, that is, while Jesus was wrapping up his response to John's disciples who had asked about fasting, behold, a ruler came in."],
+  [2264.41, 2268.97, "Now, the parallel passages in Mark and Luke tell us that this man was named Jairus."],
+  [2269.67, 2274.21, "And just as a side note, that's definitely not how his name was pronounced in the Greek, right?"],
+  [2274.33, 2276.71, "And so this is how it looks to us. It's, you know, in English."],
+  [2276.93, 2283.95, "And I just think it's kind of funny. There's probably going to be, like, tons of American Christians going up to this guy in heaven and be like, hey, Jairus, and they're totally mispronouncing his name."],
+  [2285.02, 2292.26, "Anyways, this morning, I'm going to keep calling him Jairus just for convention's sake, and frankly it's easier to say than Yahiros or whatever."],
+  [2292.94, 2302.44, "But anyways, Mark and Luke tell us that Jairus was a synagogue official, a synagogue ruler, which means that he would have overseen their worship gatherings and reading of the Torah and stuff."],
+  [2303.04, 2306.1, "Would have been a pretty prominent figure in the community."],
+  [2306.26, 2310.28, "And he comes in, and he gets down on his knees before Jesus, bowing his face to the ground."],
+  [2310.84, 2320.3, "Some of your translations might say, like, he worshiped Jesus if you have, like, the King James or something, which is a fair translation of the word in general, but I don't think it's quite what's going on in this context."],
+  [2321.32, 2325.62, "Matthew's just saying that he's prostrate before Jesus, and this is desperation."],
+  [2325.8, 2330.08, "This is humble desperation, begging. There's no niceties or polite address."],
+  [2330.48, 2334.84, "This isn't, you know, the sort of dignified behavior that we might expect from a ruler."],
+  [2335.54, 2338.1, "And we have to ask, what's driven him to this day?"],
+  [2339.33, 2353.28, "My daughter has just died. Luke adds that she was his only daughter, and her life was cut short at the age of 12, and in his grief and despair and desperation, he knew he could only turn to Jesus."],
+  [2353.7, 2365.15, "It was too late for any doctor or any sort of medicine, but perhaps this Jesus guy who had healed so many sick people and casted out so many demons, perhaps this Jesus' power was great enough even to overcome death."],
+  [2366.2, 2368.74, "And so he comes to Jesus, falls down before him."],
+  [2375.83, 2395.82, "And this is the language of faith, you know, saying, I see all this trouble around me, I see this problem, I see this mess I'm in, I see my powerlessness to deal with any of it, but, but Jesus, I believe that you can deliver, I believe that you can save, and if you come and act, things will be made well."],
+  [2397.28, 2399.96, "Jairus believed that, and he believed that Jesus had authority."],
+  [2403.92, 2416.64, "And Matthew, who is incredibly brief and concise throughout this whole passage, he doesn't report any sort of verbal response from Jesus, but just says, Jesus has got to follow the man back to his house, bringing his disciples with him, and my phone is in my pocket."],
+  [2418.34, 2420.9, "Sorry, turn your phones off if you haven't Laink."],
+  [2424.06, 2430.52, "At this point, the story of Jairus' dead daughter gets interrupted by the story of another daughter."],
+  [2432.61, 2445.66, "Look at verse 20. So let's talk about this one."],
+  [2445.78, 2449.12, "Matthew tells us 12 years has been dealing with some sort of bleeding."],
+  [2449.3, 2461.64, "It's likely vaginal bleeding. And we need to understand that this sort of discharge of blood would have made her ritually impure or unclean under the Old Testament law, which, among Lainkus, it just meant like you couldn't go into the temple."],
+  [2462.2, 2466.82, "And offer sacrifices because that was kind of a sacred space that we had to be, you know, ritually clean."],
+  [2467.0, 2468.98, "And there's a variety of things that can make you unclean."],
+  [2469.18, 2472.56, "This is one of them. It's discussed in Leviticus chapter 15."],
+  [2473.06, 2478.22, "So she would have been unclean for as long as this Laink continued, so, you know, 12 years at least."],
+  [2479.24, 2481.76, "Everything she sat on would have become unclean."],
+  [2481.94, 2485.16, "And if someone touched that stuff, then that person would have become unclean."],
+  [2485.26, 2490.21, "And so we've got to understand, like, this would have been terribly ostracizing because of her ritual impurity."],
+  [2490.66, 2496.02, "She really shouldn't have been jostling through a crowd of people and reaching out to grab Jesus, but she was desperate."],
+  [2497.55, 2506.17, "Mark tells us that she had suffered much under many physicians and had spent all that she had, but she was no better, but rather grew worse."],
+  [2507.08, 2517.72, "So her physical and her social suffering was so great Laink and nothing she had tried to help, but she had heard the reports about Jesus, Mark tells us, and perhaps because she was too timid."],
+  [2528.69, 2536.43, "The idea was to go unnoticed with a crowd of people surrounding Jesuscous."],
+  [2536.43, 2541.19, "Mark's more clear on that. Maybe Jesus wouldn't pay any mind to a gentle tug on his cloak."],
+  [2541.47, 2547.23, "Maybe he wouldn't notice it. So she does it, and we know from the parallel accounts that she was healed right away."],
+  [2548.24, 2554.84, "But Jesus does, in fact, notice her. He knows his power hadcous her, and he draws attention to it and to her."],
+  [2555.38, 2566.06, "Again, Matthew is much more concise than the other Gospels, and he really trends down their interaction in order to put the focus squarely on what he considers to be the most essential information in verse 22."],
+  [2566.92, 2572.82, "Jesus turned and seeing her, he said, take heart, have courage."],
+  [2573.5, 2578.36, "Paul uses a different form of this word in 2 Corinthians 5 to describe the confidence."],
+  [2579.03, 2585.43, "And the courage he has to continue ministering even in the face of persecutioncous and death because of his faith in the resurrection."],
+  [2586.88, 2593.12, "So Jesus, he's telling this woman who was so timid that she had to sneak up behind him just to discreetly grab the edge of his clothes."],
+  [2593.12, 2596.52, "Jesus tells her to take heart, to have courage, to have confidence."],
+  [2597.91, 2602.43, "This is, you know, an example with the Proverbs cycle, obviously a word fit be spoken."],
+  [2602.91, 2605.87, "Imagine this woman's life for the past 12 years."],
+  [2606.46, 2613.4, "On top of all the physical issues and probably anemic and all this othercous stuff, she had to deal with the stigma and the ostracism of her uncleanness."],
+  [2613.62, 2615.38, "She wasn't supposed to come near people."],
+  [2616.55, 2623.95, "People probably didn't want to be near her, and Jesus tells her, don't live a life of fear and timidity out on the margins anymore."],
+  [2624.13, 2627.03, "Take heart, because you are a welcomed daughter of the king."],
+  [2628.55, 2631.81, "And he continues, he says, your faith has made you well."],
+  [2633.25, 2636.15, "Perhaps, literally, we could translate that as your faith has saved you."],
+  [2636.27, 2644.6, "We'll talk about that later. For now, I just want you to note that Jesus explicitly names her faith as the means through which she received Jesus' healing power."],
+  [2645.34, 2652.58, "By paring down the story of their interactions to just this, Matthew makes it clear that the point of the story is to highlight the role that faith plays."],
+  [2653.5, 2659.92, "Jesus could have said, you know, my power has made you well, my authority, or my grace, or any number of other things that were true."],
+  [2660.54, 2666.78, "Or Matthew could have focused more on the healing than the woman herself, but the focus is squarely on faith."],
+  [2669.38, 2672.71, "And that's important. So we'll come back to that later."],
+  [2673.13, 2678.55, "But for now, we'll move on to verse 23, where the story of Jairus' daughter resumes."],
+  [2679.59, 2682.65, "So when this story was interrupted, Jesus was following Jairus to his home."],
+  [2682.67, 2689.65, "And now in verse 23, we read that when Jesus came to the ruler's house, he saw these flute players and this crowd making a commotion."],
+  [2690.01, 2692.79, "These guys were professional mourners. I said guys."],
+  [2692.97, 2693.99, "A lot of them were actually in the middle."],
+  [2694.58, 2702.19, "But back then, the relatives of the deceased would literally hire people to wail and mourn or play an instrument."],
+  [2702.61, 2709.53, "And given how prominent and well-to-do Jairus probably was to have become a leader in the synagogue, there's probably a sizable number of people there."],
+  [2710.87, 2713.03, "And again, this was just a standard part of the mourning process."],
+  [2713.23, 2716.33, "Remember, bodies decayed really quickly if you don't involve them and stuff."],
+  [2716.51, 2718.83, "So they didn't wait a week to have funerals like we might today."],
+  [2719.43, 2726.51, "Once the girl died, the mourning process started, the funeral process started, so these mourners would come in, and they were making what Matthew calls a commotion."],
+  [2726.87, 2731.35, "And Jesus gets there, he sees this scene, and he immediately tells them, get out."],
+  [2731.79, 2734.29, "He kicks the mourners out because they're no longer needed."],
+  [2734.83, 2740.15, "Their presence is neither warranted nor appropriate, for the girl is not dead, but sleeping, he says."],
+  [2740.85, 2747.85, "And they laugh at him, and maybe they thought he was being literal and just couldn't tell the difference between a napping child and a dead body."],
+  [2748.3, 2750.86, "But I fuse, but I don't think Jesus was saying that she was literally sleeping."],
+  [2751.3, 2754.26, "Everything in the story points toward the girl truly being dead."],
+  [2754.54, 2758.82, "So I think he's using sleep figuratively, which is something that we see throughout the scriptures."],
+  [2759.1, 2764.3, "And here I think it's pointless to indicate the temporariness of the state that she's in."],
+  [2765.04, 2769.08, "So we go to sleep and we wake up. Sleep is impermanent."],
+  [2769.28, 2776.46, "So yes, the girl is technically dead, but confronted with the power of Jesus Christ, her death is about to be🤣 to be impermanent."],
+  [2776.95, 2779.95, "And he fuse in the room, he takes her by the hand, and the girl arose."],
+  [2781.33, 2786.41, "And this points to the greater reality that for all of us who are in Christ, death is impermanent."],
+  [2786.71, 2793.87, "It is not the end, it's not final. Paul in his letters to the Corinthians, he says that death is going to be swallowed up in victory."],
+  [2794.05, 2799.67, "Our mortality will be swallowed up by life when God raises the dead and gives us new and perishable bodies."],
+  [2799.77, 2802.05, "And so that is the hope of the Christian faith."],
+  [2802.17, 2807.37, "That will be the🤣ation of our salvation, and it's being foreshadowed here in this moment."],
+  [2813.01, 2821.26, "And then verse 26 tells us that unsurprisingly, the report of this miracle spread throughout that whole district."],
+  [2822.87, 2826.59, "Now let's take a look at verse 27, healing of the two blind men."],
+  [2828.31, 2831.23, "And as Jesus passed on from there, two blind men followed him."],
+  [2831.51, 2836.03, "So they must have heard that he was passing by, and they start crying aloud, have mercy on us, son of David."],
+  [2837.3, 2841.42, "And we might hear that title and not think much of it, but I want to spend a minute discussing that."],
+  [2841.5, 2843.18, "It's an important title. So let's back up."],
+  [2843.84, 2854.9, "In the Bible, particularly in the Old Testament, God had uniquely revealed Himself and entered into a covenant relationship with the Israelite people, who were the descendants of the patriarchs, Abraham, Isaac, and Jacob."],
+  [2855.36, 2868.65, "And the nation of Israel didn't initially have a king, but eventually they asked for one, and God first gave them a guy named Saul, who proved to be🤣, and so God punished Saul by taking away his kingship, giving it to a guy named David wrote a bunch of songs."],
+  [2869.45, 2877.33, "And King David was a good, albeit flawed king, and scripture says he was a man after God's own heart, and he was kind of the archetypal king of Israel."],
+  [2878.2, 2885.02, "And in 2 Samuel 7, we read that David wanted to build a temple for God, a house for God."],
+  [2885.34, 2890.76, "Up to that point, God had manifested his presence in a big tent known as the tabernacle."],
+  [2891.76, 2897.32, "That's where all of the sacrifices took place, and David wanted to build a permanent temple or house."],
+  [2906.85, 2913.97, "And in 2 Samuel 7, God tells David that he would have a son, a descendant, ruling on his throne forever."],
+  [2915.38, 2917.34, "This is what's known as the Davidic covenant."],
+  [2917.68, 2922.24, "So God made this promise to David that a son of David would reign over God's people forever."],
+  [2922.88, 2929.28, "Now, if you remember your Old Testament history, you know that David's descendants, the later kings of the people, were largely wicked and idolatrous."],
+  [2929.9, 2934.84, "Truthfully, the nation as a whole was, and with a remnant that's accepted, I guess."],
+  [2935.22, 2939.94, "And God punished them according to the warnings and the curses that he had given to them through Moses."],
+  [2940.48, 2946.56, "And the ultimate punishment was the conquest and the exile of the nation, including the Davidic monarch."],
+  [2947.6, 2959.44, "So that happened around 600 BC. And then the next several hundred years were largely spent under foreign domination by Gentile empires, like, you know, Rome during Jesus' day."],
+  [2959.72, 2961.74, "There was no Davidic king on the throne."],
+  [2961.86, 2963.88, "There was no son of David on the throne of Israel."],
+  [2963.88, 2970.74, "And so there was this tension between the prophetic expectation and the historical reality of God's people."],
+  [2971.75, 2973.65, "So that's the world that Jesus entered into."],
+  [2973.81, 2976.83, "It was one of the expectations of God eventually acting to fulfill His promise."],
+  [2977.48, 2981.28, "And that's an important reminder that Jesus didn't come into a historical vacuum."],
+  [2982.4, 2987.1, "Christianity is not just a bunch of timeless truths or universal moral principles."],
+  [2987.12, 2989.82, "It's not just a philosophy that we subscribe to."],
+  [2989.94, 2992.92, "It's more like an unfolding story that we enter into."],
+  [2993.24, 2996.12, "In the Gospel of Jesus, it's embedded in history."],
+  [2996.12, 3000.24, "It's grounded in the covenants that God has made with real people in time and space."],
+  [3000.24, 3005.18, "And the whole history of the Old Testament is moving and progressing toward the culmination."],
+  [3005.66, 3007.18, "That takes place in the coming of Jesus."],
+  [3008.58, 3011.88, "So anyways, when Jesus was born, there was this expectation."],
+  [3012.14, 3021.78, "There was a hope that one day God would fulfill his promise by raising up a son of David as king, and this Davidic king would deliver and reign justly over his people."],
+  [3022.08, 3025.66, "He would be the Messiah, the Christ. They're basically the son of David and Messiah."],
+  [3026.43, 3032.33, "And from the very beginning of this book, Matthew's been trying to show us that Jesus is that Messianic son of David."],
+  [3032.73, 3038.86, "Recall how Matthew begins his Gospel. The book of the genealogy of Jesus Christ, the Son of David."],
+  [3039.24, 3045.04, "And demonstrating and explicating this title has been Matthew's agenda in chapter 1, verse 1."],
+  [3046.4, 3057.4, "But we need to recognize that this verse here in chapter 9, it's the first time in the narrative sections of Matthew that someone addresses Jesus as the Son of David."],
+  [3058.65, 3061.43, "And note who it is that's the first to address Jesus this way."],
+  [3062.08, 3076.38, "Who are the first people to recognize and see So two men who could not see at all with their physical eyes were the first in this book to see Jesus rightly with the eyes of faith."],
+  [3078.01, 3082.63, "And again and again, this surprising reality plays out throughout the Gospel of Matthew."],
+  [3082.83, 3090.97, "It wasn't, or rather it was the spiritually privileged and the religious experts of the Pharisees who failed to recognize Jesus as the Son of David."],
+  [3091.09, 3095.29, "They rejected him. They got bent out of shape whenever people would call him Son of David."],
+  [3096.11, 3102.65, "But in contrast, it's the people who we might not expect that recognize that Jesus is the son of David."],
+  [3103.43, 3106.59, "There's more disadvantaged blind people in chapter 20."],
+  [3106.83, 3109.65, "There's an outsider like the Gentile woman in chapter 15."],
+  [3110.03, 3113.59, "There's some lowly children in chapter 21."],
+  [3114.31, 3118.19, "So it was the eyes of faith that could see Jesus for who he is."],
+  [3120.6, 3124.22, "Sorry, that was my phone. Serious listening."],
+  [3127.21, 3131.97, "So I have this joke that, you know, I think one day AI or whatever is going to be our overlords, right?"],
+  [3132.13, 3134.47, "And so I'm always really courteous to Siri."],
+  [3134.59, 3138.25, "I'm probably nicer to Siri than I am to my wife, because one day she's going to be like my overlord."],
+  [3140.75, 3148.63, "Anyways, these blind men were crying out to Jesus, son of David, for mercy, and they followed him into the house that he was in."],
+  [3148.83, 3152.53, "But Jesus doesn't immediately heal him, or heal them, rather."],
+  [3153.17, 3157.31, "Rather, he tests their faith. Saying, do you believe that I'm able to do this?"],
+  [3158.63, 3161.69, "Do you truly believe that I have the power to do this miraculous work?"],
+  [3161.73, 3164.53, "He's testing their faith in His power to heal."],
+  [3164.83, 3167.53, "And I want you to remember, these men have never seen Jesus."],
+  [3167.87, 3169.63, "They've never seen any of His miracles."],
+  [3169.85, 3176.09, "They're blind, right? They were unlike the other members of the crowds who followed Jesus and witnessed His power and miracles with their own eyes."],
+  [3176.49, 3180.77, "Okay, these blind men, they were dependent on the testimony of other people."],
+  [3181.57, 3184.91, "They were dependent on the testimony of the eyewitnesses, just like we are."],
+  [3186.16, 3197.06, "We're not able to go back in time and see Jesus' miracles for ourselves, but we have the reports and the testimonies of those who were, who witnessed the sick be healed and the dead raised and the demons cast out."],
+  [3197.36, 3203.68, "All right, and so like us, the blind men, they can only hear the reports, and yet they believed, they believed that he was able."],
+  [3204.53, 3209.19, "So Jesus touches their eyes and said, according to your faith be it done for you."],
+  [3209.45, 3212.77, "And that's, you know, the phrase according to, that's not trying to introduce some sort of light."],
+  [3213.04, 3217.12, "Principle of proportionality, like you have a little faith, you get a little healing, you have a lot of faith, you get a lot of healing."],
+  [3217.81, 3225.37, "Jesus is just underscoring, as he did in verse 22, that it was by faith that Jesus' power would work in their lives."],
+  [3226.38, 3230.24, "Their eyes were opened, they were healed, but look at what Jesus says next."],
+  [3231.23, 3234.03, "He sternly warned them not to tell anybody."],
+  [3235.41, 3242.21, "See that no one knows about it. And I do not know exactly why Jesus wanted them to keep it a secret."],
+  [3242.82, 3245.92, "We saw the same thing with the healing of the leper in chapter 8."],
+  [3246.04, 3247.64, "We'll see it again occasionally throughout the book."],
+  [3248.39, 3256.16, "And it's really kind of a weird thing because we see Jesus continue to go around healing and proclaiming the good news of the kingdom out in the open."],
+  [3256.3, 3264.68, "It's not totally secretive. Furthermore, next week we'll see Jesus tell his disciples to pray for God, to send out more laborers, to bring people into the kingdom."],
+  [3265.0, 3267.34, "He's going to send out his disciples in chapter 10."],
+  [3268.0, 3272.81, "And so it's odd that Jesus would want to silence these eager Would be publicists."],
+  [3273.91, 3285.11, "My hunch is that Jesus wanted to control the messaging about his ministry, if you will, so that it didn't get distorted by enthusiastic but misguided people."],
+  [3285.33, 3295.37, "So in chapter 10, like I said, he's going to send out his disciples, people who had followed him and who had sat under his teaching, and he'll give them specific instructions for how to go about it, and that's well and good."],
+  [3295.85, 3301.17, "But perhaps Jesus didn't want some, you know, random people he hasn't discipled running around telling everybody he's the son of David."],
+  [3301.86, 3304.48, "Particularly because that's kind of a politically charged phrase."],
+  [3305.81, 3307.75, "You'll see that Jesus doesn't use the phrase Son of David."],
+  [3307.87, 3322.34, "He always calls himself Son of Man. Anyways, so I think, you know, speaking to that, I think that maybe Jesus' motivation for that might have to do with not wanting to promote premature and unnecessary hostility."],
+  [3323.45, 3326.97, "So, you know, Jesus had plenty of confrontations with the Jewish leaders."],
+  [3327.11, 3347.24, "He wasn't, you know, some coward. But we also see him repeatedly So he had the discretion to know when to pull away for a while and let things simmer down."],
+  [3347.38, 3354.1, "And so maybe Jesus knew that having people going around openly calling him the son of David might stir up some unwanted trouble for him."],
+  [3354.34, 3359.46, "But regardless of the reason for Jesus' command, we see in verse 31 that these men didn't listen."],
+  [3360.46, 3363.34, "They disobediently went around telling everybody about Jesus."],
+  [3364.3, 3369.26, "And so, you know, that's maybe a good example of, like, you can say, oh, of course it's a good thing to tell people about Jesus."],
+  [3369.68, 3372.46, "But if he said not to, you've got to listen to Jesus."],
+  [3372.8, 3375.76, "Trust God's command rather than your own, you know, thinking."],
+  [3377.06, 3380.92, "Anyways, that brings us to our third and final miracle story today."],
+  [3380.96, 3389.22, "It's verse 32. It reads, as they, you know, the blind, formerly blind men were going away, behold, a demon-oppressed man who was mute was brought to him."],
+  [3389.4, 3392.14, "And when the demon had been cast out, the mute man spoke."],
+  [3392.64, 3395.22, "Again, just note how brief and matter-of-fact Matthew is."],
+  [3395.7, 3397.58, "He doesn't record a single word from Jesus."],
+  [3397.8, 3400.22, "Maybe that's because he's not about to have a conversation with a mute guy, I don't know."],
+  [3400.48, 3404.12, "But Matthew and his characteristic brevity, he doesn't even describe the healing."],
+  [3405.27, 3407.31, "Did Jesus touch him? Did he say something?"],
+  [3407.47, 3409.17, "We don't know. All we know is the result."],
+  [3409.63, 3414.89, "And I think that brevity is intended to put the emphasis on the responses that follow."],
+  [3416.23, 3420.62, "The second half of verse 33 says, They were amazed."],
+  [3420.92, 3422.96, "Never was anything like the scene in Israel, they said."],
+  [3423.26, 3432.02, "Now, I don't know if they were talking about this particular healing, because I feel like that'd be a little hyperbolic, or maybe they're talking about the broader section of miracles that Matthew's recounted."],
+  [3432.9, 3439.32, "But the basic point's clear. The crowd understood that something remarkable and new and unprecedented was here."],
+  [3439.62, 3442.3, "The new wine that Andy preached on last week, it was here."],
+  [3442.94, 3447.56, "I'm not sure that everybody in the crowd fully understood who Jesus was and what his mission would be."],
+  [3447.85, 3451.07, "But they could tell that God was doing something special in their midst."],
+  [3451.21, 3455.49, "That was plain to everyone, except, of course, the Pharisees."],
+  [3456.35, 3459.61, "They saw the exact same miracles as everybody else."],
+  [3459.87, 3471.21, "Rather than marvel, praise God, believe Jesus and accept Him, their hard hearts persisted in their rejection, even to the point of claiming that He was doing His miracles by the power!) Satan."],
+  [3472.01, 3474.37, "And we'll see that charge again later in the book."],
+  [3474.37, 3476.79, "I think it's chapter 12, so I'm not going to spend time on that today."],
+  [3477.12, 3481.01, "But I just want to emphasize, you know, they didn't deny the miracles themselves."],
+  [3481.23, 3485.45, "They didn't, and they could not deny the power that Jesus was displaying right in front of them."],
+  [3485.93, 3488.65, "So instead, they had to deny the origin of that power."],
+  [3489.13, 3500.94, "Say it was satanic, not divine. Like so many things in this section, I think that teaches us something about!) the nature of faith."],
+  [3502.05, 3507.49, "And, you know, I wanted to embark on this extended discussion of the relationship between faith and sight."],
+  [3508.33, 3513.23, "Faith and evidence and reason and science, because I think this passage has some interesting implications for all that."],
+  [3513.85, 3515.31, "But I figured I'd probably just have to guess."],
+  [3516.15, 3518.97, "And it wouldn't really serve our understanding of this text very much."],
+  [3519.01, 3529.17, "So I told my infant daughter this. Whenever she rolls over onto her stomach and gets stuck and starts crying, I say, just because you can't!) doesn't mean you shouldn't do something."],
+  [3529.65, 3533.21, "So I could go on my philosophical tangent, but I'm going to spare you."],
+  [3533.43, 3535.21, "But if you want to hit me up about it afterwards."],
+  [3536.56, 3543.0, "Anyways, the point that I'll just make briefly is that Matthew doesn't pit faith against evidence in the way that a modern skeptic might."],
+  [3543.85, 3548.15, "You know, for him, faith is not an irrational belief in spite of the evidence or lack thereof."],
+  [3548.29, 3550.93, "Again, the Pharisees in the crowd, they had evidence."],
+  [3551.03, 3552.73, "They had the same evidence. They all saw the same miracles!)."],
+  [3554.12, 3560.46, "They had heard the same reports of Jairus and the bleeding woman and the blind man and the leper and the paramedic and all that stuff."],
+  [3560.73, 3569.45, "But the difference between them and the difference between their faith and unbelief was in how they responded, not just to the evidence before them, but to the person before them."],
+  [3569.74, 3578.54, "I was reading Psalm 78 last night because I'm a sicko and I have to read the Bible during A&M football games because it calms me down."],
+  [3580.0, 3589.96, "So I was reading it and the psalmist talks about, you know, they'd seen all these miracles, you know, God leading them through the desert, parting the Red Sea, all this, providing their food."],
+  [3590.42, 3593.94, "But they didn't believe him anymore. They didn't trust in him."],
+  [3594.18, 3598.94, "You know, all that stuff. And so it's like they saw these things, but then they doubt."],
+  [3599.12, 3601.18, "They turn away. But it's about response."],
+  [3601.3, 3603.16, "It's not just about what you can see or not, right?"],
+  [3604.57, 3611.01, "Anyways, now I want to transition to reflecting on what this passage teaches us about the nature of faith."],
+  [3611.87, 3616.37, "So first I'll talk about, you know, what the faith in this passage consists of."],
+  [3616.81, 3620.57, "And then I want to talk about the object, results, and quality."],
+  [3623.27, 3628.75, "So what does faith consist of? And I want to pick back up with what I was just talking about, about response."],
+  [3629.07, 3637.15, "So this passage demonstrates for us that saving faith is fundamentally a matter of how we respond to the person and the saving power of Jesus Christ."],
+  [3637.35, 3642.57, "So it's not a matter of merely intellectually believing or assenting to some claims about Jesus."],
+  [3643.07, 3645.71, "That's certainly a necessary part of faith."],
+  [3645.81, 3647.25, "You need to actually believe these facts."],
+  [3647.74, 3655.37, "But a real Biblical saving faith goes further, and it reaches out to Jesus, and trust, and dependence, and all that."],
+  [3655.73, 3660.07, "So it doesn't just mentally or verbally acknowledge Jesus and His power."],
+  [3660.21, 3664.85, "It actively calls upon Him. And so this is what the Protestant Reformers call fiducia."],
+  [3665.79, 3670.33, "It's the confidence to walk across the bed of coals that I described in the newsletter."],
+  [3670.47, 3677.51, "And if you don't know what I'm talking about, because you're part of the 80% of us who don't read the newsletter, I explain, hey, I'm guilty of charge, too."],
+  [3678.2, 3689.3, "I wrote it, and I didn't go read it. So I explain in the newsletter how the ability to walk across burning coals without burning your feet is just a function of the laws of physics."],
+  [3689.54, 3692.92, "It's thermodynamics. And I might know that information."],
+  [3693.88, 3699.36, "I learned it back in high school. I acknowledge that it's true, but I'm not about to go test it out for myself."],
+  [3699.88, 3702.08, "When it comes to fire walking, I don't have fiducia."],
+  [3702.28, 3707.1, "I don't have true, full faith because I have stopped short of acting or stepping out."],
+  [3707.47, 3711.67, "In faith. And I want you to contrast that with the bleeding woman's faith."],
+  [3712.63, 3723.09, "All right, Mark tells us that she had heard the reports about Jesus, she had heard the evidence, the testimonies, and clearly she accepted them as truthful, but it wasn't just another proposition for her, like the sky."],
+  [3723.71, 3726.47, "Rather, in faith, she sought Jesus out."],
+  [3726.65, 3730.89, "She sought his deliverance, and she literally reached out and took hold of him."],
+  [3731.29, 3735.09, "All right? That's Christian faith. It's not just piously acknowledging Jesus."],
+  [3735.29, 3740.65, "It is reaching out and grabbing hold of Jesus and asking for his power to deliver you because you trust him to do so."],
+  [3741.63, 3746.61, "You know, Mark tells us that when this woman came up behind Jesus, there was a big crowd surrounding him, right?"],
+  [3746.95, 3755.85, "They're pressing in on him, they're rubbing shoulders with him, and there were tons of people there who were intrigued by Jesus, amazed by Jesus, and ready to see what he could do to save Jairus' daughter."],
+  [3756.01, 3757.99, "Wow, this is going to be cool. Let's go check it out."],
+  [3758.36, 3770.16, "There were many people surrounding Jesus in that moment who would have acknowledged and revered him, but the one who found healing was the one who took hold of him, who reached out with needy and trusting expectation."],
+  [3771.03, 3774.53, "I say this because I don't want a single one of us to just be a member of the crowd."],
+  [3774.73, 3786.67, "Obviously, I don't want you to be the Pharisees and reject Jesus, but I also don't want you to spend your life just being close to Jesus, acknowledging him, going to church, calling yourself a Christian, without ever having taken hold of him yourself."],
+  [3792.28, 3796.48, "So faith is more than just intellectually believing some facts about Jesus."],
+  [3797.2, 3801.7, "It is reaching out to Him, calling upon Him in His power to deliver us."],
+  [3801.76, 3804.36, "That's the first point about what faith consists of."],
+  [3805.05, 3812.91, "The second point is really quick, pretty obvious, but it's that the object of our faith, the one in whom we trust, is Jesus."],
+  [3813.4, 3822.7, "Jesus is the one who is mighty and able and willing to save, and all these stories show that, but the story of the blind men, I think, demonstrates it especially clearly."],
+  [3823.73, 3825.65, "Look again at what Jesus says to them in verse 28."],
+  [3826.24, 3829.32, "Do you believe that I am able to do this?"],
+  [3829.7, 3837.4, "I know it would be easy to just assume this because it's obvious, but I think it's always worth reminding ourselves that we are to put our faith in Jesus."],
+  [3838.79, 3849.66, "So, not ourselves, not anything else. This passage, these chapters, the whole book of Matthew, are centred on Jesus because He is the Messiah and the Savior that we need to trust in and call upon Him."],
+  [3849.86, 3855.96, "We are Christians. We don't worship some generic concept of God."],
+  [3856.16, 3866.0, "We don't worship civil religion and make such a fuss of talk and our pluralism for politicians or athletes or whoever."],
+  [3866.22, 3870.06, "It's so vague. It's so generic. It's ill-defined and it's Christless."],
+  [3870.43, 3871.95, "And I get that not everybody's a Christian."],
+  [3872.15, 3874.37, "Like, I get that. I don't expect non-Christians to talk about Christ."],
+  [3874.45, 3879.35, "But I want to make clear to everybody in this room, if you're a Christian, like, we don't worship a generic and pluralistic God."],
+  [3879.49, 3884.07, "We worship the triune God of the Scriptures, revealed preeminently in the person of Jesus Christ."],
+  [3884.09, 3887.67, "And we look to Him and Him alone as Savior and our Lord."],
+  [3887.79, 3890.05, "And so Jesus is the object of our faith."],
+  [3890.17, 3894.09, "And so in your conversations with people, like, move beyond the generic God topic."],
+  [3894.51, 3898.14, "Talk to people about Jesus Christ. Alright, third point."],
+  [3898.96, 3902.16, "Faith's results. What are the results of faith in Jesus?"],
+  [3902.42, 3907.14, "And the answer that this passage is trying to show us is that we're saved, we're delivered by faith."],
+  [3907.26, 3912.24, "And I don't just mean that in the sense of physical healings and exorcisms that these episodes recount."],
+  [3912.56, 3914.4, "I don't even primarily mean those things."],
+  [3914.66, 3916.9, "I certainly think miraculous healings can happen."],
+  [3917.38, 3923.29, "God's still all nipped in, right? But I don't think that we're supposed to understand these healings as the end in themselves."],
+  [3923.57, 3929.69, "Rather, I think they point forward toward the greater salvation from sin and death that Jesus accomplished for his people."],
+  [3929.81, 3931.83, "And I want to point you back to verse 22."],
+  [3933.24, 3935.12, "Jesus told the woman, your faith has made you well."],
+  [3935.62, 3940.28, "And I mentioned earlier, like an alternative translation, this phrase could be your faith has saved you."],
+  [3940.56, 3945.84, "It's the same word Paul uses in like Ephesians 2, say, by grace you have been saved through faith."],
+  [3946.25, 3951.21, "It's the same word that Matthew uses in chapter 1, saying that Jesus will save his people from their sins."],
+  [3951.83, 3963.24, "And I want to be clear, I'm not arguing that Matthew is saying this woman was saved in a full spiritual sense, or even that he's using it in the exact same way that he uses it in chapter 1."],
+  [3963.7, 3970.78, "I think that ESVs, you know, made well, or NIV says healed, those are both proper, contextually appropriate translations of this word."],
+  [3971.1, 3981.6, "I love them. But what I am arguing... That I don't think Matthew's audience, people reading this after the death and resurrection of Jesus Christ, would have missed the deeper significance of this word."],
+  [3982.12, 3987.82, "Matthew could have used a different word like therapeutic, just as a general word for heal."],
+  [3988.14, 3994.8, "But I think he uses this word as opposed to a synonym precisely because it had these gospel overtones."],
+  [3995.36, 4004.46, "So I think Matthew's trying to communicate that this woman's physical healing through faith is a picture or a foreshadowing of the greater salvation that we all can receive through faith."],
+  [4004.6, 4015.24, "And he uses this language to show that this principle and the pattern of Jesus responding powerfully and graciously to faith, it's not just limited to those who were healed by him during his lifetime."],
+  [4015.42, 4018.48, "It carries forward for all who would be saved by his atoning death."],
+  [4018.68, 4024.4, "So we are saved, not just in the sense of mere physical healing, but in the fullest sense from sin and death."],
+  [4026.29, 4031.18, "All right, and that's the result of faith that this passage is pointing forward to."],
+  [4032.74, 4039.6, "Now, the last point about faith that I want to make has to do with the quality of the faith that we see in this passage, and I'm going to end with this point."],
+  [4039.94, 4050.66, "So when I say the quality of faith, what I'm talking about, what I want you to understand is that the faith that saves doesn't have to be faultless or perfect or strong and whatever."],
+  [4051.28, 4054.78, "The faith that we see displayed in this passage was imperfect."],
+  [4055.18, 4061.02, "He said Jesus responded to it. So consider first the father, who asked Jesus to come and lay his hand on his daughter."],
+  [4061.28, 4070.66, "He thought Jesus needed to touch her. Contrast that with the centurion in chapter 8, who believed that Jesus could merely say the word and his servant would be healed."],
+  [4071.81, 4074.29, "In chapter 8, Jesus commends that centurion's faith."],
+  [4074.43, 4077.73, "It's greater than any faith Jesus had seen among the Jews, among God's people."],
+  [4078.24, 4084.5, "But for whatever reason, we don't see that same confidence with Jairus, even though as a leader in the synagogue, we might expect it, right?"],
+  [4085.15, 4090.31, "In fact, in Mark and Luke, we read that Jesus had to encourage him not to be afraid."],
+  [4091.42, 4093.68, "You know, do not be afraid, but believe, right?"],
+  [4093.98, 4099.38, "Jairus' faith was mixed with fear, and I think all of us might be able to relate to that at some point in our lives."],
+  [4099.58, 4103.9, "You know, we want to trust God in some way we do, but we fear and we doubt."],
+  [4105.34, 4108.88, "And consider the bleeding woman. She seems a little, you know, superstitious, I think."],
+  [4109.54, 4113.4, "Does she think, like, Jesus' cloak was some sort of, like, magical talisman or something?"],
+  [4114.12, 4120.88, "And if we look at Mark, Again, we'll see that she falls at Jesus' feet, trembling with fear, who touched him."],
+  [4122.0, 4125.96, "Faith was mixed with super fear that Jesus might be mad at her."],
+  [4126.58, 4131.4, "And the blind men, they immediately went out and defied Jesus' direct command."],
+  [4132.22, 4135.96, "So all of these hurt. Their faith was flawed."],
+  [4136.8, 4139.9, "And there's a time and a place, I guess, for correcting all that."],
+  [4140.26, 4152.39, "But note that Jesus offered no need. The reformer John Calvin is commenting on the imperfection of this woman's faith, and he says, Yet Christ bestows high commendation on her faith."],
+  [4153.4, 4166.24, "And this agrees with what I have lately noticed, that God deals kindly and gently with his people, accepts their faith, though imperfect and weak, and does not lay to their charge the faults and imperfections with which it is connected."],
+  [4167.97, 4172.49, "Church, Jesus isn't harshly reprimanding his people for their imperfect faith."],
+  [4172.65, 4178.97, "Rather, He repeatedly declares that it was through their weak, flawed, imperfect faith that they were healed."],
+  [4179.25, 4183.85, "Because it's not the strength or the merit of one's faith that has the power to save."],
+  [4184.25, 4187.67, "You can have faith as small as a mustard seed, Jesus will say later in the Gospel."],
+  [4188.25, 4192.57, "Because ultimately what matters isn't how impressive our faith is."],
+  [4192.81, 4196.15, "What matters is the one in whom we put our faith."],
+  [4196.79, 4201.87, "Let's pray. Lord God, we praise you for this passage."],
+  [4202.07, 4215.02, "We thank you for what it teaches us about Our salvation and the faith by which we are saved, I think today it teaches us about the nature and the object and the results and the quality of faith."],
+  [4215.67, 4220.98, "God, we thank you that we don't have to be perfect or sinless, we're powerful ourselves."],
+  [4222.22, 4230.36, "All you seek is that we would come to you reaching out to Jesus, taking on Him, trusting in Him, calling upon Him."],
+  [4231.75, 4234.79, "So we thank you for that salvation. We thank you for your grace."],
+  [4234.95, 4258.74, "I pray, you know, if there's anyone here I pray for all of us that we would continue to hold fast to Jesus, continue to cling to Him in faith, not with flawless faith of a spiritual giant, but even in our weakness, our fear, and doubts."],
+  [4259.22, 4261.54, "We know that you are gracious and merciful to us."],
+  [4261.64, 4707.01, "We thank you so much for that. Amen. If anybody has any spiritual needs or physical needs, etc., any way that we can come alongside and help you or even just pray for you, please let us know."],
+  [4707.13, 4711.83, "Let me know Troy, Mickey, Jen, or some of the elders that are here."],
+  [4714.38, 4722.8, "We want to pray for you, we pray for you regularly, and often times we don't know how, so it can't be as specific as I'm not like."],
+  [4724.18, 4729.52, "Next, giving. If you want to give as a part of your worship, the box is in the back."],
+  [4729.64, 4732.46, "You can also put it online. Let's do that as you are led."],
+  [4733.36, 4741.62, "I mentioned earlier there's the flowers and chocolate event for the women this upcoming Saturday, and so again, please RSVP."],
+  [4742.19, 4745.65, "On the Evite, if you haven't already, and you can talk to Melissa if you have questions."],
+  [4746.95, 4750.53, "Next, youth is tonight. We'll be in 2 Corinthians again."],
+  [4751.43, 4753.95, "And last thing, we have some new members."],
+  [4754.49, 4757.13, "Aaron and Emily, would you please raise your hand?"],
+  [4758.02, 4767.65, "That is them. I know maybe you don't love calling attention, but I want to honor membership."],
+  [4767.93, 4771.89, "I think membership is really important, and it's a part of us."],
+  [4784.85, 4807.61, "Yeah, not last, though. Update Church Center, especially all you new parents because, gosh, I can't remember all these babies."],
+  [4807.87, 4811.59, "Yeah, Sophie's not in the database at all."],
+  [4811.75, 4820.89, "Yeah, well, that reminds me. So, okay, Andy and I have kind of been talking during our weekly meetings like a couple months ago about, like, directory stuff."],
+  [4821.05, 4831.26, "So if you do not have access to the directory, If you don't know what I'm talking about, if you don't... You can see Kim, or you can see me."],
+  [4831.48, 4840.18, "Take your pick. I'll be offended. But we'd like to have information for being able to contact one another, etc."],
+  [4841.04, 4849.8, "So if you'd like to be able to either access that, to be in that, if you need to update that, you don't know how to do it, you needigible help, just reach out."],
+  [4850.66, 4858.04, "But what was I saying? I was talking about... Oh yes, a part of exercising our membership is what's about to happen, all right?"],
+  [4858.2, 4862.32, "So church is not just a matter of the guy up here preaching, the band, and all that stuff."],
+  [4862.44, 4868.48, "It is the fellowship, and most of that happens after the service, and so I encourage you guys to stick around, talk to people."],
+  [4868.92, 4874.82, "That's where the, you know, encouraging one another and praying for one another and exhortingigible and all that stuff actually happens."],
+  [4875.08, 4877.74, "So it's just as much a part of church and lunch and wait."],
+  [4878.16, 4883.43, "Anyways, you guys are dismissed. Thank you."]
  ]
 }

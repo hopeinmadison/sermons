@@ -1,16 +1,33 @@
 {
  "id": "2023-10-08-worship-service-isaiah-36-37-oct-8-2023",
- "guid": "86TpAwKZ_bY",
  "title": "Worship Service - Isaiah 36-37 - Oct 8, 2023",
  "date": "2023-10-08",
- "published": "2023-10-08T17:46:21+00:00",
- "speaker": "",
  "passage": "Isaiah 36",
- "summary": "",
  "duration": 5074,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=86TpAwKZ_bY",
- "image": "https://i.ytimg.com/vi/86TpAwKZ_bY/hqdefault.jpg",
- "youtube_id": "86TpAwKZ_bY"
+ "published": "2023-10-08T17:46:21+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/86TpAwKZ_bY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "86TpAwKZ_bY",
+   "url": "https://www.youtube.com/watch?v=86TpAwKZ_bY",
+   "at": "2023-10-08T17:46:21+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

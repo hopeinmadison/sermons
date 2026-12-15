@@ -2,1400 +2,284 @@
  "model": "large-v3-turbo",
  "duration": 4228.5,
  "segments": [
-  [
-   4.32,
-   9.0,
-   "Good morning, Hope Church. How are we all doing this morning?"
-  ],
-  [
-   10.69,
-   18.08,
-   "Are we good? Well, guys, if you're new here, my name is Brenner Oaks."
-  ],
-  [
-   18.12,
-   19.94,
-   "I'm one of the worship leaders here at Hope."
-  ],
-  [
-   20.14,
-   23.78,
-   "It's always a privilege to do this. I quite enjoy doing this."
-  ],
-  [
-   24.02,
-   28.27,
-   "It'll be great. This morning, I'm joined with Miranda on vocals."
-  ],
-  [
-   28.53,
-   33.51,
-   "I got... We got Troy on base this morning, we got Barry on Cajon, and we're each planning the piano."
-  ],
-  [
-   34.41,
-   36.74,
-   "So, we're going to go ahead and get into it."
-  ],
-  [
-   36.82,
-   41.84,
-   "If you guys would like to go ahead and stand, we can start worshiping here."
-  ],
-  [
-   45.21,
-   49.07,
-   "Dear Lord, thanks for bringing us here all together once again."
-  ],
-  [
-   49.25,
-   60.64,
-   "I pray for our worship to be glorifying and whole for you, and I just pray that we all together can make a good sound, but as well, we all can."
-  ],
-  [
-   61.0,
-   72.5,
-   "As usual, open up our hearts as well for the message today and just allow us all to be, allow this just to be a constructive place this morning for us this morning."
-  ],
-  [
-   72.7,
-   697.49,
-   "In Jesus' name, Amen. Indeed, so terrifying was the sight that Moses said, See that you do not refuse him who is speaking."
-  ],
-  [
-   697.93,
-   705.93,
-   "For if they did not escape when they refused him who warned them on earth, much less will we escape if we reject him who warns from heaven."
-  ],
-  [
-   706.69,
-   713.97,
-   "At that time his voice shook the earth, but now he has promised, yet once more I will shake not only the earth, but also the heavens."
-  ],
-  [
-   714.45,
-   725.09,
-   "This phrase, yet once more, indicates the removal of things that are shaken, that is things that have been made, in order that the things that cannot be shaken may remain."
-  ],
-  [
-   726.21,
-   735.67,
-   "Therefore, let us be grateful for receiving a kingdom that cannot be shaken, and thus let us offer to God acceptable worship with reverence and awe."
-  ],
-  [
-   736.11,
-   1584.46,
-   "For our God is a consuming fire. If this is your first time or we just haven't got a chance to meet, my name is Jacob Page, and I'm the pastoral resident here at Hope Church, and you can be anywhere this morning, you just can be here with us."
-  ],
-  [
-   1585.0,
-   1595.76,
-   "So, thank you, and welcome. We are continuing our series on Through the Minor Prophets, All Twelve Learning Men."
-  ],
-  [
-   1596.34,
-   1604.34,
-   "Before we get into this sermon, I want to share a little bit of a story, or maybe something you may not know about me."
-  ],
-  [
-   1605.06,
-   1612.44,
-   "So there's one day of the year when I'm filled with joy to the point I just can't help but share it with everybody."
-  ],
-  [
-   1613.41,
-   1619.65,
-   "I'm like a kid on Christmas Day who just opened a puzzle and found out that I got a Nintendo 64."
-  ],
-  [
-   1622.23,
-   1624.37,
-   "Some of you caught that reference, some of you didn't."
-  ],
-  [
-   1625.75,
-   1628.87,
-   "But the day I'm talking about is our Christmas."
-  ],
-  [
-   1629.23,
-   1636.34,
-   "It's Easter. See, over the last several years, I have discovered The great joy of worshiping on Easter."
-  ],
-  [
-   1637.22,
-   1642.24,
-   "I have come to a greater appreciation for the gospel and its implication for my life."
-  ],
-  [
-   1642.95,
-   1650.59,
-   "See, celebrating the resurrection of Christ, when Jesus says, it is finished, means just that, it is finished."
-  ],
-  [
-   1650.91,
-   1654.07,
-   "It means my sins are forgiven, and I have a new life in Christ."
-  ],
-  [
-   1655.31,
-   1662.87,
-   "The joy of my heart overflows on worship, and you might think that this is kind of my natural disposition."
-  ],
-  [
-   1664.49,
-   1666.55,
-   "However, that wasn't always the case for me."
-  ],
-  [
-   1668.59,
-   1671.83,
-   "There was a time in my life when I doubted if God actually loved me."
-  ],
-  [
-   1672.58,
-   1681.56,
-   "I grew up in a dysfunctional family where abuse instilled in me a deep-seated sense of self inadequacy and a feeling of being unlovable."
-  ],
-  [
-   1682.8,
-   1688.2,
-   "That belief didn't draw me closer to God, but ultimately further away from God."
-  ],
-  [
-   1689.98,
-   1692.62,
-   "And maybe you're like me, and you have a similar story."
-  ],
-  [
-   1693.91,
-   1697.21,
-   "We don't fear an eagerness to draw to the Lord, but more of the opposite."
-  ],
-  [
-   1697.87,
-   1702.94,
-   "Or perhaps there is an ongoing struggle with sin that is creating that barrier."
-  ],
-  [
-   1704.07,
-   1708.77,
-   "See, our natural default is not worship towards the Lord, but ultimately worship of other things."
-  ],
-  [
-   1709.37,
-   1716.17,
-   "And even when we're here, present at church, we're not fully present in worship."
-  ],
-  [
-   1717.69,
-   1722.89,
-   "I think sometimes we tend to take our regular Sunday morning worship for granted."
-  ],
-  [
-   1723.57,
-   1726.63,
-   "We sing songs of praise, we read scripture publicly."
-  ],
-  [
-   1727.58,
-   1734.32,
-   "Hear the sermon preached to partake of the Lord's suffering without much thought of the meaning behind these things."
-  ],
-  [
-   1737.48,
-   1748.41,
-   "If sin has created that barrier of worship towards God, then how does God transform the hearts of people who are distant from Him, so that they may worship Him?"
-  ],
-  [
-   1749.36,
-   1758.54,
-   "The prophet Haggai addresses this question, and this morning as we continue our series on the Minor Prophets, we'll be taking a look at the prophet Haggai."
-  ],
-  [
-   1760.75,
-   1770.6,
-   "The minor prophets get their name, not because of their book, but because there is nothing minor about their message."
-  ],
-  [
-   1771.63,
-   1777.55,
-   "As we begin, and I think there's a little slide up here, just give a little cheat sheet, and where we're at."
-  ],
-  [
-   1777.83,
-   1788.73,
-   "There it is, right there. As we enter in Haggai chapter 1, and Haggai starts on page 751 in your Bibles."
-  ],
-  [
-   1789.28,
-   1795.22,
-   "As we turn in there, I want to give a little bit of context into Haggai so we can kind of know where we go."
-  ],
-  [
-   1796.87,
-   1802.69,
-   "The theme of temple and holiness is crucial to the prophet Haggai."
-  ],
-  [
-   1803.53,
-   1822.02,
-   "To give a bit of a recap of Israel's history, God had formed them together as a nation in the Exodus, given them a land and a conquest, but ultimately they rebelled against him by worshiping them."
-  ],
-  [
-   1821.97,
-   1831.97,
-   "And as we've heard in the last nine books of the Meyer prophets, ultimately they are led to God."
-  ],
-  [
-   1832.19,
-   1836.07,
-   "We've been hearing about God's kind of judgment, and ultimately they've been led into exile."
-  ],
-  [
-   1837.49,
-   1840.09,
-   "And the temple was ultimately destroyed."
-  ],
-  [
-   1840.95,
-   1851.15,
-   "But before the temple was destroyed, Ezekiel had a vision in chapter 10 in which the Spirit of God was progressively leaving the temple."
-  ],
-  [
-   1852.98,
-   1861.66,
-   "And after the Babylonians had overthrown the Persians, Darius II issued a decree allowing the Jews to return to Judah."
-  ],
-  [
-   1862.98,
-   1869.76,
-   "See, Haggai is a part of this group of exiled Jews returning to the land to rebuild Jerusalem in the temple."
-  ],
-  [
-   1870.52,
-   1878.48,
-   "Haggai, along with Zechariah, which will be covered next week, exhorts the people of Jerusalem to rebuild the temple."
-  ],
-  [
-   1879.04,
-   1889.54,
-   "So, my voice is in. It's that great this morning, so if I take a couple of cups of water, figure me."
-  ],
-  [
-   1890.7,
-   1897.99,
-   "But starting in Haggai, chapter 1, verse 1, this is the word of the Lord."
-  ],
-  [
-   1899.35,
-   1917.31,
-   "In the second year of Darius, the king, in the sixth month, on the first day of the month, the word of the Lord came by the hand of Haggai, the prophet, to Zerubbabel and to Joshua, the son of Jehoshaphat, the high priest."
-  ],
-  [
-   1917.62,
-   1924.32,
-   "Thus says the Lord of hosts, These people say that the time has not yet come to rebuild the house of the Lord."
-  ],
-  [
-   1925.32,
-   1929.68,
-   "Then the word of the Lord came by the hand of Haggai the prophet."
-  ],
-  [
-   1930.42,
-   1936.7,
-   "Is it time for you yourselves to dwell in your pale houses while this house lies in ruins?"
-  ],
-  [
-   1937.61,
-   1941.83,
-   "Now therefore, thus says the Lord of hosts, Consider your wings."
-  ],
-  [
-   1942.19,
-   1947.91,
-   "You have sown much, harvested little. You eat, but you never have your fill."
-  ],
-  [
-   1950.48,
-   1954.07,
-   "You drink, but you never have your fill."
-  ],
-  [
-   1954.23,
-   1962.09,
-   "You clothe yourself, but no one is warm, and he who earns wages does so to put them into bags of holes."
-  ],
-  [
-   1963.03,
-   1974.84,
-   "Thus says the Lord of hosts, Consider your ways, go up to the hills, bring wood, and build a house that I may take pleasure, that I may be glorified, says the Lord."
-  ],
-  [
-   2010.5,
-   2023.96,
-   "Rejoin me in prayer. Dear Father God, you are worthy of all worship and praise to the glory that is due to your name."
-  ],
-  [
-   2027.28,
-   2053.3,
-   "I pray for those in this congregation, that they might even have ears to hear, that their hearts would be open to receiving your word, that you would be with me, you would calm my nerves, you would be with my mouth, that the words I speak would be edified and built up, that the gospel would be great and clearly, in all I soon come pray in Christ's name."
-  ],
-  [
-   2054.42,
-   2062.16,
-   "Amen. In Haggai, I'm going to give you a couple of signposts."
-  ],
-  [
-   2062.26,
-   2067.79,
-   "We will see the people's dilemma, God's desire to be near people, and his solution."
-  ],
-  [
-   2068.74,
-   2071.82,
-   "Let's first take a look at the dilemma of the people."
-  ],
-  [
-   2073.72,
-   2081.44,
-   "This prophecy is directed towards Zerubbabel, the governor of Judah, and Joshua, the high priest, not the one of the prophets."
-  ],
-  [
-   2083.3,
-   2087.28,
-   "These are the leaders of Judah during the return to the land."
-  ],
-  [
-   2088.59,
-   2091.51,
-   "The Lord addresses the people's sin in verse 2."
-  ],
-  [
-   2091.75,
-   2097.57,
-   "It says, These people say that the time has not yet come to rebuild the house of the Lord."
-  ],
-  [
-   2098.46,
-   2102.44,
-   "They say all this while living in paneled houses."
-  ],
-  [
-   2105.42,
-   2113.18,
-   "The Lord calls them out in verse 4 and says, Is it time for you yourselves to dwell in paneled houses while this house lies in ruin?"
-  ],
-  [
-   2113.47,
-   2117.25,
-   "Now some of you may be thinking, okay, what's the big deal with the paneled houses?"
-  ],
-  [
-   2118.26,
-   2123.1,
-   "Well, these banal houses, the wood used for it would be cedar wood."
-  ],
-  [
-   2123.66,
-   2127.02,
-   "This wood would have been reserved for the building of the temple."
-  ],
-  [
-   2127.34,
-   2136.66,
-   "So instead of building the temple, they are taking materials that was meant for the temple and ultimately building their houses, seeking their own comfort."
-  ],
-  [
-   2140.07,
-   2147.69,
-   "He dresses them twice in chapter 1 with a refrain."
-  ],
-  [
-   2148.06,
-   2155.06,
-   "Consider your ways. Or maybe a better way to render this phrase is, think about what you're doing right now."
-  ],
-  [
-   2156.15,
-   2160.61,
-   "See, the Lord is trying to get their attention to help them show the error of what they're doing."
-  ],
-  [
-   2161.76,
-   2174.96,
-   "There's a bit of wordplay in Hebrew that doesn't really translate well into English, but the phrase lies in ruins, referring to the temple in verse 4 and 9 in the word drought."
-  ],
-  [
-   2175.98,
-   2181.44,
-   "We refer to land in verse 11, or basically similar consonants but different vowels."
-  ],
-  [
-   2182.37,
-   2184.95,
-   "It's important because it kind of creates a word picture."
-  ],
-  [
-   2186.25,
-   2192.8,
-   "The Lord has inflicted a drought upon the land because they had neglected to obey the Lord in the temple."
-  ],
-  [
-   2193.38,
-   2234.87,
-   "Let's get into their attention and say, hey, what has happened to the land is what you've done to my temple, that while you may be in a physical drought that has caused the produce See, this is the first oracle, and there's about three series of oracles, and it's the same repetition of the Lord brings an oracle to them, calls them out of their sin, they repent, and they fall back and descend again."
-  ],
-  [
-   2237.16,
-   2245.92,
-   "We see in the second oracle, which starts in the beginning of chapter 2, that some of them are still hung upon the past."
-  ],
-  [
-   2247.15,
-   2254.27,
-   "See, this time the prophecy is not just directed toward Zerubbabel and Joshua, but also a million women and people."
-  ],
-  [
-   2254.7,
-   2259.7,
-   "It is believed that some of the women and people even remembered Solomon's temple."
-  ],
-  [
-   2265.84,
-   2271.84,
-   "And he remembers that. Some of them remember how glorious it was, how it got down with the gold and ivory."
-  ],
-  [
-   2272.3,
-   2281.36,
-   "And there's no way that with the current resources they have to kind of accommodate the temple's more luxurious aspects."
-  ],
-  [
-   2282.56,
-   2290.91,
-   "See, in verse 3, the Lord Haggai says, Who is left among you who saw this house in this form of glory?"
-  ],
-  [
-   2291.74,
-   2295.98,
-   "And how do you see it now? Is it not nothing in your eyes?"
-  ],
-  [
-   2297.13,
-   2303.67,
-   "He addresses the remnant people and zeroes in on those who remember all this, and will ask them, why do you have such disdain for the house of the Lord?"
-  ],
-  [
-   2305.86,
-   2312.7,
-   "What made the temple special was not the gold, the ivory, but the fact that it was the Lord's house."
-  ],
-  [
-   2313.56,
-   2320.24,
-   "This is the presence of God in the image, and that is more valuable than any earthly treasure you can have."
-  ],
-  [
-   2322.76,
-   2328.72,
-   "We would point out that the latter glory of this temple would be greater than form glory."
-  ],
-  [
-   2330.58,
-   2335.6,
-   "The people respond in obedience, and they fall back."
-  ],
-  [
-   2338.66,
-   2346.74,
-   "See, by this point, in the first oracle, the temple's library, they haven't started, and they are building, and some of the members are playing."
-  ],
-  [
-   2347.04,
-   2356.24,
-   "But it seems that at this point, the third oracle, which starts in verse 10 in chapter 2, they had ceased the building of the temple."
-  ],
-  [
-   2356.46,
-   2360.3,
-   "They kind of built it about halfway, and they said, eh, forget about it."
-  ],
-  [
-   2360.65,
-   2369.27,
-   "And we see this back-and-forth exchange with Haggai, the priest, starting in 10 verses 10 through 14."
-  ],
-  [
-   2370.41,
-   2377.57,
-   "On the twenty-fourth day of the ninth month, in the second year of Darius, the Lord of the Lord came by Haggai the prophet."
-  ],
-  [
-   2378.44,
-   2389.22,
-   "Thus says the Lord of Hosts, ask the priest about the law, if someone carries holy meat in the bowl of the David's garment and touches with his bowl."
-  ],
-  [
-   2410.72,
-   2417.76,
-   "And Haggai answered and said, So it is with this people, with this nation before me, declares the Lord."
-  ],
-  [
-   2418.35,
-   2423.47,
-   "So with every work of their hands, in what they offer, there is unclean."
-  ],
-  [
-   2423.91,
-   2430.64,
-   "Now, it's important to kind of like, the political priests kind of hold the same thing."
-  ],
-  [
-   2430.98,
-   2435.4,
-   "We're instructed on the practice of what is clean and unclean."
-  ],
-  [
-   2436.43,
-   2442.11,
-   "And we're not really familiar with this concept because it's not something we necessarily worry about cleanliness."
-  ],
-  [
-   2443.4,
-   2448.1,
-   "But for Israel, for Judah, this was a very important category."
-  ],
-  [
-   2449.79,
-   2458.99,
-   "The fact that what this exchange is revealing is the way that they've treated the house and where the house stands is almost the equivalent of a dead body."
-  ],
-  [
-   2459.42,
-   2467.43,
-   "So you're doing all these things. You're doing all these sacrifices just enough to perform the sacrifices while the temple lies."
-  ],
-  [
-   2467.71,
-   2470.41,
-   "It's basically the equivalent of touching a dead body."
-  ],
-  [
-   2470.69,
-   2484.42,
-   "All of these sacrifices, all these offerings, all this temple worship is equivalently dead, which... Which kind of shows kind of like their laziness and disdain in the building project."
-  ],
-  [
-   2484.8,
-   2490.65,
-   "They had no regard for the temple. And they will be coming with the ceremony of the unclean."
-  ],
-  [
-   2495.58,
-   2504.19,
-   "Now, I think I went back and forth with this illustration, but I think this maybe kind of helps us to kind of understand it well."
-  ],
-  [
-   2504.55,
-   2512.27,
-   "So imagine when the Lord Holyness never happens, but Hope Church gets destroyed by a tornado or fire."
-  ],
-  [
-   2512.59,
-   2524.17,
-   "We lose the church. And the insurance comes through and provides the full sum for us to rebuild it back to original state."
-  ],
-  [
-   2525.75,
-   2544.38,
-   "But halfway through the construction project, we decided, well, we got enough for electricity to running, for AC going, for plumbing to go, but we don't really, we don't replace the carpets, doors aren't there, we got half the ceiling, tiles."
-  ],
-  [
-   2546.71,
-   2551.28,
-   "And, you know, we can totally do it, but we thought, eh, it's okay."
-  ],
-  [
-   2552.32,
-   2560.55,
-   "You know, it's okay. And some of you would be like, well, why aren't you guys going to, like, return it back if we can?"
-  ],
-  [
-   2561.09,
-   2569.19,
-   "Why aren't you guys going to do it? Like, it seems like it's almost like we would have a little bit of disdain for y'all for this church."
-  ],
-  [
-   2570.45,
-   2573.47,
-   "And that's kind of a little bit of, like, what it is."
-  ],
-  [
-   2573.59,
-   2587.92,
-   "It shows, like, there's a disregard. And in very much the same way, this is what's happened here in Haggad."
-  ],
-  [
-   2588.28,
-   2596.64,
-   "It reveals a deeper issue, that their works, their righteousness, as Isaiah says, is totally right."
-  ],
-  [
-   2597.76,
-   2603.08,
-   "So what we don't understand is that our sin creates a barrier between us and God."
-  ],
-  [
-   2604.24,
-   2610.14,
-   "There's no difference, we are no different than the people of Haggad's day."
-  ],
-  [
-   2610.34,
-   2617.59,
-   "We too struggle with the same thing. We are in the spiritual drop, just like Judah here in Haggai."
-  ],
-  [
-   2619.19,
-   2622.79,
-   "Worship is not something that comes naturally to us."
-  ],
-  [
-   2623.58,
-   2629.84,
-   "See, we are worshiping beings, but we would rather worship all the other things in creation other than the creator of self."
-  ],
-  [
-   2630.52,
-   2636.64,
-   "We find any and almost every single way to distance ourselves from properly worshiping the Lord."
-  ],
-  [
-   2637.13,
-   2639.79,
-   "So we might cut the cameras here and there and say, yeah, it's okay."
-  ],
-  [
-   2640.71,
-   2642.27,
-   "You know, the Lord understands, but you don't."
-  ],
-  [
-   2642.57,
-   2645.31,
-   "We don't devote ourselves wholly and truly unto the Lord."
-  ],
-  [
-   2646.71,
-   2655.0,
-   "So if we lack the capacity to enjoy worship, to worship God on our own, how can we approach God?"
-  ],
-  [
-   2656.76,
-   2664.68,
-   "It is evident in Haggai, and even in our own lives, that worship is not something that comes to us."
-  ],
-  [
-   2664.96,
-   2676.98,
-   "So how do we draw near? Well, we need a God who will draw near to us."
-  ],
-  [
-   2678.17,
-   2683.01,
-   "So it may seem impossible for us to draw near to the Lord, but the Lord desires to draw."
-  ],
-  [
-   2686.58,
-   2700.91,
-   "Going back to the end of chapter 1, we see that God, we encounter not just the limits of the unclean people for the Lord, but also God who draws near to them."
-  ],
-  [
-   2701.86,
-   2706.2,
-   "The last few verses in chapter 1 reads as follows."
-  ],
-  [
-   2717.28,
-   2721.32,
-   "In the words of Haggai the prophet, as the LORD their God had said."
-  ],
-  [
-   2722.43,
-   2732.35,
-   "And the people feared the LORD, and then Haggai, the messenger of the LORD, spoke to the people with the LORD's message, I am with you, declares the LORD."
-  ],
-  [
-   2733.18,
-   2747.28,
-   "And the LORD, steward of the spirit, of Zerubbabel, the son of Sheoltego, the governor of Judah, and the spirit of Joshua, the son of Jehoshaphat, the high priest, and the priest, and the spirit of all the remit of the people."
-  ],
-  [
-   2748.01,
-   2775.67,
-   "The promise, I am with you, is repeated throughout the book, where the Lord has removed his spirit back in Ezekiel."
-  ],
-  [
-   2776.07,
-   2780.51,
-   "See, if you remember back in Ezekiel, now we see this refrain of I am with you."
-  ],
-  [
-   2780.81,
-   2787.97,
-   "But it isn't just to give him his presence, but even the promise to stir it, to work in him."
-  ],
-  [
-   2791.27,
-   2795.03,
-   "But God's desire is not just to strengthen for the task."
-  ],
-  [
-   2798.24,
-   2801.14,
-   "God's desire is to also strengthen for the task."
-  ],
-  [
-   2802.21,
-   2810.63,
-   "In chapter 2, verse 4 and 5, the repeated frame, to be strong, directed towards Rebbegal, Joshua, and the remnant of the people."
-  ],
-  [
-   2810.96,
-   2814.88,
-   "See, this is an allusion back to Joshua of the Conflicts, not Ivory's."
-  ],
-  [
-   2816.3,
-   2820.54,
-   "It gets a little confusing. And so he's about to enter the Promised Land."
-  ],
-  [
-   2820.7,
-   2822.7,
-   "We know this verse. It's a very famous verse."
-  ],
-  [
-   2823.3,
-   2825.84,
-   "Be strong and courageous. Don't be frightened."
-  ],
-  [
-   2826.46,
-   2829.9,
-   "Be dismayed. The Lord your God is with you wherever you go."
-  ],
-  [
-   2830.44,
-   2837.28,
-   "And David gives a similar assurance to his son, Solomon, in the building of the temple in 1 Chronicles chapter 28."
-  ],
-  [
-   2837.9,
-   2853.22,
-   "His spirit will remain in the temple. Going back, we're going to do a little bit of flipping back."
-  ],
-  [
-   2854.76,
-   2858.46,
-   "Back to chapter 2, starting with verse 15."
-  ],
-  [
-   2890.03,
-   2901.92,
-   "Consider from this day onward, from the twenty-fourth day of the ninth one, since the day that the foundation of the Lord's temple was laid, consider it."
-  ],
-  [
-   2915.61,
-   2928.49,
-   "He calls them to consider from this day onward twice as a reminder of how when they repented, when they turned to the Lord, and how he blessed them."
-  ],
-  [
-   2931.45,
-   2936.83,
-   "The Lord had released the harvest and reminded them that life is better when you are walking."
-  ],
-  [
-   2944.98,
-   2955.69,
-   "And this desire is what birthed the Exodus."
-  ],
-  [
-   2970.88,
-   2975.75,
-   "I'm going to make a controversial statement, but I'm going to stand by it."
-  ],
-  [
-   2975.97,
-   2980.61,
-   "Any movie about the Exodus that has not included a tabernacle is not worth watching."
-  ],
-  [
-   2983.03,
-   2990.65,
-   "I'm going to stand by that statement. I know it's a strong statement, I just came in and got taught, but I'm standing by that statement."
-  ],
-  [
-   2990.79,
-   2996.56,
-   "And this is the reason why, okay? This is where you're like, I want to scream."
-  ],
-  [
-   2996.8,
-   2999.18,
-   "I want to scream for the TV. It's not over."
-  ],
-  [
-   2999.2,
-   3006.37,
-   "That's like half the story. Because it's not just about, I'm getting you out of Egypt, and I'm going to give you the law."
-  ],
-  [
-   3006.49,
-   3009.53,
-   "But like, the whole point was to be in the tabernacle."
-  ],
-  [
-   3015.89,
-   3023.13,
-   "The whole redemptive storyline of Scripture is about how can a sinful people be in the presence of the Holy God."
-  ],
-  [
-   3023.31,
-   3028.29,
-   "And the tabernacle and the temple is beginning to answer that big question."
-  ],
-  [
-   3029.49,
-   3033.91,
-   "The Exodus is not about getting people out of Egypt for its own sin."
-  ],
-  [
-   3034.27,
-   3036.43,
-   "It's about getting them into its presence."
-  ],
-  [
-   3039.42,
-   3044.42,
-   "It's evident in Haggai that Judah still needs another Exodus."
-  ],
-  [
-   3045.4,
-   3053.54,
-   "They need not another Exodus from out of Egypt or Babylon, but from their sinful disposition of the Lord."
-  ],
-  [
-   3054.7,
-   3059.7,
-   "They still need another Exodus. And how does that Exodus get accomplished?"
-  ],
-  [
-   3061.26,
-   3067.82,
-   "Despite the Lord's numerous corrections, those who respond eventually will go back to rebellion."
-  ],
-  [
-   3069.56,
-   3075.95,
-   "The temple does get finished, but their hearts are still far away from the Lord."
-  ],
-  [
-   3077.29,
-   3081.07,
-   "If Judah is going to worship the Lord, they need something greater than the temple."
-  ],
-  [
-   3081.43,
-   3084.37,
-   "They need someone greater than their rebellious hearts."
-  ],
-  [
-   3087.43,
-   3091.05,
-   "God's solution to this is to draw a near test in Christ."
-  ],
-  [
-   3094.86,
-   3103.43,
-   "At the end of Haggai chapter 2, starting in verse 20, this oracle is directly given to Zerubbabel only."
-  ],
-  [
-   3104.52,
-   3119.18,
-   "The word of the Lord came a second time to Haggai on the 24th day of the month and speak to Zerubbabel, Governor Judah, saying, I am about to shake the heavens and the earth to overthrow the thrones of kingdoms."
-  ],
-  [
-   3119.18,
-   3125.5,
-   "I am about to destroy the strength of the kingdoms of the nations and overthrow the chariots and the roads."
-  ],
-  [
-   3147.11,
-   3152.51,
-   "See, Jeroboam is called the governor of Judah."
-  ],
-  [
-   3153.02,
-   3158.14,
-   "He's not the king. This is important because temple and king was always something that went together."
-  ],
-  [
-   3159.22,
-   3164.46,
-   "They were rebuilding the temple, but they still did not have a king."
-  ],
-  [
-   3165.45,
-   3168.07,
-   "The Lord had chosen Zerubbabel to make him the city."
-  ],
-  [
-   3168.31,
-   3170.51,
-   "He would rule with him through authority."
-  ],
-  [
-   3172.01,
-   3176.75,
-   "And although Zerubbabel is not king, the Lord remains sovereign and in control."
-  ],
-  [
-   3177.29,
-   3181.89,
-   "The Lord repeatedly refers to himself as the Lord's host."
-  ],
-  [
-   3184.07,
-   3196.3,
-   "This book, Zechariah, in Malachi. And it is this self-designation of that Yahweh is sovereign."
-  ],
-  [
-   3198.43,
-   3203.87,
-   "And while it may not seem like it from their age, God is very much in control and still has a plan."
-  ],
-  [
-   3207.13,
-   3213.41,
-   "The prophecy in which Haggai communicates to Zechariah doesn't come into fruition in his time."
-  ],
-  [
-   3214.17,
-   3217.61,
-   "It ultimately points further to an heir, that is Christ."
-  ],
-  [
-   3219.44,
-   3225.62,
-   "A lot of that is available is actually both in Joseph and Mary's line, lineage to Christ."
-  ],
-  [
-   3227.55,
-   3233.13,
-   "Christ is the ultimate son of David. He is the inheritor of David's throne."
-  ],
-  [
-   3234.12,
-   3246.45,
-   "And he had brought that coming, brought that kingdom in through his first coming, and will bring that kingdom into completion as we read at the end of Hebrews chapter 12."
-  ],
-  [
-   3249.68,
-   3257.65,
-   "And while the people are laying the foundation for the present temple, the Lord is laying the foundation for the future temple."
-  ],
-  [
-   3259.16,
-   3261.94,
-   "See, Christ is now where God's presence is located."
-  ],
-  [
-   3263.56,
-   3274.88,
-   "So going back to the tabernacle in the temple, those portable edens, temporary places where the Lord God would dwell, but it is no longer the case now."
-  ],
-  [
-   3275.8,
-   3278.22,
-   "Christ is now where God's presence dwells."
-  ],
-  [
-   3283.12,
-   3287.77,
-   "You're not going to find it on GPS. It's in the Find My Friends app."
-  ],
-  [
-   3288.84,
-   3294.34,
-   "You find it in a person, not the temple location."
-  ],
-  [
-   3294.48,
-   3297.86,
-   "The temple is not there anymore. You've got the foundations of Israel."
-  ],
-  [
-   3299.59,
-   3305.01,
-   "The access to Christ is available at any time through the Spirit."
-  ],
-  [
-   3305.96,
-   3315.15,
-   "It is available during the local church gathering right now, in our community groups, and even in our devotional time."
-  ],
-  [
-   3317.29,
-   3323.67,
-   "So how do we come near to Him if our hearts are not naturally inclined towards God?"
-  ],
-  [
-   3324.25,
-   3327.63,
-   "Then how does a sinful people draw near to Christ?"
-  ],
-  [
-   3328.79,
-   3335.05,
-   "See, our natural tendency is not to worship God, but to worship God other than God."
-  ],
-  [
-   3336.21,
-   3341.37,
-   "Ezekiel prophesied a new prophecy in chapter 10 about the Spirit departing."
-  ],
-  [
-   3341.59,
-   3350.84,
-   "In the very next chapter, he goes on to talk about a day when The people's hearts would turn back to him because of the work of the Spirit."
-  ],
-  [
-   3351.95,
-   3358.51,
-   "And Ezekiel will be up on the screen, you don't have to turn it, but Ezekiel chapter 11 verse 17 through 20."
-  ],
-  [
-   3359.42,
-   3371.14,
-   "Therefore say, thus says the Lord God, I will gather you from the peoples and assemble you out of the countries where you have been scattered."
-  ],
-  [
-   3371.78,
-   3408.58,
-   "I will give you the land of Israel and when they come here they will remove See, Ezekiel prophesied a day when the people's hearts would turn to a heart of flesh."
-  ],
-  [
-   3408.66,
-   3444.84,
-   "He would give them In closing. I am reminded of the story of the woman at the well of Jesus."
-  ],
-  [
-   3446.52,
-   3452.54,
-   "In the conversation, the question of where one person ought to worship is raised."
-  ],
-  [
-   3454.91,
-   3460.89,
-   "She tells Jesus, she asks Jesus, Sir, I perceive that you are a prophet."
-  ],
-  [
-   3461.46,
-   3467.98,
-   "Our fathers worshiped on this mountain, but you say that Jerusalem is the place where people ought to worship."
-  ],
-  [
-   3468.41,
-   3473.41,
-   "And Jesus replied to her, Woman, believe me, the hour is coming."
-  ],
-  [
-   3473.82,
-   3477.78,
-   "When neither on this mountain nor in Jerusalem do you worship the Father."
-  ],
-  [
-   3478.87,
-   3483.59,
-   "You worship what you do not know. We worship what we know."
-  ],
-  [
-   3484.07,
-   3495.94,
-   "Because salvation is for the Jews. But the hour is coming, and is now here, when the true worshipers will worship the Father in spirit and truth."
-  ],
-  [
-   3496.72,
-   3499.84,
-   "For the Father is seeking such people to worship Him."
-  ],
-  [
-   3500.77,
-   3505.56,
-   "God is spirit, and those who worship Him worship in spirit and truth."
-  ],
-  [
-   3507.27,
-   3510.85,
-   "Worship doesn't happen in a location, but in spirit and truth."
-  ],
-  [
-   3511.77,
-   3515.57,
-   "As I said before, the presence of God is not found in a GPS."
-  ],
-  [
-   3516.4,
-   3521.19,
-   "It's found in a person. It's found only in Christ."
-  ],
-  [
-   3522.43,
-   3554.63,
-   "Would you join me in prayer? Dear Father God, thank you that you sent your son, that he became our righteousness, that you draw near to us before we ever draw near to you, and you turn us rebels to friends."
-  ],
-  [
-   3571.99,
-   3880.3,
-   "If you are a visitor, if this is your first time or maybe one of the first few times you've come here, if you have any questions about the sermon today or anything about the church, just come to me or Troy or any of the elders or Jacob or Mason, anybody that is next to you, I'll look and answer them as well."
-  ],
-  [
-   3880.78,
-   3885.66,
-   "If there's any needs, spiritual needs, physical needs, just come and reach out to one of us."
-  ],
-  [
-   3885.88,
-   3890.94,
-   "Give us the privilege to come alongside of you, help you through those needs, help pray for you, whatever that is."
-  ],
-  [
-   3891.72,
-   3901.5,
-   "And then also giving. I think most people give online or send checks in or whatever, but there's also giving boxes in the back as another form of worship here."
-  ],
-  [
-   3902.52,
-   3906.8,
-   "Today is the first day of Sunday of August."
-  ],
-  [
-   3911.69,
-   3935.88,
-   "It's a popular month to get married, but if you have one, please give a little tribute to the greatest woman in the world."
-  ],
-  [
-   3940.52,
-   3951.3,
-   "We were 19 years old when we took our vows, and she promised that time that She would stand with me through good and poor, riches and sickness and all those kinds of things."
-  ],
-  [
-   3951.72,
-   3954.92,
-   "And she's kept her word. And she's been our failing."
-  ],
-  [
-   3955.44,
-   3960.04,
-   "She's been a woman of prayer, just a rock by my side."
-  ],
-  [
-   3960.78,
-   3965.38,
-   "I just am so thankful to God. You gave me this woman."
-  ],
-  [
-   3966.26,
-   3974.46,
-   "And I want to say also that the church has meant so much to us through all these 72 years."
-  ],
-  [
-   3976.65,
-   3984.95,
-   "Love Church. And we feel for people that think that they can just stay home and watch it on TV or something like that."
-  ],
-  [
-   3985.29,
-   4004.89,
-   "But we are so grateful for this church and for the many wonderful people here at Hope Church who have helped us in the last few months and we've been going through some real difficult, difficult times and falling and things like that."
-  ],
-  [
-   4005.68,
-   4023.69,
-   "The family of God is just so great and wonderful, and we've been so glad to be a part of our church all of these 73 years, and God has never failed us, and I just had to say it was worthy."
-  ],
-  [
-   4033.07,
-   4038.21,
-   "It's kind of hard to top that. All right, thank you."
-  ],
-  [
-   4040.37,
-   4044.21,
-   "Very good. Yeah, so praise the Lord. That's amazing."
-  ],
-  [
-   4044.29,
-   4051.31,
-   "Thank you so much for that. The Women's Conference, so I have a, I'm going to read this exactly as it's written, including the installation point."
-  ],
-  [
-   4051.73,
-   4055.19,
-   "So, Ladies' Conference is on September 19th."
-  ],
-  [
-   4057.52,
-   4063.14,
-   "Please get your registration, and at $20 to Ann Brown, by September 6th, scholarships are available if needed."
-  ],
-  [
-   4063.55,
-   4072.03,
-   "For registration forms and details about the event, please see the ladies' alcove in the hallway outside of the sanctuary, and see our ladies and the teams."
-  ],
-  [
-   4072.21,
-   4073.41,
-   "There's a long list of people that can help you."
-  ],
-  [
-   4073.55,
-   4083.41,
-   "So, Melissa Wolfe, Beth Schultz, Anne Brown, Julia Kelly, Emily Harper, Josie Poppin, Miranda Wilson, and Natalie Anderson."
-  ],
-  [
-   4084.61,
-   4087.83,
-   "Pretty much if you just look to your left eye, you'll find something that can help you."
-  ],
-  [
-   4088.47,
-   4092.73,
-   "So, also... There are membership classes that are becoming available."
-  ],
-  [
-   4092.89,
-   4095.11,
-   "It's a three-part membership class immediately after church."
-  ],
-  [
-   4095.27,
-   4101.59,
-   "It's a chance to kind of introduce what the statement of faith is, the church covenant, and what it means to be a member of this church."
-  ],
-  [
-   4101.75,
-   4105.27,
-   "So if you are not a member, you're interested in being a member."
-  ],
-  [
-   4105.83,
-   4110.89,
-   "If you have been at this church for your entire life but are not a member, you might want to come to this church."
-  ],
-  [
-   4111.03,
-   4115.09,
-   "It's September 13th, 20th, and 27th, immediately after church."
-  ],
-  [
-   4117.18,
-   4120.2,
-   "And then there is a lot of announcements today."
-  ],
-  [
-   4120.74,
-   4124.44,
-   "So men's breakfast is not this coming Saturday, so don't show up."
-  ],
-  [
-   4124.48,
-   4126.7,
-   "Unless there's two of you, then you guys can go have breakfast together."
-  ],
-  [
-   4128.52,
-   4135.5,
-   "It is going to be a third Saturday, so Lynn's going to be out of town, so he's the leader of that, so the third Saturday, so two weekends from now."
-  ],
-  [
-   4136.26,
-   4142.4,
-   "And then there is a youth party, so the back-to-school party at the youth is tonight at 4.30 here at the church."
-  ],
-  [
-   4142.89,
-   4145.71,
-   "And so, I think that's it. Am I missing any announcements?"
-  ],
-  [
-   4145.91,
-   4148.51,
-   "It's hard to believe I would, but... Okay, cool."
-  ],
-  [
-   4148.93,
-   4162.17,
-   "So, I'm going to end in prayer. So, our Father God, thank you so much for this opportunity to come here and worship you collectively as a church."
-  ],
-  [
-   4162.75,
-   4171.57,
-   "God, thank you for the worship leaders that we have here and the chance to just lift up your name and just glorify you in everything you've provided for us, Lord."
-  ],
-  [
-   4172.02,
-   4178.7,
-   "And God, I pray that you are with us throughout the week through the struggles and the noise and everything that is involved with going day to day."
-  ],
-  [
-   4179.14,
-   4189.64,
-   "Lord, I pray that through the Holy Spirit, the ability to worship you outside of this church, to just praise you, praise your name throughout our days and weeks and workplaces and whatever it is, Lord."
-  ],
-  [
-   4190.02,
-   4198.9,
-   "God, I pray that you continue to come alongside us and lift us up through your Holy Spirit to do that praise at all times, not just in this church, God."
-  ],
-  [
-   4199.16,
-   4200.6,
-   "And Lord, I pray for those who are in need."
-  ],
-  [
-   4200.99,
-   4208.81,
-   "I just want to lift those folks up and allow the people around us in this church to step forward and help those folks out, Lord."
-  ],
-  [
-   4208.89,
-   4210.77,
-   "And I just praise you for the marriages that we have, Lord."
-  ],
-  [
-   4210.87,
-   4217.71,
-   "It's a wonderful testament that that is to the glorifying sanctification that that brings us in our lives, Lord."
-  ],
-  [
-   4217.91,
-   4223.64,
-   "And I thank you so much for the ability here to praise that and just to worship you through that."
-  ],
-  [
-   4223.9,
-   4225.64,
-   "I pray these things in the name of Christ Jesus."
-  ],
-  [
-   4225.9,
-   4226.1,
-   "Amen."
-  ]
+  [4.32, 9.0, "Good morning, Hope Church. How are we all doing this morning?"],
+  [10.69, 18.08, "Are we good? Well, guys, if you're new here, my name is Brenner Oaks."],
+  [18.12, 19.94, "I'm one of the worship leaders here at Hope."],
+  [20.14, 23.78, "It's always a privilege to do this. I quite enjoy doing this."],
+  [24.02, 28.27, "It'll be great. This morning, I'm joined with Miranda on vocals."],
+  [28.53, 33.51, "I got... We got Troy on base this morning, we got Barry on Cajon, and we're each planning the piano."],
+  [34.41, 36.74, "So, we're going to go ahead and get into it."],
+  [36.82, 41.84, "If you guys would like to go ahead and stand, we can start worshiping here."],
+  [45.21, 49.07, "Dear Lord, thanks for bringing us here all together once again."],
+  [49.25, 60.64, "I pray for our worship to be glorifying and whole for you, and I just pray that we all together can make a good sound, but as well, we all can."],
+  [61.0, 72.5, "As usual, open up our hearts as well for the message today and just allow us all to be, allow this just to be a constructive place this morning for us this morning."],
+  [72.7, 697.49, "In Jesus' name, Amen. Indeed, so terrifying was the sight that Moses said, See that you do not refuse him who is speaking."],
+  [697.93, 705.93, "For if they did not escape when they refused him who warned them on earth, much less will we escape if we reject him who warns from heaven."],
+  [706.69, 713.97, "At that time his voice shook the earth, but now he has promised, yet once more I will shake not only the earth, but also the heavens."],
+  [714.45, 725.09, "This phrase, yet once more, indicates the removal of things that are shaken, that is things that have been made, in order that the things that cannot be shaken may remain."],
+  [726.21, 735.67, "Therefore, let us be grateful for receiving a kingdom that cannot be shaken, and thus let us offer to God acceptable worship with reverence and awe."],
+  [736.11, 1584.46, "For our God is a consuming fire. If this is your first time or we just haven't got a chance to meet, my name is Jacob Page, and I'm the pastoral resident here at Hope Church, and you can be anywhere this morning, you just can be here with us."],
+  [1585.0, 1595.76, "So, thank you, and welcome. We are continuing our series on Through the Minor Prophets, All Twelve Learning Men."],
+  [1596.34, 1604.34, "Before we get into this sermon, I want to share a little bit of a story, or maybe something you may not know about me."],
+  [1605.06, 1612.44, "So there's one day of the year when I'm filled with joy to the point I just can't help but share it with everybody."],
+  [1613.41, 1619.65, "I'm like a kid on Christmas Day who just opened a puzzle and found out that I got a Nintendo 64."],
+  [1622.23, 1624.37, "Some of you caught that reference, some of you didn't."],
+  [1625.75, 1628.87, "But the day I'm talking about is our Christmas."],
+  [1629.23, 1636.34, "It's Easter. See, over the last several years, I have discovered The great joy of worshiping on Easter."],
+  [1637.22, 1642.24, "I have come to a greater appreciation for the gospel and its implication for my life."],
+  [1642.95, 1650.59, "See, celebrating the resurrection of Christ, when Jesus says, it is finished, means just that, it is finished."],
+  [1650.91, 1654.07, "It means my sins are forgiven, and I have a new life in Christ."],
+  [1655.31, 1662.87, "The joy of my heart overflows on worship, and you might think that this is kind of my natural disposition."],
+  [1664.49, 1666.55, "However, that wasn't always the case for me."],
+  [1668.59, 1671.83, "There was a time in my life when I doubted if God actually loved me."],
+  [1672.58, 1681.56, "I grew up in a dysfunctional family where abuse instilled in me a deep-seated sense of self inadequacy and a feeling of being unlovable."],
+  [1682.8, 1688.2, "That belief didn't draw me closer to God, but ultimately further away from God."],
+  [1689.98, 1692.62, "And maybe you're like me, and you have a similar story."],
+  [1693.91, 1697.21, "We don't fear an eagerness to draw to the Lord, but more of the opposite."],
+  [1697.87, 1702.94, "Or perhaps there is an ongoing struggle with sin that is creating that barrier."],
+  [1704.07, 1708.77, "See, our natural default is not worship towards the Lord, but ultimately worship of other things."],
+  [1709.37, 1716.17, "And even when we're here, present at church, we're not fully present in worship."],
+  [1717.69, 1722.89, "I think sometimes we tend to take our regular Sunday morning worship for granted."],
+  [1723.57, 1726.63, "We sing songs of praise, we read scripture publicly."],
+  [1727.58, 1734.32, "Hear the sermon preached to partake of the Lord's suffering without much thought of the meaning behind these things."],
+  [1737.48, 1748.41, "If sin has created that barrier of worship towards God, then how does God transform the hearts of people who are distant from Him, so that they may worship Him?"],
+  [1749.36, 1758.54, "The prophet Haggai addresses this question, and this morning as we continue our series on the Minor Prophets, we'll be taking a look at the prophet Haggai."],
+  [1760.75, 1770.6, "The minor prophets get their name, not because of their book, but because there is nothing minor about their message."],
+  [1771.63, 1777.55, "As we begin, and I think there's a little slide up here, just give a little cheat sheet, and where we're at."],
+  [1777.83, 1788.73, "There it is, right there. As we enter in Haggai chapter 1, and Haggai starts on page 751 in your Bibles."],
+  [1789.28, 1795.22, "As we turn in there, I want to give a little bit of context into Haggai so we can kind of know where we go."],
+  [1796.87, 1802.69, "The theme of temple and holiness is crucial to the prophet Haggai."],
+  [1803.53, 1822.02, "To give a bit of a recap of Israel's history, God had formed them together as a nation in the Exodus, given them a land and a conquest, but ultimately they rebelled against him by worshiping them."],
+  [1821.97, 1831.97, "And as we've heard in the last nine books of the Meyer prophets, ultimately they are led to God."],
+  [1832.19, 1836.07, "We've been hearing about God's kind of judgment, and ultimately they've been led into exile."],
+  [1837.49, 1840.09, "And the temple was ultimately destroyed."],
+  [1840.95, 1851.15, "But before the temple was destroyed, Ezekiel had a vision in chapter 10 in which the Spirit of God was progressively leaving the temple."],
+  [1852.98, 1861.66, "And after the Babylonians had overthrown the Persians, Darius II issued a decree allowing the Jews to return to Judah."],
+  [1862.98, 1869.76, "See, Haggai is a part of this group of exiled Jews returning to the land to rebuild Jerusalem in the temple."],
+  [1870.52, 1878.48, "Haggai, along with Zechariah, which will be covered next week, exhorts the people of Jerusalem to rebuild the temple."],
+  [1879.04, 1889.54, "So, my voice is in. It's that great this morning, so if I take a couple of cups of water, figure me."],
+  [1890.7, 1897.99, "But starting in Haggai, chapter 1, verse 1, this is the word of the Lord."],
+  [1899.35, 1917.31, "In the second year of Darius, the king, in the sixth month, on the first day of the month, the word of the Lord came by the hand of Haggai, the prophet, to Zerubbabel and to Joshua, the son of Jehoshaphat, the high priest."],
+  [1917.62, 1924.32, "Thus says the Lord of hosts, These people say that the time has not yet come to rebuild the house of the Lord."],
+  [1925.32, 1929.68, "Then the word of the Lord came by the hand of Haggai the prophet."],
+  [1930.42, 1936.7, "Is it time for you yourselves to dwell in your pale houses while this house lies in ruins?"],
+  [1937.61, 1941.83, "Now therefore, thus says the Lord of hosts, Consider your wings."],
+  [1942.19, 1947.91, "You have sown much, harvested little. You eat, but you never have your fill."],
+  [1950.48, 1954.07, "You drink, but you never have your fill."],
+  [1954.23, 1962.09, "You clothe yourself, but no one is warm, and he who earns wages does so to put them into bags of holes."],
+  [1963.03, 1974.84, "Thus says the Lord of hosts, Consider your ways, go up to the hills, bring wood, and build a house that I may take pleasure, that I may be glorified, says the Lord."],
+  [2010.5, 2023.96, "Rejoin me in prayer. Dear Father God, you are worthy of all worship and praise to the glory that is due to your name."],
+  [2027.28, 2053.3, "I pray for those in this congregation, that they might even have ears to hear, that their hearts would be open to receiving your word, that you would be with me, you would calm my nerves, you would be with my mouth, that the words I speak would be edified and built up, that the gospel would be great and clearly, in all I soon come pray in Christ's name."],
+  [2054.42, 2062.16, "Amen. In Haggai, I'm going to give you a couple of signposts."],
+  [2062.26, 2067.79, "We will see the people's dilemma, God's desire to be near people, and his solution."],
+  [2068.74, 2071.82, "Let's first take a look at the dilemma of the people."],
+  [2073.72, 2081.44, "This prophecy is directed towards Zerubbabel, the governor of Judah, and Joshua, the high priest, not the one of the prophets."],
+  [2083.3, 2087.28, "These are the leaders of Judah during the return to the land."],
+  [2088.59, 2091.51, "The Lord addresses the people's sin in verse 2."],
+  [2091.75, 2097.57, "It says, These people say that the time has not yet come to rebuild the house of the Lord."],
+  [2098.46, 2102.44, "They say all this while living in paneled houses."],
+  [2105.42, 2113.18, "The Lord calls them out in verse 4 and says, Is it time for you yourselves to dwell in paneled houses while this house lies in ruin?"],
+  [2113.47, 2117.25, "Now some of you may be thinking, okay, what's the big deal with the paneled houses?"],
+  [2118.26, 2123.1, "Well, these banal houses, the wood used for it would be cedar wood."],
+  [2123.66, 2127.02, "This wood would have been reserved for the building of the temple."],
+  [2127.34, 2136.66, "So instead of building the temple, they are taking materials that was meant for the temple and ultimately building their houses, seeking their own comfort."],
+  [2140.07, 2147.69, "He dresses them twice in chapter 1 with a refrain."],
+  [2148.06, 2155.06, "Consider your ways. Or maybe a better way to render this phrase is, think about what you're doing right now."],
+  [2156.15, 2160.61, "See, the Lord is trying to get their attention to help them show the error of what they're doing."],
+  [2161.76, 2174.96, "There's a bit of wordplay in Hebrew that doesn't really translate well into English, but the phrase lies in ruins, referring to the temple in verse 4 and 9 in the word drought."],
+  [2175.98, 2181.44, "We refer to land in verse 11, or basically similar consonants but different vowels."],
+  [2182.37, 2184.95, "It's important because it kind of creates a word picture."],
+  [2186.25, 2192.8, "The Lord has inflicted a drought upon the land because they had neglected to obey the Lord in the temple."],
+  [2193.38, 2234.87, "Let's get into their attention and say, hey, what has happened to the land is what you've done to my temple, that while you may be in a physical drought that has caused the produce See, this is the first oracle, and there's about three series of oracles, and it's the same repetition of the Lord brings an oracle to them, calls them out of their sin, they repent, and they fall back and descend again."],
+  [2237.16, 2245.92, "We see in the second oracle, which starts in the beginning of chapter 2, that some of them are still hung upon the past."],
+  [2247.15, 2254.27, "See, this time the prophecy is not just directed toward Zerubbabel and Joshua, but also a million women and people."],
+  [2254.7, 2259.7, "It is believed that some of the women and people even remembered Solomon's temple."],
+  [2265.84, 2271.84, "And he remembers that. Some of them remember how glorious it was, how it got down with the gold and ivory."],
+  [2272.3, 2281.36, "And there's no way that with the current resources they have to kind of accommodate the temple's more luxurious aspects."],
+  [2282.56, 2290.91, "See, in verse 3, the Lord Haggai says, Who is left among you who saw this house in this form of glory?"],
+  [2291.74, 2295.98, "And how do you see it now? Is it not nothing in your eyes?"],
+  [2297.13, 2303.67, "He addresses the remnant people and zeroes in on those who remember all this, and will ask them, why do you have such disdain for the house of the Lord?"],
+  [2305.86, 2312.7, "What made the temple special was not the gold, the ivory, but the fact that it was the Lord's house."],
+  [2313.56, 2320.24, "This is the presence of God in the image, and that is more valuable than any earthly treasure you can have."],
+  [2322.76, 2328.72, "We would point out that the latter glory of this temple would be greater than form glory."],
+  [2330.58, 2335.6, "The people respond in obedience, and they fall back."],
+  [2338.66, 2346.74, "See, by this point, in the first oracle, the temple's library, they haven't started, and they are building, and some of the members are playing."],
+  [2347.04, 2356.24, "But it seems that at this point, the third oracle, which starts in verse 10 in chapter 2, they had ceased the building of the temple."],
+  [2356.46, 2360.3, "They kind of built it about halfway, and they said, eh, forget about it."],
+  [2360.65, 2369.27, "And we see this back-and-forth exchange with Haggai, the priest, starting in 10 verses 10 through 14."],
+  [2370.41, 2377.57, "On the twenty-fourth day of the ninth month, in the second year of Darius, the Lord of the Lord came by Haggai the prophet."],
+  [2378.44, 2389.22, "Thus says the Lord of Hosts, ask the priest about the law, if someone carries holy meat in the bowl of the David's garment and touches with his bowl."],
+  [2410.72, 2417.76, "And Haggai answered and said, So it is with this people, with this nation before me, declares the Lord."],
+  [2418.35, 2423.47, "So with every work of their hands, in what they offer, there is unclean."],
+  [2423.91, 2430.64, "Now, it's important to kind of like, the political priests kind of hold the same thing."],
+  [2430.98, 2435.4, "We're instructed on the practice of what is clean and unclean."],
+  [2436.43, 2442.11, "And we're not really familiar with this concept because it's not something we necessarily worry about cleanliness."],
+  [2443.4, 2448.1, "But for Israel, for Judah, this was a very important category."],
+  [2449.79, 2458.99, "The fact that what this exchange is revealing is the way that they've treated the house and where the house stands is almost the equivalent of a dead body."],
+  [2459.42, 2467.43, "So you're doing all these things. You're doing all these sacrifices just enough to perform the sacrifices while the temple lies."],
+  [2467.71, 2470.41, "It's basically the equivalent of touching a dead body."],
+  [2470.69, 2484.42, "All of these sacrifices, all these offerings, all this temple worship is equivalently dead, which... Which kind of shows kind of like their laziness and disdain in the building project."],
+  [2484.8, 2490.65, "They had no regard for the temple. And they will be coming with the ceremony of the unclean."],
+  [2495.58, 2504.19, "Now, I think I went back and forth with this illustration, but I think this maybe kind of helps us to kind of understand it well."],
+  [2504.55, 2512.27, "So imagine when the Lord Holyness never happens, but Hope Church gets destroyed by a tornado or fire."],
+  [2512.59, 2524.17, "We lose the church. And the insurance comes through and provides the full sum for us to rebuild it back to original state."],
+  [2525.75, 2544.38, "But halfway through the construction project, we decided, well, we got enough for electricity to running, for AC going, for plumbing to go, but we don't really, we don't replace the carpets, doors aren't there, we got half the ceiling, tiles."],
+  [2546.71, 2551.28, "And, you know, we can totally do it, but we thought, eh, it's okay."],
+  [2552.32, 2560.55, "You know, it's okay. And some of you would be like, well, why aren't you guys going to, like, return it back if we can?"],
+  [2561.09, 2569.19, "Why aren't you guys going to do it? Like, it seems like it's almost like we would have a little bit of disdain for y'all for this church."],
+  [2570.45, 2573.47, "And that's kind of a little bit of, like, what it is."],
+  [2573.59, 2587.92, "It shows, like, there's a disregard. And in very much the same way, this is what's happened here in Haggad."],
+  [2588.28, 2596.64, "It reveals a deeper issue, that their works, their righteousness, as Isaiah says, is totally right."],
+  [2597.76, 2603.08, "So what we don't understand is that our sin creates a barrier between us and God."],
+  [2604.24, 2610.14, "There's no difference, we are no different than the people of Haggad's day."],
+  [2610.34, 2617.59, "We too struggle with the same thing. We are in the spiritual drop, just like Judah here in Haggai."],
+  [2619.19, 2622.79, "Worship is not something that comes naturally to us."],
+  [2623.58, 2629.84, "See, we are worshiping beings, but we would rather worship all the other things in creation other than the creator of self."],
+  [2630.52, 2636.64, "We find any and almost every single way to distance ourselves from properly worshiping the Lord."],
+  [2637.13, 2639.79, "So we might cut the cameras here and there and say, yeah, it's okay."],
+  [2640.71, 2642.27, "You know, the Lord understands, but you don't."],
+  [2642.57, 2645.31, "We don't devote ourselves wholly and truly unto the Lord."],
+  [2646.71, 2655.0, "So if we lack the capacity to enjoy worship, to worship God on our own, how can we approach God?"],
+  [2656.76, 2664.68, "It is evident in Haggai, and even in our own lives, that worship is not something that comes to us."],
+  [2664.96, 2676.98, "So how do we draw near? Well, we need a God who will draw near to us."],
+  [2678.17, 2683.01, "So it may seem impossible for us to draw near to the Lord, but the Lord desires to draw."],
+  [2686.58, 2700.91, "Going back to the end of chapter 1, we see that God, we encounter not just the limits of the unclean people for the Lord, but also God who draws near to them."],
+  [2701.86, 2706.2, "The last few verses in chapter 1 reads as follows."],
+  [2717.28, 2721.32, "In the words of Haggai the prophet, as the LORD their God had said."],
+  [2722.43, 2732.35, "And the people feared the LORD, and then Haggai, the messenger of the LORD, spoke to the people with the LORD's message, I am with you, declares the LORD."],
+  [2733.18, 2747.28, "And the LORD, steward of the spirit, of Zerubbabel, the son of Sheoltego, the governor of Judah, and the spirit of Joshua, the son of Jehoshaphat, the high priest, and the priest, and the spirit of all the remit of the people."],
+  [2748.01, 2775.67, "The promise, I am with you, is repeated throughout the book, where the Lord has removed his spirit back in Ezekiel."],
+  [2776.07, 2780.51, "See, if you remember back in Ezekiel, now we see this refrain of I am with you."],
+  [2780.81, 2787.97, "But it isn't just to give him his presence, but even the promise to stir it, to work in him."],
+  [2791.27, 2795.03, "But God's desire is not just to strengthen for the task."],
+  [2798.24, 2801.14, "God's desire is to also strengthen for the task."],
+  [2802.21, 2810.63, "In chapter 2, verse 4 and 5, the repeated frame, to be strong, directed towards Rebbegal, Joshua, and the remnant of the people."],
+  [2810.96, 2814.88, "See, this is an allusion back to Joshua of the Conflicts, not Ivory's."],
+  [2816.3, 2820.54, "It gets a little confusing. And so he's about to enter the Promised Land."],
+  [2820.7, 2822.7, "We know this verse. It's a very famous verse."],
+  [2823.3, 2825.84, "Be strong and courageous. Don't be frightened."],
+  [2826.46, 2829.9, "Be dismayed. The Lord your God is with you wherever you go."],
+  [2830.44, 2837.28, "And David gives a similar assurance to his son, Solomon, in the building of the temple in 1 Chronicles chapter 28."],
+  [2837.9, 2853.22, "His spirit will remain in the temple. Going back, we're going to do a little bit of flipping back."],
+  [2854.76, 2858.46, "Back to chapter 2, starting with verse 15."],
+  [2890.03, 2901.92, "Consider from this day onward, from the twenty-fourth day of the ninth one, since the day that the foundation of the Lord's temple was laid, consider it."],
+  [2915.61, 2928.49, "He calls them to consider from this day onward twice as a reminder of how when they repented, when they turned to the Lord, and how he blessed them."],
+  [2931.45, 2936.83, "The Lord had released the harvest and reminded them that life is better when you are walking."],
+  [2944.98, 2955.69, "And this desire is what birthed the Exodus."],
+  [2970.88, 2975.75, "I'm going to make a controversial statement, but I'm going to stand by it."],
+  [2975.97, 2980.61, "Any movie about the Exodus that has not included a tabernacle is not worth watching."],
+  [2983.03, 2990.65, "I'm going to stand by that statement. I know it's a strong statement, I just came in and got taught, but I'm standing by that statement."],
+  [2990.79, 2996.56, "And this is the reason why, okay? This is where you're like, I want to scream."],
+  [2996.8, 2999.18, "I want to scream for the TV. It's not over."],
+  [2999.2, 3006.37, "That's like half the story. Because it's not just about, I'm getting you out of Egypt, and I'm going to give you the law."],
+  [3006.49, 3009.53, "But like, the whole point was to be in the tabernacle."],
+  [3015.89, 3023.13, "The whole redemptive storyline of Scripture is about how can a sinful people be in the presence of the Holy God."],
+  [3023.31, 3028.29, "And the tabernacle and the temple is beginning to answer that big question."],
+  [3029.49, 3033.91, "The Exodus is not about getting people out of Egypt for its own sin."],
+  [3034.27, 3036.43, "It's about getting them into its presence."],
+  [3039.42, 3044.42, "It's evident in Haggai that Judah still needs another Exodus."],
+  [3045.4, 3053.54, "They need not another Exodus from out of Egypt or Babylon, but from their sinful disposition of the Lord."],
+  [3054.7, 3059.7, "They still need another Exodus. And how does that Exodus get accomplished?"],
+  [3061.26, 3067.82, "Despite the Lord's numerous corrections, those who respond eventually will go back to rebellion."],
+  [3069.56, 3075.95, "The temple does get finished, but their hearts are still far away from the Lord."],
+  [3077.29, 3081.07, "If Judah is going to worship the Lord, they need something greater than the temple."],
+  [3081.43, 3084.37, "They need someone greater than their rebellious hearts."],
+  [3087.43, 3091.05, "God's solution to this is to draw a near test in Christ."],
+  [3094.86, 3103.43, "At the end of Haggai chapter 2, starting in verse 20, this oracle is directly given to Zerubbabel only."],
+  [3104.52, 3119.18, "The word of the Lord came a second time to Haggai on the 24th day of the month and speak to Zerubbabel, Governor Judah, saying, I am about to shake the heavens and the earth to overthrow the thrones of kingdoms."],
+  [3119.18, 3125.5, "I am about to destroy the strength of the kingdoms of the nations and overthrow the chariots and the roads."],
+  [3147.11, 3152.51, "See, Jeroboam is called the governor of Judah."],
+  [3153.02, 3158.14, "He's not the king. This is important because temple and king was always something that went together."],
+  [3159.22, 3164.46, "They were rebuilding the temple, but they still did not have a king."],
+  [3165.45, 3168.07, "The Lord had chosen Zerubbabel to make him the city."],
+  [3168.31, 3170.51, "He would rule with him through authority."],
+  [3172.01, 3176.75, "And although Zerubbabel is not king, the Lord remains sovereign and in control."],
+  [3177.29, 3181.89, "The Lord repeatedly refers to himself as the Lord's host."],
+  [3184.07, 3196.3, "This book, Zechariah, in Malachi. And it is this self-designation of that Yahweh is sovereign."],
+  [3198.43, 3203.87, "And while it may not seem like it from their age, God is very much in control and still has a plan."],
+  [3207.13, 3213.41, "The prophecy in which Haggai communicates to Zechariah doesn't come into fruition in his time."],
+  [3214.17, 3217.61, "It ultimately points further to an heir, that is Christ."],
+  [3219.44, 3225.62, "A lot of that is available is actually both in Joseph and Mary's line, lineage to Christ."],
+  [3227.55, 3233.13, "Christ is the ultimate son of David. He is the inheritor of David's throne."],
+  [3234.12, 3246.45, "And he had brought that coming, brought that kingdom in through his first coming, and will bring that kingdom into completion as we read at the end of Hebrews chapter 12."],
+  [3249.68, 3257.65, "And while the people are laying the foundation for the present temple, the Lord is laying the foundation for the future temple."],
+  [3259.16, 3261.94, "See, Christ is now where God's presence is located."],
+  [3263.56, 3274.88, "So going back to the tabernacle in the temple, those portable edens, temporary places where the Lord God would dwell, but it is no longer the case now."],
+  [3275.8, 3278.22, "Christ is now where God's presence dwells."],
+  [3283.12, 3287.77, "You're not going to find it on GPS. It's in the Find My Friends app."],
+  [3288.84, 3294.34, "You find it in a person, not the temple location."],
+  [3294.48, 3297.86, "The temple is not there anymore. You've got the foundations of Israel."],
+  [3299.59, 3305.01, "The access to Christ is available at any time through the Spirit."],
+  [3305.96, 3315.15, "It is available during the local church gathering right now, in our community groups, and even in our devotional time."],
+  [3317.29, 3323.67, "So how do we come near to Him if our hearts are not naturally inclined towards God?"],
+  [3324.25, 3327.63, "Then how does a sinful people draw near to Christ?"],
+  [3328.79, 3335.05, "See, our natural tendency is not to worship God, but to worship God other than God."],
+  [3336.21, 3341.37, "Ezekiel prophesied a new prophecy in chapter 10 about the Spirit departing."],
+  [3341.59, 3350.84, "In the very next chapter, he goes on to talk about a day when The people's hearts would turn back to him because of the work of the Spirit."],
+  [3351.95, 3358.51, "And Ezekiel will be up on the screen, you don't have to turn it, but Ezekiel chapter 11 verse 17 through 20."],
+  [3359.42, 3371.14, "Therefore say, thus says the Lord God, I will gather you from the peoples and assemble you out of the countries where you have been scattered."],
+  [3371.78, 3408.58, "I will give you the land of Israel and when they come here they will remove See, Ezekiel prophesied a day when the people's hearts would turn to a heart of flesh."],
+  [3408.66, 3444.84, "He would give them In closing. I am reminded of the story of the woman at the well of Jesus."],
+  [3446.52, 3452.54, "In the conversation, the question of where one person ought to worship is raised."],
+  [3454.91, 3460.89, "She tells Jesus, she asks Jesus, Sir, I perceive that you are a prophet."],
+  [3461.46, 3467.98, "Our fathers worshiped on this mountain, but you say that Jerusalem is the place where people ought to worship."],
+  [3468.41, 3473.41, "And Jesus replied to her, Woman, believe me, the hour is coming."],
+  [3473.82, 3477.78, "When neither on this mountain nor in Jerusalem do you worship the Father."],
+  [3478.87, 3483.59, "You worship what you do not know. We worship what we know."],
+  [3484.07, 3495.94, "Because salvation is for the Jews. But the hour is coming, and is now here, when the true worshipers will worship the Father in spirit and truth."],
+  [3496.72, 3499.84, "For the Father is seeking such people to worship Him."],
+  [3500.77, 3505.56, "God is spirit, and those who worship Him worship in spirit and truth."],
+  [3507.27, 3510.85, "Worship doesn't happen in a location, but in spirit and truth."],
+  [3511.77, 3515.57, "As I said before, the presence of God is not found in a GPS."],
+  [3516.4, 3521.19, "It's found in a person. It's found only in Christ."],
+  [3522.43, 3554.63, "Would you join me in prayer? Dear Father God, thank you that you sent your son, that he became our righteousness, that you draw near to us before we ever draw near to you, and you turn us rebels to friends."],
+  [3571.99, 3880.3, "If you are a visitor, if this is your first time or maybe one of the first few times you've come here, if you have any questions about the sermon today or anything about the church, just come to me or Troy or any of the elders or Jacob or Mason, anybody that is next to you, I'll look and answer them as well."],
+  [3880.78, 3885.66, "If there's any needs, spiritual needs, physical needs, just come and reach out to one of us."],
+  [3885.88, 3890.94, "Give us the privilege to come alongside of you, help you through those needs, help pray for you, whatever that is."],
+  [3891.72, 3901.5, "And then also giving. I think most people give online or send checks in or whatever, but there's also giving boxes in the back as another form of worship here."],
+  [3902.52, 3906.8, "Today is the first day of Sunday of August."],
+  [3911.69, 3935.88, "It's a popular month to get married, but if you have one, please give a little tribute to the greatest woman in the world."],
+  [3940.52, 3951.3, "We were 19 years old when we took our vows, and she promised that time that She would stand with me through good and poor, riches and sickness and all those kinds of things."],
+  [3951.72, 3954.92, "And she's kept her word. And she's been our failing."],
+  [3955.44, 3960.04, "She's been a woman of prayer, just a rock by my side."],
+  [3960.78, 3965.38, "I just am so thankful to God. You gave me this woman."],
+  [3966.26, 3974.46, "And I want to say also that the church has meant so much to us through all these 72 years."],
+  [3976.65, 3984.95, "Love Church. And we feel for people that think that they can just stay home and watch it on TV or something like that."],
+  [3985.29, 4004.89, "But we are so grateful for this church and for the many wonderful people here at Hope Church who have helped us in the last few months and we've been going through some real difficult, difficult times and falling and things like that."],
+  [4005.68, 4023.69, "The family of God is just so great and wonderful, and we've been so glad to be a part of our church all of these 73 years, and God has never failed us, and I just had to say it was worthy."],
+  [4033.07, 4038.21, "It's kind of hard to top that. All right, thank you."],
+  [4040.37, 4044.21, "Very good. Yeah, so praise the Lord. That's amazing."],
+  [4044.29, 4051.31, "Thank you so much for that. The Women's Conference, so I have a, I'm going to read this exactly as it's written, including the installation point."],
+  [4051.73, 4055.19, "So, Ladies' Conference is on September 19th."],
+  [4057.52, 4063.14, "Please get your registration, and at $20 to Ann Brown, by September 6th, scholarships are available if needed."],
+  [4063.55, 4072.03, "For registration forms and details about the event, please see the ladies' alcove in the hallway outside of the sanctuary, and see our ladies and the teams."],
+  [4072.21, 4073.41, "There's a long list of people that can help you."],
+  [4073.55, 4083.41, "So, Melissa Wolfe, Beth Schultz, Anne Brown, Julia Kelly, Emily Harper, Josie Poppin, Miranda Wilson, and Natalie Anderson."],
+  [4084.61, 4087.83, "Pretty much if you just look to your left eye, you'll find something that can help you."],
+  [4088.47, 4092.73, "So, also... There are membership classes that are becoming available."],
+  [4092.89, 4095.11, "It's a three-part membership class immediately after church."],
+  [4095.27, 4101.59, "It's a chance to kind of introduce what the statement of faith is, the church covenant, and what it means to be a member of this church."],
+  [4101.75, 4105.27, "So if you are not a member, you're interested in being a member."],
+  [4105.83, 4110.89, "If you have been at this church for your entire life but are not a member, you might want to come to this church."],
+  [4111.03, 4115.09, "It's September 13th, 20th, and 27th, immediately after church."],
+  [4117.18, 4120.2, "And then there is a lot of announcements today."],
+  [4120.74, 4124.44, "So men's breakfast is not this coming Saturday, so don't show up."],
+  [4124.48, 4126.7, "Unless there's two of you, then you guys can go have breakfast together."],
+  [4128.52, 4135.5, "It is going to be a third Saturday, so Lynn's going to be out of town, so he's the leader of that, so the third Saturday, so two weekends from now."],
+  [4136.26, 4142.4, "And then there is a youth party, so the back-to-school party at the youth is tonight at 4.30 here at the church."],
+  [4142.89, 4145.71, "And so, I think that's it. Am I missing any announcements?"],
+  [4145.91, 4148.51, "It's hard to believe I would, but... Okay, cool."],
+  [4148.93, 4162.17, "So, I'm going to end in prayer. So, our Father God, thank you so much for this opportunity to come here and worship you collectively as a church."],
+  [4162.75, 4171.57, "God, thank you for the worship leaders that we have here and the chance to just lift up your name and just glorify you in everything you've provided for us, Lord."],
+  [4172.02, 4178.7, "And God, I pray that you are with us throughout the week through the struggles and the noise and everything that is involved with going day to day."],
+  [4179.14, 4189.64, "Lord, I pray that through the Holy Spirit, the ability to worship you outside of this church, to just praise you, praise your name throughout our days and weeks and workplaces and whatever it is, Lord."],
+  [4190.02, 4198.9, "God, I pray that you continue to come alongside us and lift us up through your Holy Spirit to do that praise at all times, not just in this church, God."],
+  [4199.16, 4200.6, "And Lord, I pray for those who are in need."],
+  [4200.99, 4208.81, "I just want to lift those folks up and allow the people around us in this church to step forward and help those folks out, Lord."],
+  [4208.89, 4210.77, "And I just praise you for the marriages that we have, Lord."],
+  [4210.87, 4217.71, "It's a wonderful testament that that is to the glorifying sanctification that that brings us in our lives, Lord."],
+  [4217.91, 4223.64, "And I thank you so much for the ability here to praise that and just to worship you through that."],
+  [4223.9, 4225.64, "I pray these things in the name of Christ Jesus."],
+  [4225.9, 4226.1, "Amen."]
  ]
 }

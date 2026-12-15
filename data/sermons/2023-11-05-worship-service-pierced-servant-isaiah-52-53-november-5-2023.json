@@ -1,16 +1,33 @@
 {
  "id": "2023-11-05-worship-service-pierced-servant-isaiah-52-53-november-5-2023",
- "guid": "7mfow8SZw1Q",
  "title": "Worship Service - Pierced Servant - Isaiah 52 & 53 - November 5, 2023",
  "date": "2023-11-05",
- "published": "2023-11-05T19:06:13+00:00",
- "speaker": "",
  "passage": "Isaiah 52",
- "summary": "",
  "duration": 4992,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=7mfow8SZw1Q",
- "image": "https://i.ytimg.com/vi/7mfow8SZw1Q/hqdefault.jpg",
- "youtube_id": "7mfow8SZw1Q"
+ "published": "2023-11-05T19:06:13+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/7mfow8SZw1Q/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "7mfow8SZw1Q",
+   "url": "https://www.youtube.com/watch?v=7mfow8SZw1Q",
+   "at": "2023-11-05T19:06:13+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

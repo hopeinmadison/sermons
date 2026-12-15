@@ -1,16 +1,33 @@
 {
  "id": "2022-05-08-worship-service-exodus-19-may-8-2022",
- "guid": "PpYa0oxSpGM",
  "title": "Worship Service - Exodus 19 - May 8, 2022",
  "date": "2022-05-08",
- "published": "2022-05-08T18:05:56+00:00",
- "speaker": "",
  "passage": "Exodus 19",
- "summary": "",
  "duration": 4690,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=PpYa0oxSpGM",
- "image": "https://i.ytimg.com/vi/PpYa0oxSpGM/hqdefault.jpg",
- "youtube_id": "PpYa0oxSpGM"
+ "published": "2022-05-08T18:05:56+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/PpYa0oxSpGM/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "PpYa0oxSpGM",
+   "url": "https://www.youtube.com/watch?v=PpYa0oxSpGM",
+   "at": "2022-05-08T18:05:56+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

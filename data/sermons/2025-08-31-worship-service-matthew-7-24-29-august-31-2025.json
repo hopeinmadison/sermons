@@ -1,16 +1,60 @@
 {
  "id": "2025-08-31-worship-service-matthew-7-24-29-august-31-2025",
- "guid": "J22PMPzslUU",
- "title": "Worship Service - Matthew 7:24-29 - August 31, 2025",
+ "title": "Building Wisely",
  "date": "2025-08-31",
- "published": "2025-08-31T16:49:02+00:00",
- "speaker": "",
  "passage": "Matthew 7:24-29",
- "summary": "",
+ "summary": "In this sermon on Matthew 7:24-29, Andy closes the Sermon on the Mount with Jesus' picture of the wise and foolish builders. Both builders hear Jesus' words, but only the one who does them builds on the rock and stands when the storms come. Andy describes saving faith as understanding, affirming, and depending on Christ, a faith shown in obedience, and points to Jesus' authority as the Creator who speaks. He calls listeners to ask which road they are on and what they are building on.",
+ "topics": [
+  "Faith",
+  "Following Jesus"
+ ],
+ "sections": [
+  {"topic": "Who Jesus Is", "start": 3470, "end": 4034, "note": "The crowds were amazed at Jesus' authority as the Creator who speaks"}
+ ],
  "duration": 4860,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=J22PMPzslUU",
- "image": "https://i.ytimg.com/vi/J22PMPzslUU/hqdefault.jpg",
- "youtube_id": "J22PMPzslUU"
+ "published": "2025-08-31T16:49:02+00:00",
+ "bounds": {
+  "start": 1478,
+  "end": 4551
+ },
+ "transcript": {
+  "file": "transcripts/2025-08-31-worship-service-matthew-7-24-29-august-31-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4860.37
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/J22PMPzslUU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "J22PMPzslUU",
+   "url": "https://www.youtube.com/watch?v=J22PMPzslUU",
+   "at": "2025-08-31T16:49:02+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Matthew 7:24-29 - August 31, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

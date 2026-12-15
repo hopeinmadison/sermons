@@ -1,16 +1,33 @@
 {
  "id": "2023-04-16-worship-service-clothed-by-grace-ephesians-4-25-32-april-16",
- "guid": "BfLjEt0XLj8",
  "title": "Worship Service - Clothed by Grace - Ephesians 4: 25-32 - April 16, 2023",
  "date": "2023-04-16",
- "published": "2023-04-16T17:38:40+00:00",
- "speaker": "",
  "passage": "Ephesians 4:25-32",
- "summary": "",
  "duration": 4679,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=BfLjEt0XLj8",
- "image": "https://i.ytimg.com/vi/BfLjEt0XLj8/hqdefault.jpg",
- "youtube_id": "BfLjEt0XLj8"
+ "published": "2023-04-16T17:38:40+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/BfLjEt0XLj8/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "BfLjEt0XLj8",
+   "url": "https://www.youtube.com/watch?v=BfLjEt0XLj8",
+   "at": "2023-04-16T17:38:40+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

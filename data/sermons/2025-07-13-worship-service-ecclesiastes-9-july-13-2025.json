@@ -1,16 +1,59 @@
 {
  "id": "2025-07-13-worship-service-ecclesiastes-9-july-13-2025",
- "guid": "CNe_jGIX8pU",
- "title": "Worship Service - Ecclesiastes 9 - July 13, 2025",
+ "title": "Ecclesiastes 9",
  "date": "2025-07-13",
- "published": "2025-07-13T16:34:08+00:00",
- "speaker": "",
- "passage": "Ecclesiastes 9",
- "summary": "",
+ "passage": "Ecclesiastes 9:1-12",
+ "summary": "In this sermon on Ecclesiastes 9:1-12, Mike reflects on death, which comes to everyone, righteous and wicked alike. Because life is short and unpredictable, Solomon calls us not to despair but to enjoy life as God's gift: eat bread with joy, enjoy life with those we love, and do with all our might whatever our hand finds to do. Mike points to the hope that Jesus died in our place and conquered death. He calls listeners to live fully, enjoy life with loved ones, and live for God's glory.",
+ "topics": [
+  "Thankfulness and Joy"
+ ],
+ "sections": [
+  {"topic": "Hope", "start": 3428, "end": 3523, "note": "Jesus died in our place and gives hope of eternal life with God"}
+ ],
  "duration": 4245,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=CNe_jGIX8pU",
- "image": "https://i.ytimg.com/vi/CNe_jGIX8pU/hqdefault.jpg",
- "youtube_id": "CNe_jGIX8pU"
+ "published": "2025-07-13T16:34:08+00:00",
+ "bounds": {
+  "start": 1947,
+  "end": 4079
+ },
+ "transcript": {
+  "file": "transcripts/2025-07-13-worship-service-ecclesiastes-9-july-13-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 4245.01
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/CNe_jGIX8pU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "CNe_jGIX8pU",
+   "url": "https://www.youtube.com/watch?v=CNe_jGIX8pU",
+   "at": "2025-07-13T16:34:08+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Ecclesiastes 9 - July 13, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Ecclesiastes 9"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

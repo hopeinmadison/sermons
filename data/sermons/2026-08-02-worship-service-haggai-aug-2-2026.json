@@ -1,16 +1,61 @@
 {
  "id": "2026-08-02-worship-service-haggai-aug-2-2026",
- "guid": "NrC76a-Cjlw",
- "title": "Worship Service - Haggai - Aug 2, 2026",
+ "title": "Haggai",
  "date": "2026-08-02",
- "published": "2026-08-02T16:27:09+00:00",
- "speaker": "",
- "passage": "Haggai",
- "summary": "",
+ "passage": "Haggai 1:1-2:23",
+ "summary": "In this sermon on Haggai, Jacob shows how a returned people neglected the temple while building their own comfortable houses, and how sin creates a barrier that keeps us from true worship. God draws near to his people with his promise to be with them, and the sermon points to Christ as the place where God's presence now dwells. Listeners are called to see that worship in spirit and truth rests on a God who comes to us first.",
+ "topics": [
+  "Worship",
+  "Who Jesus Is"
+ ],
+ "sections": [
+  {"topic": "Sin and Temptation", "start": 2073, "end": 2686, "note": "Judah's neglect of the temple and how sin blocks worship"},
+  {"topic": "God's Promises", "start": 2686, "end": 2915, "note": "God's repeated promise \"I am with you\" and call to be strong"}
+ ],
  "duration": 4229,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=NrC76a-Cjlw",
- "image": "https://i.ytimg.com/vi/NrC76a-Cjlw/hqdefault.jpg",
- "youtube_id": "NrC76a-Cjlw"
+ "published": "2026-08-02T16:27:09+00:00",
+ "bounds": {
+  "start": 714,
+  "end": 3571
+ },
+ "transcript": {
+  "file": "transcripts/2026-08-02-worship-service-haggai-aug-2-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4228.5
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/NrC76a-Cjlw/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "NrC76a-Cjlw",
+   "url": "https://www.youtube.com/watch?v=NrC76a-Cjlw",
+   "at": "2026-08-02T16:27:09+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Haggai - Aug 2, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Haggai"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

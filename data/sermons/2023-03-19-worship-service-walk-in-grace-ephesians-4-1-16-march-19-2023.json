@@ -1,16 +1,33 @@
 {
  "id": "2023-03-19-worship-service-walk-in-grace-ephesians-4-1-16-march-19-2023",
- "guid": "oObSkOWC01M",
  "title": "Worship Service - Walk In Grace - Ephesians 4:1-16 - March 19, 2023",
  "date": "2023-03-19",
- "published": "2023-03-19T19:51:34+00:00",
- "speaker": "",
  "passage": "Ephesians 4:1-16",
- "summary": "",
  "duration": 4822,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=oObSkOWC01M",
- "image": "https://i.ytimg.com/vi/oObSkOWC01M/hqdefault.jpg",
- "youtube_id": "oObSkOWC01M"
+ "published": "2023-03-19T19:51:34+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/oObSkOWC01M/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "oObSkOWC01M",
+   "url": "https://www.youtube.com/watch?v=oObSkOWC01M",
+   "at": "2023-03-19T19:51:34+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,31 @@
 {
  "id": "2024-08-11-worship-service-revival-aug-11-2024",
- "guid": "8rAfcMA0Iwc",
  "title": "Worship Service - Revival - Aug 11, 2024",
  "date": "2024-08-11",
- "published": "2024-08-11T18:55:37+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
  "duration": 5611,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=8rAfcMA0Iwc",
- "image": "https://i.ytimg.com/vi/8rAfcMA0Iwc/hqdefault.jpg",
- "youtube_id": "8rAfcMA0Iwc"
+ "published": "2024-08-11T18:55:37+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/8rAfcMA0Iwc/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "8rAfcMA0Iwc",
+   "url": "https://www.youtube.com/watch?v=8rAfcMA0Iwc",
+   "at": "2024-08-11T18:55:37+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

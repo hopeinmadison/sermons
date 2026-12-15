@@ -1,16 +1,56 @@
 {
  "id": "2025-06-29-worship-service-ecclesiastes-5-6-june-29-2025",
- "guid": "4rqgq9OLic4",
- "title": "Worship Service - Ecclesiastes 5-6 - June 29, 2025",
+ "title": "Ecclesiastes 5-6",
  "date": "2025-06-29",
- "published": "2025-06-29T16:54:17+00:00",
- "speaker": "",
  "passage": "Ecclesiastes 5",
- "summary": "",
+ "summary": "In this sermon on Ecclesiastes 5-6, Andy asks if money and possessions can satisfy us. Solomon shows that more is never enough, because loving money never satisfies, and our balance is zero when we enter and leave this world. Neither poverty nor middle-class moderation changes the heart. Instead Solomon points to contentment, settled joy in the position, possessions and place God has given us, grounded in Christ, who gives us all we need for life and godliness. Andy calls listeners to see themselves as stewards and be content in Christ.",
+ "topics": [
+  "Contentment",
+  "Money and Generosity"
+ ],
  "duration": 5054,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=4rqgq9OLic4",
- "image": "https://i.ytimg.com/vi/4rqgq9OLic4/hqdefault.jpg",
- "youtube_id": "4rqgq9OLic4"
+ "published": "2025-06-29T16:54:17+00:00",
+ "bounds": {
+  "start": 1728,
+  "end": 4800
+ },
+ "transcript": {
+  "file": "transcripts/2025-06-29-worship-service-ecclesiastes-5-6-june-29-2025.json",
+  "model": "large-v3-turbo",
+  "duration": 5053.61
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/4rqgq9OLic4/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "4rqgq9OLic4",
+   "url": "https://www.youtube.com/watch?v=4rqgq9OLic4",
+   "at": "2025-06-29T16:54:17+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Ecclesiastes 5-6 - June 29, 2025"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

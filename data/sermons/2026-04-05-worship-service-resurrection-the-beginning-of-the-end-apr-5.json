@@ -1,16 +1,61 @@
 {
  "id": "2026-04-05-worship-service-resurrection-the-beginning-of-the-end-apr-5",
- "guid": "shvzBkrn6tY",
- "title": "Worship Service - Resurrection: The Beginning of the End - Apr. 5, 2026",
+ "title": "Resurrection: The Beginning of the End",
  "date": "2026-04-05",
- "published": "2026-04-05T16:35:42+00:00",
- "speaker": "",
- "passage": "",
- "summary": "",
+ "passage": "1 Corinthians 15:12-23",
+ "summary": "In this Easter sermon on 1 Corinthians 15, Andy argues that the resurrection of Jesus Christ is a historical event with theological implications for now and for the future. He shows that the resurrection vindicated Jesus' identity, stamped our justification as complete, and proved that death is defeated, giving believers union with Christ and a living hope. Andy calls listeners to trust in Christ's finished work, live in the power of the risen Christ, and look forward to the day when he returns to set everything right.",
+ "topics": [
+  "Resurrection"
+ ],
+ "sections": [
+  {"topic": "Who Jesus Is", "start": 2498, "end": 2655, "note": "The resurrection vindicates Jesus' claims and identity as the Son of God"},
+  {"topic": "Hope", "start": 3406, "end": 3677, "note": "Because Christ defeated death, believers have a living hope no matter what they face"},
+  {"topic": "Heaven", "start": 3710, "end": 4008, "note": "Christ is the firstfruits; his resurrection begins the end and the renewal of creation"}
+ ],
  "duration": 4822,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=shvzBkrn6tY",
- "image": "https://i.ytimg.com/vi/shvzBkrn6tY/hqdefault.jpg",
- "youtube_id": "shvzBkrn6tY"
+ "published": "2026-04-05T16:35:42+00:00",
+ "bounds": {
+  "start": 1894,
+  "end": 4448
+ },
+ "transcript": {
+  "file": "transcripts/2026-04-05-worship-service-resurrection-the-beginning-of-the-end-apr-5.json",
+  "model": "large-v3-turbo",
+  "duration": 4822.34
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/shvzBkrn6tY/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "shvzBkrn6tY",
+   "url": "https://www.youtube.com/watch?v=shvzBkrn6tY",
+   "at": "2026-04-05T16:35:42+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot", "was": "Worship Service - Resurrection: The Beginning of the End - Apr. 5, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "passage": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "grok-bot"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

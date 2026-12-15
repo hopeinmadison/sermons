@@ -1,16 +1,33 @@
 {
  "id": "2022-04-10-worship-service-exodus-15-april-10-2022",
- "guid": "qttxiiiiZuU",
  "title": "Worship Service - Exodus 15 - April 10, 2022",
  "date": "2022-04-10",
- "published": "2022-04-10T17:50:15+00:00",
- "speaker": "",
  "passage": "Exodus 15",
- "summary": "",
  "duration": 3975,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=qttxiiiiZuU",
- "image": "https://i.ytimg.com/vi/qttxiiiiZuU/hqdefault.jpg",
- "youtube_id": "qttxiiiiZuU"
+ "published": "2022-04-10T17:50:15+00:00",
+ "picture": {
+  "url": "https://i.ytimg.com/vi/qttxiiiiZuU/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "qttxiiiiZuU",
+   "url": "https://www.youtube.com/watch?v=qttxiiiiZuU",
+   "at": "2022-04-10T17:50:15+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"}
+  }
+ },
+ "filled": {
+  "title": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }

@@ -1,16 +1,62 @@
 {
  "id": "2026-06-14-worship-service-obadiah-june-14-2026",
- "guid": "dj9pYiRgwrE",
- "title": "Worship Service - Obadiah - June 14, 2026",
+ "title": "Obadiah",
  "date": "2026-06-14",
- "published": "2026-06-14T16:45:45+00:00",
- "speaker": "",
  "passage": "Obadiah",
- "summary": "",
+ "summary": "In this sermon on Obadiah, we see God's judgment on Edom, whose pride and false security in its mountain strongholds led it to gloat over and plunder its brother Judah. Mickey shows that pride deceives, that God has enemies and that his day is coming, and that the kingdom shall be the Lord's. Listeners are called to leave off pride, to love others humbly, and to trust in Christ alone, who died to make enemies friends.",
+ "topics": [
+  "Humility",
+  "Judgment and Hell"
+ ],
+ "sections": [
+  {"topic": "Love for Others", "start": 3063, "end": 3191, "note": "Humility serves others with our power; tough love takes risks"},
+  {"topic": "Christ's Return", "start": 3309, "end": 3473, "note": "The day of the Lord is near; no need to fear"},
+  {"topic": "Faith", "start": 3781, "end": 3991, "note": "Trust Christ's work on the cross, not other things"}
+ ],
  "duration": 4935,
- "audio_url": "",
- "audio_bytes": 0,
- "link": "https://www.youtube.com/watch?v=dj9pYiRgwrE",
- "image": "https://i.ytimg.com/vi/dj9pYiRgwrE/hqdefault.jpg",
- "youtube_id": "dj9pYiRgwrE"
+ "published": "2026-06-14T16:45:45+00:00",
+ "bounds": {
+  "start": 1837,
+  "end": 4142
+ },
+ "transcript": {
+  "file": "transcripts/2026-06-14-worship-service-obadiah-june-14-2026.json",
+  "model": "large-v3-turbo",
+  "duration": 4934.91
+ },
+ "picture": {
+  "url": "https://i.ytimg.com/vi/dj9pYiRgwrE/hqdefault.jpg"
+ },
+ "places": {
+  "youtube": {
+   "id": "dj9pYiRgwrE",
+   "url": "https://www.youtube.com/watch?v=dj9pYiRgwrE",
+   "at": "2026-06-14T16:45:45+00:00"
+  }
+ },
+ "flow": {
+  "name": "website",
+  "steps": {
+   "import": {"at": "2026-12-15T05:52:24+00:00", "tool": "import-youtube", "by": "tool", "note": "done before the move to data format 2"},
+   "fetch": {"at": "2026-12-15T05:52:24+00:00", "tool": "fetch-recording", "by": "tool", "note": "done before the move to data format 2"},
+   "transcribe": {"at": "2026-12-15T05:52:24+00:00", "tool": "transcribe", "by": "tool", "note": "done before the move to data format 2"},
+   "read": {"at": "2026-12-15T05:52:24+00:00", "tool": "read-transcript", "by": "agent", "note": "done before the move to data format 2"},
+   "publish": {"at": "2026-12-15T05:52:24+00:00", "tool": "push-to-github", "by": "tool", "note": "done before the move to data format 2"}
+  },
+  "finished": "2026-12-15T05:52:24+00:00"
+ },
+ "filled": {
+  "title": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet", "was": "Worship Service - Obadiah - June 14, 2026"},
+  "date": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "passage": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "duration": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "published": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "picture": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "places.youtube": {"by": "tool", "tool": "import-youtube", "at": "2026-12-15T05:52:24+00:00"},
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "topics": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "sections": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "bounds": {"by": "agent", "tool": "read-transcript", "at": "2026-12-15T05:52:24+00:00", "model": "claude-sonnet"},
+  "transcript": {"by": "tool", "tool": "transcribe", "at": "2026-12-15T05:52:24+00:00"}
+ }
 }
