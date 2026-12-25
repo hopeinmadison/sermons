@@ -1,0 +1,21 @@
+/* Hope Church: touches on top of the "classic" theme, after hopeinmadison.org. */
+
+/* Their header: navy with a faint periwinkle line, the logo with a small label beside it. */
+.band { border-bottom: 1px solid rgb(124 157 209 / 0.2); }
+.mark { max-width: none; }
+.wordmark { color: #7c9dd1; font-family: var(--display); font-weight: 600; font-size: 0.7rem; letter-spacing: 0.18em; align-self: flex-end; padding-bottom: 0.15rem; }
+
+/* Nav links with their sliding periwinkle underline. */
+.band nav a { position: relative; padding-bottom: 4px; font-weight: 500; }
+.band nav a::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 2px; border-radius: 1px; background: #7c9dd1; transform: scaleX(0); transform-origin: left; transition: transform 0.25s; }
+.band nav a:hover::after { transform: scaleX(1); }
+
+/* Headings: Source Sans, heavy, in sentence case. Body text in their slate. */
+h1, h2 { letter-spacing: 0; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+.band .crumbs, .lede { color: #7c9dd1; }
+
+/* Cards lift a little, with a terracotta edge on hover. */
+.card { transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-3px); border-color: #c97b4a; box-shadow: 0 10px 24px rgb(30 37 51 / 0.12); }
+.card-title { font-family: var(--display); font-weight: 600; }
